@@ -1,0 +1,338 @@
+[
+  {
+    "id": "n1",
+    "before": {
+      "id": "n1",
+      "a": "stim",
+      "b": "sensory",
+      "label": "รับสิ่งเร้า",
+      "desc": "ตัวรับเปลี่ยนสิ่งเร้าเป็นสัญญาณเข้าสู่ sensory neuron",
+      "refs": [
+        "NR"
+      ],
+      "kind": "nerve"
+    },
+    "after": {
+      "id": "n1",
+      "a": "stim",
+      "b": "sensory",
+      "label": "แปลงสิ่งเร้าเป็นสัญญาณ",
+      "desc": "ตัวรับแปลงสิ่งเร้าเป็น graded potential; หากเป็นปลายประสาทเองจะเกิดสัญญาณในเซลล์นั้น หากเป็นเซลล์รับความรู้สึกแยกจะสื่อสารกับ sensory neuron",
+      "refs": [
+        "NR",
+        "RC32_n1"
+      ],
+      "kind": "nerve"
+    },
+    "reason": "ตัวรับอาจเป็นปลายเซลล์ประสาทเองหรือเซลล์แยกต่างหาก จึงไม่จำเป็นต้องมี synapse",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+  },
+  {
+    "id": "n2",
+    "before": {
+      "id": "n2",
+      "a": "sensory",
+      "b": "inter",
+      "label": "เข้า CNS",
+      "desc": "ผ่าน dorsal root สู่ไขสันหลัง",
+      "refs": [
+        "NR"
+      ],
+      "kind": "nerve"
+    },
+    "after": {
+      "id": "n2",
+      "a": "sensory",
+      "b": "inter",
+      "label": "ส่งต่อในวงจรรีเฟล็กซ์",
+      "desc": "ใน withdrawal reflex ใยรับความรู้สึกเข้าสู่ไขสันหลังทาง dorsal root แล้วส่งสัญญาณผ่าน synapse ให้ interneuron",
+      "refs": [
+        "NR",
+        "RC32_n2"
+      ],
+      "kind": "nerve"
+    },
+    "reason": "ใน withdrawal reflex ใยรับความรู้สึก synapse กับ interneuron; ไม่ใช่รีเฟล็กซ์ทุกชนิด",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses"
+  },
+  {
+    "id": "s11",
+    "before": {
+      "id": "s11",
+      "a": "thalamus",
+      "b": "occipital",
+      "label": "แปลผลภาพ",
+      "desc": "LGN ส่งต่อไป primary visual cortex ที่ occipital lobe",
+      "refs": [
+        "CP"
+      ],
+      "kind": "nerve"
+    },
+    "after": {
+      "id": "s11",
+      "a": "thalamus",
+      "b": "occipital",
+      "label": "ส่งต่อไป visual cortex",
+      "desc": "LGN ของ thalamus ส่งข้อมูลผ่าน optic radiations ไป primary visual cortex ที่ occipital lobe",
+      "refs": [
+        "CP",
+        "RC32_s11"
+      ],
+      "kind": "nerve"
+    },
+    "reason": "LGN ส่งสัญญาณผ่าน optic radiations สู่ visual cortex; การแปลผลเกิดที่ cortex ไม่ใช่ thalamus แปลภาพทั้งหมด",
+    "source": "https://www.ncbi.nlm.nih.gov/books/NBK553189/"
+  },
+  {
+    "id": "s32",
+    "before": {
+      "id": "s32",
+      "a": "freeending",
+      "b": "sensory",
+      "label": "รับร้อน / เจ็บ",
+      "desc": "ปลายประสาทรับสิ่งเร้าที่เหมาะสมและส่งสัญญาณเข้าสู่ CNS",
+      "refs": [
+        "SK"
+      ],
+      "kind": "nerve"
+    },
+    "after": {
+      "id": "s32",
+      "a": "freeending",
+      "b": "sensory",
+      "label": "รับสิ่งเร้าที่ปลายประสาท",
+      "desc": "ปลายประสาทอิสระเป็นส่วนของ sensory neuron; เมื่อรับสิ่งเร้าที่เหมาะสม เช่น อุณหภูมิหรือสิ่งเร้าที่ก่อความเจ็บปวด จะเปลี่ยนสัญญาณในเซลล์นั้น",
+      "refs": [
+        "SK",
+        "RC32_s32"
+      ],
+      "kind": "nerve"
+    },
+    "reason": "free nerve ending เป็นปลายของ afferent neuron เอง ไม่ใช่เซลล์ที่ synapse ให้ sensory neuron",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+  },
+  {
+    "id": "e28",
+    "before": {
+      "id": "e28",
+      "a": "follicle",
+      "b": "inhibin",
+      "label": "สร้าง/หลั่ง",
+      "kind": "blood",
+      "desc": "Ovarian follicle สร้างและหลั่ง Inhibin ตามการควบคุมที่ระบุในรายละเอียดฮอร์โมน",
+      "refs": [
+        "EG"
+      ]
+    },
+    "after": {
+      "id": "e28",
+      "a": "follicle",
+      "b": "inhibin",
+      "label": "สร้าง/หลั่ง inhibin",
+      "kind": "blood",
+      "desc": "เซลล์ granulosa ใน ovarian follicle สร้าง inhibin ซึ่งช่วยยับยั้ง FSH; corpus luteum ก็เป็นแหล่ง inhibin ได้",
+      "refs": [
+        "EG",
+        "RC32_e28"
+      ]
+    },
+    "reason": "granulosa cells ใน follicle สร้าง inhibin; ต้องแยกแหล่งระยะ luteal ได้",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4930927/"
+  },
+  {
+    "id": "e31",
+    "before": {
+      "id": "e31",
+      "a": "thymus",
+      "b": "thymosin",
+      "label": "สร้าง/หลั่ง",
+      "kind": "blood",
+      "desc": "Thymus สร้างและหลั่ง Thymosin ตามการควบคุมที่ระบุในรายละเอียดฮอร์โมน",
+      "refs": [
+        "EX"
+      ]
+    },
+    "after": {
+      "id": "e31",
+      "a": "thymus",
+      "b": "thymosin",
+      "label": "สร้าง thymosins",
+      "kind": "blood",
+      "desc": "ต่อมไทมัสสร้างสารกลุ่ม thymosins ที่มีส่วนช่วยการพัฒนาและเปลี่ยนแปลงหน้าที่ของ T lymphocytes; กลไกของ thymosins ยังเข้าใจไม่สมบูรณ์",
+      "refs": [
+        "EX",
+        "RC32_e31"
+      ]
+    },
+    "reason": "thymosins เป็นกลุ่ม peptide ไม่ได้จำกัดแหล่งเฉพาะ thymus",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-10-organs-with-secondary-endocrine-functions"
+  },
+  {
+    "id": "e34",
+    "before": {
+      "id": "e34",
+      "a": "hearttarget",
+      "b": "anp",
+      "label": "สร้าง/หลั่ง",
+      "kind": "blood",
+      "desc": "Heart (ANS target) สร้างและหลั่ง ANP ตามการควบคุมที่ระบุในรายละเอียดฮอร์โมน",
+      "refs": [
+        "EX"
+      ]
+    },
+    "after": {
+      "id": "e34",
+      "a": "hearttarget",
+      "b": "anp",
+      "label": "หลั่ง ANP จาก atria",
+      "kind": "blood",
+      "desc": "เมื่อผนังหัวใจห้องบนถูกยืดมากขึ้น atrial myocytes หลั่ง ANP เข้าสู่เลือด",
+      "refs": [
+        "EX",
+        "RC32_e34"
+      ]
+    },
+    "reason": "ANP ส่วนใหญ่สร้างจาก atrial myocytes ตอบสนองการยืด",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-10-organs-with-secondary-endocrine-functions"
+  },
+  {
+    "id": "e35",
+    "before": {
+      "id": "e35",
+      "a": "gut",
+      "b": "gastrin",
+      "label": "สร้าง/หลั่ง",
+      "kind": "blood",
+      "desc": "Gut (ANS target) สร้างและหลั่ง Gastrin ตามการควบคุมที่ระบุในรายละเอียดฮอร์โมน",
+      "refs": [
+        "EX"
+      ]
+    },
+    "after": {
+      "id": "e35",
+      "a": "gut",
+      "b": "gastrin",
+      "label": "G cell หลั่ง gastrin",
+      "kind": "blood",
+      "desc": "G cells โดยเฉพาะบริเวณ pyloric antrum ของกระเพาะอาหารหลั่ง gastrin เข้าสู่เลือด",
+      "refs": [
+        "EX",
+        "RC32_e35"
+      ]
+    },
+    "reason": "แหล่งหลัก G cells กระเพาะอาหาร ไม่ใช่ gut ทุกส่วน",
+    "source": "https://www.ncbi.nlm.nih.gov/books/NBK537284/"
+  },
+  {
+    "id": "e36",
+    "before": {
+      "id": "e36",
+      "a": "gut",
+      "b": "secretin",
+      "label": "สร้าง/หลั่ง",
+      "kind": "blood",
+      "desc": "Gut (ANS target) สร้างและหลั่ง Secretin ตามการควบคุมที่ระบุในรายละเอียดฮอร์โมน",
+      "refs": [
+        "EX"
+      ]
+    },
+    "after": {
+      "id": "e36",
+      "a": "gut",
+      "b": "secretin",
+      "label": "ลำไส้เล็กหลั่ง secretin",
+      "kind": "blood",
+      "desc": "S cells ในลำไส้เล็กส่วนต้นหลั่ง secretin ตอบสนองต่อ chyme ที่เป็นกรด",
+      "refs": [
+        "EX",
+        "RC32_e36"
+      ]
+    },
+    "reason": "secretin จาก S cells ของลำไส้เล็กส่วนต้นเมื่อกรดเข้าสู่ lumen",
+    "source": "https://www.ncbi.nlm.nih.gov/books/NBK537284/"
+  },
+  {
+    "id": "e37",
+    "before": {
+      "id": "e37",
+      "a": "gut",
+      "b": "cck",
+      "label": "สร้าง/หลั่ง",
+      "kind": "blood",
+      "desc": "Gut (ANS target) สร้างและหลั่ง CCK ตามการควบคุมที่ระบุในรายละเอียดฮอร์โมน",
+      "refs": [
+        "EX"
+      ]
+    },
+    "after": {
+      "id": "e37",
+      "a": "gut",
+      "b": "cck",
+      "label": "ลำไส้เล็กหลั่ง CCK",
+      "kind": "blood",
+      "desc": "I cells ใน duodenum และ jejunum หลั่ง CCK เมื่อมีผลิตภัณฑ์ย่อยไขมันและโปรตีน",
+      "refs": [
+        "EX",
+        "RC32_e37"
+      ]
+    },
+    "reason": "CCK จาก I cells ในลำไส้เล็กส่วนต้น ตอบสนองสารอาหาร",
+    "source": "https://www.ncbi.nlm.nih.gov/books/NBK537284/"
+  },
+  {
+    "id": "c5_037",
+    "before": {
+      "id": "c5_037",
+      "a": "gutcap5",
+      "b": "portal5",
+      "label": "สารอาหารละลายน้ำ",
+      "kind": "blood",
+      "desc": "เลือดผ่าน portal vein ไปตับ",
+      "refs": [
+        "C5F"
+      ]
+    },
+    "after": {
+      "id": "c5_037",
+      "a": "gutcap5",
+      "b": "portal5",
+      "label": "เลือดไป hepatic portal vein",
+      "kind": "blood",
+      "desc": "เลือดจากหลอดเลือดฝอยของทางเดินอาหารไหลผ่านหลอดเลือดดำสาขาเข้าสู่ hepatic portal vein เพื่อลำเลียงสารที่ดูดซึมไปตับ",
+      "refs": [
+        "C5F",
+        "RC32_c5_037"
+      ]
+    },
+    "reason": "capillary bed ระบายผ่าน mesenteric/gastric veins ไป portal vein; มีสารอื่นนอกจาก nutrient",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+  },
+  {
+    "id": "i8_027",
+    "before": {
+      "id": "i8_027",
+      "a": "spleen8",
+      "b": "redpulp8",
+      "label": "กรองเม็ดเลือด",
+      "kind": "blood",
+      "desc": "เนื้อแดงช่วยกำจัดเม็ดเลือดแดงเสื่อมสภาพ",
+      "refs": [
+        "I8L"
+      ]
+    },
+    "after": {
+      "id": "i8_027",
+      "a": "spleen8",
+      "b": "redpulp8",
+      "label": "มี red pulp กรองเลือด",
+      "kind": "blood",
+      "desc": "red pulp เป็นส่วนประกอบของม้าม มี macrophages และช่วยกรองเลือดรวมถึงกำจัดเม็ดเลือดแดงเสื่อมสภาพ; ลูกศรแสดงส่วนประกอบและหน้าที่ ไม่ใช่การไหลระหว่างอวัยวะ",
+      "refs": [
+        "I8L",
+        "RC32_i8_027"
+      ]
+    },
+    "reason": "red pulp เป็นส่วนประกอบม้ามที่มี macrophages กรอง RBC; ไม่ใช่ม้ามส่งเลือดไป red pulp แบบอวัยวะแยก",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems"
+  }
+]
