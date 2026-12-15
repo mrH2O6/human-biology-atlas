@@ -1,0 +1,565 @@
+{
+  "parent": "edbdd095fe1e2fb957681e3af409d3c336077b49",
+  "release": "HOLD",
+  "exam": [
+    {
+      "id": "Q028",
+      "prompt": "เมื่อ aldosterone ออกฤทธิ์เพิ่มขึ้นที่ท่อหน่วยไตส่วนปลาย (distal nephron) ผลโดยตรงที่คาดคืออะไร",
+      "answer_index": 4,
+      "explanation": "Aldosterone ส่งเสริมการดูดกลับ Na⁺ และการหลั่ง K⁺ เข้าสู่ช่องภายในท่อหน่วยไตส่วนปลาย โดยเฉพาะ principal cells ใน collecting duct ไม่ใช่ท่อไต (ureter)",
+      "scope": "CORE: aldosterone regulates Na+/K+ balance; SUPPORT: principal-cell channel details",
+      "book_printed_page": 199,
+      "ipst": "chapter17 kidney homeostasis; chapter20 endocrine",
+      "options": [
+        {
+          "index": 0,
+          "text": "หยุดกรองเลือด",
+          "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
+          "locator": "52–73",
+          "rationale": "Glomerular filtration depends on filtration pressures, distinct from distal hormone action."
+        },
+        {
+          "index": 1,
+          "text": "ยับยั้งการขับ K⁺ เสมอ",
+          "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+          "locator": "47,54,138,152–154",
+          "rationale": "Aldosterone promotes K secretion rather than obligatory inhibition."
+        },
+        {
+          "index": 2,
+          "text": "สร้างเม็ดเลือดแดงทันที",
+          "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+          "locator": "59–76",
+          "rationale": "Erythropoiesis in marrow is distinct from aldosterone action; immediate causal exclusion inferred."
+        },
+        {
+          "index": 3,
+          "text": "ดูดกลับ Na⁺ ลด",
+          "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+          "locator": "47,138,152",
+          "rationale": "Na recovery increases, not decreases."
+        },
+        {
+          "index": 4,
+          "text": "ดูดกลับ Na⁺ เพิ่มและส่งเสริมการหลั่ง K⁺",
+          "verdict": "KEY_SUPPORTED",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+          "locator": "47,54,138,152–154",
+          "rationale": "Na recovery and K secretion promoted through principal-cell mechanisms."
+        }
+      ],
+      "final_status": "PENDING",
+      "limit": "Correct key and distractor logic supported; precise cell-level scope and direct timing exclusion require further review. Do not interpret basolateral pump as directly secreting K into lumen."
+    },
+    {
+      "id": "Q033",
+      "prompt": "ท่อขาลงส่วนบาง (thin descending limb) ของ loop of Henle ในแบบจำลองหน่วยไตทั่วไป มีคุณสมบัติเด่นใด",
+      "answer_index": 3,
+      "explanation": "บริเวณท่อขาลงส่วนบางที่ยอมให้น้ำผ่านได้ดี น้ำออกด้วย osmosis ตามความแตกต่างของความเข้มข้นระหว่างของเหลวในท่อกับเนื้อไตชั้นใน (medulla)",
+      "scope": "CORE: loop of Henle water/solute handling; SUPPORT: thin-limb segment heterogeneity",
+      "book_printed_page": 103,
+      "ipst": "chapter17 nephron function",
+      "options": [
+        {
+          "index": 0,
+          "text": "ไม่ให้น้ำผ่านและขน NaCl ออกแบบเดียวกับ thick ascending",
+          "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+          "locator": "108–116",
+          "rationale": "Descending water permeability contrasts with thick ascending limb."
+        },
+        {
+          "index": 1,
+          "text": "สร้างอินซูลิน",
+          "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+          "locator": "33,39–42",
+          "rationale": "Beta cells produce insulin, not the descending limb."
+        },
+        {
+          "index": 2,
+          "text": "สร้าง ADH",
+          "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+          "locator": "55,61–64",
+          "rationale": "Hypothalamus synthesizes ADH; posterior pituitary releases it."
+        },
+        {
+          "index": 3,
+          "text": "ยอมให้น้ำผ่านได้มาก",
+          "verdict": "KEY_SUPPORTED",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+          "locator": "108–112",
+          "rationale": "Typical water-permeable descending segment allows osmotic water movement."
+        },
+        {
+          "index": 4,
+          "text": "เก็บปัสสาวะ",
+          "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport",
+          "locator": "31–35,53–57",
+          "rationale": "Bladder stores urine, descending limb is a nephron segment."
+        }
+      ],
+      "final_status": "PENDING",
+      "limit": "School-level water-permeable thin descending segment supported; additional direct regional heterogeneity and item-level scope verification remains."
+    },
+    {
+      "id": "Q044",
+      "prompt": "การหน่วงสัญญาณที่ AV node มีประโยชน์ใด",
+      "answer_index": 1,
+      "explanation": "การหน่วงสัญญาณไฟฟ้าที่ AV node ช่วยให้การหดตัวของ atria ส่งเลือดลง ventricles เสร็จก่อนเริ่มการหดตัวของ ventricles",
+      "scope": "CORE: cardiac conduction sequence; SUPPORT: cellular mechanisms of AV delay",
+      "book_printed_page": 124,
+      "ipst": "chapter15 heart",
+      "options": [
+        {
+          "index": 0,
+          "text": "เปิด aortic valve ขณะเติมเลือด",
+          "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle",
+          "locator": "46–56",
+          "rationale": "Aortic valve opens in ventricular ejection, not filling."
+        },
+        {
+          "index": 1,
+          "text": "ให้ atria หดตัวส่งเลือดลง ventricles ก่อนที่ ventricles จะหดตัว",
+          "verdict": "KEY_SUPPORTED",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+          "locator": "66–68",
+          "rationale": "AV delay allows atrial contraction to finish before ventricular activation."
+        },
+        {
+          "index": 2,
+          "text": "ให้ ventricles หดก่อน atria",
+          "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+          "locator": "66–75",
+          "rationale": "Atrial contraction precedes ventricular contraction."
+        },
+        {
+          "index": 3,
+          "text": "หยุดเลือดไปปอด",
+          "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle",
+          "locator": "46–49",
+          "rationale": "Pulmonary ejection occurs during ventricular systole, AV delay coordinates sequence rather than stopping circulation."
+        },
+        {
+          "index": 4,
+          "text": "ลดจำนวนเม็ดเลือดแดง",
+          "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+          "locator": "59–76",
+          "rationale": "Erythrocyte turnover is a distinct marrow and clearance process; exclusion is contextual inference."
+        }
+      ],
+      "final_status": "PENDING",
+      "limit": "Correct timing confirmed; RBC distractor contextual, not a direct experimental exclusion; precise CORE/SUPPORT scope remains open."
+    },
+    {
+      "id": "Q132",
+      "prompt": "เมื่อสิ้นสุดการหายใจเข้าปกติ ทางเดินหายใจเปิดและไม่มีการไหลของอากาศ ความดันถุงลมเทียบกับบรรยากาศเป็นอย่างไร",
+      "answer_index": 2,
+      "explanation": "เมื่อทางเดินหายใจเปิดและความดันสมดุล ณ จุดสิ้นสุดการหายใจเข้า ความดันถุงลมเท่ากับความดันบรรยากาศ (ความดันเกจเป็นศูนย์ ไม่ใช่ความดันสัมบูรณ์เป็นศูนย์)",
+      "scope": "CORE (editorial classification): normal ventilation pressure gradients; gauge-pressure terminology clarifies the premise",
+      "book_printed_page": 150,
+      "ipst": "chapter14 breathing mechanism; myTCAS section3 item5",
+      "options": [
+        {
+          "index": 0,
+          "text": "เท่าความดันเยื่อหุ้มปอด",
+          "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+          "locator": "49–54",
+          "rationale": "Pleural pressure remains lower than alveolar pressure in the normal model."
+        },
+        {
+          "index": 1,
+          "text": "เป็นศูนย์สัมบูรณ์",
+          "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+          "locator": "49–52",
+          "rationale": "Zero relative pressure is not zero absolute pressure."
+        },
+        {
+          "index": 2,
+          "text": "เท่ากัน",
+          "verdict": "KEY_SUPPORTED",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+          "locator": "49–52",
+          "rationale": "With patent airway and equilibrium at end inspiration, alveolar pressure equals atmospheric."
+        },
+        {
+          "index": 3,
+          "text": "สูงกว่าเสมอ",
+          "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+          "locator": "49–52",
+          "rationale": "At equilibrium alveolar pressure is not always higher."
+        },
+        {
+          "index": 4,
+          "text": "ต่ำกว่าเสมอ",
+          "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+          "locator": "49–52",
+          "rationale": "At equilibrium alveolar pressure is not always lower."
+        }
+      ],
+      "final_status": "VERIFIED_ITEM",
+      "limit": "Item-level academic pass only for the normal patent-airway premise, no graph, five options and key checked, Run33 scoring passed. Printed p150 supports breathing mechanics context; exact equilibrium and gauge-pressure claim externally supported. Official topic mapping, not a claim TCAS70 will test this specific item."
+    }
+  ],
+  "exam_final_verified_ids": [
+    "Q132"
+  ],
+  "curriculum": {
+    "official_blueprint": "https://mytcas.com/blueprint/a-level-66-bio/",
+    "section": "3 items 1–9, 12–14 questions",
+    "ipst": [
+      "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/"
+    ],
+    "method": "Editorial CORE/SUPPORT recommendations for 4 exam items and queue rows only; not official item-by-item classification."
+  },
+  "visual": {
+    "captured_unique_ids": 90,
+    "manual_inspected_ids": [
+      "n5",
+      "n6",
+      "n7",
+      "n8",
+      "n9",
+      "n10",
+      "n11",
+      "n12",
+      "n13"
+    ],
+    "rows": [
+      {
+        "id": "n5",
+        "source": "dendrite",
+        "target": "soma",
+        "view": "neuron",
+        "screenshot": "n5.png",
+        "observation": "Dendritic branches and soma recognizable; input relation selected, exact route endpoints not certified.",
+        "visual_status": "VISUAL_SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "n6",
+        "source": "soma",
+        "target": "axon",
+        "view": "neuron",
+        "screenshot": "n6.png",
+        "observation": "Soma and axon recognizable; AP initiation at initial segment is described in detail; arrow geometry not certified.",
+        "visual_status": "VISUAL_SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "n7",
+        "source": "axon",
+        "target": "terminal",
+        "view": "neuron",
+        "screenshot": "n7.png",
+        "observation": "Axon shaft and terminals recognizable, propagation relation shown in detail; arrow endpoint not certified.",
+        "visual_status": "VISUAL_SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "n8",
+        "source": "terminal",
+        "target": "calcium",
+        "view": "synapse",
+        "screenshot": "n8.png",
+        "observation": "Presynaptic terminal and side Ca channel visible; opening is causal, not material transport.",
+        "visual_status": "VISUAL_SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "n9",
+        "source": "calcium",
+        "target": "vesicle",
+        "view": "synapse",
+        "screenshot": "n9.png",
+        "observation": "Ca channel and vesicles in presynaptic compartment visible; causal link not direct Ca transport into vesicle.",
+        "visual_status": "VISUAL_SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "n10",
+        "source": "vesicle",
+        "target": "cleft",
+        "view": "synapse",
+        "screenshot": "n10.png",
+        "observation": "Vesicles located presynaptically and cleft below; exocytosis detail shown; route head not individually certified.",
+        "visual_status": "VISUAL_SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "n11",
+        "source": "cleft",
+        "target": "receptor",
+        "view": "synapse",
+        "screenshot": "n11.png",
+        "observation": "Cleft above postsynaptic membrane and receptor symbols visible; receptor target detail shown.",
+        "visual_status": "VISUAL_SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "n12",
+        "source": "receptor",
+        "target": "epsp",
+        "view": "synapse",
+        "screenshot": "n12.png",
+        "observation": "Receptor and EPSP box visible, conditional effect label shown; exact route arrowhead not individually certified.",
+        "visual_status": "VISUAL_SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "n13",
+        "source": "receptor",
+        "target": "ipsp",
+        "view": "synapse",
+        "screenshot": "n13.png",
+        "observation": "Receptor and IPSP box visible, conditional effect label shown; exact route arrowhead not individually certified.",
+        "visual_status": "VISUAL_SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      }
+    ],
+    "uncaptured_ids": [
+      "e25",
+      "e26",
+      "e27",
+      "e28",
+      "e30",
+      "e31",
+      "e34",
+      "e35",
+      "e36",
+      "e37",
+      "e38",
+      "e53",
+      "e54",
+      "e60",
+      "e61",
+      "e62",
+      "e63",
+      "e67",
+      "e68",
+      "e91",
+      "e93",
+      "e110",
+      "e114",
+      "e134"
+    ],
+    "limits": "Local actual downloaded runtime screenshots; sweep interrupted after 90; inspected 9 composite screenshot panels, not detailed arrowhead confirmation; 105 manual reviews outstanding. CI details 114 and 58/33/23 inherited Run33 diagnostics, not final anatomy."
+  },
+  "simulation": {
+    "rows": [
+      {
+        "index": 0,
+        "title": "Action potential",
+        "states": 5,
+        "passed": 5,
+        "coverage": "all integer discrete settings",
+        "method": "actual Chromium DOM input/change events, metrics equal model output, no NaN/Infinity/undefined",
+        "final_status": "PENDING"
+      },
+      {
+        "index": 1,
+        "title": "Blood glucose",
+        "states": 3,
+        "passed": 3,
+        "coverage": "all integer discrete settings",
+        "method": "actual Chromium DOM input/change events, metrics equal model output, no NaN/Infinity/undefined",
+        "final_status": "PENDING"
+      },
+      {
+        "index": 2,
+        "title": "ADH & Kidney",
+        "states": 3,
+        "passed": 3,
+        "coverage": "all integer discrete settings",
+        "method": "actual Chromium DOM input/change events, metrics equal model output, no NaN/Infinity/undefined",
+        "final_status": "PENDING"
+      },
+      {
+        "index": 3,
+        "title": "Thyroid feedback",
+        "states": 3,
+        "passed": 3,
+        "coverage": "all integer discrete settings",
+        "method": "actual Chromium DOM input/change events, metrics equal model output, no NaN/Infinity/undefined",
+        "final_status": "PENDING"
+      },
+      {
+        "index": 4,
+        "title": "Cardiac output",
+        "states": 9,
+        "passed": 9,
+        "coverage": "cartesian min/default/max or categorical values; sampled continuous controls",
+        "method": "actual Chromium DOM input/change events, metrics equal model output, no NaN/Infinity/undefined",
+        "final_status": "PENDING"
+      },
+      {
+        "index": 5,
+        "title": "Breathing mechanism",
+        "states": 3,
+        "passed": 3,
+        "coverage": "all integer discrete settings",
+        "method": "actual Chromium DOM input/change events, metrics equal model output, no NaN/Infinity/undefined",
+        "final_status": "PENDING"
+      },
+      {
+        "index": 6,
+        "title": "Lung volumes",
+        "states": 81,
+        "passed": 81,
+        "coverage": "cartesian min/default/max or categorical values; sampled continuous controls",
+        "method": "actual Chromium DOM input/change events, metrics equal model output, no NaN/Infinity/undefined",
+        "final_status": "PENDING"
+      },
+      {
+        "index": 7,
+        "title": "Oxygen dissociation curve",
+        "states": 9,
+        "passed": 9,
+        "coverage": "cartesian min/default/max or categorical values; sampled continuous controls",
+        "method": "actual Chromium DOM input/change events, metrics equal model output, no NaN/Infinity/undefined",
+        "final_status": "PENDING"
+      },
+      {
+        "index": 8,
+        "title": "Digestive enzymes",
+        "states": 27,
+        "passed": 27,
+        "coverage": "cartesian min/default/max or categorical values; sampled continuous controls",
+        "method": "actual Chromium DOM input/change events, metrics equal model output, no NaN/Infinity/undefined",
+        "final_status": "PENDING"
+      },
+      {
+        "index": 9,
+        "title": "Immune response",
+        "states": 2,
+        "passed": 2,
+        "coverage": "all integer discrete settings",
+        "method": "actual Chromium DOM input/change events, metrics equal model output, no NaN/Infinity/undefined",
+        "final_status": "PENDING"
+      },
+      {
+        "index": 10,
+        "title": "Menstrual cycle",
+        "states": 28,
+        "passed": 28,
+        "coverage": "all integer discrete settings",
+        "method": "actual Chromium DOM input/change events, metrics equal model output, no NaN/Infinity/undefined",
+        "final_status": "PENDING"
+      },
+      {
+        "index": 11,
+        "title": "Muscle contraction",
+        "states": 2,
+        "passed": 2,
+        "coverage": "cartesian min/default/max or categorical values; sampled continuous controls",
+        "method": "actual Chromium DOM input/change events, metrics equal model output, no NaN/Infinity/undefined",
+        "final_status": "PENDING"
+      }
+    ],
+    "total": 175,
+    "passed": 175,
+    "page_errors": 0,
+    "limitations": "UI-state check, compares calculated metrics to displayed output; not independent biological or empirical validation; continuous slider interiors not exhaustive."
+  },
+  "queue": {
+    "total": 366,
+    "prior_keypoint_reviewed": 5,
+    "new_unique": 3,
+    "cumulative": 8,
+    "remaining_without_independent_keypoint_review": 358,
+    "rows": [
+      {
+        "id": "s3",
+        "source": "https://www.ncbi.nlm.nih.gov/books/NBK11079/",
+        "locator": "The Formation of Images on the Retina, accommodation and Figure 11.2 (retrieved excerpt)",
+        "finding": "Ciliary contraction reduces zonular tension near; relaxation for distance. Key point supported.",
+        "scope": "CORE candidate: accommodation; IPST chapter18 eye",
+        "status": "KEY_POINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "s4",
+        "source": "https://www.ncbi.nlm.nih.gov/books/NBK11079/",
+        "locator": "Accommodation and Figure 11.2 (retrieved excerpt)",
+        "finding": "Reduced zonular tension allows lens elasticity to increase curvature for near vision.",
+        "scope": "CORE candidate: accommodation; IPST chapter18 eye",
+        "status": "KEY_POINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "s27",
+        "source": "https://openstax.org/books/biology-2e/pages/36-3-taste-and-smell",
+        "locator": "38–42, Figure 36.8",
+        "finding": "Odor molecules dissolve at olfactory mucosa and bind receptors on sensory cilia.",
+        "scope": "CORE candidate: smell; IPST chapter18 ear/nose",
+        "status": "KEY_POINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "e104",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+        "locator": "39–42",
+        "finding": "Reopened delta-cell inhibition of glucagon; exact local paracrine clause still pending.",
+        "scope": "SUPPORT candidate: islet paracrine",
+        "status": "PARTIAL_RECHECK",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "e105",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+        "locator": "39–42",
+        "finding": "Reopened delta-cell inhibition of insulin; exact local paracrine clause still pending.",
+        "scope": "SUPPORT candidate: islet paracrine",
+        "status": "PARTIAL_RECHECK",
+        "final_status": "PENDING"
+      }
+    ]
+  },
+  "qa": {
+    "run32": {
+      "id": 49557532625,
+      "conclusion": "failure",
+      "native": "9/10 from artifact; stale semantic4 in test, 3 occurrences",
+      "artifact": 16887342650,
+      "sha256": "bc0f8ec3359523e9aeebb37c5abd474d76b8d0c641997542689052e72562e66a",
+      "crc": "PASS",
+      "web_source_byte_match": true
+    },
+    "run33": {
+      "id": 49558409422,
+      "job": 152591123576,
+      "commit": "edbdd095fe1e2fb957681e3af409d3c336077b49",
+      "conclusion": "success",
+      "static": "24/24",
+      "browser": "2062/2062",
+      "learning": "53/53",
+      "closure": "20/20",
+      "native": "10/10",
+      "artifact": 16887059924,
+      "sha256": "a88c4143d32ff6daeb2b754a9dd71c1c3b472d42f8ca040017a4ba0cd78534ad",
+      "web_sha256": "1b9a8ca63c7e9da33368352b83ebbfeb291e74f1d0de9ae04b62e715271b6eec",
+      "source_sha256": "ea96d140aa5a8ad3b6b2af88210c4e0f6015aa251618875447676f80403c4b57",
+      "outer_nested_crc": "PASS",
+      "web_files": 5,
+      "source_files": 70,
+      "web_source_byte_match": true,
+      "runtime_same_as_run32": true
+    }
+  },
+  "limits": "No real iPad/Windows UAT; no final release, no merge/deployment. Historical registers unchanged; Q132 final item overlay supersedes only its own historical pending entry."
+}
