@@ -1,0 +1,61 @@
+name: RC3.2 checkpoint QA (baseline runtime)
+on:
+  push:
+    branches: ['development/rc32-priority2-semantic-audit']
+    paths:
+      - 'index.html'
+      - 'sw.js'
+      - 'qa/**'
+      - 'audit/recovery/**'
+      - 'audit/rc32/**'
+      - '.github/workflows/rc32-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Playwright
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Static recovery checks
+        run: python qa/qa_static_recovery.py
+      - name: RC32 checkpoint integrity
+        if: always()
+        run: python qa/qa_rc32_checkpoint.py
+      - name: Browser regression
+        if: always()
+        run: |
+          python qa/qa_regression.py
+          python -c "from pathlib import Path; r=Path('qa/FINAL_TEST_RESULTS.txt').read_text().splitlines(); assert len(r)>=2062 and all(x.startswith('PASS |') for x in r), 'Regression failure or incomplete suite'"
+      - name: Learning functions
+        if: always()
+        run: |
+          python qa/qa_learning.py
+          python -c "import json; r=json.load(open('qa/LEARNING_TEST_RESULTS.json')); assert len(r)==53 and all(x['pass'] for x in r), 'Learning failure or incomplete suite'"
+      - name: Native migration and offline
+        if: always()
+        run: python qa/qa_native_migration.py
+      - name: Package candidate source and QA (not approved for production)
+        if: always()
+        run: |
+          mkdir -p /tmp/rc32-delivery
+          zip -j /tmp/rc32-delivery/RC32_CHECKPOINT_BASELINE_Web.zip index.html sw.js manifest.webmanifest icon-192.png icon-512.png
+          git archive --format=zip --output=/tmp/rc32-delivery/RC32_CHECKPOINT_BASELINE_Source.zip HEAD
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: RC32-checkpoint-QA-and-source
+          path: |
+            qa/*RESULTS*
+            qa/preview*.png
+            /tmp/rc32-delivery/*.zip
