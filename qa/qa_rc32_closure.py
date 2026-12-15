@@ -37,9 +37,12 @@ with sync_playwright() as pw:
     checks['immune repeat note']=pg.locator('#simOutput .subtle').inner_text().endswith('ได้รับ antigen เดิมที่วัน 0 และ 30')
     pg.locator('#simIndex').select_option('5')
     checks['breathing open airway caveat']='ทางเดินหายใจเปิด' in pg.locator('#simOutput .subtle').inner_text()
+    rounding=pg.evaluate("""()=>{const s=Learning10.simulations[4],fail=[];let count=0;for(let hr=40;hr<=190;hr++)for(let sv=30;sv<=140;sv++){const n=hr*sv, cents=Math.floor((n+5)/10),expected=Math.floor(cents/100)+'.'+String(cents%100).padStart(2,'0')+' L/min',actual=s.calc({hr,sv}).metrics[0][1];count++;if(actual!==expected)fail.push({hr,sv,actual,expected});}return {count,fail}}""")
+    checks['Cardiac output exact decimal rounding all 16761 slider pairs']=rounding['count']==16761 and not rounding['fail']
+    print('CO DECIMAL GRID',rounding['count'],'FAIL',len(rounding['fail']),flush=True)
     checks['no page errors']=not errors
     b.close()
-result={'checks':checks,'simulations':sims,'errors':errors,'limits':'Chromium actual UI and sample/default/endpoints, not biological certification or exhaustive slider combinations.'}
+result={'checks':checks,'cardiac_rounding':rounding,'simulations':sims,'errors':errors,'limits':'Chromium actual UI and sample/default/endpoints, not biological certification or exhaustive slider combinations.'}
 (R/'qa/RC32_CLOSURE_RESULTS.json').write_text(json.dumps(result,ensure_ascii=False,indent=2))
 print('CLOSURE QA',len(checks),'PASS',sum(checks.values()),'FAIL',[k for k,v in checks.items() if not v],flush=True)
 assert all(checks.values())

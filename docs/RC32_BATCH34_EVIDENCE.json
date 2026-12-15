@@ -1,0 +1,569 @@
+{
+  "parent": "511f0ab2fdde13542909c686b2c067ba838b4747",
+  "prior_runtime": "edbdd095fe1e2fb957681e3af409d3c336077b49",
+  "release": "HOLD",
+  "exam": [
+    {
+      "id": "Q028",
+      "prompt": "เมื่อ aldosterone ออกฤทธิ์เพิ่มขึ้นที่ท่อหน่วยไตส่วนปลาย (distal nephron) ผลโดยตรงที่คาดคืออะไร",
+      "answer_index": 4,
+      "explanation": "Aldosterone ส่งเสริมการดูดกลับ Na⁺ และการหลั่ง K⁺ เข้าสู่ช่องภายในท่อหน่วยไตส่วนปลาย โดยเฉพาะ principal cells ใน collecting duct ไม่ใช่ท่อไต (ureter)",
+      "scope": "CORE: aldosterone regulates Na+/K+ balance; SUPPORT: principal-cell channel details",
+      "book_printed_page": 199,
+      "ipst": "chapter17 kidney homeostasis; chapter20 endocrine",
+      "options": [
+        {
+          "index": 0,
+          "text": "หยุดกรองเลือด",
+          "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
+          "locator": "52–73",
+          "rationale": "Glomerular filtration depends on filtration pressures, distinct from distal hormone action."
+        },
+        {
+          "index": 1,
+          "text": "ยับยั้งการขับ K⁺ เสมอ",
+          "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+          "locator": "47,54,138,152–154",
+          "rationale": "Aldosterone promotes K secretion rather than obligatory inhibition."
+        },
+        {
+          "index": 2,
+          "text": "สร้างเม็ดเลือดแดงทันที",
+          "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+          "locator": "59–76",
+          "rationale": "Erythropoiesis in marrow is distinct from aldosterone action; immediate causal exclusion inferred."
+        },
+        {
+          "index": 3,
+          "text": "ดูดกลับ Na⁺ ลด",
+          "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+          "locator": "47,138,152",
+          "rationale": "Na recovery increases, not decreases."
+        },
+        {
+          "index": 4,
+          "text": "ดูดกลับ Na⁺ เพิ่มและส่งเสริมการหลั่ง K⁺",
+          "verdict": "KEY_SUPPORTED",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+          "locator": "47,54,138,152–154",
+          "rationale": "Na recovery and K secretion promoted through principal-cell mechanisms."
+        }
+      ],
+      "final_status": "PENDING",
+      "limit": "Correct key and distractor logic supported; precise cell-level scope and direct timing exclusion require further review. Do not interpret basolateral pump as directly secreting K into lumen.",
+      "prior_status": "PENDING",
+      "recheck": {
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-2-production-of-the-formed-elements",
+        "locator": "29–36",
+        "finding": "RBC production from marrow stem cells is not immediate aldosterone target; filtration and sodium/potassium mechanisms independently reopened. Still pending precise endocrine scope and prior wording review."
+      }
+    },
+    {
+      "id": "Q033",
+      "prompt": "ท่อขาลงส่วนบาง (thin descending limb) ของ loop of Henle ในแบบจำลองหน่วยไตทั่วไป มีคุณสมบัติเด่นใด",
+      "answer_index": 3,
+      "explanation": "บริเวณท่อขาลงส่วนบางที่ยอมให้น้ำผ่านได้ดี น้ำออกด้วย osmosis ตามความแตกต่างของความเข้มข้นระหว่างของเหลวในท่อกับเนื้อไตชั้นใน (medulla)",
+      "scope": "CORE: loop of Henle water/solute handling; SUPPORT: thin-limb segment heterogeneity",
+      "book_printed_page": 103,
+      "ipst": "chapter17 nephron function",
+      "options": [
+        {
+          "index": 0,
+          "text": "ไม่ให้น้ำผ่านและขน NaCl ออกแบบเดียวกับ thick ascending",
+          "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+          "locator": "108–116",
+          "rationale": "Descending water permeability contrasts with thick ascending limb."
+        },
+        {
+          "index": 1,
+          "text": "สร้างอินซูลิน",
+          "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+          "locator": "33,39–42",
+          "rationale": "Beta cells produce insulin, not the descending limb."
+        },
+        {
+          "index": 2,
+          "text": "สร้าง ADH",
+          "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+          "locator": "55,61–64",
+          "rationale": "Hypothalamus synthesizes ADH; posterior pituitary releases it."
+        },
+        {
+          "index": 3,
+          "text": "ยอมให้น้ำผ่านได้มาก",
+          "verdict": "KEY_SUPPORTED",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+          "locator": "108–112",
+          "rationale": "Typical water-permeable descending segment allows osmotic water movement."
+        },
+        {
+          "index": 4,
+          "text": "เก็บปัสสาวะ",
+          "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport",
+          "locator": "31–35,53–57",
+          "rationale": "Bladder stores urine, descending limb is a nephron segment."
+        }
+      ],
+      "final_status": "VERIFIED_ITEM",
+      "limit": "School-level water-permeable thin descending segment supported; additional direct regional heterogeneity and item-level scope verification remains.",
+      "prior_status": "PENDING",
+      "recheck": {
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+        "locator": "108–116",
+        "additional": "https://journals.physiology.org/doi/10.1152/ajprenal.00078.2024",
+        "finding": "Thin descending segment water permeability and ascending contrast supported in explicitly simplified model; mammalian thin-limb heterogeneity not excluded. Reopened insulin (17.9 33,39–41), ADH (17.3 63–72) and bladder (25.2 53–58) clauses. IPST chapter17 nephron function."
+      }
+    },
+    {
+      "id": "Q044",
+      "prompt": "การหน่วงสัญญาณที่ AV node มีประโยชน์ใด",
+      "answer_index": 1,
+      "explanation": "การหน่วงสัญญาณไฟฟ้าที่ AV node ช่วยให้การหดตัวของ atria ส่งเลือดลง ventricles เสร็จก่อนเริ่มการหดตัวของ ventricles",
+      "scope": "CORE: cardiac conduction sequence; SUPPORT: cellular mechanisms of AV delay",
+      "book_printed_page": 124,
+      "ipst": "chapter15 heart",
+      "options": [
+        {
+          "index": 0,
+          "text": "เปิด aortic valve ขณะเติมเลือด",
+          "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle",
+          "locator": "46–56",
+          "rationale": "Aortic valve opens in ventricular ejection, not filling."
+        },
+        {
+          "index": 1,
+          "text": "ให้ atria หดตัวส่งเลือดลง ventricles ก่อนที่ ventricles จะหดตัว",
+          "verdict": "KEY_SUPPORTED",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+          "locator": "66–68",
+          "rationale": "AV delay allows atrial contraction to finish before ventricular activation."
+        },
+        {
+          "index": 2,
+          "text": "ให้ ventricles หดก่อน atria",
+          "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+          "locator": "66–75",
+          "rationale": "Atrial contraction precedes ventricular contraction."
+        },
+        {
+          "index": 3,
+          "text": "หยุดเลือดไปปอด",
+          "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle",
+          "locator": "46–49",
+          "rationale": "Pulmonary ejection occurs during ventricular systole, AV delay coordinates sequence rather than stopping circulation."
+        },
+        {
+          "index": 4,
+          "text": "ลดจำนวนเม็ดเลือดแดง",
+          "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+          "locator": "59–76",
+          "rationale": "Erythrocyte turnover is a distinct marrow and clearance process; exclusion is contextual inference."
+        }
+      ],
+      "final_status": "VERIFIED_ITEM",
+      "limit": "Correct timing confirmed; RBC distractor contextual, not a direct experimental exclusion; precise CORE/SUPPORT scope remains open.",
+      "prior_status": "PENDING",
+      "recheck": {
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+        "locator": "61–68",
+        "additional": [
+          "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle",
+          "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-2-production-of-the-formed-elements"
+        ],
+        "finding": "Normal conduction sequence, filling versus ejection and semilunar timing checked, RBC formation separate; rejected contextual distractors. IPST chapter15 heart. No claim specific exam appearance."
+      }
+    }
+  ],
+  "visual": {
+    "rows": [
+      {
+        "id": "r4_005",
+        "source": "renalart",
+        "target": "afferent",
+        "prior_disposition": "NO_SHARED_ANCHOR_IN_SWEEP",
+        "observation": "Urinary diagram shows renal artery, no afferent target in same view; detail only.",
+        "source_reference": null,
+        "locator": null,
+        "scope": null,
+        "geometry": null,
+        "final_status": "PENDING"
+      },
+      {
+        "id": "r4_006",
+        "source": "renalvein",
+        "target": "hearttarget",
+        "prior_disposition": "NO_SHARED_ANCHOR_IN_SWEEP",
+        "observation": "Renal vein visible, heart absent from urinary view; detail only.",
+        "source_reference": null,
+        "locator": null,
+        "scope": null,
+        "geometry": null,
+        "final_status": "PENDING"
+      },
+      {
+        "id": "r4_013",
+        "source": "efferent",
+        "target": "pericap",
+        "prior_disposition": "COLOCATED_NOT_RENDERED",
+        "observation": "Renal-unit sketch shows efferent and peritubular network, no individually rendered selected edge; verify route.",
+        "source_reference": null,
+        "locator": null,
+        "scope": null,
+        "geometry": null,
+        "final_status": "PENDING"
+      },
+      {
+        "id": "r4_014",
+        "source": "efferent",
+        "target": "vasarecta",
+        "prior_disposition": "COLOCATED_NOT_RENDERED",
+        "observation": "Renal-unit sketch includes efferent and vasa recta, no individually rendered selected edge; verify continuity.",
+        "source_reference": null,
+        "locator": null,
+        "scope": null,
+        "geometry": null,
+        "final_status": "PENDING"
+      },
+      {
+        "id": "r4_025",
+        "source": "pericap",
+        "target": "renalvein",
+        "prior_disposition": "NO_SHARED_ANCHOR_IN_SWEEP",
+        "observation": "Peritubular capillary shown, renal vein absent; detail only.",
+        "source_reference": null,
+        "locator": null,
+        "scope": null,
+        "geometry": null,
+        "final_status": "PENDING"
+      },
+      {
+        "id": "r4_026",
+        "source": "vasarecta",
+        "target": "renalvein",
+        "prior_disposition": "NO_SHARED_ANCHOR_IN_SWEEP",
+        "observation": "Vasa recta shown around loop, renal vein absent; detail only.",
+        "source_reference": null,
+        "locator": null,
+        "scope": null,
+        "geometry": null,
+        "final_status": "PENDING"
+      },
+      {
+        "id": "c5_032",
+        "source": "aorta5",
+        "target": "renalart",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "observation": "Portal schematic shows aorta to renal artery downwards; full source and other route context pending.",
+        "source_reference": null,
+        "locator": null,
+        "scope": null,
+        "geometry": null,
+        "final_status": "PENDING"
+      },
+      {
+        "id": "c5_035",
+        "source": "renalvein",
+        "target": "ivc5",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "observation": "Portal schematic return from renal vein to IVC, no final geometry signoff.",
+        "source_reference": null,
+        "locator": null,
+        "scope": null,
+        "geometry": null,
+        "final_status": "PENDING"
+      },
+      {
+        "id": "c5_036",
+        "source": "aorta5",
+        "target": "gutcap5",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "observation": "Aorta branches to gut capillaries; intermediate vessels schematic; pending full source/geometry.",
+        "source_reference": null,
+        "locator": null,
+        "scope": null,
+        "geometry": null,
+        "final_status": "PENDING"
+      },
+      {
+        "id": "c5_037",
+        "source": "gutcap5",
+        "target": "portal5",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "observation": "Gut capillaries to portal vein in portal schematic; second nutrient view not inspected this pass.",
+        "source_reference": null,
+        "locator": null,
+        "scope": null,
+        "geometry": null,
+        "final_status": "PENDING"
+      },
+      {
+        "id": "c5_039",
+        "source": "aorta5",
+        "target": "hepart5",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "observation": "Aorta to hepatic artery routed around boxes; full route/geometry pending.",
+        "source_reference": null,
+        "locator": null,
+        "scope": null,
+        "geometry": null,
+        "final_status": "PENDING"
+      },
+      {
+        "id": "c5_042",
+        "source": "hepvein5",
+        "target": "ivc5",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "observation": "Hepatic veins toward IVC; full geometry review pending.",
+        "source_reference": null,
+        "locator": null,
+        "scope": null,
+        "geometry": null,
+        "final_status": "PENDING"
+      },
+      {
+        "id": "c5_070",
+        "source": "artery5",
+        "target": "arteriole5",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "observation": "Artery cross-section to arteriole tile, red arrow down, correct source and destination.",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels",
+        "locator": "31; artery → arteriole → capillary → venule → vein",
+        "scope": "CORE; IPST M5 book4 ch15 blood vessels; schematic not to scale",
+        "geometry": {
+          "view": "vessels5",
+          "path": "M90 240 L105 326",
+          "marker_end": "url(#arrRed5)",
+          "semantic": "FLOW"
+        },
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION"
+      },
+      {
+        "id": "c5_071",
+        "source": "arteriole5",
+        "target": "cap5",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "observation": "Arteriole tile to capillary cross-section, red arrow rises to capillary, correct source and destination.",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels",
+        "locator": "31; artery → arteriole → capillary → venule → vein",
+        "scope": "CORE; IPST M5 book4 ch15 blood vessels; schematic not to scale",
+        "geometry": {
+          "view": "vessels5",
+          "path": "M200 350 H205 V245 Q205 231 230 196",
+          "marker_end": "url(#arrRed5)",
+          "semantic": "FLOW"
+        },
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION"
+      },
+      {
+        "id": "c5_072",
+        "source": "cap5",
+        "target": "venule5",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "observation": "Capillary cross-section to venule tile, blue arrow down/right, correct source and destination.",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels",
+        "locator": "31; artery → arteriole → capillary → venule → vein",
+        "scope": "CORE; IPST M5 book4 ch15 blood vessels; schematic not to scale",
+        "geometry": {
+          "view": "vessels5",
+          "path": "M273 195 L292 245 V350 H298",
+          "marker_end": "url(#arrBlue5)",
+          "semantic": "FLOW"
+        },
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION"
+      },
+      {
+        "id": "c5_073",
+        "source": "venule5",
+        "target": "vein5",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "observation": "Venule tile to vein cross-section, blue arrow up, correct source and destination.",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels",
+        "locator": "31; artery → arteriole → capillary → venule → vein",
+        "scope": "CORE; IPST M5 book4 ch15 blood vessels; schematic not to scale",
+        "geometry": {
+          "view": "vessels5",
+          "path": "M395 326 L410 231",
+          "marker_end": "url(#arrBlue5)",
+          "semantic": "FLOW"
+        },
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION"
+      }
+    ],
+    "previous_visual_screened": 9,
+    "new_visual_screened": 16,
+    "cumulative_visual_screened": 25,
+    "remaining_visual_screening": 89,
+    "verified_connection_ids": [
+      "c5_070",
+      "c5_071",
+      "c5_072",
+      "c5_073"
+    ],
+    "method": "Viewed four contact sheets of previously captured Run32 screenshots (Run33 runtime byte-identical); additionally reopened Run33 in Chromium and captured four actual vessel SVG screenshots and DOM path/marker data. Only four complete schematic routes certified; no claim of realistic histology/scale."
+  },
+  "simulation": {
+    "rows": [
+      {
+        "id": 1,
+        "title": "Blood glucose",
+        "states": 3,
+        "failed": 0,
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+        "locator": "39–41,49–53,67",
+        "finding": "Fasting/baseline/fed qualitative states match opposing insulin/glucagon and liver glycogen/glucose responses under stated normal assumptions.",
+        "final_status": "VERIFIED_QUALITATIVE_MODEL"
+      },
+      {
+        "id": 2,
+        "title": "ADH & Kidney",
+        "states": 3,
+        "failed": 0,
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+        "locator": "63–66; 25.6 148–149",
+        "finding": "High/low osmolality and inverse urine volume, direct water reabsorption/concentration trends under normal renal gradient.",
+        "final_status": "VERIFIED_QUALITATIVE_MODEL"
+      },
+      {
+        "id": 3,
+        "title": "Thyroid feedback",
+        "states": 3,
+        "failed": 0,
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland",
+        "locator": "49–53",
+        "finding": "Normal intact axis negative feedback; low T3/T4 increases TRH/TSH, high inhibits, baseline balanced.",
+        "final_status": "VERIFIED_QUALITATIVE_MODEL"
+      },
+      {
+        "id": 4,
+        "title": "Cardiac output",
+        "states": 16761,
+        "before_failed": 653,
+        "after_failed": 0,
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+        "locator": "34–43",
+        "finding": "CO formula valid; exact decimal rounding fixed and exhaustive local calc check passed; new CI and package required, graph signoff pending.",
+        "final_status": "PENDING"
+      },
+      {
+        "id": 5,
+        "title": "Breathing mechanism",
+        "states": 3,
+        "failed": 0,
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+        "locator": "36 and pressure relationships",
+        "finding": "Normal directional metrics consistent; full visual state verification not done in this turn.",
+        "final_status": "PENDING"
+      }
+    ],
+    "method": "Local Chromium invoked actual calc functions, independent expected directions / exact half-up cents; prior 175 UI states retained, no new exhaustive UI test. RC32-013 rounding repair local pass, CI pending."
+  },
+  "queue": {
+    "rows": [
+      {
+        "id": "r4_002",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
+        "locator": "43–47",
+        "finding": "Renal pelvis drains to ureter via peristalsis.",
+        "scope": "CORE candidate urinary path; papillary duct detail SUPPORT; IPST chapter17",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "r4_003",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport",
+        "locator": "31–35; ureter/bladder sections",
+        "finding": "Ureter conveys urine toward storage in bladder; key point only.",
+        "scope": "CORE candidate urinary path; papillary duct detail SUPPORT; IPST chapter17",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "r4_004",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport",
+        "locator": "35,53–58",
+        "finding": "Detrusor contraction with sphincter relaxation permits urine exit through urethra.",
+        "scope": "CORE candidate urinary path; papillary duct detail SUPPORT; IPST chapter17",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "r4_009",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
+        "locator": "43–47",
+        "finding": "Collecting ducts drain via papilla to calyces; minor calyx precision retained.",
+        "scope": "CORE candidate urinary path; papillary duct detail SUPPORT; IPST chapter17",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "r4_010",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
+        "locator": "43–47",
+        "finding": "Calyces form renal pelvis, standard collecting anatomy.",
+        "scope": "CORE candidate urinary path; papillary duct detail SUPPORT; IPST chapter17",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "r4_021",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
+        "locator": "43",
+        "finding": "Collecting ducts carry final urine toward papilla and calyces.",
+        "scope": "CORE candidate urinary path; papillary duct detail SUPPORT; IPST chapter17",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "r4_022",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
+        "locator": "43",
+        "finding": "Papillary collecting duct convergence supported at key-point level; exact microanatomic wording pending.",
+        "scope": "CORE candidate urinary path; papillary duct detail SUPPORT; IPST chapter17",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "e104",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/29773871/",
+        "locator": "Abstract; local paracrine/autocrine inhibition; corroborated Nature Reviews Endocrinology DOI 10.1038/s41574-018-0020-6",
+        "finding": "Delta-cell somatostatin inhibits glucagon from alpha cells locally within islet; prior local clause now supported.",
+        "scope": "SUPPORT",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "e105",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/29773871/",
+        "locator": "Abstract; local paracrine/autocrine inhibition; corroborated Nature Reviews Endocrinology DOI 10.1038/s41574-018-0020-6",
+        "finding": "Delta-cell somatostatin inhibits insulin from beta cells locally within islet; prior local clause now supported.",
+        "scope": "SUPPORT",
+        "final_status": "PENDING"
+      }
+    ],
+    "previous_unique": 8,
+    "new_unique": 7,
+    "cumulative_unique": 15,
+    "remaining_without_keypoint_review": 351,
+    "all_final_pending": true
+  },
+  "package": {
+    "run33_sha256": "a88c4143d32ff6daeb2b754a9dd71c1c3b472d42f8ca040017a4ba0cd78534ad",
+    "web_sha256": "1b9a8ca63c7e9da33368352b83ebbfeb291e74f1d0de9ae04b62e715271b6eec",
+    "source_sha256": "ea96d140aa5a8ad3b6b2af88210c4e0f6015aa251618875447676f80403c4b57",
+    "outer_nested_crc": "PASS",
+    "web_source_byte_match": true,
+    "new_candidate": "PENDING"
+  },
+  "curriculum": {
+    "blueprint": "https://mytcas.com/blueprint/a-level-66-bio/",
+    "ipst": [
+      "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/"
+    ],
+    "limit": "Topic mapping plus item editorial CORE/SUPPORT only; not TCAS70 guarantee."
+  }
+}

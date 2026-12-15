@@ -16,15 +16,21 @@
     [
       "การหายใจปกติ ไม่ใช่ forced expiration; ความดันถุงลมเท่าบรรยากาศเมื่อไม่มีการไหล",
       "การหายใจปกติ ไม่ใช่ forced expiration; เมื่อทางเดินหายใจเปิดและไม่มีการไหล ความดันถุงลมเท่าบรรยากาศ"
+    ],
+    [
+      "(v.hr*v.sv/1000).toFixed(2)",
+      "(Math.round(v.hr*v.sv/10)/100).toFixed(2)"
     ]
   ],
   "scope": [
     "n12/n13 conditional PSP causal routes in synapse",
     "detail note for target connections not drawn in selected view, distinguishing arrows disabled",
     "RC32-011 immune repeat note uses actual model state",
-    "RC32-012 breathing no-flow caveat open airway"
+    "RC32-012 breathing no-flow caveat open airway",
+    "RC32-013: round integer HR×SV mL/min to hundredths of L/min before decimal formatting"
   ],
   "runtime_dataset_unchanged": true,
   "question_bank_unchanged": true,
-  "release_gate": "HOLD"
+  "release_gate": "HOLD",
+  "latest_parent": "511f0ab2fdde13542909c686b2c067ba838b4747"
 }
