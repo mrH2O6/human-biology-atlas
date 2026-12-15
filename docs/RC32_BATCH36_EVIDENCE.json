@@ -336,7 +336,10 @@
         "locator": "76–82,94–102, Figures 12.23 and 12.24",
         "scope": "CORE: AP sequence; no physical arrow warranted",
         "final_status": "VERIFIED_TEMPORAL_CONNECTION",
-        "limits": "Inspected existing actual graph screenshots and current runtime descriptions. This is temporal-semantic closure, not an anatomical vessel/nerve route."
+        "limits": "Inspected existing actual graph screenshots and current runtime descriptions. This is temporal-semantic closure, not an anatomical vessel/nerve route.",
+        "runtime_semantic": "SEQUENCE",
+        "anchor_note": "The selected graph phase and subsequent phase are visible on actual time axis.",
+        "runtime_recheck": "Actual candidate Chromium selected edge; detail semantic SEQUENCE, no physical path, cross-view/detail notice present."
       },
       {
         "id": "n17",
@@ -350,7 +353,10 @@
         "locator": "76–82,94–102, Figures 12.23 and 12.24",
         "scope": "CORE: AP sequence; no physical arrow warranted",
         "final_status": "VERIFIED_TEMPORAL_CONNECTION",
-        "limits": "Inspected existing actual graph screenshots and current runtime descriptions. This is temporal-semantic closure, not an anatomical vessel/nerve route."
+        "limits": "Inspected existing actual graph screenshots and current runtime descriptions. This is temporal-semantic closure, not an anatomical vessel/nerve route.",
+        "runtime_semantic": "SEQUENCE",
+        "anchor_note": "The selected graph phase and subsequent phase are visible on actual time axis.",
+        "runtime_recheck": "Actual candidate Chromium selected edge; detail semantic SEQUENCE, no physical path, cross-view/detail notice present."
       },
       {
         "id": "n18",
@@ -364,13 +370,153 @@
         "locator": "76–82,94–102, Figures 12.23 and 12.24",
         "scope": "CORE: AP sequence; no physical arrow warranted",
         "final_status": "VERIFIED_TEMPORAL_CONNECTION",
-        "limits": "Inspected existing actual graph screenshots and current runtime descriptions. This is temporal-semantic closure, not an anatomical vessel/nerve route."
+        "limits": "Inspected existing actual graph screenshots and current runtime descriptions. This is temporal-semantic closure, not an anatomical vessel/nerve route.",
+        "runtime_semantic": "SEQUENCE",
+        "anchor_note": "The rest node anchor labels initial rest; the final curve plateau is the same resting state. No backward physical arrow is drawn.",
+        "runtime_recheck": "Actual candidate Chromium selected edge; detail semantic SEQUENCE, no physical path, cross-view/detail notice present."
       }
     ],
-    "new_verified": 3,
-    "cumulative_verified": 12,
-    "remaining_final": 102,
-    "screened": 114
+    "new_verified": 9,
+    "cumulative_verified": 18,
+    "remaining_final": 96,
+    "screened": 114,
+    "additional_rows": [
+      {
+        "id": "n5",
+        "source": "dendrite",
+        "target": "soma",
+        "view": "neuron",
+        "path": "M160.79812559033655 146.92796758912687 Q181.9553153283908 198.62931802720053 237.7523430120793 201.34004051359145",
+        "marker_end": "url(#arr)",
+        "semantic": "NEURAL",
+        "observation": "Selected arrow from dendritic branch toward soma; ends within soma, consistent with signal integration.",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+        "locator": "33–35",
+        "scope": "CORE; IPST ch18; schematic / conditional causal relation",
+        "screenshot": "n5.png",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION"
+      },
+      {
+        "id": "n6",
+        "source": "soma",
+        "target": "axon",
+        "view": "neuron",
+        "path": "M250 222 Q220 241.5 250 261",
+        "marker_end": "url(#arr)",
+        "semantic": "CAUSAL",
+        "observation": "Arrow goes from soma toward upper axon; initial segment not explicitly drawn/labeled. Source detail correct; final geometry pending.",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+        "locator": "104–109",
+        "scope": "CORE; IPST ch18; schematic / conditional causal relation",
+        "screenshot": "n6.png",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "n7",
+        "source": "axon",
+        "target": "terminal",
+        "view": "neuron",
+        "path": "M250 288 Q220 430.5 250 573",
+        "marker_end": "url(#arr)",
+        "semantic": "NEURAL",
+        "observation": "Arrow runs downward along axon to start of terminal branches; schematic conduction direction correct.",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+        "locator": "104–109",
+        "scope": "CORE; IPST ch18; schematic / conditional causal relation",
+        "screenshot": "n7.png",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION"
+      },
+      {
+        "id": "n8",
+        "source": "terminal",
+        "target": "calcium",
+        "view": "neuron",
+        "path": null,
+        "marker_end": null,
+        "semantic": "CAUSAL",
+        "observation": "Selected source view lacks Ca channel; detail-only notice correct. Synapse view depicts causal route but not separately selected/reconciled in this check.",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+        "locator": "69–70",
+        "scope": "CORE; IPST ch18; schematic / conditional causal relation",
+        "screenshot": "n8.png",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "n9",
+        "source": "calcium",
+        "target": "vesicle",
+        "view": "synapse",
+        "path": "M123 254 H232",
+        "marker_end": "url(#arr)",
+        "semantic": "CAUSAL",
+        "observation": "Dashed arrow from Ca channel toward vesicles; wording Ca²⁺ เข้า risks suggesting calcium enters vesicle instead of cytosol. Detail correctly says facilitates fusion. Keep pending and clarify label.",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+        "locator": "69–70",
+        "scope": "CORE; IPST ch18; schematic / conditional causal relation",
+        "screenshot": "n9.png",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "n10",
+        "source": "vesicle",
+        "target": "cleft",
+        "view": "synapse",
+        "path": "M260 306 V343",
+        "marker_end": "url(#arr)",
+        "semantic": "RELEASE",
+        "observation": "Arrow downward from presynaptic vesicle region into cleft; represents release of neurotransmitter, not vesicle movement. Detail confirms.",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+        "locator": "69–70",
+        "scope": "CORE; IPST ch18; schematic / conditional causal relation",
+        "screenshot": "n10.png",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION"
+      },
+      {
+        "id": "n11",
+        "source": "cleft",
+        "target": "receptor",
+        "view": "synapse",
+        "path": "M250 410 V421",
+        "marker_end": "url(#arr)",
+        "semantic": "BINDING",
+        "observation": "Arrow from cleft toward postsynaptic membrane receptor; diffusion and binding meaning correct.",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+        "locator": "59–70",
+        "scope": "CORE; IPST ch18; schematic / conditional causal relation",
+        "screenshot": "n11.png",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION"
+      },
+      {
+        "id": "n12",
+        "source": "receptor",
+        "target": "epsp",
+        "view": "synapse",
+        "path": "M250 480 V550",
+        "marker_end": "url(#arr)",
+        "semantic": "CAUSAL",
+        "observation": "Conditional dashed causal arrow from receptor to EPSP tile; not physical flow.",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+        "locator": "90–97",
+        "scope": "CORE; IPST ch18; schematic / conditional causal relation",
+        "screenshot": "n12.png",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION"
+      },
+      {
+        "id": "n13",
+        "source": "receptor",
+        "target": "ipsp",
+        "view": "synapse",
+        "path": "M280 480 Q387 496 387 550",
+        "marker_end": "url(#arr)",
+        "semantic": "CAUSAL",
+        "observation": "Conditional dashed causal arrow from receptor to IPSP tile; not all neurotransmitters are inhibitory; detail specifies receptor and ions.",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+        "locator": "90–97",
+        "scope": "CORE; IPST ch18; schematic / conditional causal relation",
+        "screenshot": "n13.png",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION"
+      }
+    ]
   },
   "simulation": {
     "rows": [
@@ -381,8 +527,8 @@
         "local_ui": "4/4",
         "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
         "locator": "51–54,67–73 and lung volumes",
-        "finding": "Four rendered states reviewed. End-expiration at FRC, end-inspiration at FRC+TV, both equal atmospheric pressure with patent airway; no arrows at either endpoint. Quiet breathing only. No exact scale.",
-        "final_status": "PENDING_CI"
+        "finding": "Four rendered states reviewed. End-expiration at FRC, end-inspiration at FRC+TV, both equal atmospheric pressure with patent airway; no arrows at either endpoint. Quiet breathing only. No exact scale. Run36 controlled closure assertions and all regression suites passed; exact downloaded HTML matches inspected local candidate.",
+        "final_status": "VERIFIED_QUALITATIVE_MODEL"
       },
       {
         "id": 7,
@@ -405,11 +551,39 @@
         "locator": "40–47, Figure 10.10",
         "finding": "All 101 states independently checked Z–Z, A, I and H geometry against stated filament lengths; three actual screenshots at 0/50/100 reviewed, overlap increases with constant A band.",
         "final_status": "VERIFIED_EDUCATIONAL_FORMULA_MODEL"
+      },
+      {
+        "id": 9,
+        "title": "Immune response",
+        "states": 2,
+        "visual_states": 2,
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies",
+        "locator": "44–45",
+        "finding": "Both actual UI states inspected. Primary peak day 13, second exposure at day30 then secondary peak day39 (9 days after exposure), plotted secondary magnitude larger. Primary-only has no second peak. Illustrative relative values, not actual kinetics.",
+        "final_status": "VERIFIED_QUALITATIVE_MODEL"
+      },
+      {
+        "id": 10,
+        "title": "Menstrual cycle",
+        "states": 28,
+        "visual_states": 5,
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+        "locator": "93–97,133–148, Fig27.15",
+        "finding": "All 28 UI cursor states match day and phase; five screenshots inspected. Main estrogen peak day12.3, LH day13.5, luteal progesterone day21 and fall. FSH late luteal rebound omitted; remains pending for explicit simplification or correction. No prediction of personal cycle.",
+        "final_status": "PENDING"
+      },
+      {
+        "id": 8,
+        "title": "Digestive enzymes",
+        "source": "https://openstax.org/books/biology-2e/pages/6-5-enzymes",
+        "locator": "38–40; A&P 23.7 Table23.8; NCBI NBK544242 Cellular Level",
+        "finding": "Source-level trend review only. Need check all supported state ranges and clarify approximate illustrative optimum/denaturation limits; no new UI test in this batch.",
+        "final_status": "PENDING"
       }
     ],
-    "new_verified": 2,
-    "cumulative_verified": 8,
-    "remaining": 4
+    "new_verified": 4,
+    "cumulative_verified": 10,
+    "remaining": 2
   },
   "queue": {
     "rows": [
@@ -480,7 +654,55 @@
     "finding": "single no-flow state conflates two endpoints",
     "fix": "four states and separate lung volume and diaphragm geometry",
     "local": "4/4 actual Chromium UI, no page errors; image inspected",
-    "remote": "PENDING"
+    "remote": "PASS — Run36, four state UI checks and existing regression"
   },
-  "release": "HOLD"
+  "release": "HOLD",
+  "qa_run36": {
+    "id": 49566361044,
+    "job": 152619559037,
+    "commit": "2e68d11f8113d6f2940441cd67ac84008c3cfc93",
+    "conclusion": "success",
+    "static": "24/24",
+    "closure": "27/27",
+    "semantic": "133/133",
+    "browser": "2062/2062",
+    "learning": "53/53",
+    "native": "10/10",
+    "oxygen_grid": "303/303",
+    "muscle_grid": "101/101",
+    "breath_ui": "4/4",
+    "full_exam": "PASS",
+    "artifact": 16893810245
+  },
+  "package": {
+    "outer_sha256": "315240e9a268996ecbbaffa340b3f6f514b76ad2bc5029b579671a3167c4e3a9",
+    "web_sha256": "e04e78c1de87802b24c634394aff9142f34510397b534814c69498b8c0851f54",
+    "source_sha256": "95d31571a3791a85bccf0c558a0f0c830d7f34e5d8f8d4f84de0298a4007d225",
+    "web_files": 5,
+    "source_files": 74,
+    "crc": "PASS",
+    "web_source_byte_match": true,
+    "downloaded_html_matches_local": true,
+    "dataset_question_bank_unchanged": true,
+    "limits": "Artifact predates this documentation-only checkpoint."
+  },
+  "local_evidence": {
+    "file": "RC32-batch36-evidence.zip",
+    "sha256": "b220b4e078af3a1f444e24560598b8c8051e9293eb44097246be64744ae179cf",
+    "files": 53,
+    "crc": "PASS",
+    "scope": "Actual screenshots, local scripts/results and downloaded CI JSON; attachment separate from repository."
+  },
+  "followup_issues": [
+    {
+      "id": "RC32-016",
+      "finding": "n9 Ca²⁺ เข้า label may imply calcium entry into vesicle despite causal dashed line and correct detail.",
+      "status": "OPEN_EDITORIAL"
+    },
+    {
+      "id": "RC32-017",
+      "finding": "Menstrual model does not show late-luteal FSH rise as progesterone falls.",
+      "status": "OPEN_MODEL_REVIEW"
+    }
+  ]
 }
