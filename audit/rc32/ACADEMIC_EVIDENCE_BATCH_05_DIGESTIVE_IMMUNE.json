@@ -736,6 +736,22 @@
       "id": "dg7_102",
       "a": "ens7",
       "b": "segmentation7",
+      "label": "ปรับการบีบคลุก",
+      "kind": "nerve",
+      "desc": "ENS ช่วยปรับการบีบคลุก (segmentation) ของกล้ามเนื้อเรียบ โดยมีเซลล์คาฮาล (ICC) และกลไกสร้างจังหวะในผนังลำไส้ร่วมด้วย ไม่ได้อาศัย ENS เพียงอย่างเดียว",
+      "refs": [
+        "DG_REG",
+        "DG_ST",
+        "DG_LI",
+        "RC32_dg7_102",
+        "RC32_dg7_102_experiment"
+      ]
+    },
+    "content_status": "QUALIFIED_RUNTIME_CORRECTION_PENDING_QA",
+    "previous_runtime": {
+      "id": "dg7_102",
+      "a": "ens7",
+      "b": "segmentation7",
       "label": "ควบคุมการคลุก",
       "kind": "nerve",
       "desc": "ENS ประสานการบีบคลุก",
@@ -745,7 +761,16 @@
         "DG_LI"
       ]
     },
-    "content_status": "KEY_POINT_SUPPORTED_WITH_LIMITS"
+    "followup_source_review": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11281822/",
+        "locator": "Abstract: interstitial cells generate pacemaker activity for segmentation; ENS input modifies contraction amplitude."
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4885742/",
+        "locator": "Abstract and Results, segmentation occurring after nerve conduction block; experimental intestinal preparations."
+      }
+    ]
   },
   {
     "id": "dg7_112",

@@ -26,10 +26,19 @@
       "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
     },
     "current_review": {
-      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+      "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+      "date": "2026-12-15",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+      "locator": "Graded Potentials and Summation, lines 33–49",
+      "assessment": "Dendritic graded inputs affect summation and threshold at the initial segment; standard multipolar neuron model.",
+      "access": "OPENED_PAGE_PASSAGE",
+      "limitations": "External key-point recheck only; full textbook, item-level scope, geometry, exam/simulation dependencies pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
-    "final_status": "PENDING"
+    "final_status": "PENDING",
+    "previous_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    }
   },
   {
     "id": "n6",
@@ -58,10 +67,19 @@
       "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
     },
     "current_review": {
-      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+      "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+      "date": "2026-12-15",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+      "locator": "Graded Potentials and Summation, lines 33–49",
+      "assessment": "Dendritic graded inputs affect summation and threshold at the initial segment; standard multipolar neuron model.",
+      "access": "OPENED_PAGE_PASSAGE",
+      "limitations": "External key-point recheck only; full textbook, item-level scope, geometry, exam/simulation dependencies pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
-    "final_status": "PENDING"
+    "final_status": "PENDING",
+    "previous_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    }
   },
   {
     "id": "n7",
@@ -90,10 +108,19 @@
       "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
     },
     "current_review": {
-      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+      "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+      "date": "2026-12-15",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+      "locator": "Neurotransmitter Release, line 70; §12.4 propagation",
+      "assessment": "AP reaches axon terminal.",
+      "access": "OPENED_PAGE_PASSAGE",
+      "limitations": "External key-point recheck only; full textbook, item-level scope, geometry, exam/simulation dependencies pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
-    "final_status": "PENDING"
+    "final_status": "PENDING",
+    "previous_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    }
   },
   {
     "id": "n8",
@@ -122,10 +149,19 @@
       "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
     },
     "current_review": {
-      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+      "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+      "date": "2026-12-15",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+      "locator": "Neurotransmitter Release, lines 70, 75",
+      "assessment": "Terminal depolarization opens Ca channels; Ca entry promotes vesicle fusion and transmitter release.",
+      "access": "OPENED_PAGE_PASSAGE",
+      "limitations": "External key-point recheck only; full textbook, item-level scope, geometry, exam/simulation dependencies pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
-    "final_status": "PENDING"
+    "final_status": "PENDING",
+    "previous_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    }
   },
   {
     "id": "n9",
@@ -154,10 +190,19 @@
       "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
     },
     "current_review": {
-      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+      "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+      "date": "2026-12-15",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+      "locator": "Neurotransmitter Release, lines 70, 75",
+      "assessment": "Terminal depolarization opens Ca channels; Ca entry promotes vesicle fusion and transmitter release.",
+      "access": "OPENED_PAGE_PASSAGE",
+      "limitations": "External key-point recheck only; full textbook, item-level scope, geometry, exam/simulation dependencies pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
-    "final_status": "PENDING"
+    "final_status": "PENDING",
+    "previous_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    }
   },
   {
     "id": "n10",
@@ -186,10 +231,19 @@
       "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
     },
     "current_review": {
-      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+      "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+      "date": "2026-12-15",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+      "locator": "Neurotransmitter Release, lines 70, 75",
+      "assessment": "Terminal depolarization opens Ca channels; Ca entry promotes vesicle fusion and transmitter release.",
+      "access": "OPENED_PAGE_PASSAGE",
+      "limitations": "External key-point recheck only; full textbook, item-level scope, geometry, exam/simulation dependencies pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
-    "final_status": "PENDING"
+    "final_status": "PENDING",
+    "previous_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    }
   },
   {
     "id": "n11",
@@ -218,10 +272,19 @@
       "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
     },
     "current_review": {
-      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+      "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+      "date": "2026-12-15",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+      "locator": "Neurotransmitter Release, lines 71, 75",
+      "assessment": "Released neurotransmitter diffuses and binds appropriate postsynaptic receptors.",
+      "access": "OPENED_PAGE_PASSAGE",
+      "limitations": "External key-point recheck only; full textbook, item-level scope, geometry, exam/simulation dependencies pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
-    "final_status": "PENDING"
+    "final_status": "PENDING",
+    "previous_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    }
   },
   {
     "id": "n12",
@@ -250,10 +313,19 @@
       "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
     },
     "current_review": {
-      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+      "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+      "date": "2026-12-15",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+      "locator": "Lines 34–35, 42–43, 89",
+      "assessment": "Excitatory/inhibitory response depends on receptor and ionic mechanism.",
+      "access": "OPENED_PAGE_PASSAGE",
+      "limitations": "External key-point recheck only; full textbook, item-level scope, geometry, exam/simulation dependencies pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
-    "final_status": "PENDING"
+    "final_status": "PENDING",
+    "previous_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    }
   },
   {
     "id": "n13",
@@ -282,10 +354,19 @@
       "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
     },
     "current_review": {
-      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+      "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+      "date": "2026-12-15",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+      "locator": "Lines 34–35, 42–43, 89",
+      "assessment": "Excitatory/inhibitory response depends on receptor and ionic mechanism.",
+      "access": "OPENED_PAGE_PASSAGE",
+      "limitations": "External key-point recheck only; full textbook, item-level scope, geometry, exam/simulation dependencies pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
-    "final_status": "PENDING"
+    "final_status": "PENDING",
+    "previous_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    }
   },
   {
     "id": "n16",
@@ -314,10 +395,19 @@
       "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
     },
     "current_review": {
-      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+      "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+      "date": "2026-12-15",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+      "locator": "Lines 94–97",
+      "assessment": "Na inactivation, increased K efflux, delayed closure and restoration of resting potential.",
+      "access": "OPENED_PAGE_PASSAGE",
+      "limitations": "External key-point recheck only; full textbook, item-level scope, geometry, exam/simulation dependencies pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
-    "final_status": "PENDING"
+    "final_status": "PENDING",
+    "previous_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    }
   },
   {
     "id": "n17",
@@ -346,10 +436,19 @@
       "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
     },
     "current_review": {
-      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+      "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+      "date": "2026-12-15",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+      "locator": "Lines 94–97",
+      "assessment": "Na inactivation, increased K efflux, delayed closure and restoration of resting potential.",
+      "access": "OPENED_PAGE_PASSAGE",
+      "limitations": "External key-point recheck only; full textbook, item-level scope, geometry, exam/simulation dependencies pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
-    "final_status": "PENDING"
+    "final_status": "PENDING",
+    "previous_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    }
   },
   {
     "id": "n18",
@@ -378,10 +477,19 @@
       "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
     },
     "current_review": {
-      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+      "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+      "date": "2026-12-15",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+      "locator": "Lines 94–97",
+      "assessment": "Na inactivation, increased K efflux, delayed closure and restoration of resting potential.",
+      "access": "OPENED_PAGE_PASSAGE",
+      "limitations": "External key-point recheck only; full textbook, item-level scope, geometry, exam/simulation dependencies pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
-    "final_status": "PENDING"
+    "final_status": "PENDING",
+    "previous_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    }
   },
   {
     "id": "r4_005",
@@ -419,10 +527,19 @@
       "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
     },
     "current_review": {
-      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+      "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+      "date": "2026-12-15",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
+      "locator": "Renal Hilum and Nephrons and Vessels, lines 48–54",
+      "assessment": "Renal artery from aorta; branches feed afferent arterioles; renal vein drains into IVC.",
+      "access": "OPENED_PAGE_PASSAGE",
+      "limitations": "External key-point recheck only; full textbook, item-level scope, geometry, exam/simulation dependencies pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
-    "final_status": "PENDING"
+    "final_status": "PENDING",
+    "previous_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    }
   },
   {
     "id": "r4_006",
@@ -460,10 +577,19 @@
       "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
     },
     "current_review": {
-      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+      "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+      "date": "2026-12-15",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+      "locator": "Pulmonary Circulation line 43; §25.3 line 48",
+      "assessment": "Renal vein drains to IVC which enters right atrium.",
+      "access": "OPENED_PAGE_PASSAGE",
+      "limitations": "External key-point recheck only; full textbook, item-level scope, geometry, exam/simulation dependencies pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
-    "final_status": "PENDING"
+    "final_status": "PENDING",
+    "previous_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    }
   },
   {
     "id": "r4_013",
@@ -499,10 +625,19 @@
       "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
     },
     "current_review": {
-      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+      "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+      "date": "2026-12-15",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4476528/",
+      "locator": "Renal microvascular anatomy passage, indexed excerpt",
+      "assessment": "Cortical efferent arterioles feed peritubular networks; juxtamedullary efferents feed vasa recta.",
+      "access": "INDEXED_SOURCE_PASSAGE",
+      "limitations": "External key-point recheck only; full textbook, item-level scope, geometry, exam/simulation dependencies pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
-    "final_status": "PENDING"
+    "final_status": "PENDING",
+    "previous_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    }
   },
   {
     "id": "r4_014",
@@ -538,10 +673,19 @@
       "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
     },
     "current_review": {
-      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+      "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+      "date": "2026-12-15",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4476528/",
+      "locator": "Renal microvascular anatomy passage, indexed excerpt",
+      "assessment": "Cortical efferent arterioles feed peritubular networks; juxtamedullary efferents feed vasa recta.",
+      "access": "INDEXED_SOURCE_PASSAGE",
+      "limitations": "External key-point recheck only; full textbook, item-level scope, geometry, exam/simulation dependencies pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
-    "final_status": "PENDING"
+    "final_status": "PENDING",
+    "previous_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    }
   },
   {
     "id": "r4_025",
@@ -577,10 +721,19 @@
       "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
     },
     "current_review": {
-      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+      "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+      "date": "2026-12-15",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8471583/",
+      "locator": "§2 Renal Blood Circulation indexed excerpt; OpenStax §25.3 lines 48,54",
+      "assessment": "Capillary networks drain into renal venous circulation; vasa recta route schematic, intermediate vessels omitted.",
+      "access": "INDEXED_SOURCE_PASSAGE",
+      "limitations": "External key-point recheck only; full textbook, item-level scope, geometry, exam/simulation dependencies pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
-    "final_status": "PENDING"
+    "final_status": "PENDING",
+    "previous_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    }
   },
   {
     "id": "r4_026",
@@ -616,10 +769,19 @@
       "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
     },
     "current_review": {
-      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+      "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+      "date": "2026-12-15",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8471583/",
+      "locator": "§2 Renal Blood Circulation indexed excerpt; OpenStax §25.3 lines 48,54",
+      "assessment": "Capillary networks drain into renal venous circulation; vasa recta route schematic, intermediate vessels omitted.",
+      "access": "INDEXED_SOURCE_PASSAGE",
+      "limitations": "External key-point recheck only; full textbook, item-level scope, geometry, exam/simulation dependencies pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
-    "final_status": "PENDING"
+    "final_status": "PENDING",
+    "previous_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    }
   },
   {
     "id": "c5_032",
@@ -653,10 +815,19 @@
       "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
     },
     "current_review": {
-      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+      "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+      "date": "2026-12-15",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
+      "locator": "Renal Hilum and Nephrons and Vessels, lines 48–54",
+      "assessment": "Renal artery from aorta; branches feed afferent arterioles; renal vein drains into IVC.",
+      "access": "OPENED_PAGE_PASSAGE",
+      "limitations": "External key-point recheck only; full textbook, item-level scope, geometry, exam/simulation dependencies pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
-    "final_status": "PENDING"
+    "final_status": "PENDING",
+    "previous_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    }
   },
   {
     "id": "c5_035",
@@ -690,10 +861,19 @@
       "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
     },
     "current_review": {
-      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+      "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+      "date": "2026-12-15",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
+      "locator": "Renal Hilum and Nephrons and Vessels, lines 48–54",
+      "assessment": "Renal artery from aorta; branches feed afferent arterioles; renal vein drains into IVC.",
+      "access": "OPENED_PAGE_PASSAGE",
+      "limitations": "External key-point recheck only; full textbook, item-level scope, geometry, exam/simulation dependencies pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
-    "final_status": "PENDING"
+    "final_status": "PENDING",
+    "previous_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    }
   },
   {
     "id": "c5_036",
@@ -729,10 +909,19 @@
       "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
     },
     "current_review": {
-      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+      "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+      "date": "2026-12-15",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+      "locator": "Abdominal aorta lines 146–147, 163–171",
+      "assessment": "Celiac and mesenteric branches supply GI organs; common hepatic branch supplies liver.",
+      "access": "OPENED_PAGE_PASSAGE",
+      "limitations": "External key-point recheck only; full textbook, item-level scope, geometry, exam/simulation dependencies pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
-    "final_status": "PENDING"
+    "final_status": "PENDING",
+    "previous_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    }
   },
   {
     "id": "c5_037",
@@ -766,10 +955,19 @@
       "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
     },
     "current_review": {
-      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+      "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+      "date": "2026-12-15",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+      "locator": "Hepatic Portal System, lines 380–388",
+      "assessment": "Gut venous tributaries converge on portal vein; hepatic veins drain to IVC. Not all absorbed lipids travel initially via portal blood.",
+      "access": "OPENED_PAGE_PASSAGE",
+      "limitations": "External key-point recheck only; full textbook, item-level scope, geometry, exam/simulation dependencies pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
-    "final_status": "PENDING"
+    "final_status": "PENDING",
+    "previous_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    }
   },
   {
     "id": "c5_039",
@@ -805,10 +1003,19 @@
       "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
     },
     "current_review": {
-      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+      "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+      "date": "2026-12-15",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+      "locator": "Abdominal aorta lines 146–147, 163–171",
+      "assessment": "Celiac and mesenteric branches supply GI organs; common hepatic branch supplies liver.",
+      "access": "OPENED_PAGE_PASSAGE",
+      "limitations": "External key-point recheck only; full textbook, item-level scope, geometry, exam/simulation dependencies pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
-    "final_status": "PENDING"
+    "final_status": "PENDING",
+    "previous_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    }
   },
   {
     "id": "c5_042",
@@ -842,10 +1049,19 @@
       "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
     },
     "current_review": {
-      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+      "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+      "date": "2026-12-15",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+      "locator": "Hepatic Portal System, lines 380–388",
+      "assessment": "Gut venous tributaries converge on portal vein; hepatic veins drain to IVC. Not all absorbed lipids travel initially via portal blood.",
+      "access": "OPENED_PAGE_PASSAGE",
+      "limitations": "External key-point recheck only; full textbook, item-level scope, geometry, exam/simulation dependencies pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
-    "final_status": "PENDING"
+    "final_status": "PENDING",
+    "previous_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    }
   },
   {
     "id": "c5_070",
@@ -881,10 +1097,19 @@
       "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
     },
     "current_review": {
-      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+      "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+      "date": "2026-12-15",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels",
+      "locator": "Opening paragraph line 31",
+      "assessment": "General systemic artery→arteriole→capillary→venule→vein order.",
+      "access": "OPENED_PAGE_PASSAGE",
+      "limitations": "External key-point recheck only; full textbook, item-level scope, geometry, exam/simulation dependencies pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
-    "final_status": "PENDING"
+    "final_status": "PENDING",
+    "previous_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    }
   },
   {
     "id": "c5_071",
@@ -920,10 +1145,19 @@
       "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
     },
     "current_review": {
-      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+      "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+      "date": "2026-12-15",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels",
+      "locator": "Opening paragraph line 31",
+      "assessment": "General systemic artery→arteriole→capillary→venule→vein order.",
+      "access": "OPENED_PAGE_PASSAGE",
+      "limitations": "External key-point recheck only; full textbook, item-level scope, geometry, exam/simulation dependencies pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
-    "final_status": "PENDING"
+    "final_status": "PENDING",
+    "previous_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    }
   },
   {
     "id": "c5_072",
@@ -959,10 +1193,19 @@
       "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
     },
     "current_review": {
-      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+      "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+      "date": "2026-12-15",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels",
+      "locator": "Opening paragraph line 31",
+      "assessment": "General systemic artery→arteriole→capillary→venule→vein order.",
+      "access": "OPENED_PAGE_PASSAGE",
+      "limitations": "External key-point recheck only; full textbook, item-level scope, geometry, exam/simulation dependencies pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
-    "final_status": "PENDING"
+    "final_status": "PENDING",
+    "previous_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    }
   },
   {
     "id": "c5_073",
@@ -998,10 +1241,19 @@
       "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
     },
     "current_review": {
-      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+      "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+      "date": "2026-12-15",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels",
+      "locator": "Opening paragraph line 31",
+      "assessment": "General systemic artery→arteriole→capillary→venule→vein order.",
+      "access": "OPENED_PAGE_PASSAGE",
+      "limitations": "External key-point recheck only; full textbook, item-level scope, geometry, exam/simulation dependencies pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
-    "final_status": "PENDING"
+    "final_status": "PENDING",
+    "previous_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    }
   },
   {
     "id": "dg7_026",
@@ -1609,8 +1861,8 @@
     "id": "dg7_102",
     "source_id": "ens7",
     "target_id": "segmentation7",
-    "label": "ควบคุมการคลุก",
-    "description": "ENS ประสานการบีบคลุก",
+    "label": "ปรับการบีบคลุก",
+    "description": "ENS ช่วยปรับการบีบคลุก (segmentation) ของกล้ามเนื้อเรียบ โดยมีเซลล์คาฮาล (ICC) และกลไกสร้างจังหวะในผนังลำไส้ร่วมด้วย ไม่ได้อาศัย ENS เพียงอย่างเดียว",
     "prior_specific_pending": true,
     "prior_book": {
       "printed_pages": [
@@ -1638,6 +1890,25 @@
       "scope_status": "TOPIC_LEVEL_ALIGNED_EDITORIAL_TIER_NOT_ITEM_GUARANTEE"
     },
     "current_review": {
+      "key_point_status": "QUALIFIED_CORRECTION_SOURCE_SUPPORTED_PENDING_QA",
+      "date": "2026-12-15",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11281822/",
+          "locator": "Abstract: interstitial cells generate pacemaker activity for segmentation; ENS input modifies contraction amplitude."
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4885742/",
+          "locator": "Abstract and Results, segmentation occurring after nerve conduction block; experimental intestinal preparations."
+        }
+      ],
+      "assessment": "RC32-010: ENS modulates segmentation; ICC pacemaker activity contributes, and experimental segmentation can persist under nerve blockade. Animal evidence not a claim of complete human neural independence."
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING",
+    "previous_runtime_label": "ควบคุมการคลุก",
+    "previous_runtime_description": "ENS ประสานการบีบคลุก",
+    "previous_review": {
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7599184/; https://pubmed.ncbi.nlm.nih.gov/24561718/; https://pubmed.ncbi.nlm.nih.gov/36587159/",
       "locator": "Functional outputs of ENS / intestinal motility; segmentation and ICC abstracts",
       "assessment": "ENS contributes to mixing, but ICC/myogenic segmentation can occur independently of neural activity in animal studies. Avoid implying ENS is exclusive or universally necessary.",
@@ -1645,9 +1916,7 @@
       "book_note": "Prior book general context retained.",
       "date": "2026-12-15",
       "access": "PAGE_PASSAGE_OR_SEARCH_EXCERPT_AS_LOCATED"
-    },
-    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
-    "final_status": "PENDING"
+    }
   },
   {
     "id": "dg7_112",

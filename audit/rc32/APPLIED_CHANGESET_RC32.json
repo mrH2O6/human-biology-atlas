@@ -334,5 +334,39 @@
     },
     "reason": "red pulp เป็นส่วนประกอบม้ามที่มี macrophages กรอง RBC; ไม่ใช่ม้ามส่งเลือดไป red pulp แบบอวัยวะแยก",
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems"
+  },
+  {
+    "id": "dg7_102",
+    "before": {
+      "id": "dg7_102",
+      "a": "ens7",
+      "b": "segmentation7",
+      "label": "ควบคุมการคลุก",
+      "kind": "nerve",
+      "desc": "ENS ประสานการบีบคลุก",
+      "refs": [
+        "DG_REG",
+        "DG_ST",
+        "DG_LI"
+      ]
+    },
+    "after": {
+      "id": "dg7_102",
+      "a": "ens7",
+      "b": "segmentation7",
+      "label": "ปรับการบีบคลุก",
+      "kind": "nerve",
+      "desc": "ENS ช่วยปรับการบีบคลุก (segmentation) ของกล้ามเนื้อเรียบ โดยมีเซลล์คาฮาล (ICC) และกลไกสร้างจังหวะในผนังลำไส้ร่วมด้วย ไม่ได้อาศัย ENS เพียงอย่างเดียว",
+      "refs": [
+        "DG_REG",
+        "DG_ST",
+        "DG_LI",
+        "RC32_dg7_102",
+        "RC32_dg7_102_experiment"
+      ]
+    },
+    "reason": "RC32-010: ENS modulates segmentation; ICC pacemaker activity contributes, and experimental segmentation can persist under nerve blockade. Animal evidence not a claim of complete human neural independence.",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11281822/",
+    "additional_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4885742/"
   }
 ]
