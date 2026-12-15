@@ -1992,13 +1992,642 @@
         "final_status": "PENDING"
       }
     ],
-    "new_screened": 8,
-    "cumulative_screened": 57,
-    "remaining_screening": 57,
+    "new_screened": 65,
+    "cumulative_screened": 114,
+    "remaining_screening": 0,
     "new_verified": 5,
     "cumulative_verified": 9,
     "remaining_final": 105,
-    "method": "Fresh Chromium screenshots from Run34 runtime, viewed eight panels; actual SVG path and marker for five ears; AP graph sequence has no separate arrow."
+    "method": "Fresh Chromium screenshots from Run34 runtime, viewed eight panels; actual SVG path and marker for five ears; AP graph sequence has no separate arrow. Remaining 57 retained Run32 screenshots (SVG and relevant runtime data unchanged in Run34/35) reviewed on ten contact sheets, observations per ID. Coarse visual screening only; no blanket geometry or academic certification.",
+    "additional_screening": [
+      {
+        "id": "dg7_026",
+        "source": "medulla",
+        "target": "swallow7",
+        "contact_sheet": "screen_0.jpg",
+        "screenshot": "dg7_026.png",
+        "observation": "Mouth/esophagus schematic shows medulla as a separate tile and swallowing detail; no selected connecting route.",
+        "prior_disposition": "COLOCATED_NOT_RENDERED",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_033",
+        "source": "gcell7",
+        "target": "gastrin",
+        "contact_sheet": "screen_0.jpg",
+        "screenshot": "dg7_033.png",
+        "observation": "Digestive regulation diagram shows G cell tile and gastrin below; flowchart not vascular geometry.",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_034",
+        "source": "gastrin",
+        "target": "parietal7",
+        "contact_sheet": "screen_0.jpg",
+        "screenshot": "dg7_034.png",
+        "observation": "Gastrin tile and parietal-cell tile shown in regulatory diagram; direct/indirect ECL pathway needs detail review.",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_091",
+        "source": "calcitriol",
+        "target": "smallint7",
+        "contact_sheet": "screen_0.jpg",
+        "screenshot": "dg7_091.png",
+        "observation": "Calcitriol highlighted in integration index; small intestine anatomical anchor absent.",
+        "prior_disposition": "NO_SHARED_ANCHOR_IN_SWEEP",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_095",
+        "source": "rectum7",
+        "target": "defec7",
+        "contact_sheet": "screen_0.jpg",
+        "screenshot": "dg7_095.png",
+        "observation": "Rectum in distal colon drawing; defecation is detail relationship, no selected route.",
+        "prior_disposition": "COLOCATED_NOT_RENDERED",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_097",
+        "source": "para",
+        "target": "defec7",
+        "contact_sheet": "screen_0.jpg",
+        "screenshot": "dg7_097.png",
+        "observation": "Parasympathetic highlighted in nervous tree; defecation target not displayed in same view.",
+        "prior_disposition": "NO_SHARED_ANCHOR_IN_SWEEP",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_101",
+        "source": "ens7",
+        "target": "peristalsis7",
+        "contact_sheet": "screen_1.jpg",
+        "screenshot": "dg7_101.png",
+        "observation": "ENS tile and peristalsis tile in regulatory diagram, arrow relationship needs focused check.",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_115",
+        "source": "venangle7",
+        "target": "blood5",
+        "contact_sheet": "screen_1.jpg",
+        "screenshot": "dg7_115.png",
+        "observation": "Left venous angle and blood shown in nutrient transport flowchart; not anatomical vessel view.",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "i8_013",
+        "source": "rightduct8",
+        "target": "rightangle8",
+        "contact_sheet": "screen_1.jpg",
+        "screenshot": "i8_013.png",
+        "observation": "Right lymphatic duct branch points toward right venous angle in lymph flow chart; anatomy of venous junction not depicted.",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "i8_014",
+        "source": "rightangle8",
+        "target": "blood5",
+        "contact_sheet": "screen_1.jpg",
+        "screenshot": "i8_014.png",
+        "observation": "Right venous angle toward venous blood in same chart; schematic junction, no anatomical route shown.",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "i8_025",
+        "source": "blood5",
+        "target": "spleen8",
+        "contact_sheet": "screen_1.jpg",
+        "screenshot": "i8_025.png",
+        "observation": "Blood tile in nutrient transport chart; spleen absent in selected view.",
+        "prior_disposition": "NO_SHARED_ANCHOR_IN_SWEEP",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "i8_027",
+        "source": "spleen8",
+        "target": "redpulp8",
+        "contact_sheet": "screen_1.jpg",
+        "screenshot": "i8_027.png",
+        "observation": "Spleen highlighted in lymphoid organ tiles; illustrated circular lymph node not spleen red pulp; detail only.",
+        "prior_disposition": "COLOCATED_NOT_RENDERED",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "i8_054",
+        "source": "histamine8",
+        "target": "vasodil8",
+        "contact_sheet": "screen_2.jpg",
+        "screenshot": "i8_054.png",
+        "observation": "Histamine tile above vascular-dilation tile in inflammatory flowchart; biological pathway not vessel anatomy.",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_089",
+        "source": "bilecycle7",
+        "target": "portal5",
+        "contact_sheet": "screen_2.jpg",
+        "screenshot": "dg7_089.png",
+        "observation": "Enterohepatic circulation tile under villus view; portal vein target not co-displayed.",
+        "prior_disposition": "NO_SHARED_ANCHOR_IN_SWEEP",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_100",
+        "source": "sym",
+        "target": "ens7",
+        "contact_sheet": "screen_2.jpg",
+        "screenshot": "dg7_100.png",
+        "observation": "Sympathetic tile in neural hierarchy; ENS target absent.",
+        "prior_disposition": "NO_SHARED_ANCHOR_IN_SWEEP",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_102",
+        "source": "ens7",
+        "target": "segmentation7",
+        "contact_sheet": "screen_2.jpg",
+        "screenshot": "dg7_102.png",
+        "observation": "ENS regulatory tile; segmentation detail displayed, not an exclusive ENS physical route.",
+        "prior_disposition": "NO_SHARED_ANCHOR_IN_SWEEP",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_112",
+        "source": "cck",
+        "target": "stomach7n",
+        "contact_sheet": "screen_2.jpg",
+        "screenshot": "dg7_112.png",
+        "observation": "CCK tile highlighted in hormone index; stomach anatomy absent.",
+        "prior_disposition": "NO_SHARED_ANCHOR_IN_SWEEP",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "l12",
+        "source": "medulla",
+        "target": "spinal",
+        "contact_sheet": "screen_2.jpg",
+        "screenshot": "l12.png",
+        "observation": "Medulla highlighted in brain profile; descending route toward spinal cord visible, exact selected route requires closer inspection.",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "n1",
+        "source": "stim",
+        "target": "sensory",
+        "contact_sheet": "screen_3.jpg",
+        "screenshot": "n1.png",
+        "observation": "Reflex diagram receptor tile before sensory neuron; transduction rather than tissue path.",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "n2",
+        "source": "sensory",
+        "target": "inter",
+        "contact_sheet": "screen_3.jpg",
+        "screenshot": "n2.png",
+        "observation": "Sensory neuron tile above interneuron inside spinal cord outline; schematic direction downward.",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "n19",
+        "source": "sym",
+        "target": "hearttarget",
+        "contact_sheet": "screen_3.jpg",
+        "screenshot": "n19.png",
+        "observation": "Sympathetic left tile connects to heart target in ANS schematic; detailed arrow/end point pending.",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "n20",
+        "source": "para",
+        "target": "hearttarget",
+        "contact_sheet": "screen_3.jpg",
+        "screenshot": "n20.png",
+        "observation": "Parasympathetic right tile connects to heart target; schematic not actual vagal route.",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "n21",
+        "source": "sym",
+        "target": "gut",
+        "contact_sheet": "screen_3.jpg",
+        "screenshot": "n21.png",
+        "observation": "Sympathetic left tile and gut target in ANS schematic; detailed route and qualifiers pending.",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "n22",
+        "source": "para",
+        "target": "gut",
+        "contact_sheet": "screen_3.jpg",
+        "screenshot": "n22.png",
+        "observation": "Parasympathetic right tile and gut target in ANS schematic; detailed route and qualifiers pending.",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "n23",
+        "source": "sym",
+        "target": "pupil",
+        "contact_sheet": "screen_4.jpg",
+        "screenshot": "n23.png",
+        "observation": "Sympathetic left tile and pupil target in ANS schematic; not iris muscle anatomy.",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "n24",
+        "source": "para",
+        "target": "pupil",
+        "contact_sheet": "screen_4.jpg",
+        "screenshot": "n24.png",
+        "observation": "Parasympathetic right tile and pupil target in ANS schematic; not iris muscle anatomy.",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "s1",
+        "source": "cornea",
+        "target": "lens",
+        "contact_sheet": "screen_4.jpg",
+        "screenshot": "s1.png",
+        "observation": "Cornea highlighted at anterior eye, lens behind iris; exact optical arrow path requires separate review.",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "s6",
+        "source": "rod",
+        "target": "bipolarret",
+        "contact_sheet": "screen_4.jpg",
+        "screenshot": "s6.png",
+        "observation": "Rod above bipolar retinal cell in retinal schematic; graded signal label, synaptic route needs detail check.",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "s7",
+        "source": "cone",
+        "target": "bipolarret",
+        "contact_sheet": "screen_4.jpg",
+        "screenshot": "s7.png",
+        "observation": "Cone above bipolar retinal cell; schematic arrow to central bipolar, no retinal circuit specificity certified.",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "s8",
+        "source": "bipolarret",
+        "target": "ganglionret",
+        "contact_sheet": "screen_4.jpg",
+        "screenshot": "s8.png",
+        "observation": "Bipolar above ganglion in simplified retina, downward connection visible; details pending.",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "s9",
+        "source": "ganglionret",
+        "target": "optic",
+        "contact_sheet": "screen_5.jpg",
+        "screenshot": "s9.png",
+        "observation": "Ganglion axon leading to optic nerve tile; structural aggregation, not physical flow.",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "s10",
+        "source": "optic",
+        "target": "thalamus",
+        "contact_sheet": "screen_5.jpg",
+        "screenshot": "s10.png",
+        "observation": "Optic nerve highlighted posterior eye; thalamus not present in this view.",
+        "prior_disposition": "NO_SHARED_ANCHOR_IN_SWEEP",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "s11",
+        "source": "thalamus",
+        "target": "occipital",
+        "contact_sheet": "screen_5.jpg",
+        "screenshot": "s11.png",
+        "observation": "Thalamus highlighted in medial brain; visual cortex route not rendered in this view.",
+        "prior_disposition": "NO_SHARED_ANCHOR_IN_SWEEP",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "s12",
+        "source": "optic",
+        "target": "midbrain",
+        "contact_sheet": "screen_5.jpg",
+        "screenshot": "s12.png",
+        "observation": "Optic nerve highlighted in eye; midbrain absent.",
+        "prior_disposition": "NO_SHARED_ANCHOR_IN_SWEEP",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "s19",
+        "source": "cochlea",
+        "target": "basilar",
+        "contact_sheet": "screen_5.jpg",
+        "screenshot": "s19.png",
+        "observation": "Cochlea highlighted in ear cross-section; basilar membrane is separate zoom view.",
+        "prior_disposition": "NO_SHARED_ANCHOR_IN_SWEEP",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "s22",
+        "source": "auditory",
+        "target": "temporal",
+        "contact_sheet": "screen_5.jpg",
+        "screenshot": "s22.png",
+        "observation": "CN VIII highlighted in ear with links toward auditory cortex and cerebellum tiles; cochlear/vestibular branch distinction needs closer check.",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "s26",
+        "source": "auditory",
+        "target": "cerebellum",
+        "contact_sheet": "screen_6.jpg",
+        "screenshot": "s26.png",
+        "observation": "CN VIII highlighted and route toward cerebellum tile shown; vestibular component distinction in detail, anatomical nuclei route not shown.",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "s28",
+        "source": "olfneuron",
+        "target": "olfbulb",
+        "contact_sheet": "screen_6.jpg",
+        "screenshot": "s28.png",
+        "observation": "Olfactory receptor neuron and bulb illustrated in nose schematic; upward path crosses cribriform region, exact anchor review pending.",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "s29",
+        "source": "olfbulb",
+        "target": "olfcortex",
+        "contact_sheet": "screen_6.jpg",
+        "screenshot": "s29.png",
+        "observation": "Bulb highlighted and line toward olfactory cortex tile; cross-view schematic, no actual cortical anatomy.",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "s30",
+        "source": "tastecell",
+        "target": "tastepath",
+        "contact_sheet": "screen_6.jpg",
+        "screenshot": "s30.png",
+        "observation": "Taste cell in enlarged bud and line toward gustatory pathway tile; actual cranial nerve routes not drawn.",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "s31",
+        "source": "tastepath",
+        "target": "thalamus",
+        "contact_sheet": "screen_6.jpg",
+        "screenshot": "s31.png",
+        "observation": "Gustatory pathway tile highlighted in tongue view; thalamus absent.",
+        "prior_disposition": "NO_SHARED_ANCHOR_IN_SWEEP",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "s32",
+        "source": "freeending",
+        "target": "sensory",
+        "contact_sheet": "screen_6.jpg",
+        "screenshot": "s32.png",
+        "observation": "Free ending highlighted near skin surface, route toward sensory neuron tile; receptor is a part of neuron, not separate relay.",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "s33",
+        "source": "meissner",
+        "target": "sensory",
+        "contact_sheet": "screen_7.jpg",
+        "screenshot": "s33.png",
+        "observation": "Meissner receptor superficial dermis, line toward sensory neuron tile; focused anatomical and semantic check pending.",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "s34",
+        "source": "pacinian",
+        "target": "sensory",
+        "contact_sheet": "screen_7.jpg",
+        "screenshot": "s34.png",
+        "observation": "Pacinian receptor deep in skin section, route toward sensory neuron tile; focused check pending.",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "s35",
+        "source": "merkel",
+        "target": "sensory",
+        "contact_sheet": "screen_7.jpg",
+        "screenshot": "s35.png",
+        "observation": "Merkel complex near epidermal base, line toward sensory neuron tile; focused check pending.",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "s36",
+        "source": "ruffini",
+        "target": "sensory",
+        "contact_sheet": "screen_7.jpg",
+        "screenshot": "s36.png",
+        "observation": "Ruffini ending in deeper dermis, line toward sensory neuron tile; focused check pending.",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "s37",
+        "source": "sensory",
+        "target": "spinal",
+        "contact_sheet": "screen_7.jpg",
+        "screenshot": "s37.png",
+        "observation": "Sensory tile highlighted in neural hierarchy with line toward spinal cord tile; not dorsal-root anatomy.",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "s38",
+        "source": "spinal",
+        "target": "parietal",
+        "contact_sheet": "screen_7.jpg",
+        "screenshot": "s38.png",
+        "observation": "Spinal cord highlighted in whole body; parietal cortex target not present in this view.",
+        "prior_disposition": "NO_SHARED_ANCHOR_IN_SWEEP",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "s40",
+        "source": "transduction",
+        "target": "sensory",
+        "contact_sheet": "screen_8.jpg",
+        "screenshot": "s40.png",
+        "observation": "Transduction tile then afferent neuron tile in sensory overview, conceptual sequence.",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "s41",
+        "source": "sensory",
+        "target": "brain",
+        "contact_sheet": "screen_8.jpg",
+        "screenshot": "s41.png",
+        "observation": "Sensory neuron tile and line toward brain in neural hierarchy; intermediates not illustrated.",
+        "prior_disposition": "RENDERED_DIAGNOSTIC_ONLY",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "e01",
+        "source": "hypo",
+        "target": "trh",
+        "contact_sheet": "screen_8.jpg",
+        "screenshot": "e01.png",
+        "observation": "Hypothalamus highlighted above pituitary; TRH indexed below, no selected anatomical path.",
+        "prior_disposition": "COLOCATED_NOT_RENDERED",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "e02",
+        "source": "hypo",
+        "target": "crh",
+        "contact_sheet": "screen_8.jpg",
+        "screenshot": "e02.png",
+        "observation": "Hypothalamus highlighted above pituitary; CRH indexed below, no selected anatomical path.",
+        "prior_disposition": "COLOCATED_NOT_RENDERED",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "e03",
+        "source": "hypo",
+        "target": "gnrh",
+        "contact_sheet": "screen_8.jpg",
+        "screenshot": "e03.png",
+        "observation": "Hypothalamus highlighted above pituitary; GnRH indexed below, no selected anatomical path.",
+        "prior_disposition": "COLOCATED_NOT_RENDERED",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "e04",
+        "source": "hypo",
+        "target": "ghrh",
+        "contact_sheet": "screen_8.jpg",
+        "screenshot": "e04.png",
+        "observation": "Hypothalamus highlighted above pituitary; GHRH indexed below, no selected anatomical path.",
+        "prior_disposition": "COLOCATED_NOT_RENDERED",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "e05",
+        "source": "hypo",
+        "target": "somatoh",
+        "contact_sheet": "screen_9.jpg",
+        "screenshot": "e05.png",
+        "observation": "Hypothalamus highlighted above pituitary; somatostatin indexed below, no selected anatomical path.",
+        "prior_disposition": "COLOCATED_NOT_RENDERED",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "e06",
+        "source": "hypo",
+        "target": "dopah",
+        "contact_sheet": "screen_9.jpg",
+        "screenshot": "e06.png",
+        "observation": "Hypothalamus highlighted above pituitary; dopamine indexed below, no selected anatomical path.",
+        "prior_disposition": "COLOCATED_NOT_RENDERED",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "e24",
+        "source": "leydig",
+        "target": "testosterone",
+        "contact_sheet": "screen_9.jpg",
+        "screenshot": "e24.png",
+        "observation": "Gonad comparative view shows Leydig in testis and testosterone tile; detail indicates secretion; no selected physical path.",
+        "prior_disposition": "COLOCATED_NOT_RENDERED",
+        "visual_status": "SCREENED_PARTIAL",
+        "final_status": "PENDING"
+      }
+    ]
   },
   "simulation": {
     "rows": [
@@ -2040,13 +2669,13 @@
         "visual_states": 3,
         "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
         "locator": "87–89",
-        "finding": "All discrete slider combinations independently calculated, zero metric mismatches. Low-state labels overlapped, repaired with independent color legend and local DOM checks at min/default/max; new CI pending.",
-        "final_status": "PENDING"
+        "finding": "All discrete slider combinations independently calculated, zero metric mismatches. Low-state labels overlapped, repaired with independent color legend and local DOM checks at min/default/max; new CI pending. Run35 all 105462 independent capacity combinations pass; min/default/max fixed legend screenshots visually inspected, CI bounding boxes pass. Color-coded bar order and independent legend match, fixed scale. Educational arithmetic only; not clinical reference ranges.",
+        "final_status": "VERIFIED_EDUCATIONAL_FORMULA_MODEL"
       }
     ],
-    "new_verified": 2,
-    "cumulative_verified": 5,
-    "remaining": 7
+    "new_verified": 3,
+    "cumulative_verified": 6,
+    "remaining": 6
   },
   "queue": {
     "rows": [
@@ -2125,7 +2754,44 @@
     "finding": "At all-min lung volumes, neighboring labels overlap in actual screenshot.",
     "fix": "Fixed color swatches and text legend separated from stacked bars; formula and bar heights unchanged.",
     "local": "3/3 min/default/max bounding-box checks; screenshot inspected at min; prior runtime exhaustive 105462/105462 metric checks",
-    "remote": "PENDING"
+    "remote": "PASS — Run35, 3/3 legend states, 105462/105462 calculations"
   },
-  "release": "HOLD"
+  "release": "HOLD",
+  "qa_run35": {
+    "id": 49563987421,
+    "job": 152611057078,
+    "commit": "ff41124e024b712f2801af68100be98676d2daa2",
+    "conclusion": "success",
+    "static": "24/24",
+    "closure": "23/23",
+    "semantic": "133/133",
+    "browser": "2062/2062",
+    "learning": "53/53",
+    "native": "10/10",
+    "cardiac_grid": "16761/16761",
+    "lung_grid": "105462/105462",
+    "lung_legend": "3/3",
+    "full_exam": "PASS",
+    "svg_details": "114/114",
+    "artifact": 16890768653
+  },
+  "package": {
+    "outer_sha256": "7be0ac89be5373820cddd413730ddfd5f88d0962c072e9a473273e7c88033d9d",
+    "web_sha256": "4769a5e89ec15b83dab5293710eb323d5edea4c3bf552ce7aa4d45dc9aab6272",
+    "source_sha256": "ddef15ed48a6762675e3fc767b6ab682f7cba3caed49fb8c29a99455e438323d",
+    "web_files": 5,
+    "source_files": 73,
+    "crc": "PASS",
+    "web_source_byte_match": true,
+    "exact_html_delta": true,
+    "dataset_question_bank_unchanged": true,
+    "limits": "Downloaded artifact predates this docs-only checkpoint."
+  },
+  "local_evidence": {
+    "file": "RC32-batch35-evidence.zip",
+    "sha256": "993f73442a52711497a8cdc73d8144da193e0d1da391595234f4c026be612015",
+    "files": 115,
+    "crc": "PASS",
+    "scope": "65 per-ID screenshots, contact sheets, simulation screenshots and local/CI results; downloadable conversation attachment, not committed binary."
+  }
 }
