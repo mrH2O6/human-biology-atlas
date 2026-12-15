@@ -1,0 +1,1631 @@
+{
+  "tested_commit": "350911babe446c353f5fd8643f68d841be0700ea",
+  "method": "Read all 180 question prompts/options/answer keys/explanations. First-pass conceptual screening only; not independent evidence certification. Independently recomputed Q151-Q180, checking unit and unique answer. Visual question metadata present Q075,Q111,Q130,Q142; not all visual graphs independently inspected. Exam and simulation preview images inspected; no comprehensive visual sign-off.",
+  "question_count": 180,
+  "numeric_pass": 30,
+  "numeric": [
+    {
+      "id": "Q151",
+      "formula": "HR*SV/1000",
+      "inputs": [
+        60,
+        60
+      ],
+      "expected": 3.6,
+      "answer": "3.6 L/min",
+      "pass": true
+    },
+    {
+      "id": "Q152",
+      "formula": "EDV-ESV",
+      "inputs": [
+        110,
+        40
+      ],
+      "expected": 70,
+      "answer": "70 mL",
+      "pass": true
+    },
+    {
+      "id": "Q153",
+      "formula": "TV+IRV+ERV",
+      "inputs": [
+        0.4,
+        2.2,
+        0.8,
+        1.1
+      ],
+      "expected": 3.4,
+      "answer": "3.4 L",
+      "pass": true
+    },
+    {
+      "id": "Q154",
+      "formula": "ERV+RV",
+      "inputs": [
+        0.4,
+        2.2,
+        0.8,
+        1.1
+      ],
+      "expected": 1.9,
+      "answer": "1.9 L",
+      "pass": true
+    },
+    {
+      "id": "Q155",
+      "formula": "filtered-reabsorbed+secreted",
+      "inputs": [
+        100,
+        70,
+        5
+      ],
+      "expected": 35,
+      "answer": "35 mg/min",
+      "pass": true
+    },
+    {
+      "id": "Q156",
+      "formula": "(TV-VD)*f/1000",
+      "inputs": [
+        500,
+        150,
+        12
+      ],
+      "expected": 4.2,
+      "answer": "4.2 L/min",
+      "pass": true
+    },
+    {
+      "id": "Q157",
+      "formula": "HR*SV/1000",
+      "inputs": [
+        70,
+        65
+      ],
+      "expected": 4.55,
+      "answer": "4.55 L/min",
+      "pass": true
+    },
+    {
+      "id": "Q158",
+      "formula": "EDV-ESV",
+      "inputs": [
+        120,
+        43
+      ],
+      "expected": 77,
+      "answer": "77 mL",
+      "pass": true
+    },
+    {
+      "id": "Q159",
+      "formula": "TV+IRV+ERV",
+      "inputs": [
+        0.45,
+        2.3,
+        0.9,
+        1.15
+      ],
+      "expected": 3.65,
+      "answer": "3.65 L",
+      "pass": true
+    },
+    {
+      "id": "Q160",
+      "formula": "ERV+RV",
+      "inputs": [
+        0.45,
+        2.3,
+        0.9,
+        1.15
+      ],
+      "expected": 2.05,
+      "answer": "2.05 L",
+      "pass": true
+    },
+    {
+      "id": "Q161",
+      "formula": "filtered-reabsorbed+secreted",
+      "inputs": [
+        110,
+        73,
+        6
+      ],
+      "expected": 43,
+      "answer": "43 mg/min",
+      "pass": true
+    },
+    {
+      "id": "Q162",
+      "formula": "(TV-VD)*f/1000",
+      "inputs": [
+        550,
+        150,
+        13
+      ],
+      "expected": 5.2,
+      "answer": "5.2 L/min",
+      "pass": true
+    },
+    {
+      "id": "Q163",
+      "formula": "HR*SV/1000",
+      "inputs": [
+        80,
+        70
+      ],
+      "expected": 5.6,
+      "answer": "5.6 L/min",
+      "pass": true
+    },
+    {
+      "id": "Q164",
+      "formula": "EDV-ESV",
+      "inputs": [
+        130,
+        46
+      ],
+      "expected": 84,
+      "answer": "84 mL",
+      "pass": true
+    },
+    {
+      "id": "Q165",
+      "formula": "TV+IRV+ERV",
+      "inputs": [
+        0.5,
+        2.4,
+        1,
+        1.2
+      ],
+      "expected": 3.9,
+      "answer": "3.9 L",
+      "pass": true
+    },
+    {
+      "id": "Q166",
+      "formula": "ERV+RV",
+      "inputs": [
+        0.5,
+        2.4,
+        1,
+        1.2
+      ],
+      "expected": 2.2,
+      "answer": "2.2 L",
+      "pass": true
+    },
+    {
+      "id": "Q167",
+      "formula": "filtered-reabsorbed+secreted",
+      "inputs": [
+        120,
+        76,
+        7
+      ],
+      "expected": 51,
+      "answer": "51 mg/min",
+      "pass": true
+    },
+    {
+      "id": "Q168",
+      "formula": "(TV-VD)*f/1000",
+      "inputs": [
+        600,
+        150,
+        14
+      ],
+      "expected": 6.3,
+      "answer": "6.3 L/min",
+      "pass": true
+    },
+    {
+      "id": "Q169",
+      "formula": "HR*SV/1000",
+      "inputs": [
+        90,
+        75
+      ],
+      "expected": 6.75,
+      "answer": "6.75 L/min",
+      "pass": true
+    },
+    {
+      "id": "Q170",
+      "formula": "EDV-ESV",
+      "inputs": [
+        140,
+        49
+      ],
+      "expected": 91,
+      "answer": "91 mL",
+      "pass": true
+    },
+    {
+      "id": "Q171",
+      "formula": "TV+IRV+ERV",
+      "inputs": [
+        0.55,
+        2.5,
+        1.1,
+        1.25
+      ],
+      "expected": 4.15,
+      "answer": "4.15 L",
+      "pass": true
+    },
+    {
+      "id": "Q172",
+      "formula": "ERV+RV",
+      "inputs": [
+        0.55,
+        2.5,
+        1.1,
+        1.25
+      ],
+      "expected": 2.35,
+      "answer": "2.35 L",
+      "pass": true
+    },
+    {
+      "id": "Q173",
+      "formula": "filtered-reabsorbed+secreted",
+      "inputs": [
+        130,
+        79,
+        8
+      ],
+      "expected": 59,
+      "answer": "59 mg/min",
+      "pass": true
+    },
+    {
+      "id": "Q174",
+      "formula": "(TV-VD)*f/1000",
+      "inputs": [
+        650,
+        150,
+        15
+      ],
+      "expected": 7.5,
+      "answer": "7.5 L/min",
+      "pass": true
+    },
+    {
+      "id": "Q175",
+      "formula": "HR*SV/1000",
+      "inputs": [
+        100,
+        80
+      ],
+      "expected": 8,
+      "answer": "8 L/min",
+      "pass": true
+    },
+    {
+      "id": "Q176",
+      "formula": "EDV-ESV",
+      "inputs": [
+        150,
+        52
+      ],
+      "expected": 98,
+      "answer": "98 mL",
+      "pass": true
+    },
+    {
+      "id": "Q177",
+      "formula": "TV+IRV+ERV",
+      "inputs": [
+        0.6,
+        2.6,
+        1.2,
+        1.3
+      ],
+      "expected": 4.4,
+      "answer": "4.4 L",
+      "pass": true
+    },
+    {
+      "id": "Q178",
+      "formula": "ERV+RV",
+      "inputs": [
+        0.6,
+        2.6,
+        1.2,
+        1.3
+      ],
+      "expected": 2.5,
+      "answer": "2.5 L",
+      "pass": true
+    },
+    {
+      "id": "Q179",
+      "formula": "filtered-reabsorbed+secreted",
+      "inputs": [
+        140,
+        82,
+        9
+      ],
+      "expected": 67,
+      "answer": "67 mg/min",
+      "pass": true
+    },
+    {
+      "id": "Q180",
+      "formula": "(TV-VD)*f/1000",
+      "inputs": [
+        700,
+        150,
+        16
+      ],
+      "expected": 8.8,
+      "answer": "8.8 L/min",
+      "pass": true
+    }
+  ],
+  "rows": [
+    {
+      "id": "Q001",
+      "first_pass_read": true,
+      "answer_key": "การเกิด depolarization ของศักย์งานถูกยับยั้ง",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q002",
+      "first_pass_read": true,
+      "answer_key": "K⁺ ไหลออกและช่อง Na⁺ ถูก inactivate",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q003",
+      "first_pass_read": true,
+      "answer_key": "ความเร็วการนำสัญญาณลดลง",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q004",
+      "first_pass_read": true,
+      "answer_key": "สัญญาณรับความรู้สึกเข้าสู่ไขสันหลังลดลง",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q005",
+      "first_pass_read": true,
+      "answer_key": "Cerebellum",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q006",
+      "first_pass_read": true,
+      "answer_key": "อัตราหัวใจเพิ่มขึ้น",
+      "specific_external_recheck": "KEY_POINT_SUPPORTED",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q007",
+      "first_pass_read": true,
+      "answer_key": "Parasympathetic",
+      "specific_external_recheck": "KEY_POINT_SUPPORTED",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q008",
+      "first_pass_read": true,
+      "answer_key": "การหลั่งสารสื่อประสาทลดลง",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q009",
+      "first_pass_read": true,
+      "answer_key": "ตัวรับ → sensory neuron → interneuron → motor neuron → กล้ามเนื้อ",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q010",
+      "first_pass_read": true,
+      "answer_key": "ความถี่ศักย์งานเพิ่มได้",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q011",
+      "first_pass_read": true,
+      "answer_key": "กล้ามเนื้อ ciliary หด เอ็นหย่อน เลนส์นูนขึ้น",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q012",
+      "first_pass_read": true,
+      "answer_key": "Rod",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q013",
+      "first_pass_read": true,
+      "answer_key": "บริเวณ optic disc ไม่มี photoreceptor",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q014",
+      "first_pass_read": true,
+      "answer_key": "หดลง",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q015",
+      "first_pass_read": true,
+      "answer_key": "ส่งแรงสั่นไป oval window ลดลง",
+      "specific_external_recheck": "KEY_POINT_SUPPORTED",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q016",
+      "first_pass_read": true,
+      "answer_key": "Cochlea",
+      "specific_external_recheck": "KEY_POINT_SUPPORTED",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q017",
+      "first_pass_read": true,
+      "answer_key": "Eustachian tube",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q018",
+      "first_pass_read": true,
+      "answer_key": "Fovea centralis",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q019",
+      "first_pass_read": true,
+      "answer_key": "เลนส์เว้า",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q020",
+      "first_pass_read": true,
+      "answer_key": "Sensory transduction",
+      "specific_external_recheck": "KEY_POINT_SUPPORTED",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q021",
+      "first_pass_read": true,
+      "answer_key": "Insulin",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q022",
+      "first_pass_read": true,
+      "answer_key": "Glucagon",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q023",
+      "first_pass_read": true,
+      "answer_key": "สูงขึ้น",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q024",
+      "first_pass_read": true,
+      "answer_key": "Hypothalamus สร้าง posterior pituitary หลั่ง",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q025",
+      "first_pass_read": true,
+      "answer_key": "Adrenal cortex",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q026",
+      "first_pass_read": true,
+      "answer_key": "ภายในเซลล์",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q027",
+      "first_pass_read": true,
+      "answer_key": "PTH",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q028",
+      "first_pass_read": true,
+      "answer_key": "ดูดกลับ Na⁺ เพิ่มและส่งเสริมการหลั่ง K⁺",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q029",
+      "first_pass_read": true,
+      "answer_key": "Prolactin",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q030",
+      "first_pass_read": true,
+      "answer_key": "Positive feedback",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q031",
+      "first_pass_read": true,
+      "answer_key": "Albumin",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q032",
+      "first_pass_read": true,
+      "answer_key": "PCT",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q033",
+      "first_pass_read": true,
+      "answer_key": "ยอมให้น้ำผ่านได้มาก",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q034",
+      "first_pass_read": true,
+      "answer_key": "ขน NaCl ออกและน้ำผ่านได้น้อย",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q035",
+      "first_pass_read": true,
+      "answer_key": "ปริมาตรลด ความเข้มข้นเพิ่ม",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q036",
+      "first_pass_read": true,
+      "answer_key": "Tubular secretion",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q037",
+      "first_pass_read": true,
+      "answer_key": "ลดลง",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q038",
+      "first_pass_read": true,
+      "answer_key": "Renin",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q039",
+      "first_pass_read": true,
+      "answer_key": "Renal pelvis ไป bladder",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q040",
+      "first_pass_read": true,
+      "answer_key": "ขับกรดสุทธิเพิ่มและรักษา bicarbonate",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q041",
+      "first_pass_read": true,
+      "answer_key": "Pulmonary trunk",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q042",
+      "first_pass_read": true,
+      "answer_key": "Mitral valve",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q043",
+      "first_pass_read": true,
+      "answer_key": "SA node",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q044",
+      "first_pass_read": true,
+      "answer_key": "ให้ atria ส่งเลือดลง ventricles ก่อนหดตัว",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q045",
+      "first_pass_read": true,
+      "answer_key": "Ventricular depolarization",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q046",
+      "first_pass_read": true,
+      "answer_key": "ต้องสร้างความดันส่งเลือดผ่าน systemic circulation",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q047",
+      "first_pass_read": true,
+      "answer_key": "ลดลง",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q048",
+      "first_pass_read": true,
+      "answer_key": "วงจรเดียวผ่านหัวใจหนึ่งครั้งต่อรอบ",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q049",
+      "first_pass_read": true,
+      "answer_key": "hemolymph ออกจากหลอดสัมผัสเนื้อเยื่อในช่องร่างกาย",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q050",
+      "first_pass_read": true,
+      "answer_key": "เพิ่มขึ้น",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q051",
+      "first_pass_read": true,
+      "answer_key": "คง gradient O₂ ระหว่างน้ำกับเลือดตลอดแนว",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q052",
+      "first_pass_read": true,
+      "answer_key": "ช่วยระบายอากาศผ่านปอด",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q053",
+      "first_pass_read": true,
+      "answer_key": "หดตัว ความดันต่ำกว่าบรรยากาศ",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q054",
+      "first_pass_read": true,
+      "answer_key": "แรงตึงผิวถุงลมเพิ่ม",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q055",
+      "first_pass_read": true,
+      "answer_key": "ถุงลม → เลือด",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q056",
+      "first_pass_read": true,
+      "answer_key": "เลื่อนขวาและปล่อย O₂ ง่ายขึ้น",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q057",
+      "first_pass_read": true,
+      "answer_key": "Vital capacity",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q058",
+      "first_pass_read": true,
+      "answer_key": "เพิ่ม alveolar ventilation",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q059",
+      "first_pass_read": true,
+      "answer_key": "ลดลง",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q060",
+      "first_pass_read": true,
+      "answer_key": "Tracheae และ tracheoles",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q061",
+      "first_pass_read": true,
+      "answer_key": "ลดลง",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q062",
+      "first_pass_read": true,
+      "answer_key": "Abomasum",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q063",
+      "first_pass_read": true,
+      "answer_key": "Lactose",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q064",
+      "first_pass_read": true,
+      "answer_key": "Salivary amylase",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q065",
+      "first_pass_read": true,
+      "answer_key": "HCl",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q066",
+      "first_pass_read": true,
+      "answer_key": "Secretin",
+      "specific_external_recheck": "PARTIAL",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q067",
+      "first_pass_read": true,
+      "answer_key": "Peristalsis",
+      "specific_external_recheck": "KEY_POINT_SUPPORTED",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q068",
+      "first_pass_read": true,
+      "answer_key": "เพิ่มพื้นที่ผิวสัมผัสเอนไซม์",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q069",
+      "first_pass_read": true,
+      "answer_key": "Gizzard",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q070",
+      "first_pass_read": true,
+      "answer_key": "รับอาหารและขับกากผ่านช่องเดียว",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q071",
+      "first_pass_read": true,
+      "answer_key": "ต่อมน้ำเหลืองกรองน้ำเหลือง ม้ามกรองเลือด",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q072",
+      "first_pass_read": true,
+      "answer_key": "ผิวหนังที่สมบูรณ์",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q073",
+      "first_pass_read": true,
+      "answer_key": "Lysosome",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q074",
+      "first_pass_read": true,
+      "answer_key": "Plasma cell",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q075",
+      "first_pass_read": true,
+      "answer_key": "มี memory cells ที่จำเพาะ",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q076",
+      "first_pass_read": true,
+      "answer_key": "ของเหลวคั่งในเนื้อเยื่อ",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q077",
+      "first_pass_read": true,
+      "answer_key": "Thoracic duct",
+      "specific_external_recheck": "KEY_POINT_SUPPORTED",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q078",
+      "first_pass_read": true,
+      "answer_key": "เป็นส่วนของ innate immunity",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q079",
+      "first_pass_read": true,
+      "answer_key": "Thymus",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q080",
+      "first_pass_read": true,
+      "answer_key": "ย่อยองค์ประกอบ peptidoglycan ของผนังแบคทีเรีย",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q081",
+      "first_pass_read": true,
+      "answer_key": "Seminiferous tubule",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q082",
+      "first_pass_read": true,
+      "answer_key": "Epididymis",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q083",
+      "first_pass_read": true,
+      "answer_key": "2n 4C",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q084",
+      "first_pass_read": true,
+      "answer_key": "Metaphase II ของ meiosis",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q085",
+      "first_pass_read": true,
+      "answer_key": "Ampulla ของ oviduct",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q086",
+      "first_pass_read": true,
+      "answer_key": "LH surge",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q087",
+      "first_pass_read": true,
+      "answer_key": "Blastocyst",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q088",
+      "first_pass_read": true,
+      "answer_key": "Umbilical vein",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q089",
+      "first_pass_read": true,
+      "answer_key": "Ectoderm",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q090",
+      "first_pass_read": true,
+      "answer_key": "การขับน้ำนมลดลงได้แม้ยังสร้างน้ำนม",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q091",
+      "first_pass_read": true,
+      "answer_key": "Tendon",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q092",
+      "first_pass_read": true,
+      "answer_key": "Ligament",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q093",
+      "first_pass_read": true,
+      "answer_key": "Osteoclast",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q094",
+      "first_pass_read": true,
+      "answer_key": "Skeletal muscle",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q095",
+      "first_pass_read": true,
+      "answer_key": "คงเดิม",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q096",
+      "first_pass_read": true,
+      "answer_key": "แคบลง",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q097",
+      "first_pass_read": true,
+      "answer_key": "Troponin",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q098",
+      "first_pass_read": true,
+      "answer_key": "การจับ ATP ทำให้ myosin หลุดจาก actin",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q099",
+      "first_pass_read": true,
+      "answer_key": "Acetylcholine",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q100",
+      "first_pass_read": true,
+      "answer_key": "Biceps กับ triceps",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q101",
+      "first_pass_read": true,
+      "answer_key": "เหงื่อและหลอดเลือดผิวหนังขยาย",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q102",
+      "first_pass_read": true,
+      "answer_key": "การระเหยใช้พลังงานความร้อนจากผิว",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q103",
+      "first_pass_read": true,
+      "answer_key": "ลดลง",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q104",
+      "first_pass_read": true,
+      "answer_key": "สูงขึ้น",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q105",
+      "first_pass_read": true,
+      "answer_key": "สารอาหารและ O₂",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q106",
+      "first_pass_read": true,
+      "answer_key": "เพิ่มการดูดซึมแคลเซียม",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q107",
+      "first_pass_read": true,
+      "answer_key": "Positive taxis",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q108",
+      "first_pass_read": true,
+      "answer_key": "Kinesis",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q109",
+      "first_pass_read": true,
+      "answer_key": "Habituation",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q110",
+      "first_pass_read": true,
+      "answer_key": "Operant conditioning",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q111",
+      "first_pass_read": true,
+      "answer_key": "ยอดใกล้เคียงกัน",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q112",
+      "first_pass_read": true,
+      "answer_key": "ยังไม่สามารถสร้าง spike ใหม่ในบริเวณนั้นได้",
+      "specific_external_recheck": "KEY_POINT_SUPPORTED",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q113",
+      "first_pass_read": true,
+      "answer_key": "motor output ลดลงหรือหายแม้ afferent ยังเข้าได้",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q114",
+      "first_pass_read": true,
+      "answer_key": "Medulla oblongata",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q115",
+      "first_pass_read": true,
+      "answer_key": "ความคมชัดและการแยกสีที่จุดมองตรงลดลง",
+      "specific_external_recheck": "PARTIAL",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q116",
+      "first_pass_read": true,
+      "answer_key": "คลายตัว เลนส์แบนลง",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q117",
+      "first_pass_read": true,
+      "answer_key": "การนำกลูโคสเข้ากล้ามเนื้อที่กระตุ้นด้วย insulin ลดลง",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q118",
+      "first_pass_read": true,
+      "answer_key": "ลดลง",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q119",
+      "first_pass_read": true,
+      "answer_key": "ตัวรับบนเยื่อหุ้มเซลล์",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q120",
+      "first_pass_read": true,
+      "answer_key": "ลดลง",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q121",
+      "first_pass_read": true,
+      "answer_key": "ปัสสาวะมากและเจือจางเมื่อเทียบกับการตอบสนองปกติ",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q122",
+      "first_pass_read": true,
+      "answer_key": "ต่ำกว่าอัตรากรอง",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q123",
+      "first_pass_read": true,
+      "answer_key": "โปรตีนในปัสสาวะเพิ่ม",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q124",
+      "first_pass_read": true,
+      "answer_key": "countercurrent exchange",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q125",
+      "first_pass_read": true,
+      "answer_key": "ปิด",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q126",
+      "first_pass_read": true,
+      "answer_key": "ทั้งคู่ปิด",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q127",
+      "first_pass_read": true,
+      "answer_key": "ลดลง 4%",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q128",
+      "first_pass_read": true,
+      "answer_key": "ต่ำกว่า",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q129",
+      "first_pass_read": true,
+      "answer_key": "หนึ่งในสี่",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q130",
+      "first_pass_read": true,
+      "answer_key": "ต่ำกว่าในช่วงกลางของกราฟ",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q131",
+      "first_pass_read": true,
+      "answer_key": "เพิ่ม 0.2 L",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q132",
+      "first_pass_read": true,
+      "answer_key": "เท่ากัน",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q133",
+      "first_pass_read": true,
+      "answer_key": "Glucose และ galactose",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q134",
+      "first_pass_read": true,
+      "answer_key": "pH ใน duodenum ต่ำลงเทียบปกติ",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q135",
+      "first_pass_read": true,
+      "answer_key": "A ย่อยได้มากกว่า B",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q136",
+      "first_pass_read": true,
+      "answer_key": "การย่อยและดูดซึมไขมันสายยาวด้อยลง",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q137",
+      "first_pass_read": true,
+      "answer_key": "primary response ต่อ B",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q138",
+      "first_pass_read": true,
+      "answer_key": "คุ้มกันชั่วคราวโดยไม่สร้าง memory จากการรับ antibody เอง",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q139",
+      "first_pass_read": true,
+      "answer_key": "การกำจัดเซลล์เม็ดเลือดเก่าและเฝ้าระวัง antigen ในเลือด",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q140",
+      "first_pass_read": true,
+      "answer_key": "การย่อยสิ่งที่กลืนภายในเซลล์",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q141",
+      "first_pass_read": true,
+      "answer_key": "n 2C",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q142",
+      "first_pass_read": true,
+      "answer_key": "progesterone ลดส่งเสริมการหลุดลอกชั้น functional",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q143",
+      "first_pass_read": true,
+      "answer_key": "Umbilical arteries",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q144",
+      "first_pass_read": true,
+      "answer_key": "กล้ามเนื้อ กระดูก และเลือด",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q145",
+      "first_pass_read": true,
+      "answer_key": "การซ้อนทับ filament เพิ่มขึ้นในช่วงปกติ",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q146",
+      "first_pass_read": true,
+      "answer_key": "การหดตัวลดลง",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q147",
+      "first_pass_read": true,
+      "answer_key": "สูบ Ca²⁺ กลับ SR โดยใช้ ATP",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q148",
+      "first_pass_read": true,
+      "answer_key": "เหยียดข้อศอก",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q149",
+      "first_pass_read": true,
+      "answer_key": "หลอดเลือดผิวหดและสั่น",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q150",
+      "first_pass_read": true,
+      "answer_key": "Classical conditioning",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q151",
+      "first_pass_read": true,
+      "answer_key": "3.6 L/min",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q152",
+      "first_pass_read": true,
+      "answer_key": "70 mL",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q153",
+      "first_pass_read": true,
+      "answer_key": "3.4 L",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q154",
+      "first_pass_read": true,
+      "answer_key": "1.9 L",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q155",
+      "first_pass_read": true,
+      "answer_key": "35 mg/min",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q156",
+      "first_pass_read": true,
+      "answer_key": "4.2 L/min",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q157",
+      "first_pass_read": true,
+      "answer_key": "4.55 L/min",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q158",
+      "first_pass_read": true,
+      "answer_key": "77 mL",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q159",
+      "first_pass_read": true,
+      "answer_key": "3.65 L",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q160",
+      "first_pass_read": true,
+      "answer_key": "2.05 L",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q161",
+      "first_pass_read": true,
+      "answer_key": "43 mg/min",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q162",
+      "first_pass_read": true,
+      "answer_key": "5.2 L/min",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q163",
+      "first_pass_read": true,
+      "answer_key": "5.6 L/min",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q164",
+      "first_pass_read": true,
+      "answer_key": "84 mL",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q165",
+      "first_pass_read": true,
+      "answer_key": "3.9 L",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q166",
+      "first_pass_read": true,
+      "answer_key": "2.2 L",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q167",
+      "first_pass_read": true,
+      "answer_key": "51 mg/min",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q168",
+      "first_pass_read": true,
+      "answer_key": "6.3 L/min",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q169",
+      "first_pass_read": true,
+      "answer_key": "6.75 L/min",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q170",
+      "first_pass_read": true,
+      "answer_key": "91 mL",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q171",
+      "first_pass_read": true,
+      "answer_key": "4.15 L",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q172",
+      "first_pass_read": true,
+      "answer_key": "2.35 L",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q173",
+      "first_pass_read": true,
+      "answer_key": "59 mg/min",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q174",
+      "first_pass_read": true,
+      "answer_key": "7.5 L/min",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q175",
+      "first_pass_read": true,
+      "answer_key": "8 L/min",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q176",
+      "first_pass_read": true,
+      "answer_key": "98 mL",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q177",
+      "first_pass_read": true,
+      "answer_key": "4.4 L",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q178",
+      "first_pass_read": true,
+      "answer_key": "2.5 L",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q179",
+      "first_pass_read": true,
+      "answer_key": "67 mg/min",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    },
+    {
+      "id": "Q180",
+      "first_pass_read": true,
+      "answer_key": "8.8 L/min",
+      "specific_external_recheck": "NOT_INDEPENDENTLY_RECHECKED_THIS_TURN",
+      "final_academic": "PENDING"
+    }
+  ],
+  "final_gate": "HOLD"
+}
