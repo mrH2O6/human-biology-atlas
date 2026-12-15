@@ -46,3 +46,7 @@ Next: verify exact textbook and external claim passages for all 114, separate co
 ## Batch 07 sensory checkpoint
 - 2f27beb6b9e9c4eb4d0b1213422c9fe57c63e42e: 29 sensory records saved and read back. Actual PDF 581 pages; contact sheet printed 177–188 and selected individual pages inspected; distinguish direct evidence from partial/context. External passages retrieved from OpenStax A&P/Biology and NCBI StatPearls; curriculum topic-level IPST chapter 18 and myTCAS section 3 item 6. Final academic and visual/exam/simulation statuses PENDING.
 - Durable evidence records 83/114; remaining 31 endocrine. No runtime edit. Technical QA 2145/2145 at prior tested commit only. Release HOLD.
+
+## Batch 08 endocrine checkpoint
+- 0e0b6b7209af769091364a4e607982cd9b642a3b: 31 endocrine evidence records. Contact sheets printed 189–201 and 214–230; selected individual pages read. OpenStax, NCBI, Endotext, journal/committee source excerpts and curriculum topic listings consulted. Explicit context-only book locators do not verify detailed claims. Direct §17.10 retrieval failed; indexed excerpt and corroborating review used. No final verification.
+- Batches 03–08 read back: 12+16+17+9+29+31=114 unique IDs, exact original target set, all final PENDING. Runtime snapshots checked against current dataset. Evidence-record coverage 114/114; exact source clause validation and semantic SVG/exam/simulation remain outstanding. No runtime edit. Technical QA 2145/2145 from prior Run 49530067061 only; release HOLD.
