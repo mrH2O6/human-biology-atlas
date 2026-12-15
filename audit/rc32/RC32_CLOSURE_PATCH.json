@@ -24,6 +24,14 @@
     [
       "${items.map(([name,num,c])=>{let ht=num/9.5*230;y-=ht;return `<rect x=\"80\" y=\"${y}\" width=\"130\" height=\"${ht}\" fill=\"${c}\" stroke=\"#172431\"/><text x=\"220\" y=\"${y+ht/2+4}\" font-size=\"12\" fill=\"#eaf1f5\">${name} ${num.toFixed(1)} L</text>`;}).join('')}",
       "${items.map(([name,num,c])=>{let ht=num/9.5*230;y-=ht;return `<rect x=\"80\" y=\"${y}\" width=\"130\" height=\"${ht}\" fill=\"${c}\" stroke=\"#172431\"/>`;}).join('')}${items.slice().reverse().map(([name,num,c],i)=>`<rect x=\"220\" y=\"${90+i*24}\" width=\"10\" height=\"10\" fill=\"${c}\" stroke=\"#172431\"/><text class=\"volume-legend\" x=\"236\" y=\"${99+i*24}\" font-size=\"12\" fill=\"#eaf1f5\">${name} ${num.toFixed(1)} L</text>`).join('')}"
+    ],
+    [
+      " {title:'Breathing mechanism',node:'dia6',controls:[['phase','ช่วง (0 หายใจออก / 1 สิ้นสุดการไหล / 2 หายใจเข้า)',0,2,1,2]],calc:v=>({metrics:[['กะบังลม',['คลายตัว','ขึ้นกับจุดสิ้นสุด','หดตัว'][v.phase]],['ความดันถุงลมเทียบอากาศ',['สูงกว่า','เท่ากัน','ต่ำกว่า'][v.phase]],['อากาศ',['ออก','ไม่ไหล','เข้า'][v.phase]]],note:'การหายใจปกติ ไม่ใช่ forced expiration; เมื่อทางเดินหายใจเปิดและไม่มีการไหล ความดันถุงลมเท่าบรรยากาศ',svg:breathSvg(v.phase)})},",
+      " {title:'Breathing mechanism',node:'dia6',controls:[['phase','ช่วง (0 หายใจออก / 1 สิ้นสุดหายใจออก / 2 หายใจเข้า / 3 สิ้นสุดหายใจเข้า)',0,3,1,2]],calc:v=>({metrics:[['กะบังลม',['กำลังคลายตัว','คลายตัว โค้งสูง','กำลังหดตัว','อยู่ต่ำ ณ ปลายช่วงหายใจเข้า'][v.phase]],['ความดันถุงลมเทียบอากาศ',['สูงกว่า','เท่ากัน','ต่ำกว่า','เท่ากัน'][v.phase]],['อากาศ',['ออก','ไม่ไหล','เข้า','ไม่ไหล'][v.phase]],['ช่วง',['หายใจออก','สิ้นสุดหายใจออก','หายใจเข้า','สิ้นสุดหายใจเข้า'][v.phase]],['ปริมาตรปอด',['กำลังลดลง','ต่ำสุดในรอบหายใจปกติ (FRC)','กำลังเพิ่มขึ้น','สูงสุดในรอบหายใจปกติ (FRC + TV)'][v.phase]]],note:'การหายใจปกติ ไม่ใช่ forced expiration; เมื่อทางเดินหายใจเปิดและไม่มีการไหล ณ จุดสิ้นสุดทั้งสอง ความดันถุงลมเท่าบรรยากาศ แต่ปริมาตรปอดต่างกัน ภาพแผนผัง ไม่ใช่ขนาดจริง',svg:breathSvg(v.phase)})},"
+    ],
+    [
+      "function breathSvg(p){let incoming=p===2,ex=p===0;return `<svg viewBox=\"0 0 360 220\" role=\"img\" aria-label=\"ภาพกะบังลมและปอดแบบย่อ\"><path d=\"M70 45Q180 8 290 45L315 183H45Z\" fill=\"#304252\" stroke=\"#9eb5c3\"/><ellipse cx=\"118\" cy=\"111\" rx=\"${incoming?51:42}\" ry=\"${incoming?72:58}\" fill=\"#c58c98\"/><ellipse cx=\"242\" cy=\"111\" rx=\"${incoming?51:42}\" ry=\"${incoming?72:58}\" fill=\"#c58c98\"/><path d=\"M180 20V85L118 111M180 85L242 111\" stroke=\"#9ed9ce\" stroke-width=\"9\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"${incoming?'M65 187Q180 171 295 187':ex?'M65 181Q180 94 295 181':'M65 185Q180 146 295 185'}\" stroke=\"#dfbb77\" stroke-width=\"9\" fill=\"none\"/><text x=\"180\" y=\"211\" text-anchor=\"middle\" fill=\"#dceaf3\" font-size=\"13\">Diaphragm · schematic</text>${p===1?'':`<path d=\"${incoming?'M180 5V55M172 45L180 55L188 45':'M180 55V5M172 15L180 5L188 15'}\" stroke=\"#82e4c9\" stroke-width=\"3\" fill=\"none\"/>`}</svg>`;}",
+      "function breathSvg(p){const flow=p===2?'in':p===0?'out':'none',size=[46,42,46,51][p],height=[52,40,52,66][p],center=[103,98,103,108][p],diaphragm=['M65 185Q180 130 295 185','M65 181Q180 94 295 181','M65 185Q180 130 295 185','M65 187Q180 171 295 187'][p];return `<svg viewBox=\"0 0 360 220\" role=\"img\" aria-label=\"ภาพกะบังลมและปอดแบบย่อ\" data-breath-phase=\"${p}\" data-airflow=\"${flow}\"><path d=\"M70 45Q180 8 290 45L315 183H45Z\" fill=\"#304252\" stroke=\"#9eb5c3\"/><ellipse class=\"breath-lung\" cx=\"118\" cy=\"${center}\" rx=\"${size}\" ry=\"${height}\" fill=\"#c58c98\"/><ellipse class=\"breath-lung\" cx=\"242\" cy=\"${center}\" rx=\"${size}\" ry=\"${height}\" fill=\"#c58c98\"/><path d=\"M180 20V85L118 111M180 85L242 111\" stroke=\"#9ed9ce\" stroke-width=\"9\" stroke-linecap=\"round\" fill=\"none\"/><path class=\"breath-diaphragm\" d=\"${diaphragm}\" stroke=\"#dfbb77\" stroke-width=\"9\" fill=\"none\"/><text x=\"180\" y=\"211\" text-anchor=\"middle\" fill=\"#dceaf3\" font-size=\"13\">Diaphragm · schematic</text>${flow==='none'?'':`<path class=\"breath-flow\" d=\"${flow==='in'?'M180 5V55M172 45L180 55L188 45':'M180 55V5M172 15L180 5L188 15'}\" stroke=\"#82e4c9\" stroke-width=\"3\" fill=\"none\"/>`}</svg>`;}"
     ]
   ],
   "scope": [
@@ -32,10 +40,11 @@
     "RC32-011 immune repeat note uses actual model state",
     "RC32-012 breathing no-flow caveat open airway",
     "RC32-013: round integer HR×SV mL/min to hundredths of L/min before decimal formatting",
-    "RC32-014: lung volume chart fixed color-key legend prevents overlapping labels at low volumes"
+    "RC32-014: lung volume chart fixed color-key legend prevents overlapping labels at low volumes",
+    "RC32-015: four quiet breathing states distinguish end expiration and end inspiration, no-flow endpoints and lung volume"
   ],
   "runtime_dataset_unchanged": true,
   "question_bank_unchanged": true,
   "release_gate": "HOLD",
-  "latest_parent": "1737c1b1a25c8e9f4d054ef0be5df80c3e289407"
+  "latest_parent": "8e64baf07c3f8469aaee19bc8cd3a031b383cf51"
 }

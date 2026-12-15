@@ -1,0 +1,486 @@
+{
+  "parent": "8e64baf07c3f8469aaee19bc8cd3a031b383cf51",
+  "baseline": {
+    "run": 49563987421,
+    "artifact": 16890768653,
+    "outer_sha256": "7be0ac89be5373820cddd413730ddfd5f88d0962c072e9a473273e7c88033d9d",
+    "web_sha256": "4769a5e89ec15b83dab5293710eb323d5edea4c3bf552ce7aa4d45dc9aab6272",
+    "source_sha256": "ddef15ed48a6762675e3fc767b6ab682f7cba3caed49fb8c29a99455e438323d",
+    "crc": "PASS",
+    "web_source_byte_match": true
+  },
+  "exam": {
+    "rows": [
+      {
+        "id": "Q001",
+        "prompt": "ถ้าปิด voltage-gated Na⁺ channel ในแอกซอน ผลโดยตรงคืออะไร",
+        "answer_index": 4,
+        "explanation": "Na⁺ ไหลเข้าผ่านช่องที่เปิดเป็นกลไกหลักของช่วงขาขึ้น",
+        "options": [
+          {
+            "index": 0,
+            "text": "ไมอีลินสลายทันที",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+            "locator": "104–109",
+            "rationale": "Myelin is a separate insulating structure; immediate dissolution does not follow sodium-channel blockade."
+          },
+          {
+            "index": 1,
+            "text": "ศักย์พักกลายเป็นศูนย์ทันที",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+            "locator": "31–75,95–97",
+            "rationale": "Resting potential is maintained primarily by resting conductance and gradients; not zero immediately."
+          },
+          {
+            "index": 2,
+            "text": "repolarization เร็วขึ้นเสมอ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+            "locator": "94–97",
+            "rationale": "Repolarization requires a preceding AP and K conductance; cannot infer universally faster."
+          },
+          {
+            "index": 3,
+            "text": "K⁺ หยุดแพร่ทุกชนิด",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+            "locator": "76–77,94–97",
+            "rationale": "K conductance is distinct from voltage-gated Na channels."
+          },
+          {
+            "index": 4,
+            "text": "การเกิด depolarization ของศักย์งานถูกยับยั้ง",
+            "verdict": "KEY_SUPPORTED",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+            "locator": "89–95",
+            "rationale": "Blocking the rising-phase Na conductance inhibits normal neuronal AP depolarization."
+          }
+        ],
+        "scope": "CORE neuronal function IPST ch18; exact ionic kinetics SUPPORT",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "Mechanism-level/contextual rejection, not experimental tests of implausible distractors. Topic mapping, no TCAS70 prediction."
+      },
+      {
+        "id": "Q002",
+        "prompt": "ช่วง repolarization ของศักย์งานแบบทั่วไปเกิดจากเหตุการณ์ใด",
+        "answer_index": 4,
+        "explanation": "การออกของ K⁺ และการลดกระแส Na⁺ ทำให้ศักย์กลับลบ",
+        "options": [
+          {
+            "index": 0,
+            "text": "Cl⁻ ถูกสูบออกทั้งหมด",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+            "locator": "76–77,94–97",
+            "rationale": "Normal repolarization is not total Cl removal."
+          },
+          {
+            "index": 1,
+            "text": "Ca²⁺ ไหลเข้าทุกเซลล์",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+            "locator": "76–77,94–97",
+            "rationale": "Universal Ca entry is not the typical axonal repolarizing mechanism."
+          },
+          {
+            "index": 2,
+            "text": "Na⁺ ไหลเข้าอย่างต่อเนื่อง",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+            "locator": "94–97",
+            "rationale": "Na channels inactivate rather than sustained influx."
+          },
+          {
+            "index": 3,
+            "text": "ปั๊ม Na⁺/K⁺ หยุดทำงาน",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+            "locator": "97",
+            "rationale": "Na/K ATPase continues maintaining ion gradients, not the rapid repolarization trigger."
+          },
+          {
+            "index": 4,
+            "text": "K⁺ ไหลออกและช่อง Na⁺ ถูก inactivate",
+            "verdict": "KEY_SUPPORTED",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+            "locator": "94–97",
+            "rationale": "K efflux with Na inactivation repolarizes."
+          }
+        ],
+        "scope": "CORE neuronal function IPST ch18; exact ionic kinetics SUPPORT",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "Mechanism-level/contextual rejection, not experimental tests of implausible distractors. Topic mapping, no TCAS70 prediction."
+      },
+      {
+        "id": "Q003",
+        "prompt": "แอกซอนสองเส้นขนาดเท่ากัน เส้นหนึ่งสูญเสียไมอีลิน ผลที่คาดคืออะไร",
+        "answer_index": 4,
+        "explanation": "ไมอีลินช่วยนำแบบ saltatory ระหว่าง node",
+        "options": [
+          {
+            "index": 0,
+            "text": "ไม่ต้องใช้ช่องไอออน",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+            "locator": "104–109",
+            "rationale": "Continuous conduction still requires voltage-gated channels."
+          },
+          {
+            "index": 1,
+            "text": "เซลล์สร้างฮอร์โมนแทน",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+            "locator": "104–109",
+            "rationale": "Conduction mode changes, no endocrine cell conversion."
+          },
+          {
+            "index": 2,
+            "text": "ศักย์งานแต่ละครั้งสูงขึ้นเสมอ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+            "locator": "91–95,104–109",
+            "rationale": "Individual AP amplitude does not necessarily increase."
+          },
+          {
+            "index": 3,
+            "text": "ความเร็วเพิ่มขึ้น",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+            "locator": "107–110",
+            "rationale": "Myelin speeds saltatory conduction, so loss does not predict speed increase."
+          },
+          {
+            "index": 4,
+            "text": "ความเร็วการนำสัญญาณลดลง",
+            "verdict": "KEY_SUPPORTED",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+            "locator": "107–110",
+            "rationale": "Reduced conduction velocity is expected if propagation persists; severe loss may block propagation."
+          }
+        ],
+        "scope": "CORE neuronal function IPST ch18; exact ionic kinetics SUPPORT",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "Mechanism-level/contextual rejection, not experimental tests of implausible distractors. Topic mapping, no TCAS70 prediction."
+      },
+      {
+        "id": "Q008",
+        "prompt": "ถ้าขัดขวาง Ca²⁺ เข้าปลายแอกซอนที่ chemical synapse ผลคืออะไร",
+        "answer_index": 0,
+        "explanation": "Ca²⁺ กระตุ้นการหลอมรวม vesicle",
+        "options": [
+          {
+            "index": 0,
+            "text": "การหลั่งสารสื่อประสาทลดลง",
+            "verdict": "KEY_SUPPORTED",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+            "locator": "69–70",
+            "rationale": "Ca influx facilitates vesicle fusion and transmitter release; blocking it reduces release."
+          },
+          {
+            "index": 1,
+            "text": "ไมอีลินเพิ่มทันที",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+            "locator": "69–70",
+            "rationale": "Acute presynaptic Ca block does not directly increase myelination."
+          },
+          {
+            "index": 2,
+            "text": "เยื่อหลังไซแนปส์สร้าง DNA เพิ่ม",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+            "locator": "69–70",
+            "rationale": "No direct increase in postsynaptic DNA synthesis follows from this mechanism."
+          },
+          {
+            "index": 3,
+            "text": "สารสื่อประสาทหลั่งเพิ่มเสมอ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+            "locator": "69–70",
+            "rationale": "Release decreases, rather than always increasing."
+          },
+          {
+            "index": 4,
+            "text": "K⁺ ไม่มีบทบาทในศักย์งาน",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+            "locator": "76–77,94–97",
+            "rationale": "K efflux remains involved in neuronal AP repolarization."
+          }
+        ],
+        "scope": "CORE neuronal function IPST ch18; exact ionic kinetics SUPPORT",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "Mechanism-level/contextual rejection, not experimental tests of implausible distractors. Topic mapping, no TCAS70 prediction."
+      },
+      {
+        "id": "Q010",
+        "prompt": "เมื่อเพิ่มความแรงของสิ่งเร้าต่อเนื่องที่กระตุ้นเซลล์ประสาทรับความรู้สึกเหนือ threshold ภายในช่วงที่ยังตอบสนองได้ ข้อมูลความแรงมักเข้ารหัสในแอกซอนอย่างไร",
+        "answer_index": 1,
+        "explanation": "ความถี่ของศักย์งานเพิ่มได้เมื่อสิ่งเร้าเพิ่ม แต่แอมพลิจูดของศักย์งานเดี่ยวไม่เพิ่มตามความแรงโดยตรง (all-or-none)",
+        "options": [
+          {
+            "index": 0,
+            "text": "แอมพลิจูดศักย์งานเพิ่มไม่จำกัด",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+            "locator": "90–93",
+            "rationale": "All-or-none spikes do not encode strength through unlimited amplitude."
+          },
+          {
+            "index": 1,
+            "text": "ความถี่ศักย์งานเพิ่มได้",
+            "verdict": "KEY_SUPPORTED",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+            "locator": "93,98–99",
+            "rationale": "Within responsive range, spike frequency can increase."
+          },
+          {
+            "index": 2,
+            "text": "ความเร็วแสงเพิ่ม",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+            "locator": "93,104–110",
+            "rationale": "Frequency encoding is not the speed of light."
+          },
+          {
+            "index": 3,
+            "text": "ศักย์งานเปลี่ยนเป็นฮอร์โมน",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+            "locator": "90–93",
+            "rationale": "Electrical spikes remain spikes, not hormones."
+          },
+          {
+            "index": 4,
+            "text": "จำนวนโครโมโซมลด",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+            "locator": "90–93",
+            "rationale": "No chromosome loss is entailed by frequency encoding."
+          }
+        ],
+        "scope": "CORE neuronal function IPST ch18; exact ionic kinetics SUPPORT",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "Mechanism-level/contextual rejection, not experimental tests of implausible distractors. Topic mapping, no TCAS70 prediction."
+      },
+      {
+        "id": "Q028",
+        "prompt": "เมื่อ aldosterone ออกฤทธิ์เพิ่มขึ้นที่ท่อหน่วยไตส่วนปลาย (distal nephron) ผลโดยตรงที่คาดคืออะไร",
+        "answer_index": 4,
+        "explanation": "Aldosterone ส่งเสริมการดูดกลับ Na⁺ และการหลั่ง K⁺ เข้าสู่ช่องภายในท่อหน่วยไตส่วนปลาย โดยเฉพาะ principal cells ใน collecting duct ไม่ใช่ท่อไต (ureter)",
+        "options": [
+          {
+            "index": 0,
+            "text": "หยุดกรองเลือด",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
+            "locator": "52–73",
+            "rationale": "Glomerular filtration is separate from distal tubular hormone action; direct cessation is not expected."
+          },
+          {
+            "index": 1,
+            "text": "ยับยั้งการขับ K⁺ เสมอ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12102726/",
+            "locator": "Renal physiology; ENaC/ROMK paragraph",
+            "rationale": "Aldosterone promotes K secretion, not obligatory inhibition."
+          },
+          {
+            "index": 2,
+            "text": "สร้างเม็ดเลือดแดงทันที",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-2-production-of-the-formed-elements",
+            "locator": "29–36",
+            "rationale": "Hemopoiesis takes place over time in marrow; not the direct acute distal-nephron effect."
+          },
+          {
+            "index": 3,
+            "text": "ดูดกลับ Na⁺ ลด",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12102726/",
+            "locator": "Renal physiology; ENaC/ROMK paragraph",
+            "rationale": "Na recovery increases."
+          },
+          {
+            "index": 4,
+            "text": "ดูดกลับ Na⁺ เพิ่มและส่งเสริมการหลั่ง K⁺",
+            "verdict": "KEY_SUPPORTED",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12102726/",
+            "locator": "Renal physiology; ENaC/ROMK paragraph",
+            "rationale": "Aldosterone activates apical ENaC/ROMK and basolateral pump; promotes Na recovery and luminal K secretion, not pump directly into lumen."
+          }
+        ],
+        "scope": "CORE mineral balance IPST ch17/20; SUPPORT ENaC/ROMK and principal-cell detail",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "Mechanism-level/contextual rejection, not experimental tests of implausible distractors. Topic mapping, no TCAS70 prediction."
+      }
+    ],
+    "new_verified": 6,
+    "cumulative_verified": 39,
+    "remaining": 141
+  },
+  "visual": {
+    "rows": [
+      {
+        "id": "n16",
+        "source": "depol",
+        "target": "repol",
+        "semantic": "TEMPORAL_PHASE",
+        "view": "impulse",
+        "screenshot": "Batch35 ap.jpg panel 1",
+        "observation": "Ascending depolarization leads to falling repolarization on left-to-right time axis; Na inactivation and K outflow supported.",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+        "locator": "76–82,94–102, Figures 12.23 and 12.24",
+        "scope": "CORE: AP sequence; no physical arrow warranted",
+        "final_status": "VERIFIED_TEMPORAL_CONNECTION",
+        "limits": "Inspected existing actual graph screenshots and current runtime descriptions. This is temporal-semantic closure, not an anatomical vessel/nerve route."
+      },
+      {
+        "id": "n17",
+        "source": "repol",
+        "target": "hyper",
+        "semantic": "TEMPORAL_PHASE",
+        "view": "impulse",
+        "screenshot": "Batch35 ap.jpg panel 2",
+        "observation": "Falling phase precedes undershoot, delayed K channel closure supported.",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+        "locator": "76–82,94–102, Figures 12.23 and 12.24",
+        "scope": "CORE: AP sequence; no physical arrow warranted",
+        "final_status": "VERIFIED_TEMPORAL_CONNECTION",
+        "limits": "Inspected existing actual graph screenshots and current runtime descriptions. This is temporal-semantic closure, not an anatomical vessel/nerve route."
+      },
+      {
+        "id": "n18",
+        "source": "hyper",
+        "target": "rest",
+        "semantic": "TEMPORAL_PHASE",
+        "view": "impulse",
+        "screenshot": "Batch35 ap.jpg panel 3",
+        "observation": "Undershoot precedes resting plateau, conductance returns toward resting state.",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+        "locator": "76–82,94–102, Figures 12.23 and 12.24",
+        "scope": "CORE: AP sequence; no physical arrow warranted",
+        "final_status": "VERIFIED_TEMPORAL_CONNECTION",
+        "limits": "Inspected existing actual graph screenshots and current runtime descriptions. This is temporal-semantic closure, not an anatomical vessel/nerve route."
+      }
+    ],
+    "new_verified": 3,
+    "cumulative_verified": 12,
+    "remaining_final": 102,
+    "screened": 114
+  },
+  "simulation": {
+    "rows": [
+      {
+        "id": 5,
+        "title": "Breathing mechanism",
+        "states": 4,
+        "local_ui": "4/4",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+        "locator": "51–54,67–73 and lung volumes",
+        "finding": "Four rendered states reviewed. End-expiration at FRC, end-inspiration at FRC+TV, both equal atmospheric pressure with patent airway; no arrows at either endpoint. Quiet breathing only. No exact scale.",
+        "final_status": "PENDING_CI"
+      },
+      {
+        "id": 7,
+        "title": "Oxygen dissociation curve",
+        "states": 303,
+        "fail": 0,
+        "visual_states": 3,
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+        "locator": "55–58, Figure 22.26",
+        "finding": "303 independent Hill calculations match displayed rounded metrics; monotonic PO2 and left≥normal≥right at same PO2; three actual curve selection screenshots viewed at 40 mmHg. P50,n illustrative, not calibrated patient data.",
+        "final_status": "VERIFIED_EDUCATIONAL_FORMULA_MODEL"
+      },
+      {
+        "id": 11,
+        "title": "Muscle contraction",
+        "states": 101,
+        "fail": 0,
+        "visual_states": 3,
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
+        "locator": "40–47, Figure 10.10",
+        "finding": "All 101 states independently checked Z–Z, A, I and H geometry against stated filament lengths; three actual screenshots at 0/50/100 reviewed, overlap increases with constant A band.",
+        "final_status": "VERIFIED_EDUCATIONAL_FORMULA_MODEL"
+      }
+    ],
+    "new_verified": 2,
+    "cumulative_verified": 8,
+    "remaining": 4
+  },
+  "queue": {
+    "rows": [
+      {
+        "id": "e118",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones",
+        "locator": "93–106",
+        "finding": "Some GPCRs use cAMP, other routes use IP3/calcium; qualifiers correct.",
+        "scope": "CORE receptor-class concept; specific receptors/cascades SUPPORT (IPST chapter20)",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "e128",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones",
+        "locator": "75,84–89",
+        "finding": "Cortisol is a steroid; canonical intracellular receptor transcription.",
+        "scope": "CORE receptor-class concept; specific receptors/cascades SUPPORT (IPST chapter20)",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "e129",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12102726/",
+        "locator": "Renal mechanism; MR/ENaC/ROMK",
+        "finding": "Aldosterone canonical intracellular MR regulation; detailed target transport corroborated.",
+        "scope": "CORE receptor-class concept; specific receptors/cascades SUPPORT (IPST chapter20)",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "e130",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones",
+        "locator": "75,84–89",
+        "finding": "Testosterone steroid canonical intracellular receptor.",
+        "scope": "CORE receptor-class concept; specific receptors/cascades SUPPORT (IPST chapter20)",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "e131",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones",
+        "locator": "75,84–89",
+        "finding": "Estrogen steroid canonical intracellular receptor, no denial of membrane signaling.",
+        "scope": "CORE receptor-class concept; specific receptors/cascades SUPPORT (IPST chapter20)",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "e122",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones",
+        "locator": "66–67,90–104",
+        "finding": "Catecholamine cell-surface receptor mechanism supported generally; subtype-specific adrenergic mechanism not closed.",
+        "scope": "CORE receptor-class concept; specific receptors/cascades SUPPORT (IPST chapter20)",
+        "final_status": "PENDING"
+      }
+    ],
+    "new_unique": 6,
+    "cumulative_unique": 28,
+    "remaining_without_keypoint_review": 338,
+    "final_pending": 366
+  },
+  "curriculum": {
+    "blueprint": "https://mytcas.com/blueprint/a-level-66-bio/",
+    "ipst": [
+      "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/"
+    ],
+    "limits": "Topic-level official headings retrieved; CORE/SUPPORT editorial classification; no complete textbook review."
+  },
+  "bug": {
+    "id": "RC32-015",
+    "finding": "single no-flow state conflates two endpoints",
+    "fix": "four states and separate lung volume and diaphragm geometry",
+    "local": "4/4 actual Chromium UI, no page errors; image inspected",
+    "remote": "PENDING"
+  },
+  "release": "HOLD"
+}

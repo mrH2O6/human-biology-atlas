@@ -51,9 +51,22 @@ with sync_playwright() as pw:
     lung_grid=pg.evaluate("""()=>{const s=Learning10.simulations[6];let count=0,fail=0;for(let a=2;a<=10;a++)for(let b=10;b<=40;b++)for(let c=3;c<=20;c++)for(let d=5;d<=25;d++){let m=s.calc({tv:a/10,irv:b/10,erv:c/10,rv:d/10}).metrics,e=[a+b+c,a+b+c+d,c+d,a+b].map(x=>(x/10).toFixed(1)+' L');count++;if(m.some((v,i)=>v[1]!==e[i]))fail++;}return {count,fail}}""")
     checks['Lung volume exact independent capacity grid']=lung_grid['count']==105462 and lung_grid['fail']==0
     print('LUNG GRID',lung_grid,flush=True)
+    pg.locator('#simIndex').select_option('5')
+    breath_states=[]
+    for phase in range(4):
+        pg.locator('[data-sim=phase]').fill(str(phase))
+        state=pg.evaluate("""i=>{const m=Learning10.simulations[5].calc({phase:i});const g=document.querySelector('#simOutput svg');return {phase:i,metrics:m.metrics,rendered:document.querySelector('#simOutput').innerText,flow:g.dataset.airflow,ry:+g.querySelector('.breath-lung').getAttribute('ry'),arrow:g.querySelectorAll('.breath-flow').length,diaphragm:g.querySelector('.breath-diaphragm').getAttribute('d')}}""",phase)
+        breath_states.append(state)
+        pg.locator('#simOutput svg').screenshot(path=str(R/('qa/preview_rc32_breath_%d.png'%phase)))
+    checks['Breathing four states pressure and airflow']=[x['metrics'][1][1] for x in breath_states]==['สูงกว่า','เท่ากัน','ต่ำกว่า','เท่ากัน'] and [x['flow'] for x in breath_states]==['out','none','in','none'] and [x['arrow'] for x in breath_states]==[1,0,1,0]
+    checks['Breathing endpoints different volume and diaphragm']=breath_states[1]['ry']<breath_states[3]['ry'] and breath_states[1]['diaphragm']!=breath_states[3]['diaphragm'] and all(all(v in x['rendered'] for _,v in x['metrics']) for x in breath_states)
+    oxygen_grid=pg.evaluate("""()=>{let s=Learning10.simulations[7],n=0,fail=0,prev=[-1,-1,-1];for(let p=0;p<=100;p++){let vals=[];for(let k=0;k<3;k++){let m=parseFloat(s.calc({po:p,shift:k}).metrics[0][1]);let expected=p===0?0:100/(1+([20,26.6,34][k]/p)**2.7);if(Math.abs(m-expected)>.05000001||m<prev[k])fail++;prev[k]=m;vals.push(m);n++}if(!(vals[0]>=vals[1]&&vals[1]>=vals[2]))fail++}return {n,fail}}""")
+    checks['Oxygen curve grid and affinity order 303 states']=oxygen_grid=={'n':303,'fail':0}
+    muscle_grid=pg.evaluate("""()=>{let s=Learning10.simulations[11],n=0,fail=0;for(let c=0;c<=100;c++){let a=s.calc({c}).metrics.map(x=>parseFloat(x[1]));let length=2800-8*c,expected=[length/1000,1.4,(length-1400)/1000,(length-1900)/1000];if(a.some((v,i)=>Math.abs(v-expected[i])>.005000001))fail++;n++}return {n,fail}}""")
+    checks['Muscle sarcomere geometry grid 101 states']=muscle_grid=={'n':101,'fail':0}
     checks['no page errors']=not errors
     b.close()
-result={'checks':checks,'lung_legend':lung_legend,'lung_grid':lung_grid,'cardiac_rounding':rounding,'simulations':sims,'errors':errors,'limits':'Chromium actual UI and sample/default/endpoints, not biological certification or exhaustive slider combinations.'}
+result={'checks':checks,'breath_states':breath_states,'oxygen_grid':oxygen_grid,'muscle_grid':muscle_grid,'lung_legend':lung_legend,'lung_grid':lung_grid,'cardiac_rounding':rounding,'simulations':sims,'errors':errors,'limits':'Chromium actual UI and sample/default/endpoints, not biological certification or exhaustive slider combinations.'}
 (R/'qa/RC32_CLOSURE_RESULTS.json').write_text(json.dumps(result,ensure_ascii=False,indent=2))
 print('CLOSURE QA',len(checks),'PASS',sum(checks.values()),'FAIL',[k for k,v in checks.items() if not v],flush=True)
 assert all(checks.values())
