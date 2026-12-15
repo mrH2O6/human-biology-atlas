@@ -1,0 +1,376 @@
+[
+  {
+    "id": "dg7_026",
+    "textbook": {
+      "printed_pages_prior_review": "112",
+      "access": "RECOVERED_PRIOR_CHAT_LOCATOR_NOT_REOPENED_THIS_TURN"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+      "locator": "170–174",
+      "access": "PASSAGE_OR_SEARCH_EXCERPT_READ_THIS_TURN"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "scope_status": "TOPIC_LIST_READ; individual detail not certified"
+    },
+    "assessment": "Medullary coordination of pharyngeal and esophageal phases; oral initiation voluntary.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "dg7_033",
+    "textbook": {
+      "printed_pages_prior_review": "113",
+      "access": "RECOVERED_PRIOR_CHAT_LOCATOR_NOT_REOPENED_THIS_TURN"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach",
+      "locator": "55,65",
+      "access": "PASSAGE_OR_SEARCH_EXCERPT_READ_THIS_TURN"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "scope_status": "TOPIC_LIST_READ; individual detail not certified"
+    },
+    "assessment": "G cells release gastrin; endocrine blood route additionally supported by NCBI NBK537284.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "dg7_034",
+    "textbook": {
+      "printed_pages_prior_review": "112–113",
+      "access": "RECOVERED_PRIOR_CHAT_LOCATOR_NOT_REOPENED_THIS_TURN"
+    },
+    "academic": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7327232/",
+      "locator": "Figure 2 discussion, stimulatory mediators",
+      "access": "PASSAGE_OR_SEARCH_EXCERPT_READ_THIS_TURN"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "scope_status": "TOPIC_LIST_READ; individual detail not certified"
+    },
+    "assessment": "Direct parietal action and ECL histamine pathway supported.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "dg7_091",
+    "textbook": {
+      "printed_pages_prior_review": "114",
+      "access": "RECOVERED_PRIOR_CHAT_LOCATOR_NOT_REOPENED_THIS_TURN"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands",
+      "locator": "38",
+      "access": "PASSAGE_OR_SEARCH_EXCERPT_READ_THIS_TURN"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "scope_status": "TOPIC_LIST_READ; individual detail not certified"
+    },
+    "assessment": "Calcitriol increases intestinal calcium absorption.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "dg7_095",
+    "textbook": {
+      "printed_pages_prior_review": "116",
+      "access": "RECOVERED_PRIOR_CHAT_LOCATOR_NOT_REOPENED_THIS_TURN"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+      "locator": "170",
+      "access": "PASSAGE_OR_SEARCH_EXCERPT_READ_THIS_TURN"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "scope_status": "TOPIC_LIST_READ; individual detail not certified"
+    },
+    "assessment": "Rectal stretch triggers defecation reflex.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "dg7_097",
+    "textbook": {
+      "printed_pages_prior_review": "116",
+      "access": "RECOVERED_PRIOR_CHAT_LOCATOR_NOT_REOPENED_THIS_TURN"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+      "locator": "170",
+      "access": "PASSAGE_OR_SEARCH_EXCERPT_READ_THIS_TURN"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "scope_status": "TOPIC_LIST_READ; individual detail not certified"
+    },
+    "assessment": "Spinal parasympathetic reflex supported; sacral origin exact passage still pending.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "dg7_101",
+    "textbook": {
+      "printed_pages_prior_review": "112",
+      "access": "RECOVERED_PRIOR_CHAT_LOCATOR_NOT_REOPENED_THIS_TURN"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-2-digestive-system-processes-and-regulation",
+      "locator": "130",
+      "access": "PASSAGE_OR_SEARCH_EXCERPT_READ_THIS_TURN"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "scope_status": "TOPIC_LIST_READ; individual detail not certified"
+    },
+    "assessment": "Intrinsic plexuses coordinate local peristalsis.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "dg7_115",
+    "textbook": {
+      "printed_pages_prior_review": "118,133",
+      "access": "RECOVERED_PRIOR_CHAT_LOCATOR_NOT_REOPENED_THIS_TURN"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "locator": "57–60",
+      "access": "PASSAGE_OR_SEARCH_EXCERPT_READ_THIS_TURN"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "scope_status": "TOPIC_LIST_READ; individual detail not certified"
+    },
+    "assessment": "Intestinal lymph returns through thoracic duct to venous circulation.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "i8_013",
+    "textbook": {
+      "printed_pages_prior_review": "133",
+      "access": "RECOVERED_PRIOR_CHAT_LOCATOR_NOT_REOPENED_THIS_TURN"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "locator": "57–60, figure 21.4",
+      "access": "PASSAGE_OR_SEARCH_EXCERPT_READ_THIS_TURN"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "scope_status": "TOPIC_LIST_READ; individual detail not certified"
+    },
+    "assessment": "Right duct return supported; precise venous angle and variation pending.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "i8_014",
+    "textbook": {
+      "printed_pages_prior_review": "133",
+      "access": "RECOVERED_PRIOR_CHAT_LOCATOR_NOT_REOPENED_THIS_TURN"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "locator": "57–60",
+      "access": "PASSAGE_OR_SEARCH_EXCERPT_READ_THIS_TURN"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "scope_status": "TOPIC_LIST_READ; individual detail not certified"
+    },
+    "assessment": "Lymph returns to venous circulation.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "i8_025",
+    "textbook": {
+      "printed_pages_prior_review": "133",
+      "access": "RECOVERED_PRIOR_CHAT_LOCATOR_NOT_REOPENED_THIS_TURN"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "locator": "146–149",
+      "access": "PASSAGE_OR_SEARCH_EXCERPT_READ_THIS_TURN"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "scope_status": "TOPIC_LIST_READ; individual detail not certified"
+    },
+    "assessment": "Blood-borne antigen surveillance supported.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "i8_027",
+    "textbook": {
+      "printed_pages_prior_review": "133",
+      "access": "RECOVERED_PRIOR_CHAT_LOCATOR_NOT_REOPENED_THIS_TURN"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "locator": "147–149",
+      "access": "PASSAGE_OR_SEARCH_EXCERPT_READ_THIS_TURN"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "scope_status": "TOPIC_LIST_READ; individual detail not certified"
+    },
+    "assessment": "Red pulp macrophages and blood filtration supported; senescent RBC detail and visual relationship pending.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "i8_054",
+    "textbook": {
+      "printed_pages_prior_review": "137",
+      "access": "RECOVERED_PRIOR_CHAT_LOCATOR_NOT_REOPENED_THIS_TURN"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response",
+      "locator": "110–117",
+      "access": "PASSAGE_OR_SEARCH_EXCERPT_READ_THIS_TURN"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "scope_status": "TOPIC_LIST_READ; individual detail not certified"
+    },
+    "assessment": "Local vasodilation and increased flow supported.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "dg7_089",
+    "textbook": {
+      "printed_pages_prior_review": "114,118",
+      "access": "RECOVERED_PRIOR_CHAT_LOCATOR_NOT_REOPENED_THIS_TURN"
+    },
+    "academic": {
+      "url": null,
+      "locator": "",
+      "access": "PENDING"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "scope_status": "TOPIC_LIST_READ; individual detail not certified"
+    },
+    "assessment": "Bile acid portal recycling exact external passage pending.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "dg7_100",
+    "textbook": {
+      "printed_pages_prior_review": "112,116",
+      "access": "RECOVERED_PRIOR_CHAT_LOCATOR_NOT_REOPENED_THIS_TURN"
+    },
+    "academic": {
+      "url": null,
+      "locator": "",
+      "access": "PENDING"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "scope_status": "TOPIC_LIST_READ; individual detail not certified"
+    },
+    "assessment": "Sympathetic inhibition exact external passage pending.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "dg7_102",
+    "textbook": {
+      "printed_pages_prior_review": "114",
+      "access": "RECOVERED_PRIOR_CHAT_LOCATOR_NOT_REOPENED_THIS_TURN"
+    },
+    "academic": {
+      "url": null,
+      "locator": "",
+      "access": "PENDING"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "scope_status": "TOPIC_LIST_READ; individual detail not certified"
+    },
+    "assessment": "ENS coordination of segmentation exact passage pending.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "dg7_112",
+    "textbook": {
+      "printed_pages_prior_review": "114",
+      "access": "RECOVERED_PRIOR_CHAT_LOCATOR_NOT_REOPENED_THIS_TURN"
+    },
+    "academic": {
+      "url": null,
+      "locator": "",
+      "access": "PENDING"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "scope_status": "TOPIC_LIST_READ; individual detail not certified"
+    },
+    "assessment": "CCK slowing gastric emptying exact passage pending.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  }
+]
