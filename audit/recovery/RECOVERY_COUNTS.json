@@ -1,0 +1,17 @@
+{
+  "nodes": 982,
+  "connections": 929,
+  "reviewed": 449,
+  "amended": 53,
+  "pending": 480,
+  "pendingOriginalRows": 365,
+  "pendingInferred": 115,
+  "specificPending": 19,
+  "nodeOriginalRows": 203,
+  "nodeReconstructed": 779,
+  "claims": 6159,
+  "claimsOriginalRows": 752,
+  "claimsReconstructed": 5407,
+  "edgeClaims": 1858,
+  "originalRawBytes": false
+}
