@@ -28,3 +28,8 @@ Release gate: HOLD. No merge or deployment authorized.
 - 3e2733e: update static tests.
 - 53f6ea6, d2ee747, 8c4365a: runtime reconciled registers.
 Next: verify exact textbook and external claim passages for all 114, separate core/support, validate geometry and dependent exam/simulation semantics, verify registry snapshots in CI, inspect newest run and package from full checkpoint, complete reports, device acceptance and explicit owner release approval. Never merge main without gate and approval.
+
+## Checkpoint recovery — Batch 03–04 (2026-12-15)
+- Batch 03 (12 IDs) and Batch 04 (16 IDs) recorded; 28/114 evidence records, not final verification. Batch 05 file lookup returned 404; 17 proposed records from prior chat not yet persisted. No claim of 45/114 durable records until read-back.
+- Run 49530067061 at 212e3a48c2c376ec0449e9bb75b04aebb9e03daf completed successfully; previously inspected logs: static 20/20 (including 6 runtime register assertions), regression 2062/2062, learning 53/53, native 10/10, total 2145/2145. Artifact https://github.com/mrH2O6/human-biology-atlas/actions/runs/49530067061/artifacts/16873596109 . This supersedes earlier pending CI status above. No final academic verification or real-device tests.
+- Resume: recover Batch 05 with independently inspected evidence where possible; keep missing sources explicit. Release HOLD.
