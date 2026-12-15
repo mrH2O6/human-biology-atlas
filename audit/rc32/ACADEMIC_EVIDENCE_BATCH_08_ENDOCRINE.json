@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "e01",
+    "runtime": {
+      "id": "e01",
+      "a": "hypo",
+      "b": "trh",
+      "label": "สร้าง/หลั่ง",
+      "kind": "blood",
+      "desc": "Hypothalamus สร้างและหลั่ง TRH ตามการควบคุมที่ระบุในรายละเอียดฮอร์โมน",
+      "refs": [
+        "P"
+      ]
+    },
+    "textbook": {
+      "printed_pages": [
+        194,
+        196
+      ],
+      "pdf_pages": [
+        208,
+        210
+      ],
+      "locator": "hypothalamus TRH example and axis discussion",
+      "coverage": "DIRECT",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+      "locator": "line 94",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Hypothalamic TRH controls pituitary TSH; secretion relationship.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "e02",
+    "runtime": {
+      "id": "e02",
+      "a": "hypo",
+      "b": "crh",
+      "label": "สร้าง/หลั่ง",
+      "kind": "blood",
+      "desc": "Hypothalamus สร้างและหลั่ง CRH ตามการควบคุมที่ระบุในรายละเอียดฮอร์โมน",
+      "refs": [
+        "P"
+      ]
+    },
+    "textbook": {
+      "printed_pages": [
+        192,
+        194
+      ],
+      "pdf_pages": [
+        206,
+        208
+      ],
+      "locator": "releasing hormones table/general context; CRH exact name not located",
+      "coverage": "CONTEXT",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+      "locator": "line 98",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE axis; SUPPORT CRH detail",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "CRH released from hypothalamus regulates ACTH; rhythm/stress conditional.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "e03",
+    "runtime": {
+      "id": "e03",
+      "a": "hypo",
+      "b": "gnrh",
+      "label": "สร้าง/หลั่ง",
+      "kind": "blood",
+      "desc": "Hypothalamus สร้างและหลั่ง GnRH ตามการควบคุมที่ระบุในรายละเอียดฮอร์โมน",
+      "refs": [
+        "P"
+      ]
+    },
+    "textbook": {
+      "printed_pages": [
+        196,
+        219,
+        222
+      ],
+      "pdf_pages": [
+        210,
+        233,
+        236
+      ],
+      "locator": "gonadotropin paragraphs and male/female control",
+      "coverage": "DIRECT",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+      "locator": "line 100",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Hypothalamic GnRH production/secretion.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "e04",
+    "runtime": {
+      "id": "e04",
+      "a": "hypo",
+      "b": "ghrh",
+      "label": "สร้าง/หลั่ง",
+      "kind": "blood",
+      "desc": "Hypothalamus สร้างและหลั่ง GHRH ตามการควบคุมที่ระบุในรายละเอียดฮอร์โมน",
+      "refs": [
+        "P"
+      ]
+    },
+    "textbook": {
+      "printed_pages": [
+        196
+      ],
+      "pdf_pages": [
+        210
+      ],
+      "locator": "GH paragraph names hypothalamic GHRH",
+      "coverage": "DIRECT",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+      "locator": "lines 81–85",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Hypothalamic GHRH stimulates GH secretion.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "e05",
+    "runtime": {
+      "id": "e05",
+      "a": "hypo",
+      "b": "somatoh",
+      "label": "สร้าง/หลั่ง",
+      "kind": "blood",
+      "desc": "Hypothalamus สร้างและหลั่ง Somatostatin (GHIH) ตามการควบคุมที่ระบุในรายละเอียดฮอร์โมน",
+      "refs": [
+        "P"
+      ]
+    },
+    "textbook": {
+      "printed_pages": [
+        196
+      ],
+      "pdf_pages": [
+        210
+      ],
+      "locator": "GH paragraph names GHIH but somatostatin synonym not confirmed in book",
+      "coverage": "PARTIAL",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+      "locator": "line 82",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE GHIH; SUPPORT synonym",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "GHIH is somatostatin; hypothalamic release inhibits GH.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "e06",
+    "runtime": {
+      "id": "e06",
+      "a": "hypo",
+      "b": "dopah",
+      "label": "สร้าง/หลั่ง",
+      "kind": "blood",
+      "desc": "Hypothalamus สร้างและหลั่ง Dopamine (PIH) ตามการควบคุมที่ระบุในรายละเอียดฮอร์โมน",
+      "refs": [
+        "P"
+      ]
+    },
+    "textbook": {
+      "printed_pages": [
+        194,
+        196
+      ],
+      "pdf_pages": [
+        208,
+        210
+      ],
+      "locator": "PIH from hypothalamus; dopamine synonym not confirmed in book",
+      "coverage": "PARTIAL",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+      "locator": "line 106",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE PIH; SUPPORT chemical identity",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Hypothalamic dopamine inhibits prolactin; neuroendocrine context.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "e24",
+    "runtime": {
+      "id": "e24",
+      "a": "leydig",
+      "b": "testosterone",
+      "label": "สร้าง/หลั่ง",
+      "kind": "blood",
+      "desc": "Leydig cell สร้างและหลั่ง Testosterone ตามการควบคุมที่ระบุในรายละเอียดฮอร์โมน",
+      "refs": [
+        "EG"
+      ]
+    },
+    "textbook": {
+      "printed_pages": [
+        219
+      ],
+      "pdf_pages": [
+        233
+      ],
+      "locator": "fig 8 Leydig → testosterone",
+      "coverage": "DIRECT",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279031/",
+      "locator": "Endocrine Regulation of the Testis and Spermatogenesis; LH receptor",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Leydig steroidogenesis under LH.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "e25",
+    "runtime": {
+      "id": "e25",
+      "a": "follicle",
+      "b": "estrogen",
+      "label": "สร้าง/หลั่ง",
+      "kind": "blood",
+      "desc": "Ovarian follicle สร้างและหลั่ง Estrogen ตามการควบคุมที่ระบุในรายละเอียดฮอร์โมน",
+      "refs": [
+        "EG",
+        "ER"
+      ]
+    },
+    "textbook": {
+      "printed_pages": [
+        193,
+        222
+      ],
+      "pdf_pages": [
+        207,
+        236
+      ],
+      "locator": "table ovarian estrogen, follicle paragraph",
+      "coverage": "DIRECT",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+      "locator": "lines 78,142",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Developing ovarian follicle produces estrogen; cooperative cell types.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "e26",
+    "runtime": {
+      "id": "e26",
+      "a": "luteum",
+      "b": "progesterone",
+      "label": "สร้าง/หลั่ง",
+      "kind": "blood",
+      "desc": "Corpus luteum สร้างและหลั่ง Progesterone ตามการควบคุมที่ระบุในรายละเอียดฮอร์โมน",
+      "refs": [
+        "EG",
+        "ER"
+      ]
+    },
+    "textbook": {
+      "printed_pages": [
+        222
+      ],
+      "pdf_pages": [
+        236
+      ],
+      "locator": "postovulatory corpus luteum paragraph",
+      "coverage": "DIRECT",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+      "locator": "lines 94–96",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Corpus luteum secretes progesterone; also estrogen.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "e27",
+    "runtime": {
+      "id": "e27",
+      "a": "sertoli",
+      "b": "inhibin",
+      "label": "สร้าง/หลั่ง",
+      "kind": "blood",
+      "desc": "Sertoli cell สร้างและหลั่ง Inhibin ตามการควบคุมที่ระบุในรายละเอียดฮอร์โมน",
+      "refs": [
+        "EG"
+      ]
+    },
+    "textbook": {
+      "printed_pages": [
+        219
+      ],
+      "pdf_pages": [
+        233
+      ],
+      "locator": "Sertoli and FSH control; inhibin not located",
+      "coverage": "CONTEXT",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "academic": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11172568/",
+      "locator": "Hormone Regulation in Testicular Development and Function; figure 2 search excerpt",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "SUPPORT subtype",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Sertoli secretes inhibin (predominantly B in males) to regulate FSH.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "e28",
+    "runtime": {
+      "id": "e28",
+      "a": "follicle",
+      "b": "inhibin",
+      "label": "สร้าง/หลั่ง inhibin",
+      "kind": "blood",
+      "desc": "เซลล์ granulosa ใน ovarian follicle สร้าง inhibin ซึ่งช่วยยับยั้ง FSH; corpus luteum ก็เป็นแหล่ง inhibin ได้",
+      "refs": [
+        "EG",
+        "RC32_e28"
+      ]
+    },
+    "textbook": {
+      "printed_pages": [
+        222
+      ],
+      "pdf_pages": [
+        236
+      ],
+      "locator": "follicle/luteum context; inhibin not located",
+      "coverage": "CONTEXT",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-8-gonadal-and-placental-hormones",
+      "locator": "line 34 granulosa inhibits FSH; corroboration https://pubmed.ncbi.nlm.nih.gov/3667888/ abstract luteal secretion",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "SUPPORT",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Granulosa inhibin and luteal source supported; luteal evidence is separate from follicular.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "e30",
+    "runtime": {
+      "id": "e30",
+      "a": "pineal",
+      "b": "melatonin",
+      "label": "สร้าง/หลั่ง",
+      "kind": "blood",
+      "desc": "Pineal gland สร้างและหลั่ง Melatonin ตามการควบคุมที่ระบุในรายละเอียดฮอร์โมน",
+      "refs": [
+        "EP"
+      ]
+    },
+    "textbook": {
+      "printed_pages": [
+        193,
+        201
+      ],
+      "pdf_pages": [
+        207,
+        215
+      ],
+      "locator": "pineal/melatonin table and chapter subsection",
+      "coverage": "DIRECT",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-7-the-pineal-gland",
+      "locator": "lines 35–37",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Pinealocytes produce melatonin; darkness generally increases secretion.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "e31",
+    "runtime": {
+      "id": "e31",
+      "a": "thymus",
+      "b": "thymosin",
+      "label": "สร้าง thymosins",
+      "kind": "blood",
+      "desc": "ต่อมไทมัสสร้างสารกลุ่ม thymosins ที่มีส่วนช่วยการพัฒนาและเปลี่ยนแปลงหน้าที่ของ T lymphocytes; กลไกของ thymosins ยังเข้าใจไม่สมบูรณ์",
+      "refs": [
+        "EX",
+        "RC32_e31"
+      ]
+    },
+    "textbook": {
+      "printed_pages": [
+        191
+      ],
+      "pdf_pages": [
+        205
+      ],
+      "locator": "endocrine organ diagram context; thymosin details not located",
+      "coverage": "CONTEXT",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "academic": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11384998/",
+      "locator": "§3.3 Hormone regulation of intra-thymic T-cell migration and survival; review excerpt; corroboration DOI 10.1007/s10989-024-10666-y",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "SUPPORT",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Thymic peptides influence T-cell development; mechanisms vary by peptide, exact blanket claim remains limited.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "e34",
+    "runtime": {
+      "id": "e34",
+      "a": "hearttarget",
+      "b": "anp",
+      "label": "หลั่ง ANP จาก atria",
+      "kind": "blood",
+      "desc": "เมื่อผนังหัวใจห้องบนถูกยืดมากขึ้น atrial myocytes หลั่ง ANP เข้าสู่เลือด",
+      "refs": [
+        "EX",
+        "RC32_e34"
+      ]
+    },
+    "textbook": {
+      "printed_pages": [
+        191
+      ],
+      "pdf_pages": [
+        205
+      ],
+      "locator": "endocrine organ context; ANP not located",
+      "coverage": "CONTEXT",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-10-organs-with-secondary-endocrine-functions",
+      "locator": "search excerpt on stretch and atrial cells (direct page retrieval failed); chapter review corroboration",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "SUPPORT",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Atrial wall stretch triggers ANP from atrial cells; distinguish synthesis/secretion from transport.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "e35",
+    "runtime": {
+      "id": "e35",
+      "a": "gut",
+      "b": "gastrin",
+      "label": "G cell หลั่ง gastrin",
+      "kind": "blood",
+      "desc": "G cells โดยเฉพาะบริเวณ pyloric antrum ของกระเพาะอาหารหลั่ง gastrin เข้าสู่เลือด",
+      "refs": [
+        "EX",
+        "RC32_e35"
+      ]
+    },
+    "textbook": {
+      "printed_pages": [
+        194
+      ],
+      "pdf_pages": [
+        208
+      ],
+      "locator": "table gastric gastrin; G cells not named",
+      "coverage": "PARTIAL",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537284/",
+      "locator": "lines 51–56,67",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE gastrin; SUPPORT cell identity",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Antral G cells secrete gastrin into blood; duodenal G cells also exist.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "e36",
+    "runtime": {
+      "id": "e36",
+      "a": "gut",
+      "b": "secretin",
+      "label": "ลำไส้เล็กหลั่ง secretin",
+      "kind": "blood",
+      "desc": "S cells ในลำไส้เล็กส่วนต้นหลั่ง secretin ตอบสนองต่อ chyme ที่เป็นกรด",
+      "refs": [
+        "EX",
+        "RC32_e36"
+      ]
+    },
+    "textbook": {
+      "printed_pages": [
+        194
+      ],
+      "pdf_pages": [
+        208
+      ],
+      "locator": "table intestinal secretin; S cells and acid trigger not explicit there",
+      "coverage": "PARTIAL",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537284/",
+      "locator": "lines 51–52,60,67",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE secretin; SUPPORT cell subtype",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Duodenal S cells release secretin on acid arrival.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "e37",
+    "runtime": {
+      "id": "e37",
+      "a": "gut",
+      "b": "cck",
+      "label": "ลำไส้เล็กหลั่ง CCK",
+      "kind": "blood",
+      "desc": "I cells ใน duodenum และ jejunum หลั่ง CCK เมื่อมีผลิตภัณฑ์ย่อยไขมันและโปรตีน",
+      "refs": [
+        "EX",
+        "RC32_e37"
+      ]
+    },
+    "textbook": {
+      "printed_pages": [
+        194
+      ],
+      "pdf_pages": [
+        208
+      ],
+      "locator": "table CCK intestinal origin; I cells not named",
+      "coverage": "PARTIAL",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537284/",
+      "locator": "lines 51–52,58,67",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE CCK; SUPPORT cell detail",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "I cells duodenum/jejunum respond to digestion products; acid can also contribute.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "e38",
+    "runtime": {
+      "id": "e38",
+      "a": "adipose",
+      "b": "leptin",
+      "label": "สร้าง/หลั่ง",
+      "kind": "blood",
+      "desc": "Adipose tissue สร้างและหลั่ง Leptin ตามการควบคุมที่ระบุในรายละเอียดฮอร์โมน",
+      "refs": [
+        "EX"
+      ]
+    },
+    "textbook": {
+      "printed_pages": [
+        191
+      ],
+      "pdf_pages": [
+        205
+      ],
+      "locator": "general endocrine overview; leptin not located",
+      "coverage": "CONTEXT",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "academic": {
+      "url": "https://www.nature.com/articles/s42255-019-0095-y",
+      "locator": "Abstract/search excerpt, adipose-derived signal",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "SUPPORT",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Adipose is source of circulating leptin.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "e53",
+    "runtime": {
+      "id": "e53",
+      "a": "gh",
+      "b": "growth",
+      "label": "ส่งเสริมการโต",
+      "kind": "blood",
+      "desc": "GH ออกฤทธิ์โดยตรงและผ่าน IGF-1",
+      "refs": [
+        "P"
+      ]
+    },
+    "textbook": {
+      "printed_pages": [
+        192,
+        196
+      ],
+      "pdf_pages": [
+        206,
+        210
+      ],
+      "locator": "GH table and growth paragraph; IGF not located",
+      "coverage": "PARTIAL",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+      "locator": "lines 81–89",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE GH; SUPPORT IGF pathway",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "GH supports growth both directly and via IGF.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "e54",
+    "runtime": {
+      "id": "e54",
+      "a": "igf",
+      "b": "growth",
+      "label": "ส่งเสริมการโต",
+      "kind": "blood",
+      "desc": "IGF-1 ส่งเสริมการเพิ่มขนาดและจำนวนเซลล์ในเนื้อเยื่อ",
+      "refs": [
+        "P"
+      ]
+    },
+    "textbook": {
+      "printed_pages": [
+        196
+      ],
+      "pdf_pages": [
+        210
+      ],
+      "locator": "GH cell growth context; IGF not located",
+      "coverage": "CONTEXT",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+      "locator": "lines 85–89",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "SUPPORT",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "IGFs support cell proliferation/protein synthesis and survival; size effect indirect, tissue-specific.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "e60",
+    "runtime": {
+      "id": "e60",
+      "a": "fsh",
+      "b": "follicle",
+      "label": "เจริญ ↑",
+      "kind": "blood",
+      "desc": "FSH ส่งเสริมการเจริญของ follicle และ estrogen",
+      "refs": [
+        "P",
+        "ER"
+      ]
+    },
+    "textbook": {
+      "printed_pages": [
+        192,
+        222
+      ],
+      "pdf_pages": [
+        206,
+        236
+      ],
+      "locator": "FSH table and follicular-phase paragraph",
+      "coverage": "DIRECT",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+      "locator": "lines 78,142–143; pituitary section 17.3",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "FSH promotes follicular growth and estrogen production; LH/theca contribution also relevant.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "e61",
+    "runtime": {
+      "id": "e61",
+      "a": "fsh",
+      "b": "sertoli",
+      "label": "สร้างอสุจิ",
+      "kind": "blood",
+      "desc": "FSH ทำงานกับ testosterone ที่ Sertoli cell",
+      "refs": [
+        "P",
+        "EG"
+      ]
+    },
+    "textbook": {
+      "printed_pages": [
+        219
+      ],
+      "pdf_pages": [
+        233
+      ],
+      "locator": "fig 8 FSH → Sertoli → spermatogenesis; testosterone cooperation not explicit in diagram",
+      "coverage": "PARTIAL",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279031/",
+      "locator": "Endocrine regulation; FSH receptors in Sertoli cells and androgens cooperate (search excerpt)",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "FSH and testosterone support Sertoli functions and sperm production.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "e62",
+    "runtime": {
+      "id": "e62",
+      "a": "lh",
+      "b": "leydig",
+      "label": "สร้าง testosterone",
+      "kind": "blood",
+      "desc": "LH กระตุ้น Leydig cell",
+      "refs": [
+        "P",
+        "EG"
+      ]
+    },
+    "textbook": {
+      "printed_pages": [
+        219
+      ],
+      "pdf_pages": [
+        233
+      ],
+      "locator": "fig 8 LH → Leydig",
+      "coverage": "DIRECT",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279031/",
+      "locator": "LH acts on LH receptor on Leydig cells (search excerpt)",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "LH stimulates testosterone production.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "e63",
+    "runtime": {
+      "id": "e63",
+      "a": "lh",
+      "b": "luteum",
+      "label": "คงหน้าที่",
+      "kind": "blood",
+      "desc": "LH ส่งเสริมการทำงานของ corpus luteum ในรอบเดือนปกติ",
+      "refs": [
+        "ER",
+        "P"
+      ]
+    },
+    "textbook": {
+      "printed_pages": [
+        192,
+        222
+      ],
+      "pdf_pages": [
+        206,
+        236
+      ],
+      "locator": "LH table formation of corpus luteum and ovarian cycle; maintenance detail not explicit",
+      "coverage": "PARTIAL",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK279054/?report=reader",
+      "locator": "luteal phase, continued LH support (search excerpt)",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE luteal role; SUPPORT distinction",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "LH supports luteal function in nonpregnant cycle; hCG rescues in pregnancy.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "e67",
+    "runtime": {
+      "id": "e67",
+      "a": "estrogen",
+      "b": "uterus",
+      "label": "เยื่อบุเจริญ",
+      "kind": "blood",
+      "desc": "estrogen ส่งเสริม proliferation ของ endometrium",
+      "refs": [
+        "ER"
+      ]
+    },
+    "textbook": {
+      "printed_pages": [
+        193,
+        222
+      ],
+      "pdf_pages": [
+        207,
+        236
+      ],
+      "locator": "ovarian hormone table and endometrial thickening paragraph",
+      "coverage": "DIRECT",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+      "locator": "lines 140–144",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Estrogen promotes rebuilding/proliferation of endometrium.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "e68",
+    "runtime": {
+      "id": "e68",
+      "a": "progesterone",
+      "b": "uterus",
+      "label": "คงเยื่อบุ",
+      "kind": "blood",
+      "desc": "progesterone ส่งเสริม secretory endometrium และการคงสภาพ",
+      "refs": [
+        "ER"
+      ]
+    },
+    "textbook": {
+      "printed_pages": [
+        193,
+        222
+      ],
+      "pdf_pages": [
+        207,
+        236
+      ],
+      "locator": "progesterone table and ovarian cycle paragraph",
+      "coverage": "PARTIAL",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+      "locator": "lines 127–128,145–148",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Progesterone maintains lining and drives secretory phase after estrogen priming.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "e91",
+    "runtime": {
+      "id": "e91",
+      "a": "epi",
+      "b": "hearttarget",
+      "label": "อัตราหัวใจ ↑",
+      "kind": "blood",
+      "desc": "epinephrine กระตุ้น adrenergic receptors ที่หัวใจ",
+      "refs": [
+        "EA"
+      ]
+    },
+    "textbook": {
+      "printed_pages": [
+        193
+      ],
+      "pdf_pages": [
+        207
+      ],
+      "locator": "adrenal medulla row: cardiac rate and contractions",
+      "coverage": "PARTIAL",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279096/",
+      "locator": "catecholamine section, beta-1 cardiac effects (search excerpt)",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE response; SUPPORT receptor",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Epinephrine increases cardiac rate/contractility via adrenergic receptors; concentration matters.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "e93",
+    "runtime": {
+      "id": "e93",
+      "a": "norepi",
+      "b": "hearttarget",
+      "label": "adrenergic",
+      "kind": "blood",
+      "desc": "norepinephrine มีผลต่อ adrenergic receptors รวมทั้งหัวใจ; การตอบสนองสุทธิขึ้นกับ reflex",
+      "refs": [
+        "EA"
+      ]
+    },
+    "textbook": {
+      "printed_pages": [
+        193
+      ],
+      "pdf_pages": [
+        207
+      ],
+      "locator": "combined catecholamine table; baroreflex not located",
+      "coverage": "PARTIAL",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279096/",
+      "locator": "norepinephrine inotropy/chronotropy and baroreflex (search excerpt)",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "SUPPORT reflex nuance",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Direct cardiac effects and pressure-mediated reflex can differ; avoid net rate always rises.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "e110",
+    "runtime": {
+      "id": "e110",
+      "a": "epo",
+      "b": "marrow",
+      "label": "สร้าง RBC ↑",
+      "kind": "blood",
+      "desc": "EPO กระตุ้น erythropoiesis ในไขกระดูกแดง",
+      "refs": [
+        "EX"
+      ]
+    },
+    "textbook": {
+      "printed_pages": [
+        191
+      ],
+      "pdf_pages": [
+        205
+      ],
+      "locator": "endocrine overview only; marrow EPO target not located on inspected pages",
+      "coverage": "CONTEXT",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/biology-2e/pages/37-5-endocrine-glands",
+      "locator": "Organs with Secondary Endocrine Functions (retrieved search excerpt); chapter review 17 corroboration",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE cross-system concept",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "EPO stimulates erythropoiesis in red marrow.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "e114",
+    "runtime": {
+      "id": "e114",
+      "a": "leptin",
+      "b": "hypo",
+      "label": "สัญญาณพลังงาน",
+      "kind": "blood",
+      "desc": "leptin ส่งสัญญาณพลังงานสะสมไปยัง hypothalamus",
+      "refs": [
+        "EX"
+      ]
+    },
+    "textbook": {
+      "printed_pages": [
+        191
+      ],
+      "pdf_pages": [
+        205
+      ],
+      "locator": "endocrine overview; hypothalamic leptin signal not located",
+      "coverage": "CONTEXT",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "academic": {
+      "url": "https://www.nature.com/articles/s42255-019-0095-y",
+      "locator": "abstract/search excerpt; corroboration https://www.ncbi.nlm.nih.gov/sites/books/NBK570658/ Leptin subsection",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "SUPPORT",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Leptin conveys adipose energy status primarily to hypothalamic circuits.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "e134",
+    "runtime": {
+      "id": "e134",
+      "a": "gastrin",
+      "b": "gut",
+      "label": "หลั่งกรด ↑",
+      "kind": "blood",
+      "desc": "gastrin กระตุ้นการหลั่งกรดของกระเพาะอาหารผ่าน ECL cell และ parietal cell",
+      "refs": [
+        "EX"
+      ]
+    },
+    "textbook": {
+      "printed_pages": [
+        194
+      ],
+      "pdf_pages": [
+        208
+      ],
+      "locator": "gastrin row stimulates gastric juice; ECL and parietal distinction not specified",
+      "coverage": "PARTIAL",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537284/",
+      "locator": "lines 149–150",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE gastrin; SUPPORT ECL",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Gastrin increases acid via direct parietal action and ECL histamine; graph gut endpoint broad.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  }
+]
