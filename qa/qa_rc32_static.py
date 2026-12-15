@@ -7,8 +7,9 @@ def read(p):
 def old(p):return subprocess.check_output(['git','show',BASE+':'+p],cwd=R).decode()
 def extract(h,id):return json.loads(re.search(r'<script id="'+id+r'" type="application/json">([\s\S]*?)</script>',h).group(1))
 h=(R/'index.html').read_text(); b=old('index.html'); d=extract(h,'dataset'); a=extract(b,'dataset')
-changes=json.loads((R/'audit/rc32/CONNECTION_CHANGESET_RC32.json').read_text())
-applied={'n1','s11','s32','e34','e35','e36','e37','c5_037'}
+changes=json.loads((R/'audit/rc32/APPLIED_CHANGESET_RC32.json').read_text())
+applied={x['id'] for x in changes}
+assert len(applied)==12
 results=[]
 def ck(n,v):
     results.append(dict(test=n,passed=bool(v)));print(n,v,flush=True)
@@ -18,8 +19,8 @@ t=read('audit/rc32/TARGET_AUDIT.csv')
 o=read('audit/rc32/SECONDARY_CHECKPOINT_OVERLAY.csv')
 ck('982 unchanged nodes',len(d['nodes'])==982 and d['nodes']==a['nodes'])
 ck('929 immutable IDs endpoints kind order',len(d['links'])==929 and [(x['id'],x['a'],x['b'],x['kind']) for x in d['links']]==[(x['id'],x['a'],x['b'],x['kind']) for x in a['links']])
-ck('Only eight planned edges changed',{x['id'] for x,y in zip(d['links'],a['links']) if x!=y}==applied)
-ck('Exact before and after for eight edges',all(next(e for e in a['links'] if e['id']==x['id'])==x['before'] and next(e for e in d['links'] if e['id']==x['id'])==(x['after'] if x['id'] in applied else x['before']) for x in changes))
+ck('Only twelve planned edges changed',{x['id'] for x,y in zip(d['links'],a['links']) if x!=y}==applied)
+ck('Exact before and after for twelve edges',all(next(e for e in a['links'] if e['id']==x['id'])==x['before'] and next(e for e in d['links'] if e['id']==x['id'])==(x['after'] if x['id'] in applied else x['before']) for x in changes))
 ck('Original references retained',all(d['refs'].get(k)==v for k,v in a['refs'].items()))
 ck('All reference IDs resolve',all(k in d['refs'] for x in d['nodes']+d['links'] for k in x['refs']))
 ck('180 exam questions unchanged',extract(h,'questionBank10')==extract(b,'questionBank10') and len(extract(h,'questionBank10'))==180)
