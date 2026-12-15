@@ -51,6 +51,9 @@ jobs:
         run: |
           python qa/qa_learning.py
           python -c "import json; r=json.load(open('qa/LEARNING_TEST_RESULTS.json')); assert len(r)==53 and all(x['pass'] for x in r), 'Learning failure or incomplete suite'"
+      - name: Full exam rendering scoring and graph invariants
+        if: always()
+        run: python qa/qa_rc32_full_exam.py
       - name: Native migration and offline
         if: always()
         run: python qa/qa_rc32_native_migration.py

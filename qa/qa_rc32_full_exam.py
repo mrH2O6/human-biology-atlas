@@ -1,0 +1,49 @@
+from pathlib import Path
+import json,re,time
+from playwright.sync_api import sync_playwright
+R=Path(__file__).resolve().parent.parent
+h=(R/'index.html').read_text()
+Q=json.loads(re.search(r'<script id="questionBank10" type="application/json">([\s\S]*?)</script>',h).group(1))
+now=int(time.time()*1000)
+fixture={'schema':1,'events':[],'bookmarks':[],'draft':{'id':'qa-180','ids':[x['id'] for x in Q],'answers':{},'started':now,'deadline':now+1800000,'index':0}}
+shim='<script>window.__store='+json.dumps({'human-biology-atlas-learning-v1':json.dumps(fixture)})+';Object.defineProperty(window,"localStorage",{configurable:true,value:{getItem:k=>window.__store[k]??null,setItem:(k,v)=>{window.__store[k]=String(v)},removeItem:k=>delete window.__store[k]}});</script>'
+rows=[];graphs={};checks={}
+with sync_playwright() as pw:
+    b=pw.chromium.launch(args=['--no-sandbox'])
+    pg=b.new_page(viewport={'width':1180,'height':820})
+    errors=[]
+    pg.on('pageerror',lambda e:errors.append(str(e)))
+    pg.locator if False else None
+    pg.set_content(h.replace('<head>','<head>'+shim,1),wait_until='domcontentloaded')
+    pg.locator('#startupNotice').wait_for(state='hidden',timeout=20000)
+    pg.locator('[data-mode10=exam]').click()
+    pg.locator('[data-action10=resumeExam]').click()
+    for i,q in enumerate(Q):
+        pg.locator('[data-exam-index="%d"]'%i).click()
+        data=pg.evaluate("""()=>({prompt:document.querySelector('.questiontext').textContent,options:[...document.querySelectorAll('[data-exam-choice]')].map((b,i)=>b.textContent.slice(String(i+1).length+2)),visual:!!document.querySelector('#learnContent svg')})""")
+        rows.append({'id':q['id'],'prompt_match':data['prompt']==q['prompt'],'options_match':data['options']==q['options'],'visual_match':data['visual']==bool(q.get('visual'))})
+        pg.locator('[data-exam-choice="%d"]'%q['answer']).click()
+        if q.get('visual'):
+            el=pg.locator('#learnContent svg')
+            el.screenshot(path=str(R/('qa/preview_exam_'+q['id']+'.png')))
+            c=el.evaluate("""e=>[...e.querySelectorAll('polyline')].map(p=>p.getAttribute('points').split(' ').map(x=>x.split(',').map(Number)))""")
+            if q['id']=='Q075':
+                a=c[0];first=min(range(0,30),key=lambda j:a[j][1]);second=min(range(30,len(a)),key=lambda j:a[j][1]);ok=a[second][1]<a[first][1] and second-30<first
+            elif q['id']=='Q111':
+                a=c[0];peaks=[j for j in range(1,len(a)-1) if a[j][1]<a[j-1][1] and a[j][1]<a[j+1][1]];ok=len(peaks)==2 and abs(a[peaks[0]][1]-a[peaks[1]][1])<.001
+            elif q['id']=='Q130':
+                ok=len(c)==2 and all(c[1][j][1]>c[0][j][1] for j in range(20,81))
+            elif q['id']=='Q142':
+                a=c[0];peak=min(range(len(a)),key=lambda j:a[j][1]);ok=17<=peak<=23 and a[-1][1]>a[peak][1]
+            else:ok=False
+            graphs[q['id']]={'pass':ok,'curve_count':len(c)}
+    pg.locator('[data-action10=finishExam]').click()
+    checks['all stored answer keys score correctly']=pg.evaluate("()=>Learning10.progress().events.filter(e=>e.kind==='exam'&&e.ok).length===180")
+    checks['all prompt option and visual presence matches']=all(all(r[k] for k in ('prompt_match','options_match','visual_match')) for r in rows)
+    checks['all four rendered graph invariants']=len(graphs)==4 and all(g['pass'] for g in graphs.values())
+    checks['no page errors']=not errors
+    b.close()
+result={'checks':checks,'rows':rows,'graphs':graphs,'errors':errors,'limits':'Technical rendering and scoring plus selected graph shape invariants, not scientific distractor or manual visual certification.'}
+(R/'qa/RC32_FULL_EXAM_RESULTS.json').write_text(json.dumps(result,ensure_ascii=False,indent=2))
+print('FULL EXAM QA',json.dumps({'questions':len(rows),'options':len(rows)*5,'graphs':graphs,'checks':checks}),flush=True)
+assert all(checks.values())

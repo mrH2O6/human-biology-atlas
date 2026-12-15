@@ -1,0 +1,97 @@
+{
+  "blueprint": {
+    "url": "https://mytcas.com/blueprint/a-level-66-bio/",
+    "locator": "lines 46–65, section 3 items 1–9; page title 66 is subject code; no distinct TCAS70 guarantee",
+    "scope": "systems of animals and humans only, 12–14 questions per official blueprint"
+  },
+  "ipst": [
+    {
+      "url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "chapters": [
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "locator": "lines 46–80"
+    },
+    {
+      "url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "chapters": [
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "locator": "lines 46–83"
+    }
+  ],
+  "exam_system_counts": {
+    "n": 14,
+    "s": 12,
+    "e": 14,
+    "k": 19,
+    "c": 24,
+    "r": 29,
+    "d": 14,
+    "i": 14,
+    "p": 14,
+    "m": 14,
+    "h": 12
+  },
+  "topic_mapping": [
+    [
+      "13",
+      "d",
+      "digestion"
+    ],
+    [
+      "14",
+      "r",
+      "respiration"
+    ],
+    [
+      "15",
+      "c,i",
+      "circulation and lymph"
+    ],
+    [
+      "16",
+      "i",
+      "immunity"
+    ],
+    [
+      "17",
+      "k",
+      "excretion"
+    ],
+    [
+      "18",
+      "n,s",
+      "neural/sensory"
+    ],
+    [
+      "19",
+      "m",
+      "movement"
+    ],
+    [
+      "20",
+      "e",
+      "endocrine"
+    ],
+    [
+      "21",
+      "p",
+      "reproduction/development"
+    ],
+    [
+      "22",
+      "h",
+      "animal behaviour subset, see Q107–110, Q150"
+    ]
+  ],
+  "limitations": "Topic mapping only: cannot certify all IPST learning outcomes or CORE/SUPPORT assignments. Local uploaded PDF yielded zero readable pages with PyMuPDF; no page-level claims. Human atlas is not entire A-Level biology syllabus; nonhuman comparisons and all 366 remaining initial-review items remain separate."
+}

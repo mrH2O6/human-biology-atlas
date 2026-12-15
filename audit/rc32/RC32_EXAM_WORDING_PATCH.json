@@ -1,0 +1,40 @@
+{
+  "parent": "2f22ac2ce786f0061798c2032c55faf1ef04a636",
+  "changes": [
+    {
+      "id": "Q036",
+      "field": "prompt",
+      "before": "ยาเคลื่อนจากเลือดฝอยรอบท่อเข้า lumen ของท่อไต เป็นกระบวนการใด",
+      "after": "ยาเคลื่อนจากเลือดฝอยรอบท่อหน่วยไตเข้าสู่ช่องภายในท่อหน่วยไต (renal tubule lumen) เป็นกระบวนการใด"
+    },
+    {
+      "id": "Q036",
+      "field": "explanation",
+      "before": "secretion มีทิศจากเลือดสู่ท่อ",
+      "after": "Tubular secretion คือการเคลื่อนสารจากเลือดฝอยรอบท่อหน่วยไตเข้าสู่ช่องภายในท่อหน่วยไต ไม่ใช่ท่อไต (ureter)"
+    },
+    {
+      "id": "Q099",
+      "field": "explanation",
+      "before": "motor neuron หลั่ง ACh ที่ motor end plate",
+      "after": "ปลายแอกซอนของ motor neuron หลั่ง ACh เข้าสู่ synaptic cleft แล้ว ACh จับตัวรับบน motor end plate ของเส้นใยกล้ามเนื้อ"
+    }
+  ],
+  "patches": [
+    [
+      "\"ยาเคลื่อนจากเลือดฝอยรอบท่อเข้า lumen ของท่อไต เป็นกระบวนการใด\"",
+      "\"ยาเคลื่อนจากเลือดฝอยรอบท่อหน่วยไตเข้าสู่ช่องภายในท่อหน่วยไต (renal tubule lumen) เป็นกระบวนการใด\""
+    ],
+    [
+      "\"secretion มีทิศจากเลือดสู่ท่อ\"",
+      "\"Tubular secretion คือการเคลื่อนสารจากเลือดฝอยรอบท่อหน่วยไตเข้าสู่ช่องภายในท่อหน่วยไต ไม่ใช่ท่อไต (ureter)\""
+    ],
+    [
+      "\"motor neuron หลั่ง ACh ที่ motor end plate\"",
+      "\"ปลายแอกซอนของ motor neuron หลั่ง ACh เข้าสู่ synaptic cleft แล้ว ACh จับตัวรับบน motor end plate ของเส้นใยกล้ามเนื้อ\""
+    ]
+  ],
+  "answer_keys_unchanged": true,
+  "options_unchanged": true,
+  "question_ids_unchanged": true
+}

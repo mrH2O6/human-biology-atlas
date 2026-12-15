@@ -2,8 +2,7 @@
   "candidate": "8e50abaedce350d0b6a62138c9e8938e30ea3854",
   "run": 49551948442,
   "exam_counts": {
-    "SOURCE_KEY_POINT_SUPPORTED": 147,
-    "PARTIAL_SOURCE_REVIEW": 33
+    "SOURCE_KEY_POINT_SUPPORTED": 180
   },
   "numeric_pass": 30,
   "exam": [
@@ -132,12 +131,21 @@
       "prompt": "เมื่อมองวัตถุใกล้ในตาปกติ เลนส์เปลี่ยนอย่างไร",
       "answer": "กล้ามเนื้อ ciliary หด เอ็นหย่อน เลนส์นูนขึ้น",
       "explanation": "การ accommodation ใกล้เพิ่มกำลังหักเหของเลนส์",
-      "source": "https://openstax.org/books/college-physics/pages/26-1-physics-of-the-eye",
-      "locator": "Accommodation and curvature; ciliary/zonular wording requires additional exact passage",
-      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK482132/",
+      "locator": "Muscles / circular fibers: ciliary contraction reduces zonular tension and increases lens convexity; relaxation reverses it.",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
       "calculation": null,
       "final_status": "PENDING",
-      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment.",
+      "source_review_history": [
+        {
+          "source": "https://openstax.org/books/college-physics/pages/26-1-physics-of-the-eye",
+          "locator": "Accommodation and curvature; ciliary/zonular wording requires additional exact passage",
+          "status": "PARTIAL_SOURCE_REVIEW"
+        }
+      ],
+      "review_date": "2026-12-15",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN"
     },
     {
       "id": "Q012",
@@ -252,12 +260,21 @@
       "prompt": "หลังมื้ออาหารที่มีแป้งมากในคนปกติ ฮอร์โมนใดเพิ่มการนำกลูโคสเข้าเซลล์กล้ามเนื้อและส่งเสริมสะสมไกลโคเจน",
       "answer": "Insulin",
       "explanation": "อินซูลินจาก beta cell ส่งเสริมการใช้และเก็บกลูโคส",
-      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
-      "locator": "Insulin and glucagon; resistance concept, exact question conditions not independently verified",
-      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/21864752/",
+      "locator": "Abstract: insulin increases muscle glucose transport and glycogen synthesis.",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
       "calculation": null,
       "final_status": "PENDING",
-      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment.",
+      "source_review_history": [
+        {
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+          "locator": "Insulin and glucagon; resistance concept, exact question conditions not independently verified",
+          "status": "PARTIAL_SOURCE_REVIEW"
+        }
+      ],
+      "review_date": "2026-12-15",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN"
     },
     {
       "id": "Q022",
@@ -265,11 +282,20 @@
       "answer": "Glucagon",
       "explanation": "glucagon ช่วยเพิ่มกลูโคสในเลือด",
       "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
-      "locator": "Insulin and glucagon; resistance concept, exact question conditions not independently verified",
-      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "locator": "Lines 47–53: fasting, glucagon stimulates hepatic glycogenolysis.",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
       "calculation": null,
       "final_status": "PENDING",
-      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment.",
+      "source_review_history": [
+        {
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+          "locator": "Insulin and glucagon; resistance concept, exact question conditions not independently verified",
+          "status": "PARTIAL_SOURCE_REVIEW"
+        }
+      ],
+      "review_date": "2026-12-15",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN"
     },
     {
       "id": "Q023",
@@ -372,12 +398,21 @@
       "prompt": "ในไตปกติ สารใดผ่านตัวกรองโกลเมอรูลัสได้น้อยมากเมื่อเทียบกับกลูโคส",
       "answer": "Albumin",
       "explanation": "filtration barrier จำกัดโปรตีนขนาดใหญ่",
-      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
-      "locator": "Filtration barrier, pressure, renal handling; exact proteinuria clinical mechanism needs separate passage",
-      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK554544/",
+      "locator": "Function: small solutes freely filtered; albumin filtration restricted; corroboration https://pubmed.ncbi.nlm.nih.gov/18391170/ .",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
       "calculation": null,
       "final_status": "PENDING",
-      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment.",
+      "source_review_history": [
+        {
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
+          "locator": "Filtration barrier, pressure, renal handling; exact proteinuria clinical mechanism needs separate passage",
+          "status": "PARTIAL_SOURCE_REVIEW"
+        }
+      ],
+      "review_date": "2026-12-15",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN"
     },
     {
       "id": "Q032",
@@ -429,27 +464,45 @@
     },
     {
       "id": "Q036",
-      "prompt": "ยาเคลื่อนจากเลือดฝอยรอบท่อเข้า lumen ของท่อไต เป็นกระบวนการใด",
+      "prompt": "ยาเคลื่อนจากเลือดฝอยรอบท่อหน่วยไตเข้าสู่ช่องภายในท่อหน่วยไต (renal tubule lumen) เป็นกระบวนการใด",
       "answer": "Tubular secretion",
-      "explanation": "secretion มีทิศจากเลือดสู่ท่อ",
-      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
-      "locator": "Filtration barrier, pressure, renal handling; exact proteinuria clinical mechanism needs separate passage",
-      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "explanation": "Tubular secretion คือการเคลื่อนสารจากเลือดฝอยรอบท่อหน่วยไตเข้าสู่ช่องภายในท่อหน่วยไต ไม่ใช่ท่อไต (ureter)",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13601971/",
+      "locator": "Retrieved excerpt: drugs move from peritubular blood to proximal tubular lumen; OpenStax §25.6 lines 68,86–89 corroborate. Thai terminology corrected.",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
       "calculation": null,
       "final_status": "PENDING",
-      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment.",
+      "source_review_history": [
+        {
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
+          "locator": "Filtration barrier, pressure, renal handling; exact proteinuria clinical mechanism needs separate passage",
+          "status": "PARTIAL_SOURCE_REVIEW"
+        }
+      ],
+      "review_date": "2026-12-15",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN"
     },
     {
       "id": "Q037",
       "prompt": "หาก afferent arteriole หดตัวโดยปัจจัยอื่นคงที่ GFR มีแนวโน้มอย่างไร",
       "answer": "ลดลง",
       "explanation": "การไหลเข้าและความดันที่ glomerulus ลดลง",
-      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
-      "locator": "Filtration barrier, pressure, renal handling; exact proteinuria clinical mechanism needs separate passage",
-      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK482248/",
+      "locator": "Autoregulation: afferent constriction decreases GFR.",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
       "calculation": null,
       "final_status": "PENDING",
-      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment.",
+      "source_review_history": [
+        {
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
+          "locator": "Filtration barrier, pressure, renal handling; exact proteinuria clinical mechanism needs separate passage",
+          "status": "PARTIAL_SOURCE_REVIEW"
+        }
+      ],
+      "review_date": "2026-12-15",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN"
     },
     {
       "id": "Q038",
@@ -612,12 +665,21 @@
       "prompt": "การไหลสวนทางในเหงือกปลามีประโยชน์หลักใด",
       "answer": "คง gradient O₂ ระหว่างน้ำกับเลือดตลอดแนว",
       "explanation": "countercurrent ช่วยรักษาแรงขับการแพร่",
-      "source": "https://openstax.org/books/biology-2e/pages/39-1-systems-of-gas-exchange",
-      "locator": "Gill countercurrent and insect tracheae; exact passages not located in this review",
-      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1111/raq.12835",
+      "locator": "Secondary gill lamellae countercurrent flow; https://blended-learning.resources.wjec.co.uk/en/el20-21_20-2/1/4 gradient along gill plate.",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
       "calculation": null,
       "final_status": "PENDING",
-      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment.",
+      "source_review_history": [
+        {
+          "source": "https://openstax.org/books/biology-2e/pages/39-1-systems-of-gas-exchange",
+          "locator": "Gill countercurrent and insect tracheae; exact passages not located in this review",
+          "status": "PARTIAL_SOURCE_REVIEW"
+        }
+      ],
+      "review_date": "2026-12-15",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN"
     },
     {
       "id": "Q052",
@@ -661,11 +723,20 @@
       "answer": "ถุงลม → เลือด",
       "explanation": "แก๊สแพร่ตาม gradient ความดันย่อย",
       "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
-      "locator": "Partial-pressure gradients; Fick thickness/area quantitative statement needs explicit formula source",
-      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "locator": "External respiration: alveolar oxygen partial pressure drives diffusion into blood.",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
       "calculation": null,
       "final_status": "PENDING",
-      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment.",
+      "source_review_history": [
+        {
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
+          "locator": "Partial-pressure gradients; Fick thickness/area quantitative statement needs explicit formula source",
+          "status": "PARTIAL_SOURCE_REVIEW"
+        }
+      ],
+      "review_date": "2026-12-15",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN"
     },
     {
       "id": "Q056",
@@ -708,24 +779,42 @@
       "prompt": "ผนังแลกเปลี่ยนแก๊สหนาขึ้นแต่ gradient และพื้นที่คงที่ อัตราแพร่เปลี่ยนอย่างไร",
       "answer": "ลดลง",
       "explanation": "ระยะทางแพร่เพิ่มลดอัตราตามหลัก Fick",
-      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
-      "locator": "Partial-pressure gradients; Fick thickness/area quantitative statement needs explicit formula source",
-      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK556149/",
+      "locator": "Fick equation: diffusion proportional to area and gradient, inversely proportional to thickness at fixed coefficient; Q129 (1/2)/2=1/4.",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
       "calculation": null,
       "final_status": "PENDING",
-      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment.",
+      "source_review_history": [
+        {
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
+          "locator": "Partial-pressure gradients; Fick thickness/area quantitative statement needs explicit formula source",
+          "status": "PARTIAL_SOURCE_REVIEW"
+        }
+      ],
+      "review_date": "2026-12-15",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN"
     },
     {
       "id": "Q060",
       "prompt": "ในแมลง O₂ ไปเซลล์ส่วนใหญ่ผ่านทางใด",
       "answer": "Tracheae และ tracheoles",
       "explanation": "ระบบท่อลมส่งแก๊สโดยตรงสู่เนื้อเยื่อ",
-      "source": "https://openstax.org/books/biology-2e/pages/39-1-systems-of-gas-exchange",
-      "locator": "Gill countercurrent and insect tracheae; exact passages not located in this review",
-      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1570919/",
+      "locator": "Insectan tracheal system: trachea/tracheoles directly supply tissue cells.",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
       "calculation": null,
       "final_status": "PENDING",
-      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment.",
+      "source_review_history": [
+        {
+          "source": "https://openstax.org/books/biology-2e/pages/39-1-systems-of-gas-exchange",
+          "locator": "Gill countercurrent and insect tracheae; exact passages not located in this review",
+          "status": "PARTIAL_SOURCE_REVIEW"
+        }
+      ],
+      "review_date": "2026-12-15",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN"
     },
     {
       "id": "Q061",
@@ -805,11 +894,20 @@
       "answer": "Peristalsis",
       "explanation": "คลื่นหดตัวประสานกันส่งอาหารไปข้างหน้า",
       "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-2-digestive-system-processes-and-regulation",
-      "locator": "Peristalsis and mechanical digestion; exact surface-area statement pending",
-      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "locator": "Propulsion and mechanical digestion: peristalsis alternating contractions; chewing increases food surface area.",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
       "calculation": null,
       "final_status": "PENDING",
-      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment.",
+      "source_review_history": [
+        {
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-2-digestive-system-processes-and-regulation",
+          "locator": "Peristalsis and mechanical digestion; exact surface-area statement pending",
+          "status": "PARTIAL_SOURCE_REVIEW"
+        }
+      ],
+      "review_date": "2026-12-15",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN"
     },
     {
       "id": "Q068",
@@ -817,23 +915,41 @@
       "answer": "เพิ่มพื้นที่ผิวสัมผัสเอนไซม์",
       "explanation": "mechanical digestion ทำชิ้นอาหารเล็กลง",
       "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-2-digestive-system-processes-and-regulation",
-      "locator": "Peristalsis and mechanical digestion; exact surface-area statement pending",
-      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "locator": "Propulsion and mechanical digestion: peristalsis alternating contractions; chewing increases food surface area.",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
       "calculation": null,
       "final_status": "PENDING",
-      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment.",
+      "source_review_history": [
+        {
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-2-digestive-system-processes-and-regulation",
+          "locator": "Peristalsis and mechanical digestion; exact surface-area statement pending",
+          "status": "PARTIAL_SOURCE_REVIEW"
+        }
+      ],
+      "review_date": "2026-12-15",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN"
     },
     {
       "id": "Q069",
       "prompt": "โครงสร้างใดในไส้เดือนช่วยบดอาหาร",
       "answer": "Gizzard",
       "explanation": "gizzard มีกล้ามเนื้อบด ส่วน crop เก็บอาหาร",
-      "source": "https://extension.colostate.edu/resource/earthworms/",
-      "locator": "Gizzard grinds food; exact crop contrast not independently confirmed",
-      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "source": "https://australian.museum/learn/animals/worms/australian-earthworms/",
+      "locator": "Digestive tract: crop storage, muscular gizzard grinds food.",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
       "calculation": null,
       "final_status": "PENDING",
-      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment.",
+      "source_review_history": [
+        {
+          "source": "https://extension.colostate.edu/resource/earthworms/",
+          "locator": "Gizzard grinds food; exact crop contrast not independently confirmed",
+          "status": "PARTIAL_SOURCE_REVIEW"
+        }
+      ],
+      "review_date": "2026-12-15",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN"
     },
     {
       "id": "Q070",
@@ -865,11 +981,20 @@
       "answer": "ผิวหนังที่สมบูรณ์",
       "explanation": "ผิวหนังเป็น barrier ก่อนเชื้อเข้าสู่เนื้อเยื่อ",
       "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response",
-      "locator": "Skin, phagocytosis, NK, lysozyme; exact tears/peptidoglycan passage pending",
-      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "locator": "Lines 35–45: skin as external physical barrier.",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
       "calculation": null,
       "final_status": "PENDING",
-      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment.",
+      "source_review_history": [
+        {
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response",
+          "locator": "Skin, phagocytosis, NK, lysozyme; exact tears/peptidoglycan passage pending",
+          "status": "PARTIAL_SOURCE_REVIEW"
+        }
+      ],
+      "review_date": "2026-12-15",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN"
     },
     {
       "id": "Q073",
@@ -877,11 +1002,20 @@
       "answer": "Lysosome",
       "explanation": "phagosome รวม lysosome เป็น phagolysosome",
       "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response",
-      "locator": "Skin, phagocytosis, NK, lysozyme; exact tears/peptidoglycan passage pending",
-      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "locator": "Lines 52–55: phagosome fuses with lysosome, digestive enzymes break down internalized material; enzyme reduction impairs digestion.",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
       "calculation": null,
       "final_status": "PENDING",
-      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment.",
+      "source_review_history": [
+        {
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response",
+          "locator": "Skin, phagocytosis, NK, lysozyme; exact tears/peptidoglycan passage pending",
+          "status": "PARTIAL_SOURCE_REVIEW"
+        }
+      ],
+      "review_date": "2026-12-15",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN"
     },
     {
       "id": "Q074",
@@ -936,12 +1070,21 @@
       "prompt": "NK cell แตกต่างจาก cytotoxic T cell ในข้อใด",
       "answer": "เป็นส่วนของ innate immunity",
       "explanation": "NK มีการรับรู้แบบ innate ไม่ใช้ TCR จำเพาะแบบ T cell",
-      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response",
-      "locator": "Skin, phagocytosis, NK, lysozyme; exact tears/peptidoglycan passage pending",
-      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK565844/",
+      "locator": "Issues of Concern / Structure: NK innate lymphocytes lack conventional TCR.",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
       "calculation": null,
       "final_status": "PENDING",
-      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment.",
+      "source_review_history": [
+        {
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response",
+          "locator": "Skin, phagocytosis, NK, lysozyme; exact tears/peptidoglycan passage pending",
+          "status": "PARTIAL_SOURCE_REVIEW"
+        }
+      ],
+      "review_date": "2026-12-15",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN"
     },
     {
       "id": "Q079",
@@ -960,12 +1103,21 @@
       "prompt": "Lysozyme ในน้ำตาช่วยป้องกันเชื้อโดยกลไกใด",
       "answer": "ย่อยองค์ประกอบ peptidoglycan ของผนังแบคทีเรีย",
       "explanation": "lysozyme ทำลายพันธะใน peptidoglycan",
-      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response",
-      "locator": "Skin, phagocytosis, NK, lysozyme; exact tears/peptidoglycan passage pending",
-      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK572136/?report=classic",
+      "locator": "Tear film proteins: lysozyme hydrolyzes bacterial peptidoglycan.",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
       "calculation": null,
       "final_status": "PENDING",
-      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment.",
+      "source_review_history": [
+        {
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response",
+          "locator": "Skin, phagocytosis, NK, lysozyme; exact tears/peptidoglycan passage pending",
+          "status": "PARTIAL_SOURCE_REVIEW"
+        }
+      ],
+      "review_date": "2026-12-15",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN"
     },
     {
       "id": "Q081",
@@ -1104,12 +1256,21 @@
       "prompt": "โครงสร้างใดช่วยยึดกระดูกกับกระดูกที่ข้อต่อ",
       "answer": "Ligament",
       "explanation": "ligament ช่วยความมั่นคงข้อ",
-      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-introduction",
-      "locator": "Ligament bone connections; exact passage not located",
-      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "source": "https://www.hopkinsmedicine.org/health/wellness-and-prevention/anatomy-of-a-joint",
+      "locator": "Ligaments connect bones and stabilize joints.",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
       "calculation": null,
       "final_status": "PENDING",
-      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment.",
+      "source_review_history": [
+        {
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-introduction",
+          "locator": "Ligament bone connections; exact passage not located",
+          "status": "PARTIAL_SOURCE_REVIEW"
+        }
+      ],
+      "review_date": "2026-12-15",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN"
     },
     {
       "id": "Q093",
@@ -1141,23 +1302,41 @@
       "answer": "คงเดิม",
       "explanation": "A band เท่าความยาว thick filament ซึ่งไม่เปลี่ยน",
       "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
-      "locator": "Sliding filament, troponin, ATP detachment, ACh, SR Ca uptake, energy; H-zone exact passage pending",
-      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "locator": "Fig 10.10, lines 39–48: Z lines approach, A band fixed, filament overlap increases.",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
       "calculation": null,
       "final_status": "PENDING",
-      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment.",
+      "source_review_history": [
+        {
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
+          "locator": "Sliding filament, troponin, ATP detachment, ACh, SR Ca uptake, energy; H-zone exact passage pending",
+          "status": "PARTIAL_SOURCE_REVIEW"
+        }
+      ],
+      "review_date": "2026-12-15",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN"
     },
     {
       "id": "Q096",
       "prompt": "ระหว่างการหดตัวตามช่วงปกติ H zone เปลี่ยนอย่างไร",
       "answer": "แคบลง",
       "explanation": "การซ้อน actin–myosin เพิ่มขึ้น",
-      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
-      "locator": "Sliding filament, troponin, ATP detachment, ACh, SR Ca uptake, energy; H-zone exact passage pending",
-      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK537195/?report=printable",
+      "locator": "Sarcomere: H zone and I band decrease on contraction.",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
       "calculation": null,
       "final_status": "PENDING",
-      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment.",
+      "source_review_history": [
+        {
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
+          "locator": "Sliding filament, troponin, ATP detachment, ACh, SR Ca uptake, energy; H-zone exact passage pending",
+          "status": "PARTIAL_SOURCE_REVIEW"
+        }
+      ],
+      "review_date": "2026-12-15",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN"
     },
     {
       "id": "Q097",
@@ -1165,11 +1344,20 @@
       "answer": "Troponin",
       "explanation": "Ca²⁺ จับ troponin ทำให้ tropomyosin เคลื่อน",
       "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
-      "locator": "Sliding filament, troponin, ATP detachment, ACh, SR Ca uptake, energy; H-zone exact passage pending",
-      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "locator": "Lines 46–47: Ca binds troponin, tropomyosin moves.",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
       "calculation": null,
       "final_status": "PENDING",
-      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment.",
+      "source_review_history": [
+        {
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
+          "locator": "Sliding filament, troponin, ATP detachment, ACh, SR Ca uptake, energy; H-zone exact passage pending",
+          "status": "PARTIAL_SOURCE_REVIEW"
+        }
+      ],
+      "review_date": "2026-12-15",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN"
     },
     {
       "id": "Q098",
@@ -1177,23 +1365,41 @@
       "answer": "การจับ ATP ทำให้ myosin หลุดจาก actin",
       "explanation": "ATP binding แยก cross-bridge และ hydrolysis เตรียมหัว myosin",
       "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
-      "locator": "Sliding filament, troponin, ATP detachment, ACh, SR Ca uptake, energy; H-zone exact passage pending",
-      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "locator": "Lines 53–58: ATP binding detaches myosin, hydrolysis resets head.",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
       "calculation": null,
       "final_status": "PENDING",
-      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment.",
+      "source_review_history": [
+        {
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
+          "locator": "Sliding filament, troponin, ATP detachment, ACh, SR Ca uptake, energy; H-zone exact passage pending",
+          "status": "PARTIAL_SOURCE_REVIEW"
+        }
+      ],
+      "review_date": "2026-12-15",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN"
     },
     {
       "id": "Q099",
       "prompt": "สารสื่อประสาทหลักที่ NMJ ของกล้ามเนื้อโครงร่างคืออะไร",
       "answer": "Acetylcholine",
-      "explanation": "motor neuron หลั่ง ACh ที่ motor end plate",
-      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
-      "locator": "Sliding filament, troponin, ATP detachment, ACh, SR Ca uptake, energy; H-zone exact passage pending",
-      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "explanation": "ปลายแอกซอนของ motor neuron หลั่ง ACh เข้าสู่ synaptic cleft แล้ว ACh จับตัวรับบน motor end plate ของเส้นใยกล้ามเนื้อ",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK470413/?report=classic",
+      "locator": "NMJ: ACh released from presynaptic motor nerve terminal into cleft, binds receptors on motor end plate; explanation corrected.",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
       "calculation": null,
       "final_status": "PENDING",
-      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment.",
+      "source_review_history": [
+        {
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
+          "locator": "Sliding filament, troponin, ATP detachment, ACh, SR Ca uptake, energy; H-zone exact passage pending",
+          "status": "PARTIAL_SOURCE_REVIEW"
+        }
+      ],
+      "review_date": "2026-12-15",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN"
     },
     {
       "id": "Q100",
@@ -1261,11 +1467,20 @@
       "answer": "สารอาหารและ O₂",
       "explanation": "cellular respiration ใช้สารอาหารและ O₂",
       "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
-      "locator": "Sliding filament, troponin, ATP detachment, ACh, SR Ca uptake, energy; H-zone exact passage pending",
-      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "locator": "Lines 68–75: aerobic ATP production uses oxygen and glucose/other nutrients.",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
       "calculation": null,
       "final_status": "PENDING",
-      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment.",
+      "source_review_history": [
+        {
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
+          "locator": "Sliding filament, troponin, ATP detachment, ACh, SR Ca uptake, energy; H-zone exact passage pending",
+          "status": "PARTIAL_SOURCE_REVIEW"
+        }
+      ],
+      "review_date": "2026-12-15",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN"
     },
     {
       "id": "Q106",
@@ -1392,24 +1607,42 @@
       "prompt": "วัตถุถูกเลื่อนจากใกล้ไปไกลในตาปกติ กล้ามเนื้อ ciliary และเลนส์เปลี่ยนอย่างไร",
       "answer": "คลายตัว เลนส์แบนลง",
       "explanation": "การมองไกลใช้กำลังหักเหเลนส์ต่ำกว่า",
-      "source": "https://openstax.org/books/college-physics/pages/26-1-physics-of-the-eye",
-      "locator": "Accommodation and curvature; ciliary/zonular wording requires additional exact passage",
-      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK482132/",
+      "locator": "Muscles / circular fibers: ciliary contraction reduces zonular tension and increases lens convexity; relaxation reverses it.",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
       "calculation": null,
       "final_status": "PENDING",
-      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment.",
+      "source_review_history": [
+        {
+          "source": "https://openstax.org/books/college-physics/pages/26-1-physics-of-the-eye",
+          "locator": "Accommodation and curvature; ciliary/zonular wording requires additional exact passage",
+          "status": "PARTIAL_SOURCE_REVIEW"
+        }
+      ],
+      "review_date": "2026-12-15",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN"
     },
     {
       "id": "Q117",
       "prompt": "ถ้าเซลล์กล้ามเนื้อตอบสนองต่อ insulin ลดลงหลังอาหาร ผลใดเป็นไปได้แม้มี insulin ในเลือด",
       "answer": "การนำกลูโคสเข้ากล้ามเนื้อที่กระตุ้นด้วย insulin ลดลง",
       "explanation": "insulin resistance หมายถึงการตอบสนองต่อฮอร์โมนลดลง",
-      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
-      "locator": "Insulin and glucagon; resistance concept, exact question conditions not independently verified",
-      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/26485752/",
+      "locator": "Review abstract: impaired insulin signaling impairs insulin-stimulated skeletal muscle glucose uptake.",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
       "calculation": null,
       "final_status": "PENDING",
-      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment.",
+      "source_review_history": [
+        {
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+          "locator": "Insulin and glucagon; resistance concept, exact question conditions not independently verified",
+          "status": "PARTIAL_SOURCE_REVIEW"
+        }
+      ],
+      "review_date": "2026-12-15",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN"
     },
     {
       "id": "Q118",
@@ -1476,12 +1709,21 @@
       "prompt": "หาก filtration barrier เสียความสามารถในการกั้นโปรตีน ผลใดเป็นไปได้",
       "answer": "โปรตีนในปัสสาวะเพิ่ม",
       "explanation": "โปรตีนผ่านตัวกรองมากขึ้นและอาจเกินการดูดกลับ",
-      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
-      "locator": "Filtration barrier, pressure, renal handling; exact proteinuria clinical mechanism needs separate passage",
-      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/18391170/",
+      "locator": "Abstract: damage to glomerular filtration barrier leads to proteinuria; corroboration https://www.ncbi.nlm.nih.gov/sites/books/NBK564390/.",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
       "calculation": null,
       "final_status": "PENDING",
-      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment.",
+      "source_review_history": [
+        {
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
+          "locator": "Filtration barrier, pressure, renal handling; exact proteinuria clinical mechanism needs separate passage",
+          "status": "PARTIAL_SOURCE_REVIEW"
+        }
+      ],
+      "review_date": "2026-12-15",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN"
     },
     {
       "id": "Q124",
@@ -1548,12 +1790,21 @@
       "prompt": "ถ้าพื้นที่แลกเปลี่ยนแก๊สลดครึ่งหนึ่งและความหนาเพิ่มสองเท่า โดย gradient เท่าเดิม อัตราแพร่ตาม Fick เหลือเท่าใด",
       "answer": "หนึ่งในสี่",
       "explanation": "อัตราแปรตามพื้นที่และผกผันความหนา",
-      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
-      "locator": "Partial-pressure gradients; Fick thickness/area quantitative statement needs explicit formula source",
-      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK556149/",
+      "locator": "Fick equation: diffusion proportional to area and gradient, inversely proportional to thickness at fixed coefficient; Q129 (1/2)/2=1/4.",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
       "calculation": null,
       "final_status": "PENDING",
-      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment.",
+      "source_review_history": [
+        {
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
+          "locator": "Partial-pressure gradients; Fick thickness/area quantitative statement needs explicit formula source",
+          "status": "PARTIAL_SOURCE_REVIEW"
+        }
+      ],
+      "review_date": "2026-12-15",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN"
     },
     {
       "id": "Q130",
@@ -1633,11 +1884,20 @@
       "answer": "การย่อยและดูดซึมไขมันสายยาวด้อยลง",
       "explanation": "เกลือน้ำดีช่วย emulsification และ micelle formation",
       "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
-      "locator": "Bile and micelles; exact passage not independently located",
-      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "locator": "Lines 130–133: micelles enable long-chain lipid absorption; §23.2 bile emulsification.",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
       "calculation": null,
       "final_status": "PENDING",
-      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment.",
+      "source_review_history": [
+        {
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+          "locator": "Bile and micelles; exact passage not independently located",
+          "status": "PARTIAL_SOURCE_REVIEW"
+        }
+      ],
+      "review_date": "2026-12-15",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN"
     },
     {
       "id": "Q137",
@@ -1681,11 +1941,20 @@
       "answer": "การย่อยสิ่งที่กลืนภายในเซลล์",
       "explanation": "phagolysosome ต้องอาศัยเอนไซม์เพื่อย่อย",
       "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response",
-      "locator": "Skin, phagocytosis, NK, lysozyme; exact tears/peptidoglycan passage pending",
-      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "locator": "Lines 52–55: phagosome fuses with lysosome, digestive enzymes break down internalized material; enzyme reduction impairs digestion.",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
       "calculation": null,
       "final_status": "PENDING",
-      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment.",
+      "source_review_history": [
+        {
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response",
+          "locator": "Skin, phagocytosis, NK, lysozyme; exact tears/peptidoglycan passage pending",
+          "status": "PARTIAL_SOURCE_REVIEW"
+        }
+      ],
+      "review_date": "2026-12-15",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN"
     },
     {
       "id": "Q141",
@@ -1741,35 +2010,62 @@
       "answer": "การซ้อนทับ filament เพิ่มขึ้นในช่วงปกติ",
       "explanation": "sliding filament ทำให้ overlap เพิ่ม",
       "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
-      "locator": "Sliding filament, troponin, ATP detachment, ACh, SR Ca uptake, energy; H-zone exact passage pending",
-      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "locator": "Fig 10.10, lines 39–48: Z lines approach, A band fixed, filament overlap increases.",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
       "calculation": null,
       "final_status": "PENDING",
-      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment.",
+      "source_review_history": [
+        {
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
+          "locator": "Sliding filament, troponin, ATP detachment, ACh, SR Ca uptake, energy; H-zone exact passage pending",
+          "status": "PARTIAL_SOURCE_REVIEW"
+        }
+      ],
+      "review_date": "2026-12-15",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN"
     },
     {
       "id": "Q146",
       "prompt": "ถ้าการปล่อย Ca²⁺ จาก sarcoplasmic reticulum ถูกยับยั้งแม้มีศักย์งาน กล้ามเนื้อโครงร่างจะเป็นอย่างไร",
       "answer": "การหดตัวลดลง",
       "explanation": "Ca²⁺ ใน cytosol ต้องเพิ่มเพื่อเปิดตำแหน่งจับ",
-      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
-      "locator": "Sliding filament, troponin, ATP detachment, ACh, SR Ca uptake, energy; H-zone exact passage pending",
-      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "source": "https://journals.physiology.org/doi/10.1152/ajpcell.00198.2021",
+      "locator": "Introduction: SR calcium release triggers contraction; ATP-dependent SERCA reuptake permits relaxation.",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
       "calculation": null,
       "final_status": "PENDING",
-      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment.",
+      "source_review_history": [
+        {
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
+          "locator": "Sliding filament, troponin, ATP detachment, ACh, SR Ca uptake, energy; H-zone exact passage pending",
+          "status": "PARTIAL_SOURCE_REVIEW"
+        }
+      ],
+      "review_date": "2026-12-15",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN"
     },
     {
       "id": "Q147",
       "prompt": "ระยะคลายตัวของ skeletal muscle ต้องอาศัยกระบวนการใด",
       "answer": "สูบ Ca²⁺ กลับ SR โดยใช้ ATP",
       "explanation": "SERCA ช่วยลด cytosolic Ca²⁺",
-      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
-      "locator": "Sliding filament, troponin, ATP detachment, ACh, SR Ca uptake, energy; H-zone exact passage pending",
-      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "source": "https://journals.physiology.org/doi/10.1152/ajpcell.00198.2021",
+      "locator": "Introduction: SR calcium release triggers contraction; ATP-dependent SERCA reuptake permits relaxation.",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
       "calculation": null,
       "final_status": "PENDING",
-      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment.",
+      "source_review_history": [
+        {
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
+          "locator": "Sliding filament, troponin, ATP detachment, ACh, SR Ca uptake, energy; H-zone exact passage pending",
+          "status": "PARTIAL_SOURCE_REVIEW"
+        }
+      ],
+      "review_date": "2026-12-15",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN"
     },
     {
       "id": "Q148",
@@ -2560,5 +2856,7 @@
       "limits": "Not an empirical model validation or full curriculum/clinical sign-off"
     }
   ],
-  "limits": "Question-specific source key-point screening based on retrieved passages or indexed excerpts, not complete distractor, graph, or curriculum verification; all final statuses pending."
+  "limits": "Cumulative key-point evidence: 33 sources rechecked this turn; 147 retained from prior screening, not all independently reopened. Full distractor and visual academic signoff pending. No final certification.",
+  "prior_candidate": "8e50abaedce350d0b6a62138c9e8938e30ea3854",
+  "latest_review_parent": "2f22ac2ce786f0061798c2032c55faf1ef04a636"
 }

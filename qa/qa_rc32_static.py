@@ -23,7 +23,14 @@ ck('Only thirteen planned edges changed',{x['id'] for x,y in zip(d['links'],a['l
 ck('Exact before and after for thirteen edges',all(next(e for e in a['links'] if e['id']==x['id'])==x['before'] and next(e for e in d['links'] if e['id']==x['id'])==(x['after'] if x['id'] in applied else x['before']) for x in changes))
 ck('Original references retained',all(d['refs'].get(k)==v for k,v in a['refs'].items()))
 ck('All reference IDs resolve',all(k in d['refs'] for x in d['nodes']+d['links'] for k in x['refs']))
-ck('180 exam questions unchanged',extract(h,'questionBank10')==extract(b,'questionBank10') and len(extract(h,'questionBank10'))==180)
+exam_patch=json.loads((R/'audit/rc32/RC32_EXAM_WORDING_PATCH.json').read_text())
+expected_q=extract(b,'questionBank10')
+for change in exam_patch['changes']:
+    row=next(x for x in expected_q if x['id']==change['id'])
+    assert row[change['field']]==change['before']
+    row[change['field']]=change['after']
+ck('180 questions unchanged except exact wording fixes',extract(h,'questionBank10')==expected_q and len(expected_q)==180)
+ck('Exam scoring identity preserved',[(x['id'],x['node'],x['system'],x['options'],x['answer']) for x in expected_q]==[(x['id'],x['node'],x['system'],x['options'],x['answer']) for x in extract(b,'questionBank10')])
 def runtime_shell(s):
     s=re.sub(r'(<script id="dataset" type="application/json">)[\s\S]*?(</script>)',r'\1DATASET\2',s)
     return s.replace('V1.0-RC3.2','V1.0-RC3.1')
@@ -41,14 +48,17 @@ closure=json.loads((R/'audit/rc32/RC32_CLOSURE_PATCH.json').read_text())
 for old_text,new_text in closure['patches']:
     assert expected.count(old_text)==1, 'Closure patch precondition: '+old_text[:100]
     expected=expected.replace(old_text,new_text,1)
+for old_text,new_text in exam_patch['patches']:
+    assert expected.count(old_text)==1
+    expected=expected.replace(old_text,new_text,1)
 ck('Exact approved-scope presentation and controlled follow-up deltas',h==expected)
 ck('Prior runtime shell unchanged except version',runtime_shell(pre)==runtime_shell(b))
 ck('114 unique semantic classification IDs',len([i for group in patch['groups'].values() for i in group])==114 and {i for group in patch['groups'].values() for i in group}==ids)
 ck('Original recovery files byte-identical',not subprocess.check_output(['git','diff','--name-only',BASE,'HEAD','--','audit/recovery'],cwd=R).strip())
 ck('Priority 2 exact set in both overlays',len(ids)==len(t)==len(o)==114 and {x['connection_id'] for x in t}=={x['connection_id'] for x in o}==ids)
 ck('All original final status pending',all(x['final_status']=='PENDING' for x in t))
-ck('RC3.2 cache and title','human-biology-atlas-v1.0-rc3.2-semantic3' in (R/'sw.js').read_text() and '<title>Human Biology Atlas • V1.0-RC3.2</title>' in h)
-ck('Old service worker identical except cache version',(R/'sw.js').read_text().replace('v1.0-rc3.2-semantic3','v1.0-rc3.1')==old('sw.js'))
+ck('RC3.2 cache and title','human-biology-atlas-v1.0-rc3.2-semantic4' in (R/'sw.js').read_text() and '<title>Human Biology Atlas • V1.0-RC3.2</title>' in h)
+ck('Old service worker identical except cache version',(R/'sw.js').read_text().replace('v1.0-rc3.2-semantic4','v1.0-rc3.1')==old('sw.js'))
 ck('Original PWA identity and assets unchanged',not subprocess.check_output(['git','diff','--name-only',BASE,'HEAD','--','manifest.webmanifest','icon-192.png','icon-512.png'],cwd=R).strip())
 # Independent runtime-register validation (historical columns are never rewritten)
 full=read('audit/rc32/CONNECTION_RUNTIME_REGISTER.csv')
