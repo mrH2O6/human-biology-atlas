@@ -1,0 +1,49 @@
+{
+  "parent": "bf601b2dc9e7245faea975c37b0804dddb96e6c5",
+  "release": "HOLD",
+  "baseline": {
+    "run": 49569198237,
+    "artifact": 16895196829,
+    "outer_sha256": "2034268a07ac348f4099dd6660fb02a0adb11b8a9a35058bd5b23b4fbf230f36",
+    "web_sha256": "9a417de3a2824def92fbd8d873c8456f78577ef1c5d0eb91bada2a8e4a787132",
+    "source_sha256": "c88f2f4f287fc03561ad239034872601fd9ec02bd5284112b120b9478453d0cf",
+    "crc": "PASS",
+    "web_source_byte_match": true
+  },
+  "prior_verified": {
+    "connections": 28,
+    "exam": 60,
+    "simulation": 12,
+    "queue_keypoints": 34
+  },
+  "changes": [
+    {
+      "id": "Q015",
+      "status": "PENDING_CI",
+      "source": "https://www.nidcd.nih.gov/health/otosclerosis",
+      "additional": "https://www.ncbi.nlm.nih.gov/books/NBK562205/",
+      "patches": [
+        [
+          "ถ้ากระดูกหูชั้นกลางเคลื่อนผิดปกติ ผลโดยตรงคืออะไร",
+          "ถ้ากระดูกโกลน (stapes) ยึดติดจนสั่นได้น้อยลง ผลโดยตรงที่คาดคืออะไร"
+        ],
+        [
+          "ossicles ส่งแรงสั่นจากแก้วหูสู่หูชั้นใน",
+          "กระดูกหูส่งแรงสั่นจากแก้วหูผ่าน stapes ไปยัง oval window; เมื่อ stapes ยึดติด การส่งแรงสั่นเข้าสู่หูชั้นในจึงลดลง"
+        ]
+      ]
+    },
+    {
+      "id": "n6",
+      "status": "PENDING_CI",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+      "local": {
+        "segment": "M250 264 V288",
+        "path": "M250 222 Q220 241.5 250 261",
+        "marker": "url(#arr)",
+        "semantic": "CAUSAL",
+        "screenshot": "n6.png"
+      }
+    }
+  ]
+}

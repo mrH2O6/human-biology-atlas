@@ -93,9 +93,13 @@ with sync_playwright() as pw:
     n9=pg.evaluate("""()=>({edge:E.n9,detail:document.querySelector('.edgebox').innerText,semantic:document.querySelector('.rc32-semantic').dataset.semantic,path:document.querySelector('[data-edge=n9] .edgevisible')?.getAttribute('d')})""")
     checks['n9 causal wording and visible route']=n9['edge']['label']=='กระตุ้น vesicle fusion' and 'cytosol' in n9['detail'] and 'ไม่ใช่ Ca²⁺ ไหลเข้า vesicle' in n9['detail'] and n9['semantic']=='CAUSAL' and bool(n9['path'])
     pg.locator('#atlas').screenshot(path=str(R/'qa/preview_rc32_n9_fixed.png'))
+    pg.evaluate("()=>{changeView('neuron');go({...state,id:'soma'});if(!arrows)$('toggleEdges').click();showEdge('n6')}")
+    ais=pg.evaluate("""()=>{let p=document.querySelector('[data-edge=n6] .edgevisible');return {label:document.querySelector('.ais-label')?.textContent,segment:document.querySelector('.ais-highlight')?.getAttribute('d'),path:p?.getAttribute('d'),marker:p?.getAttribute('marker-end'),semantic:document.querySelector('.rc32-semantic')?.dataset.semantic,detail:document.querySelector('.edgebox')?.innerText,anchors:[anchors.soma,anchors.axon]}}""")
+    checks['n6 initial segment visible and causal']=ais['label']=='Initial segment' and ais['segment']=='M250 264 V288' and ais['path']=='M250 222 Q220 241.5 250 261' and ais['marker']=='url(#arr)' and ais['semantic']=='CAUSAL' and 'threshold' in ais['detail']
+    pg.locator('#atlas').screenshot(path=str(R/'qa/preview_rc32_n6_initial_segment.png'))
     checks['no page errors']=not errors
     b.close()
-result={'checks':checks,'cycle_states':cycle_states,'enzyme_grid':enzyme_grid,'enzyme_ui':enzyme_ui,'n9':n9,'breath_states':breath_states,'oxygen_grid':oxygen_grid,'muscle_grid':muscle_grid,'lung_legend':lung_legend,'lung_grid':lung_grid,'cardiac_rounding':rounding,'simulations':sims,'errors':errors,'limits':'Chromium actual UI and sample/default/endpoints, not biological certification or exhaustive slider combinations.'}
+result={'checks':checks,'ais':ais,'cycle_states':cycle_states,'enzyme_grid':enzyme_grid,'enzyme_ui':enzyme_ui,'n9':n9,'breath_states':breath_states,'oxygen_grid':oxygen_grid,'muscle_grid':muscle_grid,'lung_legend':lung_legend,'lung_grid':lung_grid,'cardiac_rounding':rounding,'simulations':sims,'errors':errors,'limits':'Chromium actual UI and sample/default/endpoints, not biological certification or exhaustive slider combinations.'}
 (R/'qa/RC32_CLOSURE_RESULTS.json').write_text(json.dumps(result,ensure_ascii=False,indent=2))
 print('CLOSURE QA',len(checks),'PASS',sum(checks.values()),'FAIL',[k for k,v in checks.items() if not v],flush=True)
 assert all(checks.values())
