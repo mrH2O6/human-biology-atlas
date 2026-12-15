@@ -1,0 +1,72 @@
+# RC3.2 — Academic validation, semantic QA and release-gate report
+Date: 2026-12-15 ICT. Scope: Priority 2 only. Baseline RC3.1 main: 168cf9c479beb6c8943d1e7d1697b5b58f8f8099.
+Status: PARTIAL ACADEMIC VALIDATION; RELEASE HOLD. Not a final verified release.
+
+## 1. Academic Validation Report
+Six evidence batches (03–08) read back from GitHub: 12 + 16 + 17 + 9 + 29 + 31 = 114 unique IDs, exact original target set, no extra/missing. Runtime snapshots match current dataset on read-back. All 114 final PENDING. Prior 19 specific evidence flags, 366 remaining initial-review queue and HISTORICAL_STATUS_UNAVAILABLE not erased.
+This checkpoint reopened local 581-page PDF, inspected sensory contact sheet printed pages 177–188 and individual pages 179–181,184–185,187; endocrine sheets 189–201 and 214–230 and individual pages 192–194,196,219,222. Individual printed page +14 = PDF page in these ranges. Batch records distinguish direct, partial and context-only evidence. Not all clauses or all prior batches independently reverified this turn. No full-book reproduction uploaded.
+External references retrieved: OpenStax A&P 2e §§14.1,14.2,17.3,17.7,17.8,27.2; Biology 2e §§36.2–36.5,37.5; NCBI NBK553169, NBK553189, NBK537180, NBK279031, NBK537284, NBK279096, NBK279054; PMC11384998, PMC11172568; PubMed 3667888; DOI 10.1007/s10989-024-10666-y; Nature Metabolism DOI 10.1038/s42255-019-0095-y. A&P §17.10 and old male reproductive URL failed direct retrieval; search excerpts/corroboration used. Locator accuracy and exact clauses still require independent closure. No blanket article or source certification.
+Curriculum: IPST Project 14 M6 book5 topic index chapter 18 (lines 46–56), 20–21 (64–77); myTCAS A-Level 66 Bio blueprint section 3 items 6–8 (58–61). Topic alignment only, not proof of each detail being in TCAS70 questions. CORE/SUPPORT classifications editorial.
+
+## 2. Content Checklist
+- [x] Pin baseline and development branch; no main merge.
+- [x] Preserve 982 nodes / 929 connection IDs / 180 questions / original audit registers, per prior CI.
+- [x] 12 proposed changes implemented, 114 evidence IDs recorded.
+- [x] Record scope and textbook coverage limitations.
+- [ ] Independently close exact clauses, source locators and specific evidence flags.
+- [ ] Final biological geometry, arrow semantics, Thai terminology across all targets.
+- [ ] Full dependent exam/simulation claim verification (including questions not directly linked by node).
+- [ ] Actual device acceptance; final package and explicit owner release approval.
+
+## 3. Semantic QA Report (source-level, not final academic verification)
+### SVG
+Inspected edgePath(), drawEdges(), renderDiagram(). Generic route from source anchor toward target anchor; explicit flowRoutes override it. All rendered edges receive marker-end based on color/feedback rather than semantic class. Risks: i8_027 is spleen part-whole/function but legacy kind blood; i8_054 histamine→vasodilation causal, not physical flow; s1 optical not neural; s14–s19 mechanical; s6–s9 neural relay/convergence; n8–n11 causal/transfer distinction; endocrine secretion edges are production, not organ-to-organ flow. Existing descriptions reduce but do not eliminate visual ambiguity. Do not change legacy kinds/IDs without a separate compatibility plan. Geometry, overlap, actual anatomical placements, and all view-specific directions remain pending. New CI qa_rc32_evidence_svg.py checks record coverage and captures rendered geometry diagnostics across default view selections, flags reverse orientation heuristically; not academic pass and not exhaustive view-state coverage.
+### Exam
+Read full prompt/options/key/explanation for 20 questions selected by target endpoints (from 180 total). First-pass semantic review of keys and explanations, not full source closure. IDs:
+- Q005 cerebellum coordination; key plausible, exact evidence pending.
+- Q006 sympathetic HR increases; Q007 parasympathetic GI motility; consistent with book table p176 and prior nervous evidence.
+- Q008 Ca influx promotes release; consistent with synapse evidence.
+- Q012 rod low light; Q015 ossicles transmit vibration; Q016 cochlea organ of Corti; Q019 concave lens for myopia; Q020 sensory transduction; Q115 foveal cone loss impairs detail/color. Key-point plausible; Q019 optics-specific independent source pending.
+- Q037 afferent constriction lowers GFR, supported by OpenStax A&P §25.7 search excerpt; Q124 vasa recta countercurrent exchange, Biology 2e §41.2 search excerpt.
+- Q058, Q114 CO2 drive/medulla, NCBI NBK482414 and OpenStax §22.3 search passages.
+- Q065 HCl supports pepsin; pepsinogen is zymogen but does not acidify lumen. Q066 secretin; Q067 peristalsis; Q134 reduced bicarbonate decreases duodenal pH. Key-point plausible, source closure pending.
+- Q077 correct answer thoracic duct for left leg; OpenStax §21.1 search passage supports; associated node rightduct8 is comparative distractor, possible misleading study-navigation link; verify UX before modifying.
+- Q112 absolute refractory period: Na channel inactivation, consistent with previous AP evidence.
+No wrong answer key identified in this first-pass set, not an assertion all distractors/all 180 are verified. Endpoint-based selection misses indirect dependencies. Preserve all question IDs and runtime until controlled correction.
+### Simulation
+Read simData calculation code for all 12; static conceptual review only, prior functional test logs separate. 
+1 Action potential: resting→threshold→depolarization→repolarization→after-hyperpolarization sequence consistent, example voltages not universal.
+2 Blood glucose: fasting/postmeal qualitative insulin/glucagon changes; scope normal physiology.
+3 ADH/kidney: increased osmolality increases ADH/water reabsorption, decreases urine volume; model assumes intact renal gradient and fixed volume factors.
+4 Thyroid feedback: increasing T3/T4 reduces TRH/TSH with intact axis; conditional.
+5 Cardiac output: HR×SV/1000 L/min, units correct; independent sliders not physiological prediction.
+6 Breathing: quiet inspiration diaphragm contracts, alveolar pressure below atmosphere; quiet expiration opposite; static schematic. No-flow pressure equality assumes open airway.
+7 Lung volumes: VC, TLC, FRC, IC formulas consistent; RV not directly measured by spirometry.
+8 O2 dissociation: Hill function and increased P50 right shift; illustrative numbers not patient data.
+9 Digestive enzymes: assumed Gaussian curves, optimum values not measured. Keep explicit hypothetical designation.
+10 Immune response: same antigen secondary response generally faster/stronger; invented curve clearly marked hypothetical.
+11 Menstrual cycle: LH surge near midcycle and luteal progesterone rise; relative independent curves, not ovulation prediction; phase classification simplified.
+12 Muscle contraction: constant A band, decreasing I/H, decreasing sarcomere; schematic not measured.
+No new runtime simulation executed this turn yet; independent exact source verification and SVG/graph visual inspection for all remain PENDING. Do not equate code reading or functional tests with semantic validation.
+
+## 4. QA Report
+Verified prior Run 49530067061 at 212e3a48c2c376ec0449e9bb75b04aebb9e03daf: static 20/20, browser regression 2062/2062, learning 53/53, native RC3.1→RC3.2 migration/offline 10/10 = 2145/2145. Synthetic data, Chromium runner, no actual device. Artifact https://github.com/mrH2O6/human-biology-atlas/actions/runs/49530067061/artifacts/16873596109 (not independently extracted).
+New evidence/geometry CI workflow committed c65536b387efd54f92d02aa4e86e146fd9685e05. New results not asserted here until run logs inspected. No runtime changes in this checkpoint.
+
+## 5. Bug Log
+RC32-001 OPEN: 114 evidence rows present; exact claims and source-specific closure incomplete.
+RC32-002 PARTIAL: runtime registry integrity passed prior CI; semantic geometry open.
+RC32-003 OPEN: SVG/exam/simulation semantic review incomplete and real devices untested.
+RC32-004 FIXED previously: stale eight-edge static expectation corrected, twelve-edge CI passed.
+RC32-005 OPEN: historical original evidence unavailable; flags preserved.
+RC32-006 OPEN nonblocking: action Node20 deprecation.
+RC32-007 OPEN: shared marker-end does not encode all relationship classes; i8_027 part-whole legacy blood kind most obvious; i8_054 causal; optical/mechanical cases.
+RC32-008 REVIEW: Q077 link rightduct8 for question whose correct answer is thoracic duct; not a wrong answer key. Verify learning navigation.
+RC32-009 OPEN: new evidence/geometry CI results pending at report creation.
+## 6. Changelog
+2f27beb sensory batch 29 records; 8083c5d status 83/114.
+0e0b6b7 endocrine batch 31; 8bb1b29 status 114/114.
+ad11d67 new evidence+SVG diagnostic script; c65536b workflow integration.
+No app/runtime modifications, no main merge, no release.
+## 7. Release Gate
+HOLD. Full evidence record coverage is not final academic validation. No owner approval requested yet. Complete open evidence and visual/semantic QA, verify latest CI, package/inspect, real-device acceptance, then seek explicit approval. 
