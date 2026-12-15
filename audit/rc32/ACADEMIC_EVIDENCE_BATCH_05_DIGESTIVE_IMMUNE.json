@@ -2,375 +2,796 @@
   {
     "id": "dg7_026",
     "textbook": {
-      "printed_pages_prior_review": "112",
-      "access": "RECOVERED_PRIOR_CHAT_LOCATOR_NOT_REOPENED_THIS_TURN"
+      "printed_pages": [
+        112
+      ],
+      "pdf_pages": [
+        126
+      ],
+      "locator": "Figure 7 swallowing; medullary control not specified",
+      "access": "REOPENED_RENDER_INSPECTED_2026-12-15",
+      "coverage": "GENERAL_CONTEXT_ONLY_EXACT_DETAIL_NOT_LOCATED"
     },
     "academic": {
       "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
-      "locator": "170–174",
-      "access": "PASSAGE_OR_SEARCH_EXCERPT_READ_THIS_TURN"
+      "locator": "Pharyngeal/esophageal phase, lines 170–174",
+      "access": "READ_PAGE_OR_RETRIEVED_PASSAGE_OR_ABSTRACT_2026-12-15",
+      "limitations": "Evidence supports specified key point; not exhaustive claim certification"
     },
     "curriculum": {
       "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "chapter 13 lines 46–52; cross-system chapters as relevant",
       "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
-      "scope_status": "TOPIC_LIST_READ; individual detail not certified"
+      "mytcas_locator": "Section 3 lines 46–65",
+      "scope": "CORE swallowing; SUPPORT brainstem pathway",
+      "scope_status": "TOPIC_LEVEL_ALIGNED_EDITORIAL_TIER_NOT_ITEM_GUARANTEE"
     },
-    "assessment": "Medullary coordination of pharyngeal and esophageal phases; oral initiation voluntary.",
+    "assessment": "Medulla coordinates involuntary phases; oral phase voluntary.",
     "final_status": "PENDING",
     "svg": "PENDING",
     "exam": "PENDING",
-    "simulation": "PENDING"
+    "simulation": "PENDING",
+    "runtime": {
+      "id": "dg7_026",
+      "a": "medulla",
+      "b": "swallow7",
+      "label": "ควบคุมรีเฟล็กซ์",
+      "kind": "nerve",
+      "desc": "เครือข่ายก้านสมองประสานระยะกลืน",
+      "refs": [
+        "DG_MO",
+        "DG_ST",
+        "DG_IN",
+        "DG_B2",
+        "DG_B3"
+      ]
+    },
+    "content_status": "KEY_POINT_SUPPORTED_WITH_LIMITS"
   },
   {
     "id": "dg7_033",
     "textbook": {
-      "printed_pages_prior_review": "113",
-      "access": "RECOVERED_PRIOR_CHAT_LOCATOR_NOT_REOPENED_THIS_TURN"
+      "printed_pages": [
+        113
+      ],
+      "pdf_pages": [
+        127
+      ],
+      "locator": "Enteroendocrine paragraph: gastrin; G-cell subtype not specified",
+      "access": "REOPENED_RENDER_INSPECTED_2026-12-15",
+      "coverage": "GENERAL_CONTEXT_ONLY_EXACT_DETAIL_NOT_LOCATED"
     },
     "academic": {
-      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach",
-      "locator": "55,65",
-      "access": "PASSAGE_OR_SEARCH_EXCERPT_READ_THIS_TURN"
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6715393/",
+      "locator": "Regulation of Gastric Acid Secretion",
+      "access": "READ_PAGE_OR_RETRIEVED_PASSAGE_OR_ABSTRACT_2026-12-15",
+      "limitations": "Evidence supports specified key point; not exhaustive claim certification"
     },
     "curriculum": {
       "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "chapter 13 lines 46–52; cross-system chapters as relevant",
       "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
-      "scope_status": "TOPIC_LIST_READ; individual detail not certified"
+      "mytcas_locator": "Section 3 lines 46–65",
+      "scope": "CORE gastrin; SUPPORT G-cell subtype",
+      "scope_status": "TOPIC_LEVEL_ALIGNED_EDITORIAL_TIER_NOT_ITEM_GUARANTEE"
     },
-    "assessment": "G cells release gastrin; endocrine blood route additionally supported by NCBI NBK537284.",
+    "assessment": "Antral G cells secrete endocrine gastrin.",
     "final_status": "PENDING",
     "svg": "PENDING",
     "exam": "PENDING",
-    "simulation": "PENDING"
+    "simulation": "PENDING",
+    "runtime": {
+      "id": "dg7_033",
+      "a": "gcell7",
+      "b": "gastrin",
+      "label": "หลั่งสู่เลือด",
+      "kind": "blood",
+      "desc": "G cell หลั่ง gastrin",
+      "refs": [
+        "DG_ST",
+        "DG_B2"
+      ]
+    },
+    "content_status": "KEY_POINT_SUPPORTED_WITH_LIMITS"
   },
   {
     "id": "dg7_034",
     "textbook": {
-      "printed_pages_prior_review": "112–113",
-      "access": "RECOVERED_PRIOR_CHAT_LOCATOR_NOT_REOPENED_THIS_TURN"
+      "printed_pages": [
+        112,
+        113
+      ],
+      "pdf_pages": [
+        126,
+        127
+      ],
+      "locator": "Parietal cell HCl and gastrin stimulation; ECL pathway not specified",
+      "access": "REOPENED_RENDER_INSPECTED_2026-12-15",
+      "coverage": "GENERAL_CONTEXT_ONLY_EXACT_DETAIL_NOT_LOCATED"
     },
     "academic": {
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7327232/",
-      "locator": "Figure 2 discussion, stimulatory mediators",
-      "access": "PASSAGE_OR_SEARCH_EXCERPT_READ_THIS_TURN"
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6715393/",
+      "locator": "Regulation of Gastric Acid Secretion",
+      "access": "READ_PAGE_OR_RETRIEVED_PASSAGE_OR_ABSTRACT_2026-12-15",
+      "limitations": "Evidence supports specified key point; not exhaustive claim certification"
     },
     "curriculum": {
       "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "chapter 13 lines 46–52; cross-system chapters as relevant",
       "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
-      "scope_status": "TOPIC_LIST_READ; individual detail not certified"
+      "mytcas_locator": "Section 3 lines 46–65",
+      "scope": "CORE gastrin; SUPPORT receptor/ECL detail",
+      "scope_status": "TOPIC_LEVEL_ALIGNED_EDITORIAL_TIER_NOT_ITEM_GUARANTEE"
     },
-    "assessment": "Direct parietal action and ECL histamine pathway supported.",
+    "assessment": "Gastrin can act directly and via ECL-cell histamine; indirect effect prominent.",
     "final_status": "PENDING",
     "svg": "PENDING",
     "exam": "PENDING",
-    "simulation": "PENDING"
+    "simulation": "PENDING",
+    "runtime": {
+      "id": "dg7_034",
+      "a": "gastrin",
+      "b": "parietal7",
+      "label": "กระตุ้นกรด",
+      "kind": "blood",
+      "desc": "gastrin กระตุ้นกรดโดยตรงและผ่าน histamine จาก ECL cell",
+      "refs": [
+        "DG_ST",
+        "DG_B2"
+      ]
+    },
+    "content_status": "KEY_POINT_SUPPORTED_WITH_LIMITS"
   },
   {
     "id": "dg7_091",
     "textbook": {
-      "printed_pages_prior_review": "114",
-      "access": "RECOVERED_PRIOR_CHAT_LOCATOR_NOT_REOPENED_THIS_TURN"
+      "printed_pages": [
+        114
+      ],
+      "pdf_pages": [
+        128
+      ],
+      "locator": "Small intestine absorption generally; calcitriol not specified",
+      "access": "REOPENED_RENDER_INSPECTED_2026-12-15",
+      "coverage": "GENERAL_CONTEXT_ONLY_EXACT_DETAIL_NOT_LOCATED"
     },
     "academic": {
       "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands",
-      "locator": "38",
-      "access": "PASSAGE_OR_SEARCH_EXCERPT_READ_THIS_TURN"
+      "locator": "Line 38, active vitamin D",
+      "access": "READ_PAGE_OR_RETRIEVED_PASSAGE_OR_ABSTRACT_2026-12-15",
+      "limitations": "Evidence supports specified key point; not exhaustive claim certification"
     },
     "curriculum": {
       "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "chapter 13 lines 46–52; cross-system chapters as relevant",
       "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
-      "scope_status": "TOPIC_LIST_READ; individual detail not certified"
+      "mytcas_locator": "Section 3 lines 46–65",
+      "scope": "CORE calcium homeostasis; SUPPORT intestinal mechanism",
+      "scope_status": "TOPIC_LEVEL_ALIGNED_EDITORIAL_TIER_NOT_ITEM_GUARANTEE"
     },
-    "assessment": "Calcitriol increases intestinal calcium absorption.",
+    "assessment": "Calcitriol increases dietary calcium absorption by intestine.",
     "final_status": "PENDING",
     "svg": "PENDING",
     "exam": "PENDING",
-    "simulation": "PENDING"
+    "simulation": "PENDING",
+    "runtime": {
+      "id": "dg7_091",
+      "a": "calcitriol",
+      "b": "smallint7",
+      "label": "เพิ่มดูด Ca²⁺",
+      "kind": "blood",
+      "desc": "calcitriol เพิ่มการดูดซึมแคลเซียมที่ลำไส้",
+      "refs": [
+        "DG_AB",
+        "DG_B4"
+      ]
+    },
+    "content_status": "KEY_POINT_SUPPORTED_WITH_LIMITS"
   },
   {
     "id": "dg7_095",
     "textbook": {
-      "printed_pages_prior_review": "116",
-      "access": "RECOVERED_PRIOR_CHAT_LOCATOR_NOT_REOPENED_THIS_TURN"
+      "printed_pages": [
+        116
+      ],
+      "pdf_pages": [
+        130
+      ],
+      "locator": "Rectum and sphincters, fig 11; stretch reflex not specified",
+      "access": "REOPENED_RENDER_INSPECTED_2026-12-15",
+      "coverage": "GENERAL_CONTEXT_ONLY_EXACT_DETAIL_NOT_LOCATED"
     },
     "academic": {
-      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
-      "locator": "170",
-      "access": "PASSAGE_OR_SEARCH_EXCERPT_READ_THIS_TURN"
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK539732/",
+      "locator": "Mechanism lines 79–81",
+      "access": "READ_PAGE_OR_RETRIEVED_PASSAGE_OR_ABSTRACT_2026-12-15",
+      "limitations": "Evidence supports specified key point; not exhaustive claim certification"
     },
     "curriculum": {
       "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "chapter 13 lines 46–52; cross-system chapters as relevant",
       "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
-      "scope_status": "TOPIC_LIST_READ; individual detail not certified"
+      "mytcas_locator": "Section 3 lines 46–65",
+      "scope": "CORE defecation; SUPPORT reflex detail",
+      "scope_status": "TOPIC_LEVEL_ALIGNED_EDITORIAL_TIER_NOT_ITEM_GUARANTEE"
     },
-    "assessment": "Rectal stretch triggers defecation reflex.",
+    "assessment": "Rectal distention activates stretch receptors and reflex.",
     "final_status": "PENDING",
     "svg": "PENDING",
     "exam": "PENDING",
-    "simulation": "PENDING"
+    "simulation": "PENDING",
+    "runtime": {
+      "id": "dg7_095",
+      "a": "rectum7",
+      "b": "defec7",
+      "label": "การยืดกระตุ้นรีเฟล็กซ์",
+      "kind": "nerve",
+      "desc": "การยืดไส้ตรงกระตุ้นการขับถ่าย",
+      "refs": [
+        "DG_IN",
+        "DG_B3"
+      ]
+    },
+    "content_status": "KEY_POINT_SUPPORTED_WITH_LIMITS"
   },
   {
     "id": "dg7_097",
     "textbook": {
-      "printed_pages_prior_review": "116",
-      "access": "RECOVERED_PRIOR_CHAT_LOCATOR_NOT_REOPENED_THIS_TURN"
+      "printed_pages": [
+        116
+      ],
+      "pdf_pages": [
+        130
+      ],
+      "locator": "Sphincter anatomy; sacral pathway not specified",
+      "access": "REOPENED_RENDER_INSPECTED_2026-12-15",
+      "coverage": "GENERAL_CONTEXT_ONLY_EXACT_DETAIL_NOT_LOCATED"
     },
     "academic": {
-      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
-      "locator": "170",
-      "access": "PASSAGE_OR_SEARCH_EXCERPT_READ_THIS_TURN"
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8115581/",
+      "locator": "Anatomy/physiology passage on S2–S4 parasympathetic supply; corroboration NBK539732 Mechanism lines 79–81",
+      "access": "READ_PAGE_OR_RETRIEVED_PASSAGE_OR_ABSTRACT_2026-12-15",
+      "limitations": "Evidence supports specified key point; not exhaustive claim certification"
     },
     "curriculum": {
       "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "chapter 13 lines 46–52; cross-system chapters as relevant",
       "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
-      "scope_status": "TOPIC_LIST_READ; individual detail not certified"
+      "mytcas_locator": "Section 3 lines 46–65",
+      "scope": "SUPPORT sacral pathway",
+      "scope_status": "TOPIC_LEVEL_ALIGNED_EDITORIAL_TIER_NOT_ITEM_GUARANTEE"
     },
-    "assessment": "Spinal parasympathetic reflex supported; sacral origin exact passage still pending.",
+    "assessment": "Sacral parasympathetic input facilitates defecation reflex; not sole controller.",
     "final_status": "PENDING",
     "svg": "PENDING",
     "exam": "PENDING",
-    "simulation": "PENDING"
+    "simulation": "PENDING",
+    "runtime": {
+      "id": "dg7_097",
+      "a": "para",
+      "b": "defec7",
+      "label": "ช่วยรีเฟล็กซ์",
+      "kind": "nerve",
+      "desc": "parasympathetic จาก sacral spinal cord ส่งเสริมการขับถ่าย",
+      "refs": [
+        "DG_IN",
+        "DG_B3"
+      ]
+    },
+    "content_status": "KEY_POINT_SUPPORTED_WITH_LIMITS"
   },
   {
     "id": "dg7_101",
     "textbook": {
-      "printed_pages_prior_review": "112",
-      "access": "RECOVERED_PRIOR_CHAT_LOCATOR_NOT_REOPENED_THIS_TURN"
+      "printed_pages": [
+        112
+      ],
+      "pdf_pages": [
+        126
+      ],
+      "locator": "Esophageal peristalsis paragraph; intrinsic circuit not specified",
+      "access": "REOPENED_RENDER_INSPECTED_2026-12-15",
+      "coverage": "GENERAL_CONTEXT_ONLY_EXACT_DETAIL_NOT_LOCATED"
     },
     "academic": {
       "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-2-digestive-system-processes-and-regulation",
-      "locator": "130",
-      "access": "PASSAGE_OR_SEARCH_EXCERPT_READ_THIS_TURN"
+      "locator": "Neural controls, nerve plexuses and muscle stimulation passage",
+      "access": "READ_PAGE_OR_RETRIEVED_PASSAGE_OR_ABSTRACT_2026-12-15",
+      "limitations": "Evidence supports specified key point; not exhaustive claim certification"
     },
     "curriculum": {
       "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "chapter 13 lines 46–52; cross-system chapters as relevant",
       "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
-      "scope_status": "TOPIC_LIST_READ; individual detail not certified"
+      "mytcas_locator": "Section 3 lines 46–65",
+      "scope": "CORE peristalsis; SUPPORT ENS detail",
+      "scope_status": "TOPIC_LEVEL_ALIGNED_EDITORIAL_TIER_NOT_ITEM_GUARANTEE"
     },
-    "assessment": "Intrinsic plexuses coordinate local peristalsis.",
+    "assessment": "Local enteric circuits coordinate peristalsis; extrinsic regulation also occurs.",
     "final_status": "PENDING",
     "svg": "PENDING",
     "exam": "PENDING",
-    "simulation": "PENDING"
+    "simulation": "PENDING",
+    "runtime": {
+      "id": "dg7_101",
+      "a": "ens7",
+      "b": "peristalsis7",
+      "label": "ควบคุมการเคลื่อนไหว",
+      "kind": "nerve",
+      "desc": "วงจรเฉพาะที่ประสานกล้ามเนื้อ",
+      "refs": [
+        "DG_REG",
+        "DG_ST",
+        "DG_LI"
+      ]
+    },
+    "content_status": "KEY_POINT_SUPPORTED_WITH_LIMITS"
   },
   {
     "id": "dg7_115",
     "textbook": {
-      "printed_pages_prior_review": "118,133",
-      "access": "RECOVERED_PRIOR_CHAT_LOCATOR_NOT_REOPENED_THIS_TURN"
+      "printed_pages": [
+        118,
+        133
+      ],
+      "pdf_pages": [
+        132,
+        147
+      ],
+      "locator": "Figure 12 chylomicrons enter lacteal; lymphatic return paragraph",
+      "access": "REOPENED_RENDER_INSPECTED_2026-12-15",
+      "coverage": "DIRECT_KEY_POINT"
     },
     "academic": {
       "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
-      "locator": "57–60",
-      "access": "PASSAGE_OR_SEARCH_EXCERPT_READ_THIS_TURN"
+      "locator": "Lines 57–58, intestinal trunk and thoracic duct",
+      "access": "READ_PAGE_OR_RETRIEVED_PASSAGE_OR_ABSTRACT_2026-12-15",
+      "limitations": "Evidence supports specified key point; not exhaustive claim certification"
     },
     "curriculum": {
       "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "chapter 13 lines 46–52; cross-system chapters as relevant",
       "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
-      "scope_status": "TOPIC_LIST_READ; individual detail not certified"
+      "mytcas_locator": "Section 3 lines 46–65",
+      "scope": "CORE lymphatic return",
+      "scope_status": "TOPIC_LEVEL_ALIGNED_EDITORIAL_TIER_NOT_ITEM_GUARANTEE"
     },
-    "assessment": "Intestinal lymph returns through thoracic duct to venous circulation.",
+    "assessment": "Intestinal lymph normally returns to left venous circulation through thoracic duct.",
     "final_status": "PENDING",
     "svg": "PENDING",
     "exam": "PENDING",
-    "simulation": "PENDING"
+    "simulation": "PENDING",
+    "runtime": {
+      "id": "dg7_115",
+      "a": "venangle7",
+      "b": "blood5",
+      "label": "เข้าสู่ระบบเลือด",
+      "kind": "blood",
+      "desc": "น้ำเหลืองกลับเข้าสู่ venous blood",
+      "refs": [
+        "DG_AB",
+        "DG_LI",
+        "DG_B4",
+        "DG_LY"
+      ]
+    },
+    "content_status": "KEY_POINT_SUPPORTED_WITH_LIMITS"
   },
   {
     "id": "i8_013",
     "textbook": {
-      "printed_pages_prior_review": "133",
-      "access": "RECOVERED_PRIOR_CHAT_LOCATOR_NOT_REOPENED_THIS_TURN"
+      "printed_pages": [
+        133
+      ],
+      "pdf_pages": [
+        147
+      ],
+      "locator": "Return to subclavian vein; precise right venous angle not specified",
+      "access": "REOPENED_RENDER_INSPECTED_2026-12-15",
+      "coverage": "GENERAL_CONTEXT_ONLY_EXACT_DETAIL_NOT_LOCATED"
     },
     "academic": {
-      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
-      "locator": "57–60, figure 21.4",
-      "access": "PASSAGE_OR_SEARCH_EXCERPT_READ_THIS_TURN"
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK532885/",
+      "locator": "Right venous angle at IJV/subclavian confluence; variation corroboration PMID 39206618",
+      "access": "READ_PAGE_OR_RETRIEVED_PASSAGE_OR_ABSTRACT_2026-12-15",
+      "limitations": "Evidence supports specified key point; not exhaustive claim certification"
     },
     "curriculum": {
       "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "chapters 15–16, lines 61–73",
       "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
-      "scope_status": "TOPIC_LIST_READ; individual detail not certified"
+      "mytcas_locator": "Section 3 lines 46–65",
+      "scope": "CORE lymph return; SUPPORT precise junction",
+      "scope_status": "TOPIC_LEVEL_ALIGNED_EDITORIAL_TIER_NOT_ITEM_GUARANTEE"
     },
-    "assessment": "Right duct return supported; precise venous angle and variation pending.",
+    "assessment": "Typical right lymphatic duct termination at right venous angle, not invariant.",
     "final_status": "PENDING",
     "svg": "PENDING",
     "exam": "PENDING",
-    "simulation": "PENDING"
+    "simulation": "PENDING",
+    "runtime": {
+      "id": "i8_013",
+      "a": "rightduct8",
+      "b": "rightangle8",
+      "label": "คืนสู่เลือด",
+      "kind": "blood",
+      "desc": "ท่อน้ำเหลืองขวาเปิดบริเวณมุมหลอดเลือดดำขวาโดยทั่วไป",
+      "refs": [
+        "I8L"
+      ]
+    },
+    "content_status": "KEY_POINT_SUPPORTED_WITH_LIMITS"
   },
   {
     "id": "i8_014",
     "textbook": {
-      "printed_pages_prior_review": "133",
-      "access": "RECOVERED_PRIOR_CHAT_LOCATOR_NOT_REOPENED_THIS_TURN"
+      "printed_pages": [
+        133
+      ],
+      "pdf_pages": [
+        147
+      ],
+      "locator": "Lymphatic return to subclavian vein paragraph",
+      "access": "REOPENED_RENDER_INSPECTED_2026-12-15",
+      "coverage": "DIRECT_KEY_POINT"
     },
     "academic": {
       "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
-      "locator": "57–60",
-      "access": "PASSAGE_OR_SEARCH_EXCERPT_READ_THIS_TURN"
+      "locator": "Lines 57–58",
+      "access": "READ_PAGE_OR_RETRIEVED_PASSAGE_OR_ABSTRACT_2026-12-15",
+      "limitations": "Evidence supports specified key point; not exhaustive claim certification"
     },
     "curriculum": {
       "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "chapters 15–16, lines 61–73",
       "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
-      "scope_status": "TOPIC_LIST_READ; individual detail not certified"
+      "mytcas_locator": "Section 3 lines 46–65",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_ALIGNED_EDITORIAL_TIER_NOT_ITEM_GUARANTEE"
     },
-    "assessment": "Lymph returns to venous circulation.",
+    "assessment": "Right venous angle already part of venous circulation; conceptual continuation.",
     "final_status": "PENDING",
     "svg": "PENDING",
     "exam": "PENDING",
-    "simulation": "PENDING"
+    "simulation": "PENDING",
+    "runtime": {
+      "id": "i8_014",
+      "a": "rightangle8",
+      "b": "blood5",
+      "label": "คืนสู่เลือด",
+      "kind": "blood",
+      "desc": "น้ำเหลืองกลับสู่ระบบไหลเวียนเลือดดำ",
+      "refs": [
+        "I8L"
+      ]
+    },
+    "content_status": "KEY_POINT_SUPPORTED_WITH_LIMITS"
   },
   {
     "id": "i8_025",
     "textbook": {
-      "printed_pages_prior_review": "133",
-      "access": "RECOVERED_PRIOR_CHAT_LOCATOR_NOT_REOPENED_THIS_TURN"
+      "printed_pages": [
+        133
+      ],
+      "pdf_pages": [
+        147
+      ],
+      "locator": "Spleen listed as lymphoid tissue; antigen surveillance not detailed",
+      "access": "REOPENED_RENDER_INSPECTED_2026-12-15",
+      "coverage": "GENERAL_CONTEXT_ONLY_EXACT_DETAIL_NOT_LOCATED"
     },
     "academic": {
       "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
-      "locator": "146–149",
-      "access": "PASSAGE_OR_SEARCH_EXCERPT_READ_THIS_TURN"
+      "locator": "Lines 142–146",
+      "access": "READ_PAGE_OR_RETRIEVED_PASSAGE_OR_ABSTRACT_2026-12-15",
+      "limitations": "Evidence supports specified key point; not exhaustive claim certification"
     },
     "curriculum": {
       "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "chapters 15–16, lines 61–73",
       "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
-      "scope_status": "TOPIC_LIST_READ; individual detail not certified"
+      "mytcas_locator": "Section 3 lines 46–65",
+      "scope": "CORE spleen role; SUPPORT antigen surveillance",
+      "scope_status": "TOPIC_LEVEL_ALIGNED_EDITORIAL_TIER_NOT_ITEM_GUARANTEE"
     },
-    "assessment": "Blood-borne antigen surveillance supported.",
+    "assessment": "Spleen filters blood and responds to blood-borne pathogens.",
     "final_status": "PENDING",
     "svg": "PENDING",
     "exam": "PENDING",
-    "simulation": "PENDING"
+    "simulation": "PENDING",
+    "runtime": {
+      "id": "i8_025",
+      "a": "blood5",
+      "b": "spleen8",
+      "label": "กรองเลือด",
+      "kind": "blood",
+      "desc": "ม้ามเฝ้าระวังแอนติเจนที่มากับเลือด",
+      "refs": [
+        "I8L"
+      ]
+    },
+    "content_status": "KEY_POINT_SUPPORTED_WITH_LIMITS"
   },
   {
     "id": "i8_027",
     "textbook": {
-      "printed_pages_prior_review": "133",
-      "access": "RECOVERED_PRIOR_CHAT_LOCATOR_NOT_REOPENED_THIS_TURN"
+      "printed_pages": [
+        133
+      ],
+      "pdf_pages": [
+        147
+      ],
+      "locator": "Spleen listed; red pulp not detailed",
+      "access": "REOPENED_RENDER_INSPECTED_2026-12-15",
+      "coverage": "GENERAL_CONTEXT_ONLY_EXACT_DETAIL_NOT_LOCATED"
     },
     "academic": {
-      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
-      "locator": "147–149",
-      "access": "PASSAGE_OR_SEARCH_EXCERPT_READ_THIS_TURN"
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK537307/",
+      "locator": "Red pulp filtration and macrophage recycling of aged/damaged RBC; corroboration OpenStax §21.1 lines 147–149",
+      "access": "READ_PAGE_OR_RETRIEVED_PASSAGE_OR_ABSTRACT_2026-12-15",
+      "limitations": "Evidence supports specified key point; not exhaustive claim certification"
     },
     "curriculum": {
       "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "chapters 15–16, lines 61–73",
       "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
-      "scope_status": "TOPIC_LIST_READ; individual detail not certified"
+      "mytcas_locator": "Section 3 lines 46–65",
+      "scope": "SUPPORT red pulp",
+      "scope_status": "TOPIC_LEVEL_ALIGNED_EDITORIAL_TIER_NOT_ITEM_GUARANTEE"
     },
-    "assessment": "Red pulp macrophages and blood filtration supported; senescent RBC detail and visual relationship pending.",
+    "assessment": "Part-whole and filtration supported; legacy blood kind may mislead in graph.",
     "final_status": "PENDING",
     "svg": "PENDING",
     "exam": "PENDING",
-    "simulation": "PENDING"
+    "simulation": "PENDING",
+    "runtime": {
+      "id": "i8_027",
+      "a": "spleen8",
+      "b": "redpulp8",
+      "label": "มี red pulp กรองเลือด",
+      "kind": "blood",
+      "desc": "red pulp เป็นส่วนประกอบของม้าม มี macrophages และช่วยกรองเลือดรวมถึงกำจัดเม็ดเลือดแดงเสื่อมสภาพ; ลูกศรแสดงส่วนประกอบและหน้าที่ ไม่ใช่การไหลระหว่างอวัยวะ",
+      "refs": [
+        "I8L",
+        "RC32_i8_027"
+      ]
+    },
+    "content_status": "KEY_POINT_SUPPORTED_WITH_LIMITS"
   },
   {
     "id": "i8_054",
     "textbook": {
-      "printed_pages_prior_review": "137",
-      "access": "RECOVERED_PRIOR_CHAT_LOCATOR_NOT_REOPENED_THIS_TURN"
+      "printed_pages": [
+        137
+      ],
+      "pdf_pages": [
+        151
+      ],
+      "locator": "Inflammation paragraph and figure 3: histamine and vasodilation",
+      "access": "REOPENED_RENDER_INSPECTED_2026-12-15",
+      "coverage": "DIRECT_KEY_POINT"
     },
     "academic": {
       "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response",
-      "locator": "110–117",
-      "access": "PASSAGE_OR_SEARCH_EXCERPT_READ_THIS_TURN"
+      "locator": "Lines 110–117",
+      "access": "READ_PAGE_OR_RETRIEVED_PASSAGE_OR_ABSTRACT_2026-12-15",
+      "limitations": "Evidence supports specified key point; not exhaustive claim certification"
     },
     "curriculum": {
       "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "chapters 15–16, lines 61–73",
       "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
-      "scope_status": "TOPIC_LIST_READ; individual detail not certified"
+      "mytcas_locator": "Section 3 lines 46–65",
+      "scope": "CORE inflammation",
+      "scope_status": "TOPIC_LEVEL_ALIGNED_EDITORIAL_TIER_NOT_ITEM_GUARANTEE"
     },
-    "assessment": "Local vasodilation and increased flow supported.",
+    "assessment": "Histamine increases local vessel diameter and blood flow; separate permeability effect.",
     "final_status": "PENDING",
     "svg": "PENDING",
     "exam": "PENDING",
-    "simulation": "PENDING"
+    "simulation": "PENDING",
+    "runtime": {
+      "id": "i8_054",
+      "a": "histamine8",
+      "b": "vasodil8",
+      "label": "ขยายหลอดเลือด",
+      "kind": "blood",
+      "desc": "histamine ช่วยเพิ่มการไหลเวียนเฉพาะที่",
+      "refs": [
+        "I8N"
+      ]
+    },
+    "content_status": "KEY_POINT_SUPPORTED_WITH_LIMITS"
   },
   {
     "id": "dg7_089",
     "textbook": {
-      "printed_pages_prior_review": "114,118",
-      "access": "RECOVERED_PRIOR_CHAT_LOCATOR_NOT_REOPENED_THIS_TURN"
+      "printed_pages": [
+        114,
+        118
+      ],
+      "pdf_pages": [
+        128,
+        132
+      ],
+      "locator": "Bile salts and emulsification, fig 12; portal recycling not specified",
+      "access": "REOPENED_RENDER_INSPECTED_2026-12-15",
+      "coverage": "GENERAL_CONTEXT_ONLY_EXACT_DETAIL_NOT_LOCATED"
     },
     "academic": {
-      "url": null,
-      "locator": "",
-      "access": "PENDING"
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK470209/",
+      "locator": "Introduction, ileal reabsorption and portal circulation",
+      "access": "READ_PAGE_OR_RETRIEVED_PASSAGE_OR_ABSTRACT_2026-12-15",
+      "limitations": "Evidence supports specified key point; not exhaustive claim certification"
     },
     "curriculum": {
       "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "chapter 13 lines 46–52; cross-system chapters as relevant",
       "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
-      "scope_status": "TOPIC_LIST_READ; individual detail not certified"
+      "mytcas_locator": "Section 3 lines 46–65",
+      "scope": "SUPPORT enterohepatic recycling",
+      "scope_status": "TOPIC_LEVEL_ALIGNED_EDITORIAL_TIER_NOT_ITEM_GUARANTEE"
     },
-    "assessment": "Bile acid portal recycling exact external passage pending.",
+    "assessment": "Most bile acids return through portal blood; do not imply all are recycled.",
     "final_status": "PENDING",
     "svg": "PENDING",
     "exam": "PENDING",
-    "simulation": "PENDING"
+    "simulation": "PENDING",
+    "runtime": {
+      "id": "dg7_089",
+      "a": "bilecycle7",
+      "b": "portal5",
+      "label": "ลำเลียงกลับตับ",
+      "kind": "blood",
+      "desc": "เกลือน้ำดีกลับตับทาง portal blood",
+      "refs": [
+        "DG_AB",
+        "DG_B4"
+      ]
+    },
+    "content_status": "KEY_POINT_SUPPORTED_WITH_LIMITS"
   },
   {
     "id": "dg7_100",
     "textbook": {
-      "printed_pages_prior_review": "112,116",
-      "access": "RECOVERED_PRIOR_CHAT_LOCATOR_NOT_REOPENED_THIS_TURN"
+      "printed_pages": [
+        112,
+        116
+      ],
+      "pdf_pages": [
+        126,
+        130
+      ],
+      "locator": "Motility and sphincters; sympathetic modulation not specified",
+      "access": "REOPENED_RENDER_INSPECTED_2026-12-15",
+      "coverage": "GENERAL_CONTEXT_ONLY_EXACT_DETAIL_NOT_LOCATED"
     },
     "academic": {
-      "url": null,
-      "locator": "",
-      "access": "PENDING"
+      "url": "https://openstax.org/books/anatomy-and-physiology/pages/23-1-overview-of-the-digestive-system",
+      "locator": "Extrinsic innervations paragraph",
+      "access": "READ_PAGE_OR_RETRIEVED_PASSAGE_OR_ABSTRACT_2026-12-15",
+      "limitations": "Evidence supports specified key point; not exhaustive claim certification"
     },
     "curriculum": {
       "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "chapter 13 lines 46–52; cross-system chapters as relevant",
       "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
-      "scope_status": "TOPIC_LIST_READ; individual detail not certified"
+      "mytcas_locator": "Section 3 lines 46–65",
+      "scope": "CORE ANS concept; SUPPORT ENS detail",
+      "scope_status": "TOPIC_LEVEL_ALIGNED_EDITORIAL_TIER_NOT_ITEM_GUARANTEE"
     },
-    "assessment": "Sympathetic inhibition exact external passage pending.",
+    "assessment": "Sympathetic activation generally reduces GI secretion/motility by restricting enteric neurons.",
     "final_status": "PENDING",
     "svg": "PENDING",
     "exam": "PENDING",
-    "simulation": "PENDING"
+    "simulation": "PENDING",
+    "runtime": {
+      "id": "dg7_100",
+      "a": "sym",
+      "b": "ens7",
+      "label": "ปรับการทำงาน",
+      "kind": "nerve",
+      "desc": "sympathetic มักลดการเคลื่อนไหวและการหลั่ง",
+      "refs": [
+        "DG_REG",
+        "DG_ST",
+        "DG_LI"
+      ]
+    },
+    "content_status": "KEY_POINT_SUPPORTED_WITH_LIMITS"
   },
   {
     "id": "dg7_102",
     "textbook": {
-      "printed_pages_prior_review": "114",
-      "access": "RECOVERED_PRIOR_CHAT_LOCATOR_NOT_REOPENED_THIS_TURN"
+      "printed_pages": [
+        114
+      ],
+      "pdf_pages": [
+        128
+      ],
+      "locator": "Small intestine morphology; ENS segmentation not specified",
+      "access": "REOPENED_RENDER_INSPECTED_2026-12-15",
+      "coverage": "GENERAL_CONTEXT_ONLY_EXACT_DETAIL_NOT_LOCATED"
     },
     "academic": {
-      "url": null,
-      "locator": "",
-      "access": "PENDING"
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-2-digestive-system-processes-and-regulation",
+      "locator": "Neural controls, nerve plexuses and muscle stimulation passage",
+      "access": "READ_PAGE_OR_RETRIEVED_PASSAGE_OR_ABSTRACT_2026-12-15",
+      "limitations": "Evidence supports specified key point; not exhaustive claim certification"
     },
     "curriculum": {
       "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "chapter 13 lines 46–52; cross-system chapters as relevant",
       "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
-      "scope_status": "TOPIC_LIST_READ; individual detail not certified"
+      "mytcas_locator": "Section 3 lines 46–65",
+      "scope": "CORE mixing; SUPPORT ENS detail",
+      "scope_status": "TOPIC_LEVEL_ALIGNED_EDITORIAL_TIER_NOT_ITEM_GUARANTEE"
     },
-    "assessment": "ENS coordination of segmentation exact passage pending.",
+    "assessment": "Enteric neural regulation participates in mixing contractions; smooth muscle/pacemaker contributions not excluded.",
     "final_status": "PENDING",
     "svg": "PENDING",
     "exam": "PENDING",
-    "simulation": "PENDING"
+    "simulation": "PENDING",
+    "runtime": {
+      "id": "dg7_102",
+      "a": "ens7",
+      "b": "segmentation7",
+      "label": "ควบคุมการคลุก",
+      "kind": "nerve",
+      "desc": "ENS ประสานการบีบคลุก",
+      "refs": [
+        "DG_REG",
+        "DG_ST",
+        "DG_LI"
+      ]
+    },
+    "content_status": "KEY_POINT_SUPPORTED_WITH_LIMITS"
   },
   {
     "id": "dg7_112",
     "textbook": {
-      "printed_pages_prior_review": "114",
-      "access": "RECOVERED_PRIOR_CHAT_LOCATOR_NOT_REOPENED_THIS_TURN"
+      "printed_pages": [
+        114
+      ],
+      "pdf_pages": [
+        128
+      ],
+      "locator": "Chyme and intestine; CCK effect on emptying not specified",
+      "access": "REOPENED_RENDER_INSPECTED_2026-12-15",
+      "coverage": "GENERAL_CONTEXT_ONLY_EXACT_DETAIL_NOT_LOCATED"
     },
     "academic": {
-      "url": null,
-      "locator": "",
-      "access": "PENDING"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3949984/",
+      "locator": "Human study abstract, physiological CCK delayed gastric emptying; corroboration PMID 8843769",
+      "access": "READ_PAGE_OR_RETRIEVED_PASSAGE_OR_ABSTRACT_2026-12-15",
+      "limitations": "Evidence supports specified key point; not exhaustive claim certification"
     },
     "curriculum": {
       "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "chapter 13 lines 46–52; cross-system chapters as relevant",
       "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
-      "scope_status": "TOPIC_LIST_READ; individual detail not certified"
+      "mytcas_locator": "Section 3 lines 46–65",
+      "scope": "SUPPORT",
+      "scope_status": "TOPIC_LEVEL_ALIGNED_EDITORIAL_TIER_NOT_ITEM_GUARANTEE"
     },
-    "assessment": "CCK slowing gastric emptying exact passage pending.",
+    "assessment": "CCK slows gastric emptying; no quantitative claim.",
     "final_status": "PENDING",
     "svg": "PENDING",
     "exam": "PENDING",
-    "simulation": "PENDING"
+    "simulation": "PENDING",
+    "runtime": {
+      "id": "dg7_112",
+      "a": "cck",
+      "b": "stomach7n",
+      "label": "ชะลอการระบาย",
+      "kind": "blood",
+      "desc": "CCK ช่วยชะลอ gastric emptying",
+      "refs": [
+        "DG_REG",
+        "DG_ST",
+        "DG_LI"
+      ]
+    },
+    "content_status": "KEY_POINT_SUPPORTED_WITH_LIMITS"
   }
 ]
