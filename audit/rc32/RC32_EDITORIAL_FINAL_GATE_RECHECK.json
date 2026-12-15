@@ -1,0 +1,189 @@
+{
+  "parent": "7dcbf2387354a75b54b657e056e442b91a4243b2",
+  "editorial_changes": [
+    {
+      "id": "Q028",
+      "field": "prompt",
+      "before": "เมื่อ aldosterone เพิ่มขึ้นที่ท่อไต ผลที่คาดคืออะไร",
+      "after": "เมื่อ aldosterone ออกฤทธิ์เพิ่มขึ้นที่ท่อหน่วยไตส่วนปลาย (distal nephron) ผลโดยตรงที่คาดคืออะไร"
+    },
+    {
+      "id": "Q028",
+      "field": "explanation",
+      "before": "aldosterone เพิ่มการขนส่ง Na⁺ และ K⁺ ใน distal nephron",
+      "after": "Aldosterone ส่งเสริมการดูดกลับ Na⁺ และการหลั่ง K⁺ เข้าสู่ช่องภายในท่อหน่วยไตส่วนปลาย โดยเฉพาะ principal cells ใน collecting duct ไม่ใช่ท่อไต (ureter)"
+    },
+    {
+      "id": "Q033",
+      "field": "prompt",
+      "before": "ส่วน descending limb ของ loop of Henle มีคุณสมบัติเด่นใด",
+      "after": "ท่อขาลงส่วนบาง (thin descending limb) ของ loop of Henle ในแบบจำลองหน่วยไตทั่วไป มีคุณสมบัติเด่นใด"
+    },
+    {
+      "id": "Q033",
+      "field": "explanation",
+      "before": "น้ำออกตาม gradient ของ medulla",
+      "after": "บริเวณท่อขาลงส่วนบางที่ยอมให้น้ำผ่านได้ดี น้ำออกด้วย osmosis ตามความแตกต่างของความเข้มข้นระหว่างของเหลวในท่อกับเนื้อไตชั้นใน (medulla)"
+    },
+    {
+      "id": "Q044",
+      "field": "options",
+      "before": [
+        "เปิด aortic valve ขณะเติมเลือด",
+        "ให้ atria ส่งเลือดลง ventricles ก่อนหดตัว",
+        "ให้ ventricles หดก่อน atria",
+        "หยุดเลือดไปปอด",
+        "ลดจำนวนเม็ดเลือดแดง"
+      ],
+      "after": [
+        "เปิด aortic valve ขณะเติมเลือด",
+        "ให้ atria หดตัวส่งเลือดลง ventricles ก่อนที่ ventricles จะหดตัว",
+        "ให้ ventricles หดก่อน atria",
+        "หยุดเลือดไปปอด",
+        "ลดจำนวนเม็ดเลือดแดง"
+      ]
+    },
+    {
+      "id": "Q044",
+      "field": "explanation",
+      "before": "delay ช่วยประสานลำดับการหด",
+      "after": "การหน่วงสัญญาณไฟฟ้าที่ AV node ช่วยให้การหดตัวของ atria ส่งเลือดลง ventricles เสร็จก่อนเริ่มการหดตัวของ ventricles"
+    },
+    {
+      "id": "Q132",
+      "field": "prompt",
+      "before": "เมื่อสิ้นสุดการหายใจเข้าปกติและไม่มีการไหลของอากาศ ความดันถุงลมเทียบกับบรรยากาศเป็นอย่างไร",
+      "after": "เมื่อสิ้นสุดการหายใจเข้าปกติ ทางเดินหายใจเปิดและไม่มีการไหลของอากาศ ความดันถุงลมเทียบกับบรรยากาศเป็นอย่างไร"
+    },
+    {
+      "id": "Q132",
+      "field": "explanation",
+      "before": "ไม่มี pressure gradient จึงไม่มีการไหล ณ จุดนั้น",
+      "after": "เมื่อทางเดินหายใจเปิดและความดันสมดุล ณ จุดสิ้นสุดการหายใจเข้า ความดันถุงลมเท่ากับความดันบรรยากาศ (ความดันเกจเป็นศูนย์ ไม่ใช่ความดันสัมบูรณ์เป็นศูนย์)"
+    }
+  ],
+  "exam_evidence": [
+    {
+      "id": "Q028",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+      "locator": "Table 25.5; principal cells and aldosterone, lines 138, 150–154; IPST M5 book4 chapter17; Biology printed p199 adrenal cortex (context)",
+      "rationale": "Aldosterone increases distal Na recovery and promotes K secretion; not cessation of filtration, immediate erythropoiesis, reduced Na recovery or obligatory suppression of K excretion. EPO/filtration distractors still need separate direct sources.",
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q033",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+      "locator": "Table 25.5; Descending Loop, lines 108–113; Biology printed pp103–104 (PDF117–118), nephron figure; IPST chapter17",
+      "rationale": "Water-permeable descending thin segment permits osmosis; thick ascending mechanism is not identical. ADH/insulin source and bladder distractors require separate direct citations; regional heterogeneity not represented by this school-level model.",
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q044",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+      "locator": "Fig 19.19 and AV Node, lines 62–74; Biology printed pp124–125 (PDF138–139); IPST chapter15 heart",
+      "rationale": "AV delay permits atrial emptying before ventricular contraction. Opposite sequence contradicted by source; valve timing, pulmonary-flow and RBC distractors need separate source clauses.",
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q132",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+      "locator": "Pressure Relationships lines 49–54; Biology printed pp149–150 (PDF163–164), general mechanics; IPST chapter14",
+      "rationale": "Open airway at equilibrium makes alveolar pressure equal atmosphere, not pleural pressure or absolute zero; always-higher/lower are false under stated premise. All options conceptually and directly supported by this passage; final curriculum/retest pending.",
+      "final_status": "PENDING"
+    }
+  ],
+  "queue_inventory": {
+    "count": 366,
+    "original_priority_counts": {
+      "3 — other relation": 251,
+      "3 — inferred by complement; original priority row missing": 115
+    },
+    "legacy_kind_counts": {
+      "effect": 366
+    },
+    "reviewed_key_point_rows": [
+      {
+        "id": "e104",
+        "locator": "OpenStax A&P 17.9 lines 39–42",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+        "finding": "Somatostatin suppresses glucagon release; local paracrine aspect needs explicit source.",
+        "priority": "3 — other relation",
+        "final_status": "PENDING",
+        "scope": "KEY_POINT_ONLY"
+      },
+      {
+        "id": "e105",
+        "locator": "OpenStax A&P 17.9 lines 39–42",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+        "finding": "Somatostatin suppresses insulin release; local paracrine aspect needs explicit source.",
+        "priority": "3 — other relation",
+        "final_status": "PENDING",
+        "scope": "KEY_POINT_ONLY"
+      },
+      {
+        "id": "e115",
+        "locator": "OpenStax A&P 17.2 lines 68–71, 90–99",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones",
+        "finding": "Water-soluble peptide/protein hormone membrane receptor mechanism supported at key-point level.",
+        "priority": "3 — other relation",
+        "final_status": "PENDING",
+        "scope": "KEY_POINT_ONLY"
+      },
+      {
+        "id": "e116",
+        "locator": "OpenStax A&P 17.2 lines 82–89",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones",
+        "finding": "Canonical steroid intracellular receptor mechanism supported.",
+        "priority": "3 — other relation",
+        "final_status": "PENDING",
+        "scope": "KEY_POINT_ONLY"
+      },
+      {
+        "id": "e117",
+        "locator": "OpenStax A&P 17.2 lines 82–86",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones",
+        "finding": "Nuclear thyroid receptor supported generally; T3-specific wording requires additional direct source.",
+        "priority": "3 — other relation",
+        "final_status": "PENDING",
+        "scope": "KEY_POINT_ONLY"
+      }
+    ],
+    "remaining_not_independently_reviewed": 361
+  },
+  "textbook": {
+    "file": "ปลาหมึก Biology_.pdf",
+    "pages": 581,
+    "rendered_printed_pages": [
+      103,
+      104,
+      124,
+      125,
+      149,
+      150,
+      151,
+      199
+    ],
+    "note": "Actual local PDF opened, selected page images inspected; not whole-book review."
+  },
+  "curriculum": {
+    "source": "https://mytcas.com/blueprint/a-level-66-bio/",
+    "ipst": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+    "scope": "Topic-level mapping only for these four questions; detailed CORE/SUPPORT pending."
+  },
+  "anatomy": {
+    "final_verified": 0,
+    "previous_total": 114,
+    "new_visual_review": 0
+  },
+  "simulation": {
+    "final_verified": 0,
+    "previous_total": 12,
+    "new_state_review": 0
+  },
+  "qa": {
+    "local_source_invariants": "PASS",
+    "remote": "PENDING",
+    "downloaded_new_package": "PENDING"
+  },
+  "release": "HOLD"
+}

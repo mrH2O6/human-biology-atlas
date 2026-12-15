@@ -896,7 +896,7 @@
       },
       {
         "id": "Q028",
-        "question": "เมื่อ aldosterone เพิ่มขึ้นที่ท่อไต ผลที่คาดคืออะไร",
+        "question": "เมื่อ aldosterone ออกฤทธิ์เพิ่มขึ้นที่ท่อหน่วยไตส่วนปลาย (distal nephron) ผลโดยตรงที่คาดคืออะไร",
         "answer": "ดูดกลับ Na⁺ เพิ่มและส่งเสริมการหลั่ง K⁺",
         "options": [
           {
@@ -920,12 +920,12 @@
             "editorial_verdict": "KEY_CONSISTENT"
           }
         ],
-        "rationale": "Aldosterone increases distal nephron Na reabsorption and K secretion; no direct total filtration arrest, immediate erythropoiesis, or reversed Na/K effect. Thai 'ท่อไต' merits renal-tubule precision.",
+        "rationale": "Aldosterone increases distal Na recovery and promotes K secretion; not cessation of filtration, immediate erythropoiesis, reduced Na recovery or obligatory suppression of K excretion. EPO/filtration distractors still need separate direct sources.",
         "arithmetic": null,
         "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
-        "status": "CONCEPTUAL_DISTRACTOR_SCREENED",
+        "status": "EDITORIAL_WORDING_FIXED_SOURCE_RECHECK",
         "final_status": "PENDING",
-        "limitations": "Question-specific conceptual review, not all individual distractor clauses independently externally cited; graphical and curriculum signoff separate."
+        "limitations": "Table 25.5; principal cells and aldosterone, lines 138, 150–154; IPST M5 book4 chapter17; Biology printed p199 adrenal cortex (context); final academic gate remains open."
       },
       {
         "id": "Q029",
@@ -1061,7 +1061,7 @@
       },
       {
         "id": "Q033",
-        "question": "ส่วน descending limb ของ loop of Henle มีคุณสมบัติเด่นใด",
+        "question": "ท่อขาลงส่วนบาง (thin descending limb) ของ loop of Henle ในแบบจำลองหน่วยไตทั่วไป มีคุณสมบัติเด่นใด",
         "answer": "ยอมให้น้ำผ่านได้มาก",
         "options": [
           {
@@ -1085,12 +1085,12 @@
             "editorial_verdict": "DISTRACTOR_CONSISTENT_IN_CONTEXT"
           }
         ],
-        "rationale": "Water permeable thin descending limb is textbook contrast to thick ascending limb; insulin/ADH synthesis and storage not its role. Wording could specify thin descending limb.",
+        "rationale": "Water-permeable descending thin segment permits osmosis; thick ascending mechanism is not identical. ADH/insulin source and bladder distractors require separate direct citations; regional heterogeneity not represented by this school-level model.",
         "arithmetic": null,
         "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
-        "status": "CONCEPTUAL_DISTRACTOR_SCREENED",
+        "status": "EDITORIAL_WORDING_FIXED_SOURCE_RECHECK",
         "final_status": "PENDING",
-        "limitations": "Question-specific conceptual review, not all individual distractor clauses independently externally cited; graphical and curriculum signoff separate."
+        "limitations": "Table 25.5; Descending Loop, lines 108–113; Biology printed pp103–104 (PDF117–118), nephron figure; IPST chapter17; final academic gate remains open."
       },
       {
         "id": "Q034",
@@ -1425,14 +1425,14 @@
       {
         "id": "Q044",
         "question": "การหน่วงสัญญาณที่ AV node มีประโยชน์ใด",
-        "answer": "ให้ atria ส่งเลือดลง ventricles ก่อนหดตัว",
+        "answer": "ให้ atria หดตัวส่งเลือดลง ventricles ก่อนที่ ventricles จะหดตัว",
         "options": [
           {
             "text": "เปิด aortic valve ขณะเติมเลือด",
             "editorial_verdict": "DISTRACTOR_CONSISTENT_IN_CONTEXT"
           },
           {
-            "text": "ให้ atria ส่งเลือดลง ventricles ก่อนหดตัว",
+            "text": "ให้ atria หดตัวส่งเลือดลง ventricles ก่อนที่ ventricles จะหดตัว",
             "editorial_verdict": "KEY_CONSISTENT"
           },
           {
@@ -1448,12 +1448,12 @@
             "editorial_verdict": "DISTRACTOR_CONSISTENT_IN_CONTEXT"
           }
         ],
-        "rationale": "AV delay allows atrial contribution to ventricular filling before ventricular systole; aortic valve closed during filling, reverse sequence and unrelated RBC effects wrong.",
+        "rationale": "AV delay permits atrial emptying before ventricular contraction. Opposite sequence contradicted by source; valve timing, pulmonary-flow and RBC distractors need separate source clauses.",
         "arithmetic": null,
         "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
-        "status": "CONCEPTUAL_DISTRACTOR_SCREENED",
+        "status": "EDITORIAL_WORDING_FIXED_SOURCE_RECHECK",
         "final_status": "PENDING",
-        "limitations": "Question-specific conceptual review, not all individual distractor clauses independently externally cited; graphical and curriculum signoff separate."
+        "limitations": "Fig 19.19 and AV Node, lines 62–74; Biology printed pp124–125 (PDF138–139); IPST chapter15 heart; final academic gate remains open."
       },
       {
         "id": "Q045",
@@ -4328,7 +4328,7 @@
       },
       {
         "id": "Q132",
-        "question": "เมื่อสิ้นสุดการหายใจเข้าปกติและไม่มีการไหลของอากาศ ความดันถุงลมเทียบกับบรรยากาศเป็นอย่างไร",
+        "question": "เมื่อสิ้นสุดการหายใจเข้าปกติ ทางเดินหายใจเปิดและไม่มีการไหลของอากาศ ความดันถุงลมเทียบกับบรรยากาศเป็นอย่างไร",
         "answer": "เท่ากัน",
         "options": [
           {
@@ -4352,12 +4352,12 @@
             "editorial_verdict": "DISTRACTOR_CONSISTENT_IN_CONTEXT"
           }
         ],
-        "rationale": "At end of quiet inspiration with patent airway/no airflow, alveolar pressure equals ambient, not pleural pressure or absolute zero. Open-airway assumption already implicit; add explicit wording if desired.",
+        "rationale": "Open airway at equilibrium makes alveolar pressure equal atmosphere, not pleural pressure or absolute zero; always-higher/lower are false under stated premise. All options conceptually and directly supported by this passage; final curriculum/retest pending.",
         "arithmetic": null,
         "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
-        "status": "CONCEPTUAL_DISTRACTOR_SCREENED",
+        "status": "EDITORIAL_WORDING_FIXED_SOURCE_RECHECK",
         "final_status": "PENDING",
-        "limitations": "Question-specific conceptual review, not all individual distractor clauses independently externally cited; graphical and curriculum signoff separate."
+        "limitations": "Pressure Relationships lines 49–54; Biology printed pp149–150 (PDF163–164), general mechanics; IPST chapter14; final academic gate remains open."
       },
       {
         "id": "Q133",
