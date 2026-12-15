@@ -40,9 +40,20 @@ with sync_playwright() as pw:
     rounding=pg.evaluate("""()=>{const s=Learning10.simulations[4],fail=[];let count=0;for(let hr=40;hr<=190;hr++)for(let sv=30;sv<=140;sv++){const n=hr*sv, cents=Math.floor((n+5)/10),expected=Math.floor(cents/100)+'.'+String(cents%100).padStart(2,'0')+' L/min',actual=s.calc({hr,sv}).metrics[0][1];count++;if(actual!==expected)fail.push({hr,sv,actual,expected});}return {count,fail}}""")
     checks['Cardiac output exact decimal rounding all 16761 slider pairs']=rounding['count']==16761 and not rounding['fail']
     print('CO DECIMAL GRID',rounding['count'],'FAIL',len(rounding['fail']),flush=True)
+    pg.locator('#simIndex').select_option('6')
+    lung_legend=[]
+    for state in [{'tv':.2,'irv':1,'erv':.3,'rv':.5},{'tv':.5,'irv':3,'erv':1.1,'rv':1.2},{'tv':1,'irv':4,'erv':2,'rv':2.5}]:
+        for key,val in state.items(): pg.locator('[data-sim='+key+']').fill(str(val))
+        boxes=pg.locator('#simOutput .volume-legend').evaluate_all("es=>es.map(e=>{let b=e.getBBox();return {text:e.textContent,x:b.x,y:b.y,w:b.width,h:b.height}})")
+        ok=len(boxes)==4 and all(a['y']+a['h']<b['y'] for a,b in zip(boxes,boxes[1:])) and all(a['x']+a['w']<340 for a in boxes)
+        lung_legend.append({'state':state,'boxes':boxes,'pass':ok})
+    checks['Lung volume legend nonoverlap and bounds at low/default/high']=all(x['pass'] for x in lung_legend)
+    lung_grid=pg.evaluate("""()=>{const s=Learning10.simulations[6];let count=0,fail=0;for(let a=2;a<=10;a++)for(let b=10;b<=40;b++)for(let c=3;c<=20;c++)for(let d=5;d<=25;d++){let m=s.calc({tv:a/10,irv:b/10,erv:c/10,rv:d/10}).metrics,e=[a+b+c,a+b+c+d,c+d,a+b].map(x=>(x/10).toFixed(1)+' L');count++;if(m.some((v,i)=>v[1]!==e[i]))fail++;}return {count,fail}}""")
+    checks['Lung volume exact independent capacity grid']=lung_grid['count']==105462 and lung_grid['fail']==0
+    print('LUNG GRID',lung_grid,flush=True)
     checks['no page errors']=not errors
     b.close()
-result={'checks':checks,'cardiac_rounding':rounding,'simulations':sims,'errors':errors,'limits':'Chromium actual UI and sample/default/endpoints, not biological certification or exhaustive slider combinations.'}
+result={'checks':checks,'lung_legend':lung_legend,'lung_grid':lung_grid,'cardiac_rounding':rounding,'simulations':sims,'errors':errors,'limits':'Chromium actual UI and sample/default/endpoints, not biological certification or exhaustive slider combinations.'}
 (R/'qa/RC32_CLOSURE_RESULTS.json').write_text(json.dumps(result,ensure_ascii=False,indent=2))
 print('CLOSURE QA',len(checks),'PASS',sum(checks.values()),'FAIL',[k for k,v in checks.items() if not v],flush=True)
 assert all(checks.values())

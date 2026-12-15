@@ -1,0 +1,2131 @@
+{
+  "parent": "1737c1b1a25c8e9f4d054ef0be5df80c3e289407",
+  "baseline_run34": {
+    "commit": "cbdf48574e27b34dd35710dbffad9f947fc10464",
+    "run": 49561930195,
+    "artifact": 16891576160,
+    "outer_sha256": "930860c948c2e7066c33bedb69caa36fc056eee92a22ef2848b472bb2a0ca9f0",
+    "web_sha256": "2cdcd8ebec14826fa8a1423bf929f31a0301b637d324367960aa0cf52577fcab",
+    "source_sha256": "15dc32d46faaad7f0e03479ecfbf389f9bb9cc605445816686ec181834760c98",
+    "crc": "PASS",
+    "web_source_byte_match": true
+  },
+  "exam": {
+    "rows": [
+      {
+        "id": "Q151",
+        "prompt": "หัวใจเต้น 60 ครั้ง/นาที และ stroke volume 60 mL/ครั้ง จงหา CO",
+        "template": "CO",
+        "inputs": [
+          60,
+          60
+        ],
+        "formula": "HR × SV / 1000",
+        "expected": 3.6,
+        "unit": "L/min",
+        "options": [
+          {
+            "index": 0,
+            "text": "3.6 L/min",
+            "value": 3.6,
+            "unit": "L/min",
+            "verdict": "KEY_SUPPORTED",
+            "difference": 0
+          },
+          {
+            "index": 1,
+            "text": "36 L/min",
+            "value": 36,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 32.4
+          },
+          {
+            "index": 2,
+            "text": "0.36 L/min",
+            "value": 0.36,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -3.24
+          },
+          {
+            "index": 3,
+            "text": "4.6 L/min",
+            "value": 4.6,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 1
+          },
+          {
+            "index": 4,
+            "text": "4.1 L/min",
+            "value": 4.1,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 0.5
+          }
+        ],
+        "answer_index": 0,
+        "explanation": "CO = 60 × 60 ÷ 1000 = 3.6 L/min",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+        "locator": "36–39",
+        "scope": "CORE: cardiac output; IPST ch15",
+        "final_status": "VERIFIED_NUMERIC_ITEM",
+        "limits": "Arithmetic, all five numeric options and units, premise, and topic-level editorial scope; no TCAS70-specific guarantee."
+      },
+      {
+        "id": "Q152",
+        "prompt": "กำหนด EDV = 110 mL และ ESV = 40 mL จงหา SV",
+        "template": "SV",
+        "inputs": [
+          110,
+          40
+        ],
+        "formula": "EDV − ESV",
+        "expected": 70,
+        "unit": "mL",
+        "options": [
+          {
+            "index": 0,
+            "text": "110 mL",
+            "value": 110,
+            "unit": "mL",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 40
+          },
+          {
+            "index": 1,
+            "text": "70 mL",
+            "value": 70,
+            "unit": "mL",
+            "verdict": "KEY_SUPPORTED",
+            "difference": 0
+          },
+          {
+            "index": 2,
+            "text": "150 mL",
+            "value": 150,
+            "unit": "mL",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 80
+          },
+          {
+            "index": 3,
+            "text": "40 mL",
+            "value": 40,
+            "unit": "mL",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -30
+          },
+          {
+            "index": 4,
+            "text": "80 mL",
+            "value": 80,
+            "unit": "mL",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 10
+          }
+        ],
+        "answer_index": 1,
+        "explanation": "SV = EDV − ESV = 70 mL",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+        "locator": "39",
+        "scope": "CORE candidate: stroke volume calculation; IPST ch15",
+        "final_status": "VERIFIED_NUMERIC_ITEM",
+        "limits": "Arithmetic, all five numeric options and units, premise, and topic-level editorial scope; no TCAS70-specific guarantee."
+      },
+      {
+        "id": "Q153",
+        "prompt": "TV=0.4, IRV=2.2, ERV=0.8, RV=1.1 L จงหา VC",
+        "template": "VC",
+        "inputs": [
+          0.4,
+          2.2,
+          0.8,
+          1.1
+        ],
+        "formula": "TV + IRV + ERV",
+        "expected": 3.4,
+        "unit": "L",
+        "options": [
+          {
+            "index": 0,
+            "text": "3.4 L",
+            "value": 3.4,
+            "unit": "L",
+            "verdict": "KEY_SUPPORTED",
+            "difference": 0
+          },
+          {
+            "index": 1,
+            "text": "2.6 L",
+            "value": 2.6,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -0.8
+          },
+          {
+            "index": 2,
+            "text": "3 L",
+            "value": 3,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -0.4
+          },
+          {
+            "index": 3,
+            "text": "1.9 L",
+            "value": 1.9,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -1.5
+          },
+          {
+            "index": 4,
+            "text": "4.5 L",
+            "value": 4.5,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 1.1
+          }
+        ],
+        "answer_index": 0,
+        "explanation": "VC = TV + IRV + ERV = 3.4 L; ไม่รวม RV",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+        "locator": "87–89",
+        "scope": "CORE: respiratory capacity; IPST ch14",
+        "final_status": "VERIFIED_NUMERIC_ITEM",
+        "limits": "Arithmetic, all five numeric options and units, premise, and topic-level editorial scope; no TCAS70-specific guarantee."
+      },
+      {
+        "id": "Q154",
+        "prompt": "TV=0.4, IRV=2.2, ERV=0.8, RV=1.1 L จงหา FRC",
+        "template": "FRC",
+        "inputs": [
+          0.4,
+          2.2,
+          0.8,
+          1.1
+        ],
+        "formula": "ERV + RV",
+        "expected": 1.9,
+        "unit": "L",
+        "options": [
+          {
+            "index": 0,
+            "text": "0.8 L",
+            "value": 0.8,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -1.1
+          },
+          {
+            "index": 1,
+            "text": "1.1 L",
+            "value": 1.1,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -0.8
+          },
+          {
+            "index": 2,
+            "text": "2.3 L",
+            "value": 2.3,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 0.4
+          },
+          {
+            "index": 3,
+            "text": "2.6 L",
+            "value": 2.6,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 0.7
+          },
+          {
+            "index": 4,
+            "text": "1.9 L",
+            "value": 1.9,
+            "unit": "L",
+            "verdict": "KEY_SUPPORTED",
+            "difference": 0
+          }
+        ],
+        "answer_index": 4,
+        "explanation": "FRC = ERV + RV = 1.9 L",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+        "locator": "87–89",
+        "scope": "SUPPORT: FRC calculation under respiratory volumes; IPST ch14",
+        "final_status": "VERIFIED_NUMERIC_ITEM",
+        "limits": "Arithmetic, all five numeric options and units, premise, and topic-level editorial scope; no TCAS70-specific guarantee."
+      },
+      {
+        "id": "Q155",
+        "prompt": "สาร X ถูกกรอง 100 mg/min ดูดกลับ 70 mg/min และหลั่งเข้าท่อ 5 mg/min อัตราขับเท่าใด",
+        "template": "excretion",
+        "inputs": [
+          100,
+          70,
+          5
+        ],
+        "formula": "filtration − reabsorption + secretion",
+        "expected": 35,
+        "unit": "mg/min",
+        "options": [
+          {
+            "index": 0,
+            "text": "35 mg/min",
+            "value": 35,
+            "unit": "mg/min",
+            "verdict": "KEY_SUPPORTED",
+            "difference": 0
+          },
+          {
+            "index": 1,
+            "text": "25 mg/min",
+            "value": 25,
+            "unit": "mg/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -10
+          },
+          {
+            "index": 2,
+            "text": "105 mg/min",
+            "value": 105,
+            "unit": "mg/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 70
+          },
+          {
+            "index": 3,
+            "text": "175 mg/min",
+            "value": 175,
+            "unit": "mg/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 140
+          },
+          {
+            "index": 4,
+            "text": "30 mg/min",
+            "value": 30,
+            "unit": "mg/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -5
+          }
+        ],
+        "answer_index": 0,
+        "explanation": "excretion = filtration − reabsorption + secretion = 35 mg/min",
+        "source": "https://bio.libretexts.org/Workbench/Human_Physiology%3A_A_Students_Open_Path_to_Understanding_the_Body/19%3A_Renal_Physiology/19.07%3A_Excretion_Clearance_and_Renal_Handling",
+        "locator": "Table 19.8; also OpenStax A&P 25.6",
+        "scope": "CORE mechanisms; SUPPORT quantitative balance; IPST ch17",
+        "final_status": "VERIFIED_NUMERIC_ITEM",
+        "limits": "Arithmetic, all five numeric options and units, premise, and topic-level editorial scope; no TCAS70-specific guarantee."
+      },
+      {
+        "id": "Q156",
+        "prompt": "สมมติ TV=500 mL, anatomical dead space=150 mL, หายใจ 12 ครั้ง/นาที และไม่มี alveolar dead space จงหา alveolar ventilation",
+        "template": "alveolar ventilation",
+        "inputs": [
+          500,
+          150,
+          12
+        ],
+        "formula": "(TV − anatomical dead space) × RR / 1000",
+        "expected": 4.2,
+        "unit": "L/min",
+        "options": [
+          {
+            "index": 0,
+            "text": "4.2 L/min",
+            "value": 4.2,
+            "unit": "L/min",
+            "verdict": "KEY_SUPPORTED",
+            "difference": 0
+          },
+          {
+            "index": 1,
+            "text": "6 L/min",
+            "value": 6,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 1.8
+          },
+          {
+            "index": 2,
+            "text": "0.42 L/min",
+            "value": 0.42,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -3.78
+          },
+          {
+            "index": 3,
+            "text": "5.2 L/min",
+            "value": 5.2,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 1
+          },
+          {
+            "index": 4,
+            "text": "1.8 L/min",
+            "value": 1.8,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -2.4
+          }
+        ],
+        "answer_index": 0,
+        "explanation": "VA = (TV − VD) × f = 4.2 L/min",
+        "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK482501/",
+        "locator": "Function: VA = (VT − VD) × RR; stem explicitly assumes no alveolar dead space",
+        "scope": "SUPPORT quantitative application; IPST ch14",
+        "final_status": "VERIFIED_NUMERIC_ITEM",
+        "limits": "Arithmetic, all five numeric options and units, premise, and topic-level editorial scope; no TCAS70-specific guarantee."
+      },
+      {
+        "id": "Q157",
+        "prompt": "หัวใจเต้น 70 ครั้ง/นาที และ stroke volume 65 mL/ครั้ง จงหา CO",
+        "template": "CO",
+        "inputs": [
+          70,
+          65
+        ],
+        "formula": "HR × SV / 1000",
+        "expected": 4.55,
+        "unit": "L/min",
+        "options": [
+          {
+            "index": 0,
+            "text": "5.55 L/min",
+            "value": 5.55,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 1
+          },
+          {
+            "index": 1,
+            "text": "5.05 L/min",
+            "value": 5.05,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 0.5
+          },
+          {
+            "index": 2,
+            "text": "4.55 L/min",
+            "value": 4.55,
+            "unit": "L/min",
+            "verdict": "KEY_SUPPORTED",
+            "difference": 0
+          },
+          {
+            "index": 3,
+            "text": "45.5 L/min",
+            "value": 45.5,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 40.95
+          },
+          {
+            "index": 4,
+            "text": "0.455 L/min",
+            "value": 0.455,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -4.095
+          }
+        ],
+        "answer_index": 2,
+        "explanation": "CO = 70 × 65 ÷ 1000 = 4.55 L/min",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+        "locator": "36–39",
+        "scope": "CORE: cardiac output; IPST ch15",
+        "final_status": "VERIFIED_NUMERIC_ITEM",
+        "limits": "Arithmetic, all five numeric options and units, premise, and topic-level editorial scope; no TCAS70-specific guarantee."
+      },
+      {
+        "id": "Q158",
+        "prompt": "กำหนด EDV = 120 mL และ ESV = 43 mL จงหา SV",
+        "template": "SV",
+        "inputs": [
+          120,
+          43
+        ],
+        "formula": "EDV − ESV",
+        "expected": 77,
+        "unit": "mL",
+        "options": [
+          {
+            "index": 0,
+            "text": "120 mL",
+            "value": 120,
+            "unit": "mL",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 43
+          },
+          {
+            "index": 1,
+            "text": "87 mL",
+            "value": 87,
+            "unit": "mL",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 10
+          },
+          {
+            "index": 2,
+            "text": "77 mL",
+            "value": 77,
+            "unit": "mL",
+            "verdict": "KEY_SUPPORTED",
+            "difference": 0
+          },
+          {
+            "index": 3,
+            "text": "43 mL",
+            "value": 43,
+            "unit": "mL",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -34
+          },
+          {
+            "index": 4,
+            "text": "163 mL",
+            "value": 163,
+            "unit": "mL",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 86
+          }
+        ],
+        "answer_index": 2,
+        "explanation": "SV = EDV − ESV = 77 mL",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+        "locator": "39",
+        "scope": "CORE candidate: stroke volume calculation; IPST ch15",
+        "final_status": "VERIFIED_NUMERIC_ITEM",
+        "limits": "Arithmetic, all five numeric options and units, premise, and topic-level editorial scope; no TCAS70-specific guarantee."
+      },
+      {
+        "id": "Q159",
+        "prompt": "TV=0.45, IRV=2.3, ERV=0.9, RV=1.15 L จงหา VC",
+        "template": "VC",
+        "inputs": [
+          0.45,
+          2.3,
+          0.9,
+          1.15
+        ],
+        "formula": "TV + IRV + ERV",
+        "expected": 3.65,
+        "unit": "L",
+        "options": [
+          {
+            "index": 0,
+            "text": "3.65 L",
+            "value": 3.65,
+            "unit": "L",
+            "verdict": "KEY_SUPPORTED",
+            "difference": 0
+          },
+          {
+            "index": 1,
+            "text": "4.8 L",
+            "value": 4.8,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 1.15
+          },
+          {
+            "index": 2,
+            "text": "3.2 L",
+            "value": 3.2,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -0.45
+          },
+          {
+            "index": 3,
+            "text": "2.75 L",
+            "value": 2.75,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -0.9
+          },
+          {
+            "index": 4,
+            "text": "2.05 L",
+            "value": 2.05,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -1.6
+          }
+        ],
+        "answer_index": 0,
+        "explanation": "VC = TV + IRV + ERV = 3.65 L; ไม่รวม RV",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+        "locator": "87–89",
+        "scope": "CORE: respiratory capacity; IPST ch14",
+        "final_status": "VERIFIED_NUMERIC_ITEM",
+        "limits": "Arithmetic, all five numeric options and units, premise, and topic-level editorial scope; no TCAS70-specific guarantee."
+      },
+      {
+        "id": "Q160",
+        "prompt": "TV=0.45, IRV=2.3, ERV=0.9, RV=1.15 L จงหา FRC",
+        "template": "FRC",
+        "inputs": [
+          0.45,
+          2.3,
+          0.9,
+          1.15
+        ],
+        "formula": "ERV + RV",
+        "expected": 2.05,
+        "unit": "L",
+        "options": [
+          {
+            "index": 0,
+            "text": "1.15 L",
+            "value": 1.15,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -0.9
+          },
+          {
+            "index": 1,
+            "text": "2.75 L",
+            "value": 2.75,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 0.7
+          },
+          {
+            "index": 2,
+            "text": "0.9 L",
+            "value": 0.9,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -1.15
+          },
+          {
+            "index": 3,
+            "text": "2.05 L",
+            "value": 2.05,
+            "unit": "L",
+            "verdict": "KEY_SUPPORTED",
+            "difference": 0
+          },
+          {
+            "index": 4,
+            "text": "2.5 L",
+            "value": 2.5,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 0.45
+          }
+        ],
+        "answer_index": 3,
+        "explanation": "FRC = ERV + RV = 2.05 L",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+        "locator": "87–89",
+        "scope": "SUPPORT: FRC calculation under respiratory volumes; IPST ch14",
+        "final_status": "VERIFIED_NUMERIC_ITEM",
+        "limits": "Arithmetic, all five numeric options and units, premise, and topic-level editorial scope; no TCAS70-specific guarantee."
+      },
+      {
+        "id": "Q161",
+        "prompt": "สาร X ถูกกรอง 110 mg/min ดูดกลับ 73 mg/min และหลั่งเข้าท่อ 6 mg/min อัตราขับเท่าใด",
+        "template": "excretion",
+        "inputs": [
+          110,
+          73,
+          6
+        ],
+        "formula": "filtration − reabsorption + secretion",
+        "expected": 43,
+        "unit": "mg/min",
+        "options": [
+          {
+            "index": 0,
+            "text": "189 mg/min",
+            "value": 189,
+            "unit": "mg/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 146
+          },
+          {
+            "index": 1,
+            "text": "31 mg/min",
+            "value": 31,
+            "unit": "mg/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -12
+          },
+          {
+            "index": 2,
+            "text": "37 mg/min",
+            "value": 37,
+            "unit": "mg/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -6
+          },
+          {
+            "index": 3,
+            "text": "43 mg/min",
+            "value": 43,
+            "unit": "mg/min",
+            "verdict": "KEY_SUPPORTED",
+            "difference": 0
+          },
+          {
+            "index": 4,
+            "text": "116 mg/min",
+            "value": 116,
+            "unit": "mg/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 73
+          }
+        ],
+        "answer_index": 3,
+        "explanation": "excretion = filtration − reabsorption + secretion = 43 mg/min",
+        "source": "https://bio.libretexts.org/Workbench/Human_Physiology%3A_A_Students_Open_Path_to_Understanding_the_Body/19%3A_Renal_Physiology/19.07%3A_Excretion_Clearance_and_Renal_Handling",
+        "locator": "Table 19.8; also OpenStax A&P 25.6",
+        "scope": "CORE mechanisms; SUPPORT quantitative balance; IPST ch17",
+        "final_status": "VERIFIED_NUMERIC_ITEM",
+        "limits": "Arithmetic, all five numeric options and units, premise, and topic-level editorial scope; no TCAS70-specific guarantee."
+      },
+      {
+        "id": "Q162",
+        "prompt": "สมมติ TV=550 mL, anatomical dead space=150 mL, หายใจ 13 ครั้ง/นาที และไม่มี alveolar dead space จงหา alveolar ventilation",
+        "template": "alveolar ventilation",
+        "inputs": [
+          550,
+          150,
+          13
+        ],
+        "formula": "(TV − anatomical dead space) × RR / 1000",
+        "expected": 5.2,
+        "unit": "L/min",
+        "options": [
+          {
+            "index": 0,
+            "text": "0.52 L/min",
+            "value": 0.52,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -4.68
+          },
+          {
+            "index": 1,
+            "text": "7.15 L/min",
+            "value": 7.15,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 1.95
+          },
+          {
+            "index": 2,
+            "text": "5.2 L/min",
+            "value": 5.2,
+            "unit": "L/min",
+            "verdict": "KEY_SUPPORTED",
+            "difference": 0
+          },
+          {
+            "index": 3,
+            "text": "6.2 L/min",
+            "value": 6.2,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 1
+          },
+          {
+            "index": 4,
+            "text": "1.95 L/min",
+            "value": 1.95,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -3.25
+          }
+        ],
+        "answer_index": 2,
+        "explanation": "VA = (TV − VD) × f = 5.2 L/min",
+        "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK482501/",
+        "locator": "Function: VA = (VT − VD) × RR; stem explicitly assumes no alveolar dead space",
+        "scope": "SUPPORT quantitative application; IPST ch14",
+        "final_status": "VERIFIED_NUMERIC_ITEM",
+        "limits": "Arithmetic, all five numeric options and units, premise, and topic-level editorial scope; no TCAS70-specific guarantee."
+      },
+      {
+        "id": "Q163",
+        "prompt": "หัวใจเต้น 80 ครั้ง/นาที และ stroke volume 70 mL/ครั้ง จงหา CO",
+        "template": "CO",
+        "inputs": [
+          80,
+          70
+        ],
+        "formula": "HR × SV / 1000",
+        "expected": 5.6,
+        "unit": "L/min",
+        "options": [
+          {
+            "index": 0,
+            "text": "6.1 L/min",
+            "value": 6.1,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 0.5
+          },
+          {
+            "index": 1,
+            "text": "5.6 L/min",
+            "value": 5.6,
+            "unit": "L/min",
+            "verdict": "KEY_SUPPORTED",
+            "difference": 0
+          },
+          {
+            "index": 2,
+            "text": "6.6 L/min",
+            "value": 6.6,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 1
+          },
+          {
+            "index": 3,
+            "text": "0.56 L/min",
+            "value": 0.56,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -5.04
+          },
+          {
+            "index": 4,
+            "text": "56 L/min",
+            "value": 56,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 50.4
+          }
+        ],
+        "answer_index": 1,
+        "explanation": "CO = 80 × 70 ÷ 1000 = 5.6 L/min",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+        "locator": "36–39",
+        "scope": "CORE: cardiac output; IPST ch15",
+        "final_status": "VERIFIED_NUMERIC_ITEM",
+        "limits": "Arithmetic, all five numeric options and units, premise, and topic-level editorial scope; no TCAS70-specific guarantee."
+      },
+      {
+        "id": "Q164",
+        "prompt": "กำหนด EDV = 130 mL และ ESV = 46 mL จงหา SV",
+        "template": "SV",
+        "inputs": [
+          130,
+          46
+        ],
+        "formula": "EDV − ESV",
+        "expected": 84,
+        "unit": "mL",
+        "options": [
+          {
+            "index": 0,
+            "text": "46 mL",
+            "value": 46,
+            "unit": "mL",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -38
+          },
+          {
+            "index": 1,
+            "text": "84 mL",
+            "value": 84,
+            "unit": "mL",
+            "verdict": "KEY_SUPPORTED",
+            "difference": 0
+          },
+          {
+            "index": 2,
+            "text": "94 mL",
+            "value": 94,
+            "unit": "mL",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 10
+          },
+          {
+            "index": 3,
+            "text": "176 mL",
+            "value": 176,
+            "unit": "mL",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 92
+          },
+          {
+            "index": 4,
+            "text": "130 mL",
+            "value": 130,
+            "unit": "mL",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 46
+          }
+        ],
+        "answer_index": 1,
+        "explanation": "SV = EDV − ESV = 84 mL",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+        "locator": "39",
+        "scope": "CORE candidate: stroke volume calculation; IPST ch15",
+        "final_status": "VERIFIED_NUMERIC_ITEM",
+        "limits": "Arithmetic, all five numeric options and units, premise, and topic-level editorial scope; no TCAS70-specific guarantee."
+      },
+      {
+        "id": "Q165",
+        "prompt": "TV=0.5, IRV=2.4, ERV=1, RV=1.2 L จงหา VC",
+        "template": "VC",
+        "inputs": [
+          0.5,
+          2.4,
+          1,
+          1.2
+        ],
+        "formula": "TV + IRV + ERV",
+        "expected": 3.9,
+        "unit": "L",
+        "options": [
+          {
+            "index": 0,
+            "text": "3.4 L",
+            "value": 3.4,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -0.5
+          },
+          {
+            "index": 1,
+            "text": "2.2 L",
+            "value": 2.2,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -1.7
+          },
+          {
+            "index": 2,
+            "text": "3.9 L",
+            "value": 3.9,
+            "unit": "L",
+            "verdict": "KEY_SUPPORTED",
+            "difference": 0
+          },
+          {
+            "index": 3,
+            "text": "5.1 L",
+            "value": 5.1,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 1.2
+          },
+          {
+            "index": 4,
+            "text": "2.9 L",
+            "value": 2.9,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -1
+          }
+        ],
+        "answer_index": 2,
+        "explanation": "VC = TV + IRV + ERV = 3.9 L; ไม่รวม RV",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+        "locator": "87–89",
+        "scope": "CORE: respiratory capacity; IPST ch14",
+        "final_status": "VERIFIED_NUMERIC_ITEM",
+        "limits": "Arithmetic, all five numeric options and units, premise, and topic-level editorial scope; no TCAS70-specific guarantee."
+      },
+      {
+        "id": "Q166",
+        "prompt": "TV=0.5, IRV=2.4, ERV=1, RV=1.2 L จงหา FRC",
+        "template": "FRC",
+        "inputs": [
+          0.5,
+          2.4,
+          1,
+          1.2
+        ],
+        "formula": "ERV + RV",
+        "expected": 2.2,
+        "unit": "L",
+        "options": [
+          {
+            "index": 0,
+            "text": "2.7 L",
+            "value": 2.7,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 0.5
+          },
+          {
+            "index": 1,
+            "text": "1 L",
+            "value": 1,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -1.2
+          },
+          {
+            "index": 2,
+            "text": "1.2 L",
+            "value": 1.2,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -1
+          },
+          {
+            "index": 3,
+            "text": "2.2 L",
+            "value": 2.2,
+            "unit": "L",
+            "verdict": "KEY_SUPPORTED",
+            "difference": 0
+          },
+          {
+            "index": 4,
+            "text": "2.9 L",
+            "value": 2.9,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 0.7
+          }
+        ],
+        "answer_index": 3,
+        "explanation": "FRC = ERV + RV = 2.2 L",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+        "locator": "87–89",
+        "scope": "SUPPORT: FRC calculation under respiratory volumes; IPST ch14",
+        "final_status": "VERIFIED_NUMERIC_ITEM",
+        "limits": "Arithmetic, all five numeric options and units, premise, and topic-level editorial scope; no TCAS70-specific guarantee."
+      },
+      {
+        "id": "Q167",
+        "prompt": "สาร X ถูกกรอง 120 mg/min ดูดกลับ 76 mg/min และหลั่งเข้าท่อ 7 mg/min อัตราขับเท่าใด",
+        "template": "excretion",
+        "inputs": [
+          120,
+          76,
+          7
+        ],
+        "formula": "filtration − reabsorption + secretion",
+        "expected": 51,
+        "unit": "mg/min",
+        "options": [
+          {
+            "index": 0,
+            "text": "51 mg/min",
+            "value": 51,
+            "unit": "mg/min",
+            "verdict": "KEY_SUPPORTED",
+            "difference": 0
+          },
+          {
+            "index": 1,
+            "text": "203 mg/min",
+            "value": 203,
+            "unit": "mg/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 152
+          },
+          {
+            "index": 2,
+            "text": "37 mg/min",
+            "value": 37,
+            "unit": "mg/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -14
+          },
+          {
+            "index": 3,
+            "text": "127 mg/min",
+            "value": 127,
+            "unit": "mg/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 76
+          },
+          {
+            "index": 4,
+            "text": "44 mg/min",
+            "value": 44,
+            "unit": "mg/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -7
+          }
+        ],
+        "answer_index": 0,
+        "explanation": "excretion = filtration − reabsorption + secretion = 51 mg/min",
+        "source": "https://bio.libretexts.org/Workbench/Human_Physiology%3A_A_Students_Open_Path_to_Understanding_the_Body/19%3A_Renal_Physiology/19.07%3A_Excretion_Clearance_and_Renal_Handling",
+        "locator": "Table 19.8; also OpenStax A&P 25.6",
+        "scope": "CORE mechanisms; SUPPORT quantitative balance; IPST ch17",
+        "final_status": "VERIFIED_NUMERIC_ITEM",
+        "limits": "Arithmetic, all five numeric options and units, premise, and topic-level editorial scope; no TCAS70-specific guarantee."
+      },
+      {
+        "id": "Q168",
+        "prompt": "สมมติ TV=600 mL, anatomical dead space=150 mL, หายใจ 14 ครั้ง/นาที และไม่มี alveolar dead space จงหา alveolar ventilation",
+        "template": "alveolar ventilation",
+        "inputs": [
+          600,
+          150,
+          14
+        ],
+        "formula": "(TV − anatomical dead space) × RR / 1000",
+        "expected": 6.3,
+        "unit": "L/min",
+        "options": [
+          {
+            "index": 0,
+            "text": "6.3 L/min",
+            "value": 6.3,
+            "unit": "L/min",
+            "verdict": "KEY_SUPPORTED",
+            "difference": 0
+          },
+          {
+            "index": 1,
+            "text": "0.63 L/min",
+            "value": 0.63,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -5.67
+          },
+          {
+            "index": 2,
+            "text": "8.4 L/min",
+            "value": 8.4,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 2.1
+          },
+          {
+            "index": 3,
+            "text": "7.3 L/min",
+            "value": 7.3,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 1
+          },
+          {
+            "index": 4,
+            "text": "2.1 L/min",
+            "value": 2.1,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -4.2
+          }
+        ],
+        "answer_index": 0,
+        "explanation": "VA = (TV − VD) × f = 6.3 L/min",
+        "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK482501/",
+        "locator": "Function: VA = (VT − VD) × RR; stem explicitly assumes no alveolar dead space",
+        "scope": "SUPPORT quantitative application; IPST ch14",
+        "final_status": "VERIFIED_NUMERIC_ITEM",
+        "limits": "Arithmetic, all five numeric options and units, premise, and topic-level editorial scope; no TCAS70-specific guarantee."
+      },
+      {
+        "id": "Q169",
+        "prompt": "หัวใจเต้น 90 ครั้ง/นาที และ stroke volume 75 mL/ครั้ง จงหา CO",
+        "template": "CO",
+        "inputs": [
+          90,
+          75
+        ],
+        "formula": "HR × SV / 1000",
+        "expected": 6.75,
+        "unit": "L/min",
+        "options": [
+          {
+            "index": 0,
+            "text": "0.675 L/min",
+            "value": 0.675,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -6.075
+          },
+          {
+            "index": 1,
+            "text": "7.75 L/min",
+            "value": 7.75,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 1
+          },
+          {
+            "index": 2,
+            "text": "7.25 L/min",
+            "value": 7.25,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 0.5
+          },
+          {
+            "index": 3,
+            "text": "67.5 L/min",
+            "value": 67.5,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 60.75
+          },
+          {
+            "index": 4,
+            "text": "6.75 L/min",
+            "value": 6.75,
+            "unit": "L/min",
+            "verdict": "KEY_SUPPORTED",
+            "difference": 0
+          }
+        ],
+        "answer_index": 4,
+        "explanation": "CO = 90 × 75 ÷ 1000 = 6.75 L/min",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+        "locator": "36–39",
+        "scope": "CORE: cardiac output; IPST ch15",
+        "final_status": "VERIFIED_NUMERIC_ITEM",
+        "limits": "Arithmetic, all five numeric options and units, premise, and topic-level editorial scope; no TCAS70-specific guarantee."
+      },
+      {
+        "id": "Q170",
+        "prompt": "กำหนด EDV = 140 mL และ ESV = 49 mL จงหา SV",
+        "template": "SV",
+        "inputs": [
+          140,
+          49
+        ],
+        "formula": "EDV − ESV",
+        "expected": 91,
+        "unit": "mL",
+        "options": [
+          {
+            "index": 0,
+            "text": "189 mL",
+            "value": 189,
+            "unit": "mL",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 98
+          },
+          {
+            "index": 1,
+            "text": "140 mL",
+            "value": 140,
+            "unit": "mL",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 49
+          },
+          {
+            "index": 2,
+            "text": "49 mL",
+            "value": 49,
+            "unit": "mL",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -42
+          },
+          {
+            "index": 3,
+            "text": "91 mL",
+            "value": 91,
+            "unit": "mL",
+            "verdict": "KEY_SUPPORTED",
+            "difference": 0
+          },
+          {
+            "index": 4,
+            "text": "101 mL",
+            "value": 101,
+            "unit": "mL",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 10
+          }
+        ],
+        "answer_index": 3,
+        "explanation": "SV = EDV − ESV = 91 mL",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+        "locator": "39",
+        "scope": "CORE candidate: stroke volume calculation; IPST ch15",
+        "final_status": "VERIFIED_NUMERIC_ITEM",
+        "limits": "Arithmetic, all five numeric options and units, premise, and topic-level editorial scope; no TCAS70-specific guarantee."
+      },
+      {
+        "id": "Q171",
+        "prompt": "TV=0.55, IRV=2.5, ERV=1.1, RV=1.25 L จงหา VC",
+        "template": "VC",
+        "inputs": [
+          0.55,
+          2.5,
+          1.1,
+          1.25
+        ],
+        "formula": "TV + IRV + ERV",
+        "expected": 4.15,
+        "unit": "L",
+        "options": [
+          {
+            "index": 0,
+            "text": "2.35 L",
+            "value": 2.35,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -1.8
+          },
+          {
+            "index": 1,
+            "text": "4.15 L",
+            "value": 4.15,
+            "unit": "L",
+            "verdict": "KEY_SUPPORTED",
+            "difference": 0
+          },
+          {
+            "index": 2,
+            "text": "3.05 L",
+            "value": 3.05,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -1.1
+          },
+          {
+            "index": 3,
+            "text": "5.4 L",
+            "value": 5.4,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 1.25
+          },
+          {
+            "index": 4,
+            "text": "3.6 L",
+            "value": 3.6,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -0.55
+          }
+        ],
+        "answer_index": 1,
+        "explanation": "VC = TV + IRV + ERV = 4.15 L; ไม่รวม RV",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+        "locator": "87–89",
+        "scope": "CORE: respiratory capacity; IPST ch14",
+        "final_status": "VERIFIED_NUMERIC_ITEM",
+        "limits": "Arithmetic, all five numeric options and units, premise, and topic-level editorial scope; no TCAS70-specific guarantee."
+      },
+      {
+        "id": "Q172",
+        "prompt": "TV=0.55, IRV=2.5, ERV=1.1, RV=1.25 L จงหา FRC",
+        "template": "FRC",
+        "inputs": [
+          0.55,
+          2.5,
+          1.1,
+          1.25
+        ],
+        "formula": "ERV + RV",
+        "expected": 2.35,
+        "unit": "L",
+        "options": [
+          {
+            "index": 0,
+            "text": "1.25 L",
+            "value": 1.25,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -1.1
+          },
+          {
+            "index": 1,
+            "text": "1.1 L",
+            "value": 1.1,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -1.25
+          },
+          {
+            "index": 2,
+            "text": "3.05 L",
+            "value": 3.05,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 0.7
+          },
+          {
+            "index": 3,
+            "text": "2.35 L",
+            "value": 2.35,
+            "unit": "L",
+            "verdict": "KEY_SUPPORTED",
+            "difference": 0
+          },
+          {
+            "index": 4,
+            "text": "2.9 L",
+            "value": 2.9,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 0.55
+          }
+        ],
+        "answer_index": 3,
+        "explanation": "FRC = ERV + RV = 2.35 L",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+        "locator": "87–89",
+        "scope": "SUPPORT: FRC calculation under respiratory volumes; IPST ch14",
+        "final_status": "VERIFIED_NUMERIC_ITEM",
+        "limits": "Arithmetic, all five numeric options and units, premise, and topic-level editorial scope; no TCAS70-specific guarantee."
+      },
+      {
+        "id": "Q173",
+        "prompt": "สาร X ถูกกรอง 130 mg/min ดูดกลับ 79 mg/min และหลั่งเข้าท่อ 8 mg/min อัตราขับเท่าใด",
+        "template": "excretion",
+        "inputs": [
+          130,
+          79,
+          8
+        ],
+        "formula": "filtration − reabsorption + secretion",
+        "expected": 59,
+        "unit": "mg/min",
+        "options": [
+          {
+            "index": 0,
+            "text": "138 mg/min",
+            "value": 138,
+            "unit": "mg/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 79
+          },
+          {
+            "index": 1,
+            "text": "51 mg/min",
+            "value": 51,
+            "unit": "mg/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -8
+          },
+          {
+            "index": 2,
+            "text": "43 mg/min",
+            "value": 43,
+            "unit": "mg/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -16
+          },
+          {
+            "index": 3,
+            "text": "59 mg/min",
+            "value": 59,
+            "unit": "mg/min",
+            "verdict": "KEY_SUPPORTED",
+            "difference": 0
+          },
+          {
+            "index": 4,
+            "text": "217 mg/min",
+            "value": 217,
+            "unit": "mg/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 158
+          }
+        ],
+        "answer_index": 3,
+        "explanation": "excretion = filtration − reabsorption + secretion = 59 mg/min",
+        "source": "https://bio.libretexts.org/Workbench/Human_Physiology%3A_A_Students_Open_Path_to_Understanding_the_Body/19%3A_Renal_Physiology/19.07%3A_Excretion_Clearance_and_Renal_Handling",
+        "locator": "Table 19.8; also OpenStax A&P 25.6",
+        "scope": "CORE mechanisms; SUPPORT quantitative balance; IPST ch17",
+        "final_status": "VERIFIED_NUMERIC_ITEM",
+        "limits": "Arithmetic, all five numeric options and units, premise, and topic-level editorial scope; no TCAS70-specific guarantee."
+      },
+      {
+        "id": "Q174",
+        "prompt": "สมมติ TV=650 mL, anatomical dead space=150 mL, หายใจ 15 ครั้ง/นาที และไม่มี alveolar dead space จงหา alveolar ventilation",
+        "template": "alveolar ventilation",
+        "inputs": [
+          650,
+          150,
+          15
+        ],
+        "formula": "(TV − anatomical dead space) × RR / 1000",
+        "expected": 7.5,
+        "unit": "L/min",
+        "options": [
+          {
+            "index": 0,
+            "text": "7.5 L/min",
+            "value": 7.5,
+            "unit": "L/min",
+            "verdict": "KEY_SUPPORTED",
+            "difference": 0
+          },
+          {
+            "index": 1,
+            "text": "2.25 L/min",
+            "value": 2.25,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -5.25
+          },
+          {
+            "index": 2,
+            "text": "8.5 L/min",
+            "value": 8.5,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 1
+          },
+          {
+            "index": 3,
+            "text": "0.75 L/min",
+            "value": 0.75,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -6.75
+          },
+          {
+            "index": 4,
+            "text": "9.75 L/min",
+            "value": 9.75,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 2.25
+          }
+        ],
+        "answer_index": 0,
+        "explanation": "VA = (TV − VD) × f = 7.5 L/min",
+        "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK482501/",
+        "locator": "Function: VA = (VT − VD) × RR; stem explicitly assumes no alveolar dead space",
+        "scope": "SUPPORT quantitative application; IPST ch14",
+        "final_status": "VERIFIED_NUMERIC_ITEM",
+        "limits": "Arithmetic, all five numeric options and units, premise, and topic-level editorial scope; no TCAS70-specific guarantee."
+      },
+      {
+        "id": "Q175",
+        "prompt": "หัวใจเต้น 100 ครั้ง/นาที และ stroke volume 80 mL/ครั้ง จงหา CO",
+        "template": "CO",
+        "inputs": [
+          100,
+          80
+        ],
+        "formula": "HR × SV / 1000",
+        "expected": 8,
+        "unit": "L/min",
+        "options": [
+          {
+            "index": 0,
+            "text": "80 L/min",
+            "value": 80,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 72
+          },
+          {
+            "index": 1,
+            "text": "9 L/min",
+            "value": 9,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 1
+          },
+          {
+            "index": 2,
+            "text": "8.5 L/min",
+            "value": 8.5,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 0.5
+          },
+          {
+            "index": 3,
+            "text": "8 L/min",
+            "value": 8,
+            "unit": "L/min",
+            "verdict": "KEY_SUPPORTED",
+            "difference": 0
+          },
+          {
+            "index": 4,
+            "text": "0.8 L/min",
+            "value": 0.8,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -7.2
+          }
+        ],
+        "answer_index": 3,
+        "explanation": "CO = 100 × 80 ÷ 1000 = 8 L/min",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+        "locator": "36–39",
+        "scope": "CORE: cardiac output; IPST ch15",
+        "final_status": "VERIFIED_NUMERIC_ITEM",
+        "limits": "Arithmetic, all five numeric options and units, premise, and topic-level editorial scope; no TCAS70-specific guarantee."
+      },
+      {
+        "id": "Q176",
+        "prompt": "กำหนด EDV = 150 mL และ ESV = 52 mL จงหา SV",
+        "template": "SV",
+        "inputs": [
+          150,
+          52
+        ],
+        "formula": "EDV − ESV",
+        "expected": 98,
+        "unit": "mL",
+        "options": [
+          {
+            "index": 0,
+            "text": "52 mL",
+            "value": 52,
+            "unit": "mL",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -46
+          },
+          {
+            "index": 1,
+            "text": "202 mL",
+            "value": 202,
+            "unit": "mL",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 104
+          },
+          {
+            "index": 2,
+            "text": "150 mL",
+            "value": 150,
+            "unit": "mL",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 52
+          },
+          {
+            "index": 3,
+            "text": "108 mL",
+            "value": 108,
+            "unit": "mL",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 10
+          },
+          {
+            "index": 4,
+            "text": "98 mL",
+            "value": 98,
+            "unit": "mL",
+            "verdict": "KEY_SUPPORTED",
+            "difference": 0
+          }
+        ],
+        "answer_index": 4,
+        "explanation": "SV = EDV − ESV = 98 mL",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+        "locator": "39",
+        "scope": "CORE candidate: stroke volume calculation; IPST ch15",
+        "final_status": "VERIFIED_NUMERIC_ITEM",
+        "limits": "Arithmetic, all five numeric options and units, premise, and topic-level editorial scope; no TCAS70-specific guarantee."
+      },
+      {
+        "id": "Q177",
+        "prompt": "TV=0.6, IRV=2.6, ERV=1.2, RV=1.3 L จงหา VC",
+        "template": "VC",
+        "inputs": [
+          0.6,
+          2.6,
+          1.2,
+          1.3
+        ],
+        "formula": "TV + IRV + ERV",
+        "expected": 4.4,
+        "unit": "L",
+        "options": [
+          {
+            "index": 0,
+            "text": "3.8 L",
+            "value": 3.8,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -0.6
+          },
+          {
+            "index": 1,
+            "text": "4.4 L",
+            "value": 4.4,
+            "unit": "L",
+            "verdict": "KEY_SUPPORTED",
+            "difference": 0
+          },
+          {
+            "index": 2,
+            "text": "2.5 L",
+            "value": 2.5,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -1.9
+          },
+          {
+            "index": 3,
+            "text": "5.7 L",
+            "value": 5.7,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 1.3
+          },
+          {
+            "index": 4,
+            "text": "3.2 L",
+            "value": 3.2,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -1.2
+          }
+        ],
+        "answer_index": 1,
+        "explanation": "VC = TV + IRV + ERV = 4.4 L; ไม่รวม RV",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+        "locator": "87–89",
+        "scope": "CORE: respiratory capacity; IPST ch14",
+        "final_status": "VERIFIED_NUMERIC_ITEM",
+        "limits": "Arithmetic, all five numeric options and units, premise, and topic-level editorial scope; no TCAS70-specific guarantee."
+      },
+      {
+        "id": "Q178",
+        "prompt": "TV=0.6, IRV=2.6, ERV=1.2, RV=1.3 L จงหา FRC",
+        "template": "FRC",
+        "inputs": [
+          0.6,
+          2.6,
+          1.2,
+          1.3
+        ],
+        "formula": "ERV + RV",
+        "expected": 2.5,
+        "unit": "L",
+        "options": [
+          {
+            "index": 0,
+            "text": "1.3 L",
+            "value": 1.3,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -1.2
+          },
+          {
+            "index": 1,
+            "text": "3.1 L",
+            "value": 3.1,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 0.6
+          },
+          {
+            "index": 2,
+            "text": "2.5 L",
+            "value": 2.5,
+            "unit": "L",
+            "verdict": "KEY_SUPPORTED",
+            "difference": 0
+          },
+          {
+            "index": 3,
+            "text": "3.2 L",
+            "value": 3.2,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 0.7
+          },
+          {
+            "index": 4,
+            "text": "1.2 L",
+            "value": 1.2,
+            "unit": "L",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -1.3
+          }
+        ],
+        "answer_index": 2,
+        "explanation": "FRC = ERV + RV = 2.5 L",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+        "locator": "87–89",
+        "scope": "SUPPORT: FRC calculation under respiratory volumes; IPST ch14",
+        "final_status": "VERIFIED_NUMERIC_ITEM",
+        "limits": "Arithmetic, all five numeric options and units, premise, and topic-level editorial scope; no TCAS70-specific guarantee."
+      },
+      {
+        "id": "Q179",
+        "prompt": "สาร X ถูกกรอง 140 mg/min ดูดกลับ 82 mg/min และหลั่งเข้าท่อ 9 mg/min อัตราขับเท่าใด",
+        "template": "excretion",
+        "inputs": [
+          140,
+          82,
+          9
+        ],
+        "formula": "filtration − reabsorption + secretion",
+        "expected": 67,
+        "unit": "mg/min",
+        "options": [
+          {
+            "index": 0,
+            "text": "149 mg/min",
+            "value": 149,
+            "unit": "mg/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 82
+          },
+          {
+            "index": 1,
+            "text": "58 mg/min",
+            "value": 58,
+            "unit": "mg/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -9
+          },
+          {
+            "index": 2,
+            "text": "67 mg/min",
+            "value": 67,
+            "unit": "mg/min",
+            "verdict": "KEY_SUPPORTED",
+            "difference": 0
+          },
+          {
+            "index": 3,
+            "text": "49 mg/min",
+            "value": 49,
+            "unit": "mg/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -18
+          },
+          {
+            "index": 4,
+            "text": "231 mg/min",
+            "value": 231,
+            "unit": "mg/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 164
+          }
+        ],
+        "answer_index": 2,
+        "explanation": "excretion = filtration − reabsorption + secretion = 67 mg/min",
+        "source": "https://bio.libretexts.org/Workbench/Human_Physiology%3A_A_Students_Open_Path_to_Understanding_the_Body/19%3A_Renal_Physiology/19.07%3A_Excretion_Clearance_and_Renal_Handling",
+        "locator": "Table 19.8; also OpenStax A&P 25.6",
+        "scope": "CORE mechanisms; SUPPORT quantitative balance; IPST ch17",
+        "final_status": "VERIFIED_NUMERIC_ITEM",
+        "limits": "Arithmetic, all five numeric options and units, premise, and topic-level editorial scope; no TCAS70-specific guarantee."
+      },
+      {
+        "id": "Q180",
+        "prompt": "สมมติ TV=700 mL, anatomical dead space=150 mL, หายใจ 16 ครั้ง/นาที และไม่มี alveolar dead space จงหา alveolar ventilation",
+        "template": "alveolar ventilation",
+        "inputs": [
+          700,
+          150,
+          16
+        ],
+        "formula": "(TV − anatomical dead space) × RR / 1000",
+        "expected": 8.8,
+        "unit": "L/min",
+        "options": [
+          {
+            "index": 0,
+            "text": "9.8 L/min",
+            "value": 9.8,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 1
+          },
+          {
+            "index": 1,
+            "text": "0.88 L/min",
+            "value": 0.88,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -7.92
+          },
+          {
+            "index": 2,
+            "text": "11.2 L/min",
+            "value": 11.2,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": 2.4
+          },
+          {
+            "index": 3,
+            "text": "2.4 L/min",
+            "value": 2.4,
+            "unit": "L/min",
+            "verdict": "DISTRACTOR_NUMERIC_MISMATCH",
+            "difference": -6.4
+          },
+          {
+            "index": 4,
+            "text": "8.8 L/min",
+            "value": 8.8,
+            "unit": "L/min",
+            "verdict": "KEY_SUPPORTED",
+            "difference": 0
+          }
+        ],
+        "answer_index": 4,
+        "explanation": "VA = (TV − VD) × f = 8.8 L/min",
+        "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK482501/",
+        "locator": "Function: VA = (VT − VD) × RR; stem explicitly assumes no alveolar dead space",
+        "scope": "SUPPORT quantitative application; IPST ch14",
+        "final_status": "VERIFIED_NUMERIC_ITEM",
+        "limits": "Arithmetic, all five numeric options and units, premise, and topic-level editorial scope; no TCAS70-specific guarantee."
+      }
+    ],
+    "new_verified": 30,
+    "cumulative_verified": 33,
+    "remaining": 147
+  },
+  "visual": {
+    "rows": [
+      {
+        "id": "s14",
+        "source": "pinna",
+        "target": "earcanal",
+        "view": "ear",
+        "path": "M58.99395770354441 264.61923943798274 Q77.95265669210015 294.0324893291132 95.00755287056948 263.47595070252163",
+        "marker_end": "url(#arr)",
+        "semantic": "MECHANICAL",
+        "observation": "Pinna in outer ear leads into canal; selected arrow ends at canal entry.",
+        "source_reference": "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation",
+        "locator": "Figure 36.13; auditory sound and ossicle transmission (indexed excerpt)",
+        "scope": "CORE; IPST chapter18",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION"
+      },
+      {
+        "id": "s15",
+        "source": "earcanal",
+        "target": "eardrum",
+        "view": "ear",
+        "path": "M122 263 Q134 293 146 263",
+        "marker_end": "url(#arr)",
+        "semantic": "MECHANICAL",
+        "observation": "External canal leads toward tympanic membrane, arrow ends just before membrane.",
+        "source_reference": "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation",
+        "locator": "Figure 36.13; auditory sound and ossicle transmission (indexed excerpt)",
+        "scope": "CORE; IPST chapter18",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION"
+      },
+      {
+        "id": "s16",
+        "source": "eardrum",
+        "target": "ossicles",
+        "view": "ear",
+        "path": "M171.73312629199899 257.6334368540005 Q203.07476707849887 275.5036361232474 207.58359213500125 239.70820393249937",
+        "marker_end": "url(#arr)",
+        "semantic": "MECHANICAL",
+        "observation": "Tympanic membrane mechanical vibrations directed toward ossicle chain, correct selected endpoint.",
+        "source_reference": "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation",
+        "locator": "Figure 36.13; auditory sound and ossicle transmission (indexed excerpt)",
+        "scope": "CORE; IPST chapter18",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION"
+      },
+      {
+        "id": "s17",
+        "source": "ossicles",
+        "target": "oval",
+        "view": "ear",
+        "path": "M232.78029881212902 235.28572962026385 Q247.3131385978243 268.66503082778956 273.27462648483873 243.1428379746702",
+        "marker_end": "url(#arr)",
+        "semantic": "MECHANICAL",
+        "observation": "Ossicle chain terminates at oval window, arrowhead toward window; diagram simplified.",
+        "source_reference": "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation",
+        "locator": "Figure 36.13; auditory sound and ossicle transmission (indexed excerpt)",
+        "scope": "CORE; IPST chapter18",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION"
+      },
+      {
+        "id": "s18",
+        "source": "oval",
+        "target": "cochlea",
+        "view": "ear",
+        "path": "M296.5822464288123 254.387195373612 Q309.95923076236846 309.40721665032925 365.27219196398465 321.51600578298496",
+        "marker_end": "url(#arr)",
+        "semantic": "MECHANICAL",
+        "observation": "Oval window movement directed toward cochlea, schematic pressure-wave relation, not neural transport.",
+        "source_reference": "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation",
+        "locator": "Figure 36.13; auditory sound and ossicle transmission (indexed excerpt)",
+        "scope": "CORE; IPST chapter18",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION"
+      },
+      {
+        "id": "n16",
+        "source": "depol",
+        "target": "repol",
+        "view": "impulse",
+        "path": null,
+        "marker_end": null,
+        "semantic": "TEMPORAL_PHASE",
+        "observation": "Depolarization and repolarization drawn in order, K efflux phase shown; no separate arrow.",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+        "locator": "Figure 12.23, 76–82",
+        "scope": "CORE; IPST chapter18",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "n17",
+        "source": "repol",
+        "target": "hyper",
+        "view": "impulse",
+        "path": null,
+        "marker_end": null,
+        "semantic": "TEMPORAL_PHASE",
+        "observation": "Repolarization progresses to undershoot, K channel closing delay; no selected edge arrow.",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+        "locator": "Figure 12.23, 76–82",
+        "scope": "CORE; IPST chapter18",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "n18",
+        "source": "hyper",
+        "target": "rest",
+        "view": "impulse",
+        "path": null,
+        "marker_end": null,
+        "semantic": "TEMPORAL_PHASE",
+        "observation": "Undershoot returns to resting baseline; no selected edge arrow, not a physical route.",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+        "locator": "Figure 12.23, 76–82",
+        "scope": "CORE; IPST chapter18",
+        "final_status": "PENDING"
+      }
+    ],
+    "new_screened": 8,
+    "cumulative_screened": 57,
+    "remaining_screening": 57,
+    "new_verified": 5,
+    "cumulative_verified": 9,
+    "remaining_final": 105,
+    "method": "Fresh Chromium screenshots from Run34 runtime, viewed eight panels; actual SVG path and marker for five ears; AP graph sequence has no separate arrow."
+  },
+  "simulation": {
+    "rows": [
+      {
+        "id": 0,
+        "title": "Action potential",
+        "states": 5,
+        "visual_states": 5,
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+        "locator": "76–95; Fig 12.23",
+        "finding": "All five actual UI screenshots viewed; representative potentials and points on curve, sodium entry, potassium efflux and undershoot agree with normal illustrative neuronal AP; values not universal.",
+        "final_status": "VERIFIED_QUALITATIVE_MODEL"
+      },
+      {
+        "id": 4,
+        "title": "Cardiac output",
+        "states": 16761,
+        "visual_states": 3,
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+        "locator": "36–39",
+        "finding": "Exhaustive independent integer calculation zero failures; min/default/max actual graph displays verified line slope and selected point. HR and SV independent by assumption.",
+        "final_status": "VERIFIED_EDUCATIONAL_FORMULA_MODEL"
+      },
+      {
+        "id": 5,
+        "title": "Breathing mechanism",
+        "states": 3,
+        "visual_states": 3,
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+        "locator": "Pressure Relationships",
+        "finding": "In/out arrows and diaphragm positions consistent. No-flow graphic is representative only; cannot distinguish both end-inspiration and end-expiration volumes. Retain pending for this scope.",
+        "final_status": "PENDING"
+      },
+      {
+        "id": 6,
+        "title": "Lung volumes",
+        "states": 105462,
+        "failed": 0,
+        "visual_states": 3,
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+        "locator": "87–89",
+        "finding": "All discrete slider combinations independently calculated, zero metric mismatches. Low-state labels overlapped, repaired with independent color legend and local DOM checks at min/default/max; new CI pending.",
+        "final_status": "PENDING"
+      }
+    ],
+    "new_verified": 2,
+    "cumulative_verified": 5,
+    "remaining": 7
+  },
+  "queue": {
+    "rows": [
+      {
+        "id": "r4_057",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-4-acid-base-balance",
+        "locator": "Buffer systems; respiratory and renal regulation",
+        "finding": "Bicarbonate system buffers hydrogen-ion fluctuations; rapid chemical buffering.",
+        "scope": "CORE concept: acid-base homeostasis; SUPPORT detailed buffer chemistry",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "r4_058",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-4-acid-base-balance",
+        "locator": "Buffer systems; respiratory and renal regulation",
+        "finding": "Ventilation changes CO2 and carbonic acid equilibrium.",
+        "scope": "CORE concept: acid-base homeostasis; SUPPORT detailed buffer chemistry",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "r4_059",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-4-acid-base-balance",
+        "locator": "Buffer systems; respiratory and renal regulation",
+        "finding": "Kidney conserves bicarbonate and generates replacement through net acid excretion; detailed transport still pending.",
+        "scope": "CORE concept: acid-base homeostasis; SUPPORT detailed buffer chemistry",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "r4_060",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-5-disorders-of-acid-base-balance",
+        "locator": "Compensation, Table 26.3",
+        "finding": "Primary metabolic acidosis compensation increases ventilation and reduces CO2.",
+        "scope": "SUPPORT: compensation distinctions, not clinical diagnosis",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "r4_061",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-5-disorders-of-acid-base-balance",
+        "locator": "Compensation, Table 26.3",
+        "finding": "Primary respiratory acidosis renal compensation retains bicarbonate and increases net acid excretion.",
+        "scope": "SUPPORT: compensation distinctions, not clinical diagnosis",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "r4_062",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-5-disorders-of-acid-base-balance",
+        "locator": "Compensation, Table 26.3",
+        "finding": "Primary metabolic alkalosis hypoventilation can retain CO2 within physiological limits.",
+        "scope": "SUPPORT: compensation distinctions, not clinical diagnosis",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "r4_063",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-5-disorders-of-acid-base-balance",
+        "locator": "Compensation, Table 26.3",
+        "finding": "Primary respiratory alkalosis renal compensation reduces bicarbonate retention.",
+        "scope": "SUPPORT: compensation distinctions, not clinical diagnosis",
+        "final_status": "PENDING"
+      }
+    ],
+    "new_unique": 7,
+    "cumulative_unique": 22,
+    "remaining_without_keypoint_review": 344,
+    "final_pending": 366
+  },
+  "curriculum": {
+    "blueprint": "https://mytcas.com/blueprint/a-level-66-bio/",
+    "ipst": [
+      "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/"
+    ],
+    "limit": "Topic-level mapping and explicit editorial CORE/SUPPORT, no fresh full textbook page review this batch."
+  },
+  "bug": {
+    "id": "RC32-014",
+    "finding": "At all-min lung volumes, neighboring labels overlap in actual screenshot.",
+    "fix": "Fixed color swatches and text legend separated from stacked bars; formula and bar heights unchanged.",
+    "local": "3/3 min/default/max bounding-box checks; screenshot inspected at min; prior runtime exhaustive 105462/105462 metric checks",
+    "remote": "PENDING"
+  },
+  "release": "HOLD"
+}

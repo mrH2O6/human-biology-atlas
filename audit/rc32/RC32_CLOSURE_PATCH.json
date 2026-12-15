@@ -20,6 +20,10 @@
     [
       "(v.hr*v.sv/1000).toFixed(2)",
       "(Math.round(v.hr*v.sv/10)/100).toFixed(2)"
+    ],
+    [
+      "${items.map(([name,num,c])=>{let ht=num/9.5*230;y-=ht;return `<rect x=\"80\" y=\"${y}\" width=\"130\" height=\"${ht}\" fill=\"${c}\" stroke=\"#172431\"/><text x=\"220\" y=\"${y+ht/2+4}\" font-size=\"12\" fill=\"#eaf1f5\">${name} ${num.toFixed(1)} L</text>`;}).join('')}",
+      "${items.map(([name,num,c])=>{let ht=num/9.5*230;y-=ht;return `<rect x=\"80\" y=\"${y}\" width=\"130\" height=\"${ht}\" fill=\"${c}\" stroke=\"#172431\"/>`;}).join('')}${items.slice().reverse().map(([name,num,c],i)=>`<rect x=\"220\" y=\"${90+i*24}\" width=\"10\" height=\"10\" fill=\"${c}\" stroke=\"#172431\"/><text class=\"volume-legend\" x=\"236\" y=\"${99+i*24}\" font-size=\"12\" fill=\"#eaf1f5\">${name} ${num.toFixed(1)} L</text>`).join('')}"
     ]
   ],
   "scope": [
@@ -27,10 +31,11 @@
     "detail note for target connections not drawn in selected view, distinguishing arrows disabled",
     "RC32-011 immune repeat note uses actual model state",
     "RC32-012 breathing no-flow caveat open airway",
-    "RC32-013: round integer HR×SV mL/min to hundredths of L/min before decimal formatting"
+    "RC32-013: round integer HR×SV mL/min to hundredths of L/min before decimal formatting",
+    "RC32-014: lung volume chart fixed color-key legend prevents overlapping labels at low volumes"
   ],
   "runtime_dataset_unchanged": true,
   "question_bank_unchanged": true,
   "release_gate": "HOLD",
-  "latest_parent": "511f0ab2fdde13542909c686b2c067ba838b4747"
+  "latest_parent": "1737c1b1a25c8e9f4d054ef0be5df80c3e289407"
 }
