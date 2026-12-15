@@ -29,6 +29,9 @@ jobs:
           python -m playwright install --with-deps chromium
       - name: Static recovery checks
         run: python qa/qa_rc32_static.py
+      - name: Evidence register integrity and SVG diagnostics
+        if: always()
+        run: python qa/qa_rc32_evidence_svg.py
       - name: Browser regression
         if: always()
         run: |
