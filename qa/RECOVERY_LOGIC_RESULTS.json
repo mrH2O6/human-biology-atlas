@@ -1,0 +1,55 @@
+{
+  "base": "885126978e29b850682fbe7f5021b4a9a932c433",
+  "candidate": "d4e29c703d682a7f1fab851d72068dbd2616f996",
+  "environment": "JavaScript isolated execution (not browser); validate/cleanEvent/cleanDraft extracted from exact GitHub HTML; synthetic data only",
+  "cases": [
+    {
+      "name": "Node objects unchanged",
+      "pass": true
+    },
+    {
+      "name": "Question bank unchanged",
+      "pass": true
+    },
+    {
+      "name": "Connection IDs endpoints kinds order unchanged",
+      "pass": true
+    },
+    {
+      "name": "Storage key unchanged",
+      "pass": true
+    },
+    {
+      "name": "Migration validates RC3 fixture identically",
+      "pass": true
+    },
+    {
+      "name": "Three event types + bookmarks + exam draft survive",
+      "pass": true
+    },
+    {
+      "name": "Invalid schema rejected",
+      "pass": true
+    },
+    {
+      "name": "Conflicting duplicate event rejected",
+      "pass": true
+    },
+    {
+      "name": "Duplicate event idempotent",
+      "pass": true
+    },
+    {
+      "name": "Unknown node rejected",
+      "pass": true
+    },
+    {
+      "name": "Malformed draft rejected",
+      "pass": true
+    },
+    {
+      "name": "All four JS blocks syntax",
+      "pass": true
+    }
+  ]
+}

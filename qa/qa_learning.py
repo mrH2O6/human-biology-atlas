@@ -1,0 +1,93 @@
+
+from pathlib import Path
+import json, asyncio
+from playwright.async_api import async_playwright
+P=Path(__file__).parent
+results=[];errors=[]
+def ck(n,ok,detail=''):
+ results.append({'test':n,'pass':bool(ok),'detail':detail});print(n,bool(ok),detail[:150],flush=True)
+ (P/'LEARNING_TEST_RESULTS.json').write_text(json.dumps(results,ensure_ascii=False,indent=2))
+async def main():
+ async with async_playwright() as pw:
+  b=await pw.chromium.launch(args=['--no-sandbox','--disable-dev-shm-usage'])
+  ctx=await b.new_context(viewport={'width':1180,'height':820},has_touch=True,accept_downloads=True)
+  pg=await ctx.new_page();pg.on('pageerror',lambda e:errors.append(str(e)));pg.on('dialog',lambda d:d.accept())
+  async def load(saved=None):
+   data=json.dumps(saved or {})
+   shim='<script>window.__store='+data+';Object.defineProperty(window,"localStorage",{configurable:true,value:{getItem:k=>window.__store[k]??null,setItem:(k,v)=>{window.__store[k]=String(v)},removeItem:k=>delete window.__store[k]}});</script>'
+   await pg.set_content((P/'index.html').read_text().replace('<head>','<head>'+shim,1),wait_until='domcontentloaded')
+  await load()
+  await pg.locator('#startupNotice').wait_for(state='hidden',timeout=10000)
+  async def ev(n,code):
+   try:ck(n,await pg.evaluate(code))
+   except Exception as e:ck(n,False,str(e))
+  async def mode(m):await pg.locator(f'[data-mode10="{m}"]').click(timeout=5000)
+  await ev('Base counts',"()=>DATA.nodes.length===982&&DATA.links.length===929&&Object.keys(VIEWS).length===112&&Learning10.questions().length===180")
+  await ev('Default Explore',"()=>Learning10.mode()==='explore'&&!document.querySelector('.workspace').hidden")
+  await pg.evaluate("select('brain')")
+  await pg.locator('#bookmark10').click()
+  await ev('Bookmark storage shim',"()=>Learning10.progress().bookmarks.includes('brain')&&JSON.parse(localStorage.getItem(Learning10.key)).bookmarks.includes('brain')")
+  await mode('recall');await pg.locator('[data-action10=reveal]').click();await pg.locator('[data-rate="2"]').click()
+  await ev('Recall grade + due',"()=>{let e=Learning10.progress().events.at(-1);return e.kind==='recall'&&e.rating===2&&Learning10.recallStatus(e.node).due-e.at===86400000}")
+  await pg.locator('#recallKind').select_option('image')
+  for v in await pg.evaluate('Object.keys(Learning10.viewTargets)'):
+   await pg.locator('#recallView').select_option(v)
+   await ev('Occlusion '+v,"()=>{let o=document.querySelector('.occlusion');return !!o&&o.querySelectorAll('svg').length===1&&o.querySelectorAll('text,title,[data-hit],[tabindex]').length===0&&o.querySelectorAll('.focus10').length>=1&&state.id==='brain'}")
+  await pg.locator('[data-action10=reveal]').click();await pg.locator('[data-rate="0"]').click()
+  await ev('Recall image rating',"()=>Learning10.progress().events.at(-1).rating===0")
+  await mode('connection');await pg.locator('[data-conn]').first.click()
+  await ev('Connection stored once',"()=>Learning10.progress().events.at(-1).kind==='connection'&&document.querySelector('[data-conn]').disabled")
+  await pg.locator('#feedbackOnly').check();await pg.locator('[data-conn]').first.click()
+  await ev('Feedback result',"()=>document.querySelector('.explain').textContent.includes('feedback')")
+  await mode('simulation')
+  for i in range(12):
+   await pg.locator('#simIndex').select_option(str(i))
+   await ev('Simulation '+str(i+1)+' boundaries',f"()=>{{const s=Learning10.simulations[{i}];for(let z of [2,3,5]){{const v=Object.fromEntries(s.controls.map(c=>[c[0],c[z]])),r=s.calc(v);if(!r.metrics.length||JSON.stringify(r).match(/NaN|Infinity|undefined/))return false;}}return !!document.querySelector('#simOutput .metric')}}")
+  await pg.locator('#simIndex').select_option('4')
+  await ev('Cardiac output default',"()=>document.querySelector('#simOutput').innerText.includes('5.25 L/min')")
+  await pg.locator('[data-sim=hr]').fill('100')
+  await ev('Slider updates CO',"()=>document.querySelector('#simOutput').innerText.includes('7.00 L/min')")
+  await pg.locator('[data-action10=simReset]').click()
+  await ev('Sim reset',"()=>document.querySelector('#simOutput').innerText.includes('5.25 L/min')")
+  await mode('exam');await pg.locator('#examCount').select_option('5');await pg.locator('[data-action10=startExam]').click()
+  await pg.locator('[data-exam-choice="0"]').click();await pg.locator('[data-exam-step="1"]').click();await pg.locator('[data-exam-choice="1"]').click()
+  await ev('Exam draft persists',"()=>{let d=Learning10.progress().draft;return d.ids.length===5&&Object.keys(d.answers).length===2&&d.index===1&&new Set(d.ids).size===5}")
+  saved=await pg.evaluate('window.__store');await pg.close();pg=await ctx.new_page();pg.on('pageerror',lambda e:errors.append(str(e)));pg.on('dialog',lambda d:d.accept());await load(saved);await pg.locator('#startupNotice').wait_for(state='hidden')
+  await mode('exam');await pg.locator('[data-action10=resumeExam]').click()
+  await ev('Fresh page + storage shim resumes draft',"()=>document.querySelectorAll('[data-exam-choice]')[1].classList.contains('active')&&document.querySelector('#learnContent').innerText.includes('ข้อ 2/5')")
+  await pg.locator('[data-action10=finishExam]').click()
+  await ev('Exam score saved five incl unanswered',"()=>Learning10.progress().events.filter(e=>e.kind==='exam').length===5&&!Learning10.progress().draft&&document.querySelector('#learnContent').innerText.includes('Exam Results')")
+  await mode('dashboard')
+  await ev('Dashboard metrics and bookmarks',"()=>document.querySelector('#learnContent').innerText.includes('Exam accuracy')&&document.querySelector('#learnContent').innerText.includes('Bookmarks (1)')")
+  progress=await pg.evaluate('Learning10.progress()')
+  async with pg.expect_download() as dl:await pg.locator('[data-action10=export]').click()
+  download=await dl.value;await download.save_as(str(P/'qa_export.json'))
+  ck('Export content',json.loads((P/'qa_export.json').read_text())==progress)
+  await pg.locator('#import10').set_input_files(str(P/'qa_export.json'))
+  await pg.wait_for_function("document.querySelector('#importStatus')?.textContent.includes('นำเข้าและบันทึกแล้ว')",timeout=5000)
+  await ev('Import duplicate idempotent',f"()=>Learning10.progress().events.length==={len(progress['events'])}")
+  bad=P/'qa_bad.json';bad.write_text('{"schema":2,"events":[],"bookmarks":[]}')
+  await pg.locator('#import10').set_input_files(str(bad));await pg.wait_for_function("document.querySelector('#importStatus')?.textContent.includes('นำเข้าไม่สำเร็จ')",timeout=5000)
+  await ev('Invalid import leaves data intact',f"()=>Learning10.progress().events.length==={len(progress['events'])}")
+  saved=await pg.evaluate('window.__store');await pg.close();pg=await ctx.new_page();pg.on('pageerror',lambda e:errors.append(str(e)));pg.on('dialog',lambda d:d.accept());await load(saved);await pg.locator('#startupNotice').wait_for(state='hidden')
+  await ev('Fresh page + storage shim restores progress',f"()=>Learning10.progress().events.length==={len(progress['events'])}&&Learning10.progress().bookmarks.includes('brain')")
+  await ctx.set_offline(True);await mode('simulation');await ev('Loaded app offline',"()=>!!document.querySelector('#simOutput .metric')");await ctx.set_offline(False)
+  for m in ['recall','connection','simulation','exam','dashboard','explore']:
+   await mode(m);await ev('iPad landscape layout '+m,"()=>document.documentElement.scrollWidth<=innerWidth+1")
+  await ev('Explore unchanged after learning',"()=>!document.querySelector('.workspace').hidden&&typeof select==='function'&&!!document.querySelector('#atlas')")
+  await mode('dashboard');await pg.locator('#learning').screenshot(path=str(P/'preview_dashboard.png'))
+  await mode('simulation');await pg.locator('#simIndex').select_option('7');await pg.locator('#learning').screenshot(path=str(P/'preview_simulation.png'))
+  await mode('recall');await pg.locator('#recallKind').select_option('image');await pg.locator('#learning').screenshot(path=str(P/'preview_recall.png'))
+  await mode('exam');await pg.locator('#examCount').select_option('5');await pg.locator('[data-action10=startExam]').click();await pg.locator('#learning').screenshot(path=str(P/'preview_exam.png'))
+  # Trigger expiration with simulated wall-clock jump rather than sleeping 20 minutes.
+  await pg.evaluate("(()=>{const t=Learning10.progress().draft.deadline+100;Date.now=()=>t})()")
+  await pg.wait_for_function("Learning10.progress().draft===null",timeout=3000)
+  await ev('Timer expiry submits exactly once',f"()=>Learning10.progress().events.filter(e=>e.kind==='exam').length===10")
+  await pg.locator('[data-action10=newExam]').click();await pg.locator('#examCount').select_option('180');await pg.locator('[data-action10=startExam]').click()
+  for qid in ['Q075','Q111','Q130','Q142']:
+   ix=await pg.evaluate('(id)=>Learning10.progress().draft.ids.indexOf(id)',qid)
+   await pg.locator(f'[data-exam-index="{ix}"]').click()
+   await ev('Exam graph '+qid,"()=>!!document.querySelector('#learnContent svg polyline')")
+  ck('No uncaught JavaScript errors',not errors,str(errors));await b.close()
+asyncio.run(main())
+print('TOTAL',len(results),'PASS',sum(x['pass'] for x in results))
