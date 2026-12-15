@@ -1,0 +1,4459 @@
+[
+  {
+    "id": "n5",
+    "source_id": "dendrite",
+    "target_id": "soma",
+    "label": "รับข้อมูล",
+    "description": "graded potential ส่งผลต่อตัวเซลล์",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_page": 164,
+      "pdf_page": 178,
+      "locator": "graded potential, paragraph 2",
+      "access": "DIRECT_RENDER_INSPECTED"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+      "locator": "§12.5 lines 33,42,45–49",
+      "access": "PASSAGE_READ_2026-12-15"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/bio-m6b5-003/",
+      "ipst_locator": "Project 14 M6 book5 neural cell part 2 topic description, lines 37–48",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 6, lines 46–65",
+      "scope": "CORE concept; soma integration detail supportive",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "n6",
+    "source_id": "soma",
+    "target_id": "axon",
+    "label": "เริ่ม AP",
+    "description": "ถ้าถึง threshold ที่ initial segment",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_page": 164,
+      "pdf_page": 178,
+      "locator": "threshold paragraph",
+      "access": "DIRECT_RENDER_INSPECTED"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+      "locator": "§12.5 lines 45–48; §12.4 propagation",
+      "access": "PASSAGE_READ_2026-12-15"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/bio-m6b5-003/",
+      "ipst_locator": "Project 14 M6 book5 neural cell part 2 topic description, lines 37–48",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 6, lines 46–65",
+      "scope": "CORE threshold; SUPPORT initial segment",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "n7",
+    "source_id": "axon",
+    "target_id": "terminal",
+    "label": "นำ AP",
+    "description": "AP แพร่ตามแอกซอนสู่ปลาย",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_page": 165,
+      "pdf_page": 179,
+      "locator": "paragraphs below figure 8",
+      "access": "DIRECT_RENDER_INSPECTED"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+      "locator": "§12.4 lines 103–108",
+      "access": "PASSAGE_READ_2026-12-15"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/bio-m6b5-003/",
+      "ipst_locator": "Project 14 M6 book5 neural cell part 2 topic description, lines 37–48",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 6, lines 46–65",
+      "scope": "CORE",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "n8",
+    "source_id": "terminal",
+    "target_id": "calcium",
+    "label": "เปิดช่อง Ca²⁺",
+    "description": "depolarization เปิด voltage-gated Ca2+ channel",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_page": 167,
+      "pdf_page": 181,
+      "locator": "chemical synapse step 1",
+      "access": "DIRECT_RENDER_INSPECTED"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+      "locator": "§12.5 line 70",
+      "access": "PASSAGE_READ_2026-12-15"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/bio-m6b5-003/",
+      "ipst_locator": "Project 14 M6 book5 neural cell part 2 topic description, lines 37–48",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 6, lines 46–65",
+      "scope": "CORE",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "n9",
+    "source_id": "calcium",
+    "target_id": "vesicle",
+    "label": "Ca²⁺ เข้า",
+    "description": "Ca2+ กระตุ้นการหลอมรวม vesicle",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_page": 167,
+      "pdf_page": 181,
+      "locator": "chemical synapse step 2",
+      "access": "DIRECT_RENDER_INSPECTED"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+      "locator": "§12.5 line 70",
+      "access": "PASSAGE_READ_2026-12-15"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/bio-m6b5-003/",
+      "ipst_locator": "Project 14 M6 book5 neural cell part 2 topic description, lines 37–48",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 6, lines 46–65",
+      "scope": "CORE",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "n10",
+    "source_id": "vesicle",
+    "target_id": "cleft",
+    "label": "exocytosis",
+    "description": "สารสื่อประสาทถูกปล่อยสู่ช่องว่าง",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_page": 167,
+      "pdf_page": 181,
+      "locator": "chemical synapse step 2",
+      "access": "DIRECT_RENDER_INSPECTED"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+      "locator": "§12.5 lines 70,74–75",
+      "access": "PASSAGE_READ_2026-12-15"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/bio-m6b5-003/",
+      "ipst_locator": "Project 14 M6 book5 neural cell part 2 topic description, lines 37–48",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 6, lines 46–65",
+      "scope": "CORE",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "n11",
+    "source_id": "cleft",
+    "target_id": "receptor",
+    "label": "แพร่และจับ",
+    "description": "สารสื่อประสาทจับ receptor ที่เหมาะสม",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_page": 167,
+      "pdf_page": 181,
+      "locator": "chemical synapse step 3",
+      "access": "DIRECT_RENDER_INSPECTED"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+      "locator": "§12.5 lines 71,75",
+      "access": "PASSAGE_READ_2026-12-15"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/bio-m6b5-003/",
+      "ipst_locator": "Project 14 M6 book5 neural cell part 2 topic description, lines 37–48",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 6, lines 46–65",
+      "scope": "CORE",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "n12",
+    "source_id": "receptor",
+    "target_id": "epsp",
+    "label": "อาจกระตุ้น",
+    "description": "ขึ้นกับ receptor และไอออน",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_page": 167,
+      "pdf_page": 181,
+      "locator": "chemical synapse step 3",
+      "access": "DIRECT_RENDER_INSPECTED"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+      "locator": "§12.5 lines 34–43",
+      "access": "PASSAGE_READ_2026-12-15"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/bio-m6b5-003/",
+      "ipst_locator": "Project 14 M6 book5 neural cell part 2 topic description, lines 37–48",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 6, lines 46–65",
+      "scope": "CORE concept; EPSP terminology supportive",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "n13",
+    "source_id": "receptor",
+    "target_id": "ipsp",
+    "label": "อาจยับยั้ง",
+    "description": "ขึ้นกับ receptor และไอออน",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_page": 167,
+      "pdf_page": 181,
+      "locator": "chemical synapse step 3",
+      "access": "DIRECT_RENDER_INSPECTED"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+      "locator": "§12.5 lines 34–43",
+      "access": "PASSAGE_READ_2026-12-15"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/bio-m6b5-003/",
+      "ipst_locator": "Project 14 M6 book5 neural cell part 2 topic description, lines 37–48",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 6, lines 46–65",
+      "scope": "CORE concept; IPSP terminology supportive",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "n16",
+    "source_id": "depol",
+    "target_id": "repol",
+    "label": "K⁺ ออก",
+    "description": "Na⁺ channel inactivation และ K⁺ conductance ที่เพิ่มขึ้นทำให้ศักย์ลดลง",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_page": 164,
+      "pdf_page": 178,
+      "locator": "AP step 3; p165 fig 8",
+      "access": "DIRECT_RENDER_INSPECTED"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+      "locator": "§12.4 lines 94–96",
+      "access": "PASSAGE_READ_2026-12-15"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/bio-m6b5-003/",
+      "ipst_locator": "Project 14 M6 book5 neural cell part 2 topic description, lines 37–48",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 6, lines 46–65",
+      "scope": "CORE",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "n17",
+    "source_id": "repol",
+    "target_id": "hyper",
+    "label": "K⁺ ออกต่อ",
+    "description": "K+ channel ปิดช้า",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_page": 164,
+      "pdf_page": 178,
+      "locator": "AP step 4; p165 fig 8",
+      "access": "DIRECT_RENDER_INSPECTED"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+      "locator": "§12.4 line 97",
+      "access": "PASSAGE_READ_2026-12-15"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/bio-m6b5-003/",
+      "ipst_locator": "Project 14 M6 book5 neural cell part 2 topic description, lines 37–48",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 6, lines 46–65",
+      "scope": "CORE",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "n18",
+    "source_id": "hyper",
+    "target_id": "rest",
+    "label": "กลับสู่พัก",
+    "description": "K+ conductance กลับสู่ระดับพัก",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_page": 164,
+      "pdf_page": 178,
+      "locator": "AP step 4; p165 fig 8",
+      "access": "DIRECT_RENDER_INSPECTED"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+      "locator": "§12.4 line 97",
+      "access": "PASSAGE_READ_2026-12-15"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/bio-m6b5-003/",
+      "ipst_locator": "Project 14 M6 book5 neural cell part 2 topic description, lines 37–48",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 6, lines 46–65",
+      "scope": "CORE; source nuance recorded",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "r4_005",
+    "source_id": "renalart",
+    "target_id": "afferent",
+    "label": "นำเลือดเข้า",
+    "description": "หลอดเลือดแดงไตแตกแขนงหลายระดับจนถึง afferent arteriole",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        100,
+        101,
+        102
+      ],
+      "pdf_pages": [
+        114,
+        115,
+        116
+      ],
+      "locator": "figs 5–7: renal artery and afferent arteriole; p101 text",
+      "access": "DIRECT_RENDER_INSPECTED",
+      "coverage": "DIRECT_KEY_POINT"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
+      "locator": "§25.3 Nephrons and Vessels, lines 49–53",
+      "access": "TEXT_OR_SEARCH_EXCERPT_READ_2026-12-15"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "M5 book4 chapter17 nephron function",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 4",
+      "scope": "CORE pathway; named branches SUPPORT",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "r4_006",
+    "source_id": "renalvein",
+    "target_id": "hearttarget",
+    "label": "เลือดกลับหัวใจ",
+    "description": "ผ่าน inferior vena cava ไปยังหัวใจห้องบนขวา",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        100,
+        123,
+        124
+      ],
+      "pdf_pages": [
+        114,
+        137,
+        138
+      ],
+      "locator": "fig 5 renal vein/IVC; heart blood path p123 and fig 4 p124",
+      "access": "DIRECT_RENDER_INSPECTED",
+      "coverage": "DIRECT_KEY_POINT"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
+      "locator": "§25.3 Renal Hilum line 48; §20.5 line 43 (https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways)",
+      "access": "TEXT_OR_SEARCH_EXCERPT_READ_2026-12-15"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "M5 book4 chapter17 nephron function",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 4",
+      "scope": "CORE",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "r4_013",
+    "source_id": "efferent",
+    "target_id": "pericap",
+    "label": "เครือข่ายฝอย",
+    "description": "หลอดเลือดนำออกจาก cortical nephron แตกเป็น peritubular capillaries",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        101,
+        102
+      ],
+      "pdf_pages": [
+        115,
+        116
+      ],
+      "locator": "p101 renal capillary paragraph and fig 7",
+      "access": "DIRECT_RENDER_INSPECTED",
+      "coverage": "TEXTBOOK_GENERAL"
+    },
+    "prior_academic": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8471583/",
+      "locator": "§2 Renal Blood Circulation; corroboration https://pmc.ncbi.nlm.nih.gov/articles/PMC4476528/ (cortical efferent pathway)",
+      "access": "TEXT_OR_SEARCH_EXCERPT_READ_2026-12-15"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "M5 book4 chapter17 nephron function",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 4",
+      "scope": "CORE network; cortical subtype SUPPORT",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "r4_014",
+    "source_id": "efferent",
+    "target_id": "vasarecta",
+    "label": "เครือข่ายห่วง",
+    "description": "หลอดเลือดนำออกจาก juxtamedullary nephron ให้กำเนิด vasa recta",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        101,
+        102
+      ],
+      "pdf_pages": [
+        115,
+        116
+      ],
+      "locator": "p101 mentions vasa recta around loop; fig 7",
+      "access": "DIRECT_RENDER_INSPECTED",
+      "coverage": "TEXTBOOK_GENERAL"
+    },
+    "prior_academic": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4476528/",
+      "locator": "Renal microvasculature paragraph on juxtamedullary glomeruli",
+      "access": "TEXT_OR_SEARCH_EXCERPT_READ_2026-12-15"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "M5 book4 chapter17 nephron function",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 4",
+      "scope": "CORE network; subtype SUPPORT",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "r4_025",
+    "source_id": "pericap",
+    "target_id": "renalvein",
+    "label": "เลือดออกจากไต",
+    "description": "ผ่าน venules และหลอดเลือดดำหลายระดับ",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        101,
+        102
+      ],
+      "pdf_pages": [
+        115,
+        116
+      ],
+      "locator": "fig 7 capillaries and renal vein",
+      "access": "DIRECT_RENDER_INSPECTED",
+      "coverage": "DIRECT_KEY_POINT"
+    },
+    "prior_academic": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8471583/",
+      "locator": "§2 Renal Blood Circulation: venules, arcuate veins, renal vein",
+      "access": "TEXT_OR_SEARCH_EXCERPT_READ_2026-12-15"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "M5 book4 chapter17 nephron function",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 4",
+      "scope": "CORE conceptual; branch names SUPPORT",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "r4_026",
+    "source_id": "vasarecta",
+    "target_id": "renalvein",
+    "label": "เลือดออกจากไต",
+    "description": "ผ่านเครือข่ายหลอดเลือดดำ",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        101,
+        102
+      ],
+      "pdf_pages": [
+        115,
+        116
+      ],
+      "locator": "fig 7 shows vasa recta; venous drainage not fully detailed",
+      "access": "DIRECT_RENDER_INSPECTED",
+      "coverage": "TEXTBOOK_GENERAL"
+    },
+    "prior_academic": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4476528/",
+      "locator": "Renal microvasculature: ascending vasa recta returns toward cortex; https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney §25.3 lines 54–57",
+      "access": "TEXT_OR_SEARCH_EXCERPT_READ_2026-12-15"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "M5 book4 chapter17 nephron function",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 4",
+      "scope": "SUPPORT detail",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "c5_032",
+    "source_id": "aorta5",
+    "target_id": "renalart",
+    "label": "ผ่านแขนง aorta",
+    "description": "renal artery นำเลือดไปไต",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        100
+      ],
+      "pdf_pages": [
+        114
+      ],
+      "locator": "fig 5 abdominal aorta and renal artery",
+      "access": "DIRECT_RENDER_INSPECTED",
+      "coverage": "DIRECT_KEY_POINT"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
+      "locator": "§25.3 Renal Hilum line 48",
+      "access": "TEXT_OR_SEARCH_EXCERPT_READ_2026-12-15"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "M5 book4 chapter15 heart / vessels",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 2",
+      "scope": "CORE",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "c5_035",
+    "source_id": "renalvein",
+    "target_id": "ivc5",
+    "label": "คืนเลือด",
+    "description": "renal veins เปิดเข้า IVC",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        100
+      ],
+      "pdf_pages": [
+        114
+      ],
+      "locator": "fig 5 renal vein and inferior vena cava",
+      "access": "DIRECT_RENDER_INSPECTED",
+      "coverage": "DIRECT_KEY_POINT"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
+      "locator": "§25.3 Renal Hilum line 48",
+      "access": "TEXT_OR_SEARCH_EXCERPT_READ_2026-12-15"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "M5 book4 chapter15 heart / vessels",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 2",
+      "scope": "CORE",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "c5_036",
+    "source_id": "aorta5",
+    "target_id": "gutcap5",
+    "label": "ผ่านแขนงหลอดเลือด",
+    "description": "ส่งเลือดไปทางเดินอาหาร",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        123,
+        131
+      ],
+      "pdf_pages": [
+        137,
+        145
+      ],
+      "locator": "systemic return and vessel network; no specific gut branch diagram here",
+      "access": "DIRECT_RENDER_INSPECTED",
+      "coverage": "TEXTBOOK_GENERAL"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+      "locator": "§20.5 lines 145–147; §20.1 line 31 (https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels)",
+      "access": "TEXT_OR_SEARCH_EXCERPT_READ_2026-12-15"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "M5 book4 chapter15 heart / vessels",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 2",
+      "scope": "CORE concept; specific branches SUPPORT",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "c5_037",
+    "source_id": "gutcap5",
+    "target_id": "portal5",
+    "label": "เลือดไป hepatic portal vein",
+    "description": "เลือดจากหลอดเลือดฝอยของทางเดินอาหารไหลผ่านหลอดเลือดดำสาขาเข้าสู่ hepatic portal vein เพื่อลำเลียงสารที่ดูดซึมไปตับ",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        118
+      ],
+      "pdf_pages": [
+        132
+      ],
+      "locator": "p118 last paragraph on glucose/amino acid uptake and hepatic portal vein",
+      "access": "DIRECT_RENDER_INSPECTED",
+      "coverage": "DIRECT_KEY_POINT"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+      "locator": "§20.5 Hepatic Portal System lines 381–385",
+      "access": "TEXT_OR_SEARCH_EXCERPT_READ_2026-12-15"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "M5 book4 chapter15 heart / vessels",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 2",
+      "scope": "CORE",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "c5_039",
+    "source_id": "aorta5",
+    "target_id": "hepart5",
+    "label": "ผ่านแขนง",
+    "description": "เลือดจาก aorta ผ่านแขนงไป hepatic artery",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        123,
+        131
+      ],
+      "pdf_pages": [
+        137,
+        145
+      ],
+      "locator": "general systemic arterial network, not hepatic artery branch",
+      "access": "DIRECT_RENDER_INSPECTED",
+      "coverage": "TEXTBOOK_GENERAL"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+      "locator": "§20.5 lines 145–146 and 163–167",
+      "access": "TEXT_OR_SEARCH_EXCERPT_READ_2026-12-15"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "M5 book4 chapter15 heart / vessels",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 2",
+      "scope": "SUPPORT branch detail",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "c5_042",
+    "source_id": "hepvein5",
+    "target_id": "ivc5",
+    "label": "คืนเลือด",
+    "description": "hepatic veins เปิดเข้า IVC",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        123
+      ],
+      "pdf_pages": [
+        137
+      ],
+      "locator": "systemic venous return; hepatic vein not labelled",
+      "access": "DIRECT_RENDER_INSPECTED",
+      "coverage": "TEXTBOOK_GENERAL"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+      "locator": "§20.5 lines 386–388",
+      "access": "TEXT_OR_SEARCH_EXCERPT_READ_2026-12-15"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "M5 book4 chapter15 heart / vessels",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 2",
+      "scope": "CORE concept; named vessel detail SUPPORT",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "c5_070",
+    "source_id": "artery5",
+    "target_id": "arteriole5",
+    "label": "แยกแขนง",
+    "description": "arteries แตกเป็น arterioles",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        131,
+        132
+      ],
+      "pdf_pages": [
+        145,
+        146
+      ],
+      "locator": "fig 11 and fig 12 vessel order",
+      "access": "DIRECT_RENDER_INSPECTED",
+      "coverage": "DIRECT_KEY_POINT"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels",
+      "locator": "§20.1 line 31 and fig 20.2",
+      "access": "TEXT_OR_SEARCH_EXCERPT_READ_2026-12-15"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "M5 book4 chapter15 heart / vessels",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 2",
+      "scope": "CORE",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "c5_071",
+    "source_id": "arteriole5",
+    "target_id": "cap5",
+    "label": "เข้าสู่ capillaries",
+    "description": "เลือดกระจายสู่หลอดเลือดฝอย",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        131,
+        132
+      ],
+      "pdf_pages": [
+        145,
+        146
+      ],
+      "locator": "fig 11 and fig 12 vessel order",
+      "access": "DIRECT_RENDER_INSPECTED",
+      "coverage": "DIRECT_KEY_POINT"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels",
+      "locator": "§20.1 line 31",
+      "access": "TEXT_OR_SEARCH_EXCERPT_READ_2026-12-15"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "M5 book4 chapter15 heart / vessels",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 2",
+      "scope": "CORE",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "c5_072",
+    "source_id": "cap5",
+    "target_id": "venule5",
+    "label": "ระบายเลือด",
+    "description": "เลือดจากหลอดเลือดฝอยเข้าสู่ venules",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        131,
+        132
+      ],
+      "pdf_pages": [
+        145,
+        146
+      ],
+      "locator": "fig 11 and fig 12 vessel order",
+      "access": "DIRECT_RENDER_INSPECTED",
+      "coverage": "DIRECT_KEY_POINT"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels",
+      "locator": "§20.1 line 31",
+      "access": "TEXT_OR_SEARCH_EXCERPT_READ_2026-12-15"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "M5 book4 chapter15 heart / vessels",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 2",
+      "scope": "CORE",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "c5_073",
+    "source_id": "venule5",
+    "target_id": "vein5",
+    "label": "รวมเป็น veins",
+    "description": "เลือดไหลกลับหัวใจ",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        131,
+        132
+      ],
+      "pdf_pages": [
+        145,
+        146
+      ],
+      "locator": "fig 11 and fig 12 vessel order",
+      "access": "DIRECT_RENDER_INSPECTED",
+      "coverage": "DIRECT_KEY_POINT"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels",
+      "locator": "§20.1 line 31",
+      "access": "TEXT_OR_SEARCH_EXCERPT_READ_2026-12-15"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "M5 book4 chapter15 heart / vessels",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 2",
+      "scope": "CORE",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "dg7_026",
+    "source_id": "medulla",
+    "target_id": "swallow7",
+    "label": "ควบคุมรีเฟล็กซ์",
+    "description": "เครือข่ายก้านสมองประสานระยะกลืน",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        112
+      ],
+      "pdf_pages": [
+        126
+      ],
+      "locator": "Figure 7 swallowing; medullary control not specified",
+      "access": "REOPENED_RENDER_INSPECTED_2026-12-15",
+      "coverage": "GENERAL_CONTEXT_ONLY_EXACT_DETAIL_NOT_LOCATED"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+      "locator": "Pharyngeal/esophageal phase, lines 170–174",
+      "access": "READ_PAGE_OR_RETRIEVED_PASSAGE_OR_ABSTRACT_2026-12-15",
+      "limitations": "Evidence supports specified key point; not exhaustive claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "chapter 13 lines 46–52; cross-system chapters as relevant",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 lines 46–65",
+      "scope": "CORE swallowing; SUPPORT brainstem pathway",
+      "scope_status": "TOPIC_LEVEL_ALIGNED_EDITORIAL_TIER_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "dg7_033",
+    "source_id": "gcell7",
+    "target_id": "gastrin",
+    "label": "หลั่งสู่เลือด",
+    "description": "G cell หลั่ง gastrin",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        113
+      ],
+      "pdf_pages": [
+        127
+      ],
+      "locator": "Enteroendocrine paragraph: gastrin; G-cell subtype not specified",
+      "access": "REOPENED_RENDER_INSPECTED_2026-12-15",
+      "coverage": "GENERAL_CONTEXT_ONLY_EXACT_DETAIL_NOT_LOCATED"
+    },
+    "prior_academic": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6715393/",
+      "locator": "Regulation of Gastric Acid Secretion",
+      "access": "READ_PAGE_OR_RETRIEVED_PASSAGE_OR_ABSTRACT_2026-12-15",
+      "limitations": "Evidence supports specified key point; not exhaustive claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "chapter 13 lines 46–52; cross-system chapters as relevant",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 lines 46–65",
+      "scope": "CORE gastrin; SUPPORT G-cell subtype",
+      "scope_status": "TOPIC_LEVEL_ALIGNED_EDITORIAL_TIER_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "dg7_034",
+    "source_id": "gastrin",
+    "target_id": "parietal7",
+    "label": "กระตุ้นกรด",
+    "description": "gastrin กระตุ้นกรดโดยตรงและผ่าน histamine จาก ECL cell",
+    "prior_specific_pending": true,
+    "prior_book": {
+      "printed_pages": [
+        112,
+        113
+      ],
+      "pdf_pages": [
+        126,
+        127
+      ],
+      "locator": "Parietal cell HCl and gastrin stimulation; ECL pathway not specified",
+      "access": "REOPENED_RENDER_INSPECTED_2026-12-15",
+      "coverage": "GENERAL_CONTEXT_ONLY_EXACT_DETAIL_NOT_LOCATED"
+    },
+    "prior_academic": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6715393/",
+      "locator": "Regulation of Gastric Acid Secretion",
+      "access": "READ_PAGE_OR_RETRIEVED_PASSAGE_OR_ABSTRACT_2026-12-15",
+      "limitations": "Evidence supports specified key point; not exhaustive claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "chapter 13 lines 46–52; cross-system chapters as relevant",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 lines 46–65",
+      "scope": "CORE gastrin; SUPPORT receptor/ECL detail",
+      "scope_status": "TOPIC_LEVEL_ALIGNED_EDITORIAL_TIER_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537284/",
+      "locator": "Mechanism lines 149–150",
+      "assessment": "Direct parietal action and indirect ECL-histamine action supported.",
+      "key_point_status": "SUPPORTED_KEY_POINT",
+      "book_note": "Prior book locators retained.",
+      "date": "2026-12-15",
+      "access": "PAGE_PASSAGE_OR_SEARCH_EXCERPT_AS_LOCATED"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "dg7_091",
+    "source_id": "calcitriol",
+    "target_id": "smallint7",
+    "label": "เพิ่มดูด Ca²⁺",
+    "description": "calcitriol เพิ่มการดูดซึมแคลเซียมที่ลำไส้",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        114
+      ],
+      "pdf_pages": [
+        128
+      ],
+      "locator": "Small intestine absorption generally; calcitriol not specified",
+      "access": "REOPENED_RENDER_INSPECTED_2026-12-15",
+      "coverage": "GENERAL_CONTEXT_ONLY_EXACT_DETAIL_NOT_LOCATED"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands",
+      "locator": "Line 38, active vitamin D",
+      "access": "READ_PAGE_OR_RETRIEVED_PASSAGE_OR_ABSTRACT_2026-12-15",
+      "limitations": "Evidence supports specified key point; not exhaustive claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "chapter 13 lines 46–52; cross-system chapters as relevant",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 lines 46–65",
+      "scope": "CORE calcium homeostasis; SUPPORT intestinal mechanism",
+      "scope_status": "TOPIC_LEVEL_ALIGNED_EDITORIAL_TIER_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "dg7_095",
+    "source_id": "rectum7",
+    "target_id": "defec7",
+    "label": "การยืดกระตุ้นรีเฟล็กซ์",
+    "description": "การยืดไส้ตรงกระตุ้นการขับถ่าย",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        116
+      ],
+      "pdf_pages": [
+        130
+      ],
+      "locator": "Rectum and sphincters, fig 11; stretch reflex not specified",
+      "access": "REOPENED_RENDER_INSPECTED_2026-12-15",
+      "coverage": "GENERAL_CONTEXT_ONLY_EXACT_DETAIL_NOT_LOCATED"
+    },
+    "prior_academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK539732/",
+      "locator": "Mechanism lines 79–81",
+      "access": "READ_PAGE_OR_RETRIEVED_PASSAGE_OR_ABSTRACT_2026-12-15",
+      "limitations": "Evidence supports specified key point; not exhaustive claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "chapter 13 lines 46–52; cross-system chapters as relevant",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 lines 46–65",
+      "scope": "CORE defecation; SUPPORT reflex detail",
+      "scope_status": "TOPIC_LEVEL_ALIGNED_EDITORIAL_TIER_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "dg7_097",
+    "source_id": "para",
+    "target_id": "defec7",
+    "label": "ช่วยรีเฟล็กซ์",
+    "description": "parasympathetic จาก sacral spinal cord ส่งเสริมการขับถ่าย",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        116
+      ],
+      "pdf_pages": [
+        130
+      ],
+      "locator": "Sphincter anatomy; sacral pathway not specified",
+      "access": "REOPENED_RENDER_INSPECTED_2026-12-15",
+      "coverage": "GENERAL_CONTEXT_ONLY_EXACT_DETAIL_NOT_LOCATED"
+    },
+    "prior_academic": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8115581/",
+      "locator": "Anatomy/physiology passage on S2–S4 parasympathetic supply; corroboration NBK539732 Mechanism lines 79–81",
+      "access": "READ_PAGE_OR_RETRIEVED_PASSAGE_OR_ABSTRACT_2026-12-15",
+      "limitations": "Evidence supports specified key point; not exhaustive claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "chapter 13 lines 46–52; cross-system chapters as relevant",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 lines 46–65",
+      "scope": "SUPPORT sacral pathway",
+      "scope_status": "TOPIC_LEVEL_ALIGNED_EDITORIAL_TIER_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "dg7_101",
+    "source_id": "ens7",
+    "target_id": "peristalsis7",
+    "label": "ควบคุมการเคลื่อนไหว",
+    "description": "วงจรเฉพาะที่ประสานกล้ามเนื้อ",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        112
+      ],
+      "pdf_pages": [
+        126
+      ],
+      "locator": "Esophageal peristalsis paragraph; intrinsic circuit not specified",
+      "access": "REOPENED_RENDER_INSPECTED_2026-12-15",
+      "coverage": "GENERAL_CONTEXT_ONLY_EXACT_DETAIL_NOT_LOCATED"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-2-digestive-system-processes-and-regulation",
+      "locator": "Neural controls, nerve plexuses and muscle stimulation passage",
+      "access": "READ_PAGE_OR_RETRIEVED_PASSAGE_OR_ABSTRACT_2026-12-15",
+      "limitations": "Evidence supports specified key point; not exhaustive claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "chapter 13 lines 46–52; cross-system chapters as relevant",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 lines 46–65",
+      "scope": "CORE peristalsis; SUPPORT ENS detail",
+      "scope_status": "TOPIC_LEVEL_ALIGNED_EDITORIAL_TIER_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "dg7_115",
+    "source_id": "venangle7",
+    "target_id": "blood5",
+    "label": "เข้าสู่ระบบเลือด",
+    "description": "น้ำเหลืองกลับเข้าสู่ venous blood",
+    "prior_specific_pending": true,
+    "prior_book": {
+      "printed_pages": [
+        118,
+        133
+      ],
+      "pdf_pages": [
+        132,
+        147
+      ],
+      "locator": "Figure 12 chylomicrons enter lacteal; lymphatic return paragraph",
+      "access": "REOPENED_RENDER_INSPECTED_2026-12-15",
+      "coverage": "DIRECT_KEY_POINT"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "locator": "Lines 57–58, intestinal trunk and thoracic duct",
+      "access": "READ_PAGE_OR_RETRIEVED_PASSAGE_OR_ABSTRACT_2026-12-15",
+      "limitations": "Evidence supports specified key point; not exhaustive claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "chapter 13 lines 46–52; cross-system chapters as relevant",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 lines 46–65",
+      "scope": "CORE lymphatic return",
+      "scope_status": "TOPIC_LEVEL_ALIGNED_EDITORIAL_TIER_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "locator": "lines 46,53,57–58",
+      "assessment": "Intestinal/lower-body lymph ultimately enters venous circulation via thoracic duct.",
+      "key_point_status": "SUPPORTED_KEY_POINT",
+      "book_note": "133 render reopened; prior p118 locator retained.",
+      "date": "2026-12-15",
+      "access": "PAGE_PASSAGE_OR_SEARCH_EXCERPT_AS_LOCATED"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "i8_013",
+    "source_id": "rightduct8",
+    "target_id": "rightangle8",
+    "label": "คืนสู่เลือด",
+    "description": "ท่อน้ำเหลืองขวาเปิดบริเวณมุมหลอดเลือดดำขวาโดยทั่วไป",
+    "prior_specific_pending": true,
+    "prior_book": {
+      "printed_pages": [
+        133
+      ],
+      "pdf_pages": [
+        147
+      ],
+      "locator": "Return to subclavian vein; precise right venous angle not specified",
+      "access": "REOPENED_RENDER_INSPECTED_2026-12-15",
+      "coverage": "GENERAL_CONTEXT_ONLY_EXACT_DETAIL_NOT_LOCATED"
+    },
+    "prior_academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK532885/",
+      "locator": "Right venous angle at IJV/subclavian confluence; variation corroboration PMID 39206618",
+      "access": "READ_PAGE_OR_RETRIEVED_PASSAGE_OR_ABSTRACT_2026-12-15",
+      "limitations": "Evidence supports specified key point; not exhaustive claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "chapters 15–16, lines 61–73",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 lines 46–65",
+      "scope": "CORE lymph return; SUPPORT precise junction",
+      "scope_status": "TOPIC_LEVEL_ALIGNED_EDITORIAL_TIER_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "url": "https://pubs.rsna.org/radiographics/doi/full/10.1148/rg.210104; https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "locator": "Typical right venous confluence excerpt; lines 46,57",
+      "assessment": "Right lymphatic duct typically terminates at right jugular/subclavian confluence; avoid invariant anatomy.",
+      "key_point_status": "SUPPORTED_KEY_POINT",
+      "book_note": "133 rechecked: subclavian return, exact venous angle not explicit.",
+      "date": "2026-12-15",
+      "access": "PAGE_PASSAGE_OR_SEARCH_EXCERPT_AS_LOCATED"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "i8_014",
+    "source_id": "rightangle8",
+    "target_id": "blood5",
+    "label": "คืนสู่เลือด",
+    "description": "น้ำเหลืองกลับสู่ระบบไหลเวียนเลือดดำ",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        133
+      ],
+      "pdf_pages": [
+        147
+      ],
+      "locator": "Lymphatic return to subclavian vein paragraph",
+      "access": "REOPENED_RENDER_INSPECTED_2026-12-15",
+      "coverage": "DIRECT_KEY_POINT"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "locator": "Lines 57–58",
+      "access": "READ_PAGE_OR_RETRIEVED_PASSAGE_OR_ABSTRACT_2026-12-15",
+      "limitations": "Evidence supports specified key point; not exhaustive claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "chapters 15–16, lines 61–73",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 lines 46–65",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_ALIGNED_EDITORIAL_TIER_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "i8_025",
+    "source_id": "blood5",
+    "target_id": "spleen8",
+    "label": "กรองเลือด",
+    "description": "ม้ามเฝ้าระวังแอนติเจนที่มากับเลือด",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        133
+      ],
+      "pdf_pages": [
+        147
+      ],
+      "locator": "Spleen listed as lymphoid tissue; antigen surveillance not detailed",
+      "access": "REOPENED_RENDER_INSPECTED_2026-12-15",
+      "coverage": "GENERAL_CONTEXT_ONLY_EXACT_DETAIL_NOT_LOCATED"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "locator": "Lines 142–146",
+      "access": "READ_PAGE_OR_RETRIEVED_PASSAGE_OR_ABSTRACT_2026-12-15",
+      "limitations": "Evidence supports specified key point; not exhaustive claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "chapters 15–16, lines 61–73",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 lines 46–65",
+      "scope": "CORE spleen role; SUPPORT antigen surveillance",
+      "scope_status": "TOPIC_LEVEL_ALIGNED_EDITORIAL_TIER_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "i8_027",
+    "source_id": "spleen8",
+    "target_id": "redpulp8",
+    "label": "มี red pulp กรองเลือด",
+    "description": "red pulp เป็นส่วนประกอบของม้าม มี macrophages และช่วยกรองเลือดรวมถึงกำจัดเม็ดเลือดแดงเสื่อมสภาพ; ลูกศรแสดงส่วนประกอบและหน้าที่ ไม่ใช่การไหลระหว่างอวัยวะ",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        133
+      ],
+      "pdf_pages": [
+        147
+      ],
+      "locator": "Spleen listed; red pulp not detailed",
+      "access": "REOPENED_RENDER_INSPECTED_2026-12-15",
+      "coverage": "GENERAL_CONTEXT_ONLY_EXACT_DETAIL_NOT_LOCATED"
+    },
+    "prior_academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK537307/",
+      "locator": "Red pulp filtration and macrophage recycling of aged/damaged RBC; corroboration OpenStax §21.1 lines 147–149",
+      "access": "READ_PAGE_OR_RETRIEVED_PASSAGE_OR_ABSTRACT_2026-12-15",
+      "limitations": "Evidence supports specified key point; not exhaustive claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "chapters 15–16, lines 61–73",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 lines 46–65",
+      "scope": "SUPPORT red pulp",
+      "scope_status": "TOPIC_LEVEL_ALIGNED_EDITORIAL_TIER_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "i8_054",
+    "source_id": "histamine8",
+    "target_id": "vasodil8",
+    "label": "ขยายหลอดเลือด",
+    "description": "histamine ช่วยเพิ่มการไหลเวียนเฉพาะที่",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        137
+      ],
+      "pdf_pages": [
+        151
+      ],
+      "locator": "Inflammation paragraph and figure 3: histamine and vasodilation",
+      "access": "REOPENED_RENDER_INSPECTED_2026-12-15",
+      "coverage": "DIRECT_KEY_POINT"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response",
+      "locator": "Lines 110–117",
+      "access": "READ_PAGE_OR_RETRIEVED_PASSAGE_OR_ABSTRACT_2026-12-15",
+      "limitations": "Evidence supports specified key point; not exhaustive claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "chapters 15–16, lines 61–73",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 lines 46–65",
+      "scope": "CORE inflammation",
+      "scope_status": "TOPIC_LEVEL_ALIGNED_EDITORIAL_TIER_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "dg7_089",
+    "source_id": "bilecycle7",
+    "target_id": "portal5",
+    "label": "ลำเลียงกลับตับ",
+    "description": "เกลือน้ำดีกลับตับทาง portal blood",
+    "prior_specific_pending": true,
+    "prior_book": {
+      "printed_pages": [
+        114,
+        118
+      ],
+      "pdf_pages": [
+        128,
+        132
+      ],
+      "locator": "Bile salts and emulsification, fig 12; portal recycling not specified",
+      "access": "REOPENED_RENDER_INSPECTED_2026-12-15",
+      "coverage": "GENERAL_CONTEXT_ONLY_EXACT_DETAIL_NOT_LOCATED"
+    },
+    "prior_academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK470209/",
+      "locator": "Introduction, ileal reabsorption and portal circulation",
+      "access": "READ_PAGE_OR_RETRIEVED_PASSAGE_OR_ABSTRACT_2026-12-15",
+      "limitations": "Evidence supports specified key point; not exhaustive claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "chapter 13 lines 46–52; cross-system chapters as relevant",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 lines 46–65",
+      "scope": "SUPPORT enterohepatic recycling",
+      "scope_status": "TOPIC_LEVEL_ALIGNED_EDITORIAL_TIER_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK470209/",
+      "locator": "Introduction lines 54–55",
+      "assessment": "Reabsorbed bile acids return in portal blood to liver.",
+      "key_point_status": "SUPPORTED_KEY_POINT",
+      "book_note": "Prior book locators retained.",
+      "date": "2026-12-15",
+      "access": "PAGE_PASSAGE_OR_SEARCH_EXCERPT_AS_LOCATED"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "dg7_100",
+    "source_id": "sym",
+    "target_id": "ens7",
+    "label": "ปรับการทำงาน",
+    "description": "sympathetic มักลดการเคลื่อนไหวและการหลั่ง",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        112,
+        116
+      ],
+      "pdf_pages": [
+        126,
+        130
+      ],
+      "locator": "Motility and sphincters; sympathetic modulation not specified",
+      "access": "REOPENED_RENDER_INSPECTED_2026-12-15",
+      "coverage": "GENERAL_CONTEXT_ONLY_EXACT_DETAIL_NOT_LOCATED"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology/pages/23-1-overview-of-the-digestive-system",
+      "locator": "Extrinsic innervations paragraph",
+      "access": "READ_PAGE_OR_RETRIEVED_PASSAGE_OR_ABSTRACT_2026-12-15",
+      "limitations": "Evidence supports specified key point; not exhaustive claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "chapter 13 lines 46–52; cross-system chapters as relevant",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 lines 46–65",
+      "scope": "CORE ANS concept; SUPPORT ENS detail",
+      "scope_status": "TOPIC_LEVEL_ALIGNED_EDITORIAL_TIER_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "dg7_102",
+    "source_id": "ens7",
+    "target_id": "segmentation7",
+    "label": "ควบคุมการคลุก",
+    "description": "ENS ประสานการบีบคลุก",
+    "prior_specific_pending": true,
+    "prior_book": {
+      "printed_pages": [
+        114
+      ],
+      "pdf_pages": [
+        128
+      ],
+      "locator": "Small intestine morphology; ENS segmentation not specified",
+      "access": "REOPENED_RENDER_INSPECTED_2026-12-15",
+      "coverage": "GENERAL_CONTEXT_ONLY_EXACT_DETAIL_NOT_LOCATED"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-2-digestive-system-processes-and-regulation",
+      "locator": "Neural controls, nerve plexuses and muscle stimulation passage",
+      "access": "READ_PAGE_OR_RETRIEVED_PASSAGE_OR_ABSTRACT_2026-12-15",
+      "limitations": "Evidence supports specified key point; not exhaustive claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "chapter 13 lines 46–52; cross-system chapters as relevant",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 lines 46–65",
+      "scope": "CORE mixing; SUPPORT ENS detail",
+      "scope_status": "TOPIC_LEVEL_ALIGNED_EDITORIAL_TIER_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7599184/; https://pubmed.ncbi.nlm.nih.gov/24561718/; https://pubmed.ncbi.nlm.nih.gov/36587159/",
+      "locator": "Functional outputs of ENS / intestinal motility; segmentation and ICC abstracts",
+      "assessment": "ENS contributes to mixing, but ICC/myogenic segmentation can occur independently of neural activity in animal studies. Avoid implying ENS is exclusive or universally necessary.",
+      "key_point_status": "QUALIFICATION_REVIEW_REQUIRED",
+      "book_note": "Prior book general context retained.",
+      "date": "2026-12-15",
+      "access": "PAGE_PASSAGE_OR_SEARCH_EXCERPT_AS_LOCATED"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "dg7_112",
+    "source_id": "cck",
+    "target_id": "stomach7n",
+    "label": "ชะลอการระบาย",
+    "description": "CCK ช่วยชะลอ gastric emptying",
+    "prior_specific_pending": true,
+    "prior_book": {
+      "printed_pages": [
+        114
+      ],
+      "pdf_pages": [
+        128
+      ],
+      "locator": "Chyme and intestine; CCK effect on emptying not specified",
+      "access": "REOPENED_RENDER_INSPECTED_2026-12-15",
+      "coverage": "GENERAL_CONTEXT_ONLY_EXACT_DETAIL_NOT_LOCATED"
+    },
+    "prior_academic": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3949984/",
+      "locator": "Human study abstract, physiological CCK delayed gastric emptying; corroboration PMID 8843769",
+      "access": "READ_PAGE_OR_RETRIEVED_PASSAGE_OR_ABSTRACT_2026-12-15",
+      "limitations": "Evidence supports specified key point; not exhaustive claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "ipst_locator": "chapter 13 lines 46–52; cross-system chapters as relevant",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 lines 46–65",
+      "scope": "SUPPORT",
+      "scope_status": "TOPIC_LEVEL_ALIGNED_EDITORIAL_TIER_NOT_ITEM_GUARANTEE"
+    },
+    "current_review": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3949984/; https://www.ncbi.nlm.nih.gov/books/NBK537284/",
+      "locator": "Human study abstract; GI hormone function line 96",
+      "assessment": "Postprandial physiological CCK slows gastric emptying.",
+      "key_point_status": "SUPPORTED_KEY_POINT",
+      "book_note": "Prior book locators retained.",
+      "date": "2026-12-15",
+      "access": "PAGE_PASSAGE_OR_SEARCH_EXCERPT_AS_LOCATED"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "l12",
+    "source_id": "medulla",
+    "target_id": "spinal",
+    "label": "สัญญาณประสาทลงสู่ไขสันหลัง",
+    "description": "ทางเดินประสาทจากก้านสมองลงไขสันหลังช่วยควบคุมการทำงานและการเคลื่อนไหว",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        171,
+        173,
+        175
+      ],
+      "pdf_pages": [
+        185,
+        187,
+        189
+      ],
+      "locator": "Brain diagram and medulla discussion; descending tract not specified",
+      "access": "DIRECT_RENDER_INSPECTED",
+      "coverage": "PARTIAL_CONTEXT"
+    },
+    "prior_academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK554542/?report=printable",
+      "locator": "Structure and Function, Reticulospinal Tract",
+      "access": "WEB_PASSAGE_OR_TABLE_INSPECTED_2026-12-15"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "Chapter 18 lines 46–53",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6 line 58",
+      "scope": "SUPPORT",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "n1",
+    "source_id": "stim",
+    "target_id": "sensory",
+    "label": "แปลงสิ่งเร้าเป็นสัญญาณ",
+    "description": "ตัวรับแปลงสิ่งเร้าเป็น graded potential; หากเป็นปลายประสาทเองจะเกิดสัญญาณในเซลล์นั้น หากเป็นเซลล์รับความรู้สึกแยกจะสื่อสารกับ sensory neuron",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        177
+      ],
+      "pdf_pages": [
+        191
+      ],
+      "locator": "Sensory neuron and sense organ, receptor potential",
+      "access": "DIRECT_RENDER_INSPECTED",
+      "coverage": "PARTIAL_CONTEXT"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "locator": "lines 33–45, structural receptor types",
+      "access": "WEB_PASSAGE_OR_TABLE_INSPECTED_2026-12-15"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "Chapter 18 lines 46–53",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6 line 58",
+      "scope": "CORE concept; SUPPORT cell distinction",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "n2",
+    "source_id": "sensory",
+    "target_id": "inter",
+    "label": "ส่งต่อในวงจรรีเฟล็กซ์",
+    "description": "ใน withdrawal reflex ใยรับความรู้สึกเข้าสู่ไขสันหลังทาง dorsal root แล้วส่งสัญญาณผ่าน synapse ให้ interneuron",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        175
+      ],
+      "pdf_pages": [
+        189
+      ],
+      "locator": "Dorsal horn figure and PNS sensory route; withdrawal synapse not specified",
+      "access": "DIRECT_RENDER_INSPECTED",
+      "coverage": "PARTIAL_CONTEXT"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses",
+      "locator": "lines 102–106; §14.2 lines 35–38",
+      "access": "WEB_PASSAGE_OR_TABLE_INSPECTED_2026-12-15"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "Chapter 18 lines 46–53",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6 line 58",
+      "scope": "CORE reflex; SUPPORT specific circuit",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "n19",
+    "source_id": "sym",
+    "target_id": "hearttarget",
+    "label": "อัตรา ↑",
+    "description": "เพิ่มอัตราและแรงบีบหัวใจ",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        176
+      ],
+      "pdf_pages": [
+        190
+      ],
+      "locator": "Table 3 heart row: stronger and faster beat",
+      "access": "DIRECT_RENDER_INSPECTED",
+      "coverage": "DIRECT_KEY_POINT"
+    },
+    "prior_academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK430888/table/article-18030.table0/",
+      "locator": "Table 1 heart contractility and rate",
+      "access": "WEB_PASSAGE_OR_TABLE_INSPECTED_2026-12-15"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "Chapter 18 lines 46–53",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6 line 58",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "n20",
+    "source_id": "para",
+    "target_id": "hearttarget",
+    "label": "อัตรา ↓",
+    "description": "ลดอัตราหัวใจ",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        176
+      ],
+      "pdf_pages": [
+        190
+      ],
+      "locator": "Table 3 heart row",
+      "access": "DIRECT_RENDER_INSPECTED",
+      "coverage": "DIRECT_KEY_POINT"
+    },
+    "prior_academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK430888/table/article-18030.table0/",
+      "locator": "Table 1 heart rate",
+      "access": "WEB_PASSAGE_OR_TABLE_INSPECTED_2026-12-15"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "Chapter 18 lines 46–53",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6 line 58",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "n21",
+    "source_id": "sym",
+    "target_id": "gut",
+    "label": "การเคลื่อนไหว ↓",
+    "description": "ลดการเคลื่อนไหวทางเดินอาหารโดยทั่วไป",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        176
+      ],
+      "pdf_pages": [
+        190
+      ],
+      "locator": "Table 3 intestinal function row",
+      "access": "DIRECT_RENDER_INSPECTED",
+      "coverage": "PARTIAL_CONTEXT"
+    },
+    "prior_academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK430888/table/article-18030.table0/",
+      "locator": "Table 1 GI motility",
+      "access": "WEB_PASSAGE_OR_TABLE_INSPECTED_2026-12-15"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "Chapter 18 lines 46–53",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6 line 58",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "n22",
+    "source_id": "para",
+    "target_id": "gut",
+    "label": "การเคลื่อนไหว ↑",
+    "description": "เพิ่มการเคลื่อนไหวโดยทั่วไป",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        176
+      ],
+      "pdf_pages": [
+        190
+      ],
+      "locator": "Table 3 intestinal function row",
+      "access": "DIRECT_RENDER_INSPECTED",
+      "coverage": "PARTIAL_CONTEXT"
+    },
+    "prior_academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK430888/table/article-18030.table0/",
+      "locator": "Table 1 GI motility",
+      "access": "WEB_PASSAGE_OR_TABLE_INSPECTED_2026-12-15"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "Chapter 18 lines 46–53",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6 line 58",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "n23",
+    "source_id": "sym",
+    "target_id": "pupil",
+    "label": "ขยาย",
+    "description": "กล้ามเนื้อ radial หดตัว",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        176
+      ],
+      "pdf_pages": [
+        190
+      ],
+      "locator": "Table 3 pupil dilation; radial muscle not named",
+      "access": "DIRECT_RENDER_INSPECTED",
+      "coverage": "PARTIAL_CONTEXT"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-2-autonomic-reflexes-and-homeostasis",
+      "locator": "lines 83–84",
+      "access": "WEB_PASSAGE_OR_TABLE_INSPECTED_2026-12-15"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "Chapter 18 lines 46–53",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6 line 58",
+      "scope": "CORE response; SUPPORT muscle mechanism",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "n24",
+    "source_id": "para",
+    "target_id": "pupil",
+    "label": "หด",
+    "description": "กล้ามเนื้อ circular หดตัว",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        176
+      ],
+      "pdf_pages": [
+        190
+      ],
+      "locator": "Table 3 pupil constriction; circular muscle not named",
+      "access": "DIRECT_RENDER_INSPECTED",
+      "coverage": "PARTIAL_CONTEXT"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-2-autonomic-reflexes-and-homeostasis",
+      "locator": "lines 84–85",
+      "access": "WEB_PASSAGE_OR_TABLE_INSPECTED_2026-12-15"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "Chapter 18 lines 46–53",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6 line 58",
+      "scope": "CORE response; SUPPORT muscle mechanism",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "s1",
+    "source_id": "cornea",
+    "target_id": "lens",
+    "label": "หักเหแสง",
+    "description": "แสงผ่านกระจกตา น้ำช่องหน้า และรูม่านตาไปเลนส์; ลูกศรแสดงเส้นทางแสง ไม่ใช่สัญญาณประสาท",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        183,
+        184,
+        185
+      ],
+      "pdf_pages": [
+        197,
+        198,
+        199
+      ],
+      "locator": "fig 27 eye, fig 29 accommodation; not every intermediate named in text",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "PARTIAL"
+    },
+    "prior_academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK553169/",
+      "locator": "Anatomy and Physiology; NBK537180 light path",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "s6",
+    "source_id": "rod",
+    "target_id": "bipolarret",
+    "label": "สัญญาณแบบ graded",
+    "description": "การรับแสงทำให้การหลั่ง glutamate ของ rod เปลี่ยน",
+    "prior_specific_pending": true,
+    "prior_book": {
+      "printed_pages": [
+        184,
+        185,
+        186
+      ],
+      "pdf_pages": [
+        198,
+        199,
+        200
+      ],
+      "locator": "rod photopigment and morphology; glutamate not explicit",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "PARTIAL"
+    },
+    "prior_academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK553169/",
+      "locator": "Introduction phototransduction; Biology 2e 36.5 lines 70–72",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE receptor; SUPPORT synaptic detail",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK10806/; https://www.ncbi.nlm.nih.gov/books/NBK28019/",
+      "locator": "Phototransduction / Physiological Background, retrieved passages",
+      "assessment": "Light hyperpolarizes rods and reduces glutamate release; runtime only says release changes, not zero.",
+      "key_point_status": "SUPPORTED_KEY_POINT",
+      "book_note": "184 rechecked: rods/cones and optics, not glutamate detail.",
+      "date": "2026-12-15",
+      "access": "PAGE_PASSAGE_OR_SEARCH_EXCERPT_AS_LOCATED"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "s7",
+    "source_id": "cone",
+    "target_id": "bipolarret",
+    "label": "สัญญาณแบบ graded",
+    "description": "cone ส่งสัญญาณให้ bipolar cell",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        184,
+        186
+      ],
+      "pdf_pages": [
+        198,
+        200
+      ],
+      "locator": "cone types and photopigments; bipolar relay not explicit",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "PARTIAL"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/biology-2e/pages/36-5-vision",
+      "locator": "Retinal Processing lines 79–84",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE receptor; SUPPORT relay",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "s8",
+    "source_id": "bipolarret",
+    "target_id": "ganglionret",
+    "label": "ส่งต่อสัญญาณ",
+    "description": "bipolar cell สื่อสารกับ ganglion cell ผ่านไซแนปส์",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        184,
+        186
+      ],
+      "pdf_pages": [
+        198,
+        200
+      ],
+      "locator": "retina receptor context; bipolar-ganglion relay not located",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "CONTEXT"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/biology-2e/pages/36-5-vision",
+      "locator": "Retinal Processing lines 79–84",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "SUPPORT",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "s9",
+    "source_id": "ganglionret",
+    "target_id": "optic",
+    "label": "แอกซอนรวมกัน",
+    "description": "แอกซอนของ ganglion cells รวมเป็น optic nerve",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        184
+      ],
+      "pdf_pages": [
+        198
+      ],
+      "locator": "blind spot/optic nerve; axonal identity not explicit",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "PARTIAL"
+    },
+    "prior_academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK553169/",
+      "locator": "Optic Nerve, Chiasm, and Tracts",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE optic nerve; SUPPORT cellular origin",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "s10",
+    "source_id": "optic",
+    "target_id": "thalamus",
+    "label": "ทางเดินการมองเห็น",
+    "description": "ทางหลักผ่าน optic chiasm และ optic tract ไป LGN ของ thalamus",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        184,
+        186
+      ],
+      "pdf_pages": [
+        198,
+        200
+      ],
+      "locator": "optic nerve / vision general; chiasm and LGN not located",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "CONTEXT"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+      "locator": "Visual pathway lines 71–72",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "SUPPORT",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "s11",
+    "source_id": "thalamus",
+    "target_id": "occipital",
+    "label": "ส่งต่อไป visual cortex",
+    "description": "LGN ของ thalamus ส่งข้อมูลผ่าน optic radiations ไป primary visual cortex ที่ occipital lobe",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        184,
+        186
+      ],
+      "pdf_pages": [
+        198,
+        200
+      ],
+      "locator": "retinal context; LGN radiation not located",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "CONTEXT"
+    },
+    "prior_academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK553169/",
+      "locator": "Lateral Geniculate Nucleus; Calcarine Cortex",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "SUPPORT",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "s12",
+    "source_id": "optic",
+    "target_id": "midbrain",
+    "label": "รีเฟล็กซ์แสง",
+    "description": "ใยประสาทบางส่วนส่งข้อมูลไป pretectal region ใน midbrain",
+    "prior_specific_pending": true,
+    "prior_book": {
+      "printed_pages": [
+        184
+      ],
+      "pdf_pages": [
+        198
+      ],
+      "locator": "fig 28 pupillary reflex; pretectal region not named",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "PARTIAL"
+    },
+    "prior_academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK553169/",
+      "locator": "Mechanism of the Pupillary Light Reflex",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE reflex; SUPPORT nuclei",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK553169/?report=printable",
+      "locator": "Figure 4 and pathway passage, retrieved excerpt",
+      "assessment": "Optic afferents reach pretectal nuclei for light reflex.",
+      "key_point_status": "SUPPORTED_KEY_POINT",
+      "book_note": "184 rechecked: iris muscles and autonomic pupil response, not pretectal route.",
+      "date": "2026-12-15",
+      "access": "PAGE_PASSAGE_OR_SEARCH_EXCERPT_AS_LOCATED"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "s14",
+    "source_id": "pinna",
+    "target_id": "earcanal",
+    "label": "นำเสียง",
+    "description": "ใบหูรวบรวมคลื่นเสียงสู่ช่องหู",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        179,
+        180
+      ],
+      "pdf_pages": [
+        193,
+        194
+      ],
+      "locator": "ear paragraph and fig 21 pinna/canal",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "DIRECT"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "locator": "Audition lines 101–102",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "s15",
+    "source_id": "earcanal",
+    "target_id": "eardrum",
+    "label": "คลื่นเสียง",
+    "description": "คลื่นความดันทำให้แก้วหูสั่น",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        179,
+        181
+      ],
+      "pdf_pages": [
+        193,
+        195
+      ],
+      "locator": "outer ear paragraph and sound passage",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "DIRECT"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "locator": "Audition line 102",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "s16",
+    "source_id": "eardrum",
+    "target_id": "ossicles",
+    "label": "แรงสั่น",
+    "description": "แก้วหูส่งแรงสั่นสู่ malleus แล้ว incus และ stapes",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        179,
+        180,
+        181
+      ],
+      "pdf_pages": [
+        193,
+        194,
+        195
+      ],
+      "locator": "ossicle paragraph and figs 21–23",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "DIRECT"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "locator": "Audition line 103",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "s17",
+    "source_id": "ossicles",
+    "target_id": "oval",
+    "label": "stapes สั่น",
+    "description": "ฐาน stapes ถ่ายทอดแรงสั่นไป oval window",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        180,
+        181
+      ],
+      "pdf_pages": [
+        194,
+        195
+      ],
+      "locator": "fig 22 and sound pathway",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "DIRECT"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation",
+      "locator": "lines 48,53–54",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "s18",
+    "source_id": "oval",
+    "target_id": "cochlea",
+    "label": "คลื่นของเหลว",
+    "description": "การสั่นก่อคลื่นความดันภายใน cochlea",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        180,
+        181
+      ],
+      "pdf_pages": [
+        194,
+        195
+      ],
+      "locator": "cochlear fluid and sound pathway paragraph",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "DIRECT"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation",
+      "locator": "lines 48–51",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "s19",
+    "source_id": "cochlea",
+    "target_id": "basilar",
+    "label": "สั่นตามความถี่",
+    "description": "การเคลื่อนของคลื่นทำให้ basilar membrane สั่นตามตำแหน่ง",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        181
+      ],
+      "pdf_pages": [
+        195
+      ],
+      "locator": "last paragraph frequency-dependent basilar response",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "DIRECT"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation",
+      "locator": "lines 49–51,67–69",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "s22",
+    "source_id": "auditory",
+    "target_id": "temporal",
+    "label": "แปลผลเสียง",
+    "description": "ส่วน cochlear ผ่านหลายสถานีใน brainstem และ thalamus ก่อนถึง auditory cortex",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        181
+      ],
+      "pdf_pages": [
+        195
+      ],
+      "locator": "CN VIII auditory signal; thalamic relays not specified",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "PARTIAL"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+      "locator": "lines 51,55–56",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE hearing; SUPPORT relays",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "s26",
+    "source_id": "auditory",
+    "target_id": "cerebellum",
+    "label": "ประสานสมดุล",
+    "description": "ส่วน vestibular เชื่อม vestibular nuclei และ cerebellum",
+    "prior_specific_pending": true,
+    "prior_book": {
+      "printed_pages": [
+        180,
+        182
+      ],
+      "pdf_pages": [
+        194,
+        196
+      ],
+      "locator": "vestibular apparatus and movement figures; central relays not verified from book",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "PARTIAL"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "locator": "lines 135–136; central processing 14.2 line 58",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE balance; SUPPORT relays",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "locator": "Equilibrium lines 134–136",
+      "assessment": "Vestibular branch transmits to brainstem and cerebellum; not cochlear branch.",
+      "key_point_status": "SUPPORTED_KEY_POINT",
+      "book_note": "Prior textbook locator retained.",
+      "date": "2026-12-15",
+      "access": "PAGE_PASSAGE_OR_SEARCH_EXCERPT_AS_LOCATED"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "s28",
+    "source_id": "olfneuron",
+    "target_id": "olfbulb",
+    "label": "ผ่าน cribriform plate",
+    "description": "แอกซอนของเซลล์รับกลิ่นผ่านแผ่นกระดูกและ synapse ใน bulb",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        187
+      ],
+      "pdf_pages": [
+        201
+      ],
+      "locator": "fig 31 olfactory receptor axons/bulb; cribriform plate not named",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "PARTIAL"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "locator": "lines 88,92–93",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE smell; SUPPORT bone name",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "s29",
+    "source_id": "olfbulb",
+    "target_id": "olfcortex",
+    "label": "ส่งต่อกลิ่น",
+    "description": "เซลล์ส่งออกใน bulb ส่งสัญญาณไป primary olfactory cortex",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        187
+      ],
+      "pdf_pages": [
+        201
+      ],
+      "locator": "fig 31 bulb and brain; primary cortex not labelled",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "PARTIAL"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "locator": "line 88",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "SUPPORT",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "s30",
+    "source_id": "tastecell",
+    "target_id": "tastepath",
+    "label": "ส่งสัญญาณรส",
+    "description": "เซลล์รับรสสื่อสารกับใยประสาท CN VII, IX, X ตามตำแหน่ง",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        187,
+        188
+      ],
+      "pdf_pages": [
+        201,
+        202
+      ],
+      "locator": "taste bud, receptor cells fig 32–33; VII IX X not verified here",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "PARTIAL"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "locator": "lines 79–80",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE taste; SUPPORT nerve numbers",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "s31",
+    "source_id": "tastepath",
+    "target_id": "thalamus",
+    "label": "ผ่าน brainstem",
+    "description": "ทางเดินรับรสผ่าน nucleus of solitary tract ไป thalamus และ gustatory cortex",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        187,
+        188
+      ],
+      "pdf_pages": [
+        201,
+        202
+      ],
+      "locator": "taste receptor context; central relays not specified",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "CONTEXT"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+      "locator": "line 50",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "SUPPORT",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "s32",
+    "source_id": "freeending",
+    "target_id": "sensory",
+    "label": "รับสิ่งเร้าที่ปลายประสาท",
+    "description": "ปลายประสาทอิสระเป็นส่วนของ sensory neuron; เมื่อรับสิ่งเร้าที่เหมาะสม เช่น อุณหภูมิหรือสิ่งเร้าที่ก่อความเจ็บปวด จะเปลี่ยนสัญญาณในเซลล์นั้น",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        179
+      ],
+      "pdf_pages": [
+        193
+      ],
+      "locator": "skin paragraph/fig 20 free endings and pain",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "PARTIAL"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "locator": "lines 33–37,160",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "s33",
+    "source_id": "meissner",
+    "target_id": "sensory",
+    "label": "สัมผัสเบา",
+    "description": "ตัวรับส่งข้อมูลผ่าน afferent neuron",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        179
+      ],
+      "pdf_pages": [
+        193
+      ],
+      "locator": "skin paragraph Meissner light touch",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "DIRECT"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/biology-2e/pages/36-2-somatosensation",
+      "locator": "lines 45,52",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "s34",
+    "source_id": "pacinian",
+    "target_id": "sensory",
+    "label": "สั่น / แรงกดเปลี่ยน",
+    "description": "ตัวรับส่งข้อมูลผ่าน afferent neuron",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        179
+      ],
+      "pdf_pages": [
+        193
+      ],
+      "locator": "skin paragraph Pacinian deep pressure",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "PARTIAL"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/biology-2e/pages/36-2-somatosensation",
+      "locator": "lines 58–60",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "s35",
+    "source_id": "merkel",
+    "target_id": "sensory",
+    "label": "แรงกดคงที่",
+    "description": "ข้อมูลจาก Merkel complex ไป afferent neuron",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        179
+      ],
+      "pdf_pages": [
+        193
+      ],
+      "locator": "skin paragraph Merkel continuous touch",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "DIRECT"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/biology-2e/pages/36-2-somatosensation",
+      "locator": "lines 39–41",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "s36",
+    "source_id": "ruffini",
+    "target_id": "sensory",
+    "label": "การยืด",
+    "description": "ตัวรับส่งข้อมูลการยืดผิว",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        179
+      ],
+      "pdf_pages": [
+        193
+      ],
+      "locator": "skin paragraph Ruffini grouped with pressure; stretch not explicit",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "PARTIAL"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/biology-2e/pages/36-2-somatosensation",
+      "locator": "lines 45,56",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE; SUPPORT receptor nuance",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "s37",
+    "source_id": "sensory",
+    "target_id": "spinal",
+    "label": "เข้าสู่ CNS",
+    "description": "สัญญาณจากผิวลำตัวและแขนขาเข้าสู่ไขสันหลังทาง dorsal root; ใบหน้าใช้ทางเดิน cranial nerve",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        177,
+        179
+      ],
+      "pdf_pages": [
+        191,
+        193
+      ],
+      "locator": "sensory receptor context; dorsal root and facial distinction not explicit here",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "CONTEXT"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+      "locator": "lines 32–37",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE pathway; SUPPORT face distinction",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "s38",
+    "source_id": "spinal",
+    "target_id": "parietal",
+    "label": "แปลผลสัมผัส",
+    "description": "ทางเดินขึ้นผ่านสถานีประสาทและ thalamus ไป somatosensory cortex",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        177,
+        179
+      ],
+      "pdf_pages": [
+        191,
+        193
+      ],
+      "locator": "somatosensory context; ascending relays not explicit",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "CONTEXT"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+      "locator": "lines 35–37,49",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "SUPPORT",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "s40",
+    "source_id": "transduction",
+    "target_id": "sensory",
+    "label": "ส่งข้อมูลสู่ CNS",
+    "description": "ตัวรับที่เป็นเซลล์เฉพาะอาจส่งสารสื่อประสาทให้เซลล์ประสาทรับความรู้สึก ส่วนตัวรับที่เป็นปลายประสาทส่งสัญญาณตามแอกซอนของตน",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        177,
+        187
+      ],
+      "pdf_pages": [
+        191,
+        201
+      ],
+      "locator": "sensory receptors and taste cell illustration; conditional pathways not fully explicit",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "PARTIAL"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "locator": "lines 33–37,79–80,92–93",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE concept; SUPPORT cell distinction",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "s41",
+    "source_id": "sensory",
+    "target_id": "brain",
+    "label": "การรับรู้",
+    "description": "สัญญาณจากตัวรับหลายชนิดผ่านวงจรประสาทในไขสันหลังหรือก้านสมองและสมองเพื่อการรับรู้ ไม่ใช่เส้นตรงเสมอ",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        177,
+        179,
+        187
+      ],
+      "pdf_pages": [
+        191,
+        193,
+        201
+      ],
+      "locator": "sensory systems context; no one direct pathway",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "PARTIAL"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+      "locator": "lines 31–37,49–58,96–97",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "e01",
+    "source_id": "hypo",
+    "target_id": "trh",
+    "label": "สร้าง/หลั่ง",
+    "description": "Hypothalamus สร้างและหลั่ง TRH ตามการควบคุมที่ระบุในรายละเอียดฮอร์โมน",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        194,
+        196
+      ],
+      "pdf_pages": [
+        208,
+        210
+      ],
+      "locator": "hypothalamus TRH example and axis discussion",
+      "coverage": "DIRECT",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+      "locator": "line 94",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "e02",
+    "source_id": "hypo",
+    "target_id": "crh",
+    "label": "สร้าง/หลั่ง",
+    "description": "Hypothalamus สร้างและหลั่ง CRH ตามการควบคุมที่ระบุในรายละเอียดฮอร์โมน",
+    "prior_specific_pending": true,
+    "prior_book": {
+      "printed_pages": [
+        192,
+        194
+      ],
+      "pdf_pages": [
+        206,
+        208
+      ],
+      "locator": "releasing hormones table/general context; CRH exact name not located",
+      "coverage": "CONTEXT",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+      "locator": "line 98",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE axis; SUPPORT CRH detail",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+      "locator": "line 98",
+      "assessment": "CRH originates in hypothalamus and regulates ACTH release.",
+      "key_point_status": "SUPPORTED_KEY_POINT",
+      "book_note": "194 rechecked: releasing hormone overview, CRH not individually named.",
+      "date": "2026-12-15",
+      "access": "PAGE_PASSAGE_OR_SEARCH_EXCERPT_AS_LOCATED"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "e03",
+    "source_id": "hypo",
+    "target_id": "gnrh",
+    "label": "สร้าง/หลั่ง",
+    "description": "Hypothalamus สร้างและหลั่ง GnRH ตามการควบคุมที่ระบุในรายละเอียดฮอร์โมน",
+    "prior_specific_pending": true,
+    "prior_book": {
+      "printed_pages": [
+        196,
+        219,
+        222
+      ],
+      "pdf_pages": [
+        210,
+        233,
+        236
+      ],
+      "locator": "gonadotropin paragraphs and male/female control",
+      "coverage": "DIRECT",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+      "locator": "line 100",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+      "locator": "line 100",
+      "assessment": "Hypothalamus produces and secretes GnRH.",
+      "key_point_status": "SUPPORTED_KEY_POINT",
+      "book_note": "Prior book locators retained.",
+      "date": "2026-12-15",
+      "access": "PAGE_PASSAGE_OR_SEARCH_EXCERPT_AS_LOCATED"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "e04",
+    "source_id": "hypo",
+    "target_id": "ghrh",
+    "label": "สร้าง/หลั่ง",
+    "description": "Hypothalamus สร้างและหลั่ง GHRH ตามการควบคุมที่ระบุในรายละเอียดฮอร์โมน",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        196
+      ],
+      "pdf_pages": [
+        210
+      ],
+      "locator": "GH paragraph names hypothalamic GHRH",
+      "coverage": "DIRECT",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+      "locator": "lines 81–85",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "e05",
+    "source_id": "hypo",
+    "target_id": "somatoh",
+    "label": "สร้าง/หลั่ง",
+    "description": "Hypothalamus สร้างและหลั่ง Somatostatin (GHIH) ตามการควบคุมที่ระบุในรายละเอียดฮอร์โมน",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        196
+      ],
+      "pdf_pages": [
+        210
+      ],
+      "locator": "GH paragraph names GHIH but somatostatin synonym not confirmed in book",
+      "coverage": "PARTIAL",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+      "locator": "line 82",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE GHIH; SUPPORT synonym",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "e06",
+    "source_id": "hypo",
+    "target_id": "dopah",
+    "label": "สร้าง/หลั่ง",
+    "description": "Hypothalamus สร้างและหลั่ง Dopamine (PIH) ตามการควบคุมที่ระบุในรายละเอียดฮอร์โมน",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        194,
+        196
+      ],
+      "pdf_pages": [
+        208,
+        210
+      ],
+      "locator": "PIH from hypothalamus; dopamine synonym not confirmed in book",
+      "coverage": "PARTIAL",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+      "locator": "line 106",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE PIH; SUPPORT chemical identity",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "e24",
+    "source_id": "leydig",
+    "target_id": "testosterone",
+    "label": "สร้าง/หลั่ง",
+    "description": "Leydig cell สร้างและหลั่ง Testosterone ตามการควบคุมที่ระบุในรายละเอียดฮอร์โมน",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        219
+      ],
+      "pdf_pages": [
+        233
+      ],
+      "locator": "fig 8 Leydig → testosterone",
+      "coverage": "DIRECT",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "prior_academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279031/",
+      "locator": "Endocrine Regulation of the Testis and Spermatogenesis; LH receptor",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "e25",
+    "source_id": "follicle",
+    "target_id": "estrogen",
+    "label": "สร้าง/หลั่ง",
+    "description": "Ovarian follicle สร้างและหลั่ง Estrogen ตามการควบคุมที่ระบุในรายละเอียดฮอร์โมน",
+    "prior_specific_pending": true,
+    "prior_book": {
+      "printed_pages": [
+        193,
+        222
+      ],
+      "pdf_pages": [
+        207,
+        236
+      ],
+      "locator": "table ovarian estrogen, follicle paragraph",
+      "coverage": "DIRECT",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+      "locator": "lines 78,142",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+      "locator": "lines 74,78,82–84",
+      "assessment": "Developing follicle produces estrogens through granulosa/theca cooperation.",
+      "key_point_status": "SUPPORTED_KEY_POINT",
+      "book_note": "Prior book locators retained.",
+      "date": "2026-12-15",
+      "access": "PAGE_PASSAGE_OR_SEARCH_EXCERPT_AS_LOCATED"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "e26",
+    "source_id": "luteum",
+    "target_id": "progesterone",
+    "label": "สร้าง/หลั่ง",
+    "description": "Corpus luteum สร้างและหลั่ง Progesterone ตามการควบคุมที่ระบุในรายละเอียดฮอร์โมน",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        222
+      ],
+      "pdf_pages": [
+        236
+      ],
+      "locator": "postovulatory corpus luteum paragraph",
+      "coverage": "DIRECT",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+      "locator": "lines 94–96",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "e27",
+    "source_id": "sertoli",
+    "target_id": "inhibin",
+    "label": "สร้าง/หลั่ง",
+    "description": "Sertoli cell สร้างและหลั่ง Inhibin ตามการควบคุมที่ระบุในรายละเอียดฮอร์โมน",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        219
+      ],
+      "pdf_pages": [
+        233
+      ],
+      "locator": "Sertoli and FSH control; inhibin not located",
+      "coverage": "CONTEXT",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "prior_academic": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11172568/",
+      "locator": "Hormone Regulation in Testicular Development and Function; figure 2 search excerpt",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "SUPPORT subtype",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "e28",
+    "source_id": "follicle",
+    "target_id": "inhibin",
+    "label": "สร้าง/หลั่ง inhibin",
+    "description": "เซลล์ granulosa ใน ovarian follicle สร้าง inhibin ซึ่งช่วยยับยั้ง FSH; corpus luteum ก็เป็นแหล่ง inhibin ได้",
+    "prior_specific_pending": true,
+    "prior_book": {
+      "printed_pages": [
+        222
+      ],
+      "pdf_pages": [
+        236
+      ],
+      "locator": "follicle/luteum context; inhibin not located",
+      "coverage": "CONTEXT",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-8-gonadal-and-placental-hormones",
+      "locator": "line 34 granulosa inhibits FSH; corroboration https://pubmed.ncbi.nlm.nih.gov/3667888/ abstract luteal secretion",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "SUPPORT",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4930927/",
+      "locator": "Fig 6 and ovarian cycle passage; retrieved excerpt",
+      "assessment": "Granulosa and luteal inhibin production; suppressive effect on FSH. Separate follicular and luteal contexts.",
+      "key_point_status": "SUPPORTED_KEY_POINT",
+      "book_note": "Prior book locators retained; subtype detail supplemental.",
+      "date": "2026-12-15",
+      "access": "PAGE_PASSAGE_OR_SEARCH_EXCERPT_AS_LOCATED"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "e30",
+    "source_id": "pineal",
+    "target_id": "melatonin",
+    "label": "สร้าง/หลั่ง",
+    "description": "Pineal gland สร้างและหลั่ง Melatonin ตามการควบคุมที่ระบุในรายละเอียดฮอร์โมน",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        193,
+        201
+      ],
+      "pdf_pages": [
+        207,
+        215
+      ],
+      "locator": "pineal/melatonin table and chapter subsection",
+      "coverage": "DIRECT",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-7-the-pineal-gland",
+      "locator": "lines 35–37",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "e31",
+    "source_id": "thymus",
+    "target_id": "thymosin",
+    "label": "สร้าง thymosins",
+    "description": "ต่อมไทมัสสร้างสารกลุ่ม thymosins ที่มีส่วนช่วยการพัฒนาและเปลี่ยนแปลงหน้าที่ของ T lymphocytes; กลไกของ thymosins ยังเข้าใจไม่สมบูรณ์",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        191
+      ],
+      "pdf_pages": [
+        205
+      ],
+      "locator": "endocrine organ diagram context; thymosin details not located",
+      "coverage": "CONTEXT",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "prior_academic": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11384998/",
+      "locator": "§3.3 Hormone regulation of intra-thymic T-cell migration and survival; review excerpt; corroboration DOI 10.1007/s10989-024-10666-y",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "SUPPORT",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "e34",
+    "source_id": "hearttarget",
+    "target_id": "anp",
+    "label": "หลั่ง ANP จาก atria",
+    "description": "เมื่อผนังหัวใจห้องบนถูกยืดมากขึ้น atrial myocytes หลั่ง ANP เข้าสู่เลือด",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        191
+      ],
+      "pdf_pages": [
+        205
+      ],
+      "locator": "endocrine organ context; ANP not located",
+      "coverage": "CONTEXT",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-10-organs-with-secondary-endocrine-functions",
+      "locator": "search excerpt on stretch and atrial cells (direct page retrieval failed); chapter review corroboration",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "SUPPORT",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "e35",
+    "source_id": "gut",
+    "target_id": "gastrin",
+    "label": "G cell หลั่ง gastrin",
+    "description": "G cells โดยเฉพาะบริเวณ pyloric antrum ของกระเพาะอาหารหลั่ง gastrin เข้าสู่เลือด",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        194
+      ],
+      "pdf_pages": [
+        208
+      ],
+      "locator": "table gastric gastrin; G cells not named",
+      "coverage": "PARTIAL",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "prior_academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537284/",
+      "locator": "lines 51–56,67",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE gastrin; SUPPORT cell identity",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "e36",
+    "source_id": "gut",
+    "target_id": "secretin",
+    "label": "ลำไส้เล็กหลั่ง secretin",
+    "description": "S cells ในลำไส้เล็กส่วนต้นหลั่ง secretin ตอบสนองต่อ chyme ที่เป็นกรด",
+    "prior_specific_pending": true,
+    "prior_book": {
+      "printed_pages": [
+        194
+      ],
+      "pdf_pages": [
+        208
+      ],
+      "locator": "table intestinal secretin; S cells and acid trigger not explicit there",
+      "coverage": "PARTIAL",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "prior_academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537284/",
+      "locator": "lines 51–52,60,67",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE secretin; SUPPORT cell subtype",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537284/",
+      "locator": "lines 54–60,67",
+      "assessment": "Duodenal S cells respond to acidic chyme; secretion relationship.",
+      "key_point_status": "SUPPORTED_KEY_POINT",
+      "book_note": "194 rechecked: intestinal secretin listed, no S-cell subtype.",
+      "date": "2026-12-15",
+      "access": "PAGE_PASSAGE_OR_SEARCH_EXCERPT_AS_LOCATED"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "e37",
+    "source_id": "gut",
+    "target_id": "cck",
+    "label": "ลำไส้เล็กหลั่ง CCK",
+    "description": "I cells ใน duodenum และ jejunum หลั่ง CCK เมื่อมีผลิตภัณฑ์ย่อยไขมันและโปรตีน",
+    "prior_specific_pending": true,
+    "prior_book": {
+      "printed_pages": [
+        194
+      ],
+      "pdf_pages": [
+        208
+      ],
+      "locator": "table CCK intestinal origin; I cells not named",
+      "coverage": "PARTIAL",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "prior_academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537284/",
+      "locator": "lines 51–52,58,67",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE CCK; SUPPORT cell detail",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537284/",
+      "locator": "lines 54–58,67",
+      "assessment": "I cells in duodenum/jejunum release CCK in response to nutrient digestion products.",
+      "key_point_status": "SUPPORTED_KEY_POINT",
+      "book_note": "194 rechecked: intestinal CCK listed, no I-cell subtype.",
+      "date": "2026-12-15",
+      "access": "PAGE_PASSAGE_OR_SEARCH_EXCERPT_AS_LOCATED"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "e38",
+    "source_id": "adipose",
+    "target_id": "leptin",
+    "label": "สร้าง/หลั่ง",
+    "description": "Adipose tissue สร้างและหลั่ง Leptin ตามการควบคุมที่ระบุในรายละเอียดฮอร์โมน",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        191
+      ],
+      "pdf_pages": [
+        205
+      ],
+      "locator": "general endocrine overview; leptin not located",
+      "coverage": "CONTEXT",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "prior_academic": {
+      "url": "https://www.nature.com/articles/s42255-019-0095-y",
+      "locator": "Abstract/search excerpt, adipose-derived signal",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "SUPPORT",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "e53",
+    "source_id": "gh",
+    "target_id": "growth",
+    "label": "ส่งเสริมการโต",
+    "description": "GH ออกฤทธิ์โดยตรงและผ่าน IGF-1",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        192,
+        196
+      ],
+      "pdf_pages": [
+        206,
+        210
+      ],
+      "locator": "GH table and growth paragraph; IGF not located",
+      "coverage": "PARTIAL",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+      "locator": "lines 81–89",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE GH; SUPPORT IGF pathway",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "e54",
+    "source_id": "igf",
+    "target_id": "growth",
+    "label": "ส่งเสริมการโต",
+    "description": "IGF-1 ส่งเสริมการเพิ่มขนาดและจำนวนเซลล์ในเนื้อเยื่อ",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        196
+      ],
+      "pdf_pages": [
+        210
+      ],
+      "locator": "GH cell growth context; IGF not located",
+      "coverage": "CONTEXT",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+      "locator": "lines 85–89",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "SUPPORT",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "e60",
+    "source_id": "fsh",
+    "target_id": "follicle",
+    "label": "เจริญ ↑",
+    "description": "FSH ส่งเสริมการเจริญของ follicle และ estrogen",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        192,
+        222
+      ],
+      "pdf_pages": [
+        206,
+        236
+      ],
+      "locator": "FSH table and follicular-phase paragraph",
+      "coverage": "DIRECT",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+      "locator": "lines 78,142–143; pituitary section 17.3",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "e61",
+    "source_id": "fsh",
+    "target_id": "sertoli",
+    "label": "สร้างอสุจิ",
+    "description": "FSH ทำงานกับ testosterone ที่ Sertoli cell",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        219
+      ],
+      "pdf_pages": [
+        233
+      ],
+      "locator": "fig 8 FSH → Sertoli → spermatogenesis; testosterone cooperation not explicit in diagram",
+      "coverage": "PARTIAL",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "prior_academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279031/",
+      "locator": "Endocrine regulation; FSH receptors in Sertoli cells and androgens cooperate (search excerpt)",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "e62",
+    "source_id": "lh",
+    "target_id": "leydig",
+    "label": "สร้าง testosterone",
+    "description": "LH กระตุ้น Leydig cell",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        219
+      ],
+      "pdf_pages": [
+        233
+      ],
+      "locator": "fig 8 LH → Leydig",
+      "coverage": "DIRECT",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "prior_academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279031/",
+      "locator": "LH acts on LH receptor on Leydig cells (search excerpt)",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "e63",
+    "source_id": "lh",
+    "target_id": "luteum",
+    "label": "คงหน้าที่",
+    "description": "LH ส่งเสริมการทำงานของ corpus luteum ในรอบเดือนปกติ",
+    "prior_specific_pending": true,
+    "prior_book": {
+      "printed_pages": [
+        192,
+        222
+      ],
+      "pdf_pages": [
+        206,
+        236
+      ],
+      "locator": "LH table formation of corpus luteum and ovarian cycle; maintenance detail not explicit",
+      "coverage": "PARTIAL",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "prior_academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK279054/?report=reader",
+      "locator": "luteal phase, continued LH support (search excerpt)",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE luteal role; SUPPORT distinction",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK29/?report=printable",
+      "locator": "Ovarian control and menstrual cycle, luteal stage LH support; ASRM 2021 committee opinion retrieved excerpt corroborates",
+      "assessment": "LH supports corpus luteum in nonpregnant cycle; hCG support follows implantation.",
+      "key_point_status": "SUPPORTED_KEY_POINT",
+      "book_note": "Prior book locators retained.",
+      "date": "2026-12-15",
+      "access": "PAGE_PASSAGE_OR_SEARCH_EXCERPT_AS_LOCATED"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "e67",
+    "source_id": "estrogen",
+    "target_id": "uterus",
+    "label": "เยื่อบุเจริญ",
+    "description": "estrogen ส่งเสริม proliferation ของ endometrium",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        193,
+        222
+      ],
+      "pdf_pages": [
+        207,
+        236
+      ],
+      "locator": "ovarian hormone table and endometrial thickening paragraph",
+      "coverage": "DIRECT",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+      "locator": "lines 140–144",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "e68",
+    "source_id": "progesterone",
+    "target_id": "uterus",
+    "label": "คงเยื่อบุ",
+    "description": "progesterone ส่งเสริม secretory endometrium และการคงสภาพ",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        193,
+        222
+      ],
+      "pdf_pages": [
+        207,
+        236
+      ],
+      "locator": "progesterone table and ovarian cycle paragraph",
+      "coverage": "PARTIAL",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+      "locator": "lines 127–128,145–148",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "e91",
+    "source_id": "epi",
+    "target_id": "hearttarget",
+    "label": "อัตราหัวใจ ↑",
+    "description": "epinephrine กระตุ้น adrenergic receptors ที่หัวใจ",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        193
+      ],
+      "pdf_pages": [
+        207
+      ],
+      "locator": "adrenal medulla row: cardiac rate and contractions",
+      "coverage": "PARTIAL",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "prior_academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279096/",
+      "locator": "catecholamine section, beta-1 cardiac effects (search excerpt)",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE response; SUPPORT receptor",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "e93",
+    "source_id": "norepi",
+    "target_id": "hearttarget",
+    "label": "adrenergic",
+    "description": "norepinephrine มีผลต่อ adrenergic receptors รวมทั้งหัวใจ; การตอบสนองสุทธิขึ้นกับ reflex",
+    "prior_specific_pending": true,
+    "prior_book": {
+      "printed_pages": [
+        193
+      ],
+      "pdf_pages": [
+        207
+      ],
+      "locator": "combined catecholamine table; baroreflex not located",
+      "coverage": "PARTIAL",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "prior_academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279096/",
+      "locator": "norepinephrine inotropy/chronotropy and baroreflex (search excerpt)",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "SUPPORT reflex nuance",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK507716/; https://www.ncbi.nlm.nih.gov/books/NBK538172/",
+      "locator": "Catecholamine receptor passage and baroreflex introduction, retrieved excerpts",
+      "assessment": "Cardiac adrenergic effects distinct from net heart-rate response through baroreflex.",
+      "key_point_status": "SUPPORTED_KEY_POINT",
+      "book_note": "Prior book locators retained.",
+      "date": "2026-12-15",
+      "access": "PAGE_PASSAGE_OR_SEARCH_EXCERPT_AS_LOCATED"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "e110",
+    "source_id": "epo",
+    "target_id": "marrow",
+    "label": "สร้าง RBC ↑",
+    "description": "EPO กระตุ้น erythropoiesis ในไขกระดูกแดง",
+    "prior_specific_pending": false,
+    "prior_book": {
+      "printed_pages": [
+        191
+      ],
+      "pdf_pages": [
+        205
+      ],
+      "locator": "endocrine overview only; marrow EPO target not located on inspected pages",
+      "coverage": "CONTEXT",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "prior_academic": {
+      "url": "https://openstax.org/books/biology-2e/pages/37-5-endocrine-glands",
+      "locator": "Organs with Secondary Endocrine Functions (retrieved search excerpt); chapter review 17 corroboration",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE cross-system concept",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "e114",
+    "source_id": "leptin",
+    "target_id": "hypo",
+    "label": "สัญญาณพลังงาน",
+    "description": "leptin ส่งสัญญาณพลังงานสะสมไปยัง hypothalamus",
+    "prior_specific_pending": true,
+    "prior_book": {
+      "printed_pages": [
+        191
+      ],
+      "pdf_pages": [
+        205
+      ],
+      "locator": "endocrine overview; hypothalamic leptin signal not located",
+      "coverage": "CONTEXT",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "prior_academic": {
+      "url": "https://www.nature.com/articles/s42255-019-0095-y",
+      "locator": "abstract/search excerpt; corroboration https://www.ncbi.nlm.nih.gov/sites/books/NBK570658/ Leptin subsection",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "SUPPORT",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "url": "https://www.nature.com/articles/s42255-019-0095-y",
+      "locator": "Abstract retrieved; PMC11108307 corroboration",
+      "assessment": "Adipose-derived leptin acts primarily on hypothalamic circuits to signal energy balance.",
+      "key_point_status": "SUPPORTED_KEY_POINT",
+      "book_note": "Prior general book context, supplemental.",
+      "date": "2026-12-15",
+      "access": "PAGE_PASSAGE_OR_SEARCH_EXCERPT_AS_LOCATED"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "e134",
+    "source_id": "gastrin",
+    "target_id": "gut",
+    "label": "หลั่งกรด ↑",
+    "description": "gastrin กระตุ้นการหลั่งกรดของกระเพาะอาหารผ่าน ECL cell และ parietal cell",
+    "prior_specific_pending": true,
+    "prior_book": {
+      "printed_pages": [
+        194
+      ],
+      "pdf_pages": [
+        208
+      ],
+      "locator": "gastrin row stimulates gastric juice; ECL and parietal distinction not specified",
+      "coverage": "PARTIAL",
+      "access": "CONTACT_SHEETS_INSPECTED_189–201_AND_214–230; individual pages 192–194,196,219,222 read; CONTEXT is not evidence of exact claim"
+    },
+    "prior_academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537284/",
+      "locator": "lines 149–150",
+      "access": "RETRIEVED_PAGE_OR_SEARCH_EXCERPT_2026-12-15",
+      "limitations": "Search excerpt only where specified; no full article/claim certification"
+    },
+    "prior_curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapters 20–21, lines 64–77",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 items 7–8; cross-system items as appropriate",
+      "scope": "CORE gastrin; SUPPORT ECL",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "current_review": {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537284/",
+      "locator": "Mechanism lines 149–150",
+      "assessment": "Gastrin acts on parietal cells and indirectly via ECL histamine.",
+      "key_point_status": "SUPPORTED_KEY_POINT",
+      "book_note": "194 rechecked: gastrin stimulates gastric juice, no ECL mechanism.",
+      "date": "2026-12-15",
+      "access": "PAGE_PASSAGE_OR_SEARCH_EXCERPT_AS_LOCATED"
+    },
+    "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
+    "final_status": "PENDING"
+  }
+]
