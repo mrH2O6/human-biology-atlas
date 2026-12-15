@@ -1,0 +1,2564 @@
+{
+  "candidate": "8e50abaedce350d0b6a62138c9e8938e30ea3854",
+  "run": 49551948442,
+  "exam_counts": {
+    "SOURCE_KEY_POINT_SUPPORTED": 147,
+    "PARTIAL_SOURCE_REVIEW": 33
+  },
+  "numeric_pass": 30,
+  "exam": [
+    {
+      "id": "Q001",
+      "prompt": "ถ้าปิด voltage-gated Na⁺ channel ในแอกซอน ผลโดยตรงคืออะไร",
+      "answer": "การเกิด depolarization ของศักย์งานถูกยับยั้ง",
+      "explanation": "Na⁺ ไหลเข้าผ่านช่องที่เปิดเป็นกลไกหลักของช่วงขาขึ้น",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+      "locator": "Voltage-gated channels, phases, propagation, stimulus frequency, refractory period",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q002",
+      "prompt": "ช่วง repolarization ของศักย์งานแบบทั่วไปเกิดจากเหตุการณ์ใด",
+      "answer": "K⁺ ไหลออกและช่อง Na⁺ ถูก inactivate",
+      "explanation": "การออกของ K⁺ และการลดกระแส Na⁺ ทำให้ศักย์กลับลบ",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+      "locator": "Voltage-gated channels, phases, propagation, stimulus frequency, refractory period",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q003",
+      "prompt": "แอกซอนสองเส้นขนาดเท่ากัน เส้นหนึ่งสูญเสียไมอีลิน ผลที่คาดคืออะไร",
+      "answer": "ความเร็วการนำสัญญาณลดลง",
+      "explanation": "ไมอีลินช่วยนำแบบ saltatory ระหว่าง node",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+      "locator": "Voltage-gated channels, phases, propagation, stimulus frequency, refractory period",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q004",
+      "prompt": "รากหลังของไขสันหลังเสียหายเฉพาะที่ ผลโดยตรงคืออะไร",
+      "answer": "สัญญาณรับความรู้สึกเข้าสู่ไขสันหลังลดลง",
+      "explanation": "dorsal root นำ afferent ส่วน ventral root นำ efferent",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+      "locator": "Dorsal sensory and ventral motor spinal roots",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q005",
+      "prompt": "ผู้เรียนทดลองจำลองสมองส่วนที่ควบคุมความแม่นยำในการเอื้อมมือ ส่วนใดเกี่ยวข้องมากที่สุด",
+      "answer": "Cerebellum",
+      "explanation": "สมองน้อยประสานการเคลื่อนไหวและการทรงตัว",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses",
+      "locator": "Cerebellum motor coordination; withdrawal reflex pathway",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q006",
+      "prompt": "เมื่อ sympathetic ทำงานมากขึ้นในภาวะเฉียบพลัน ข้อใดเป็นแนวโน้มทั่วไป",
+      "answer": "อัตราหัวใจเพิ่มขึ้น",
+      "explanation": "sympathetic เตรียมร่างกายรับภาวะต้องการพลังงาน",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-1-divisions-of-the-autonomic-nervous-system",
+      "locator": "Sympathetic cardiac response",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q007",
+      "prompt": "หลังรับประทานอาหารและพักผ่อน ระบบใดส่งเสริมการเคลื่อนไหวทางเดินอาหาร",
+      "answer": "Parasympathetic",
+      "explanation": "parasympathetic ส่งเสริม rest and digest",
+      "source": "https://openstax.org/books/biology-2e/pages/35-4-the-peripheral-nervous-system",
+      "locator": "Parasympathetic digestion",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q008",
+      "prompt": "ถ้าขัดขวาง Ca²⁺ เข้าปลายแอกซอนที่ chemical synapse ผลคืออะไร",
+      "answer": "การหลั่งสารสื่อประสาทลดลง",
+      "explanation": "Ca²⁺ กระตุ้นการหลอมรวม vesicle",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+      "locator": "Ca entry triggers vesicle release; lines 70–75",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q009",
+      "prompt": "ลำดับ reflex ถอนมือจากของร้อนแบบ polysynaptic ที่เหมาะสมคือข้อใด",
+      "answer": "ตัวรับ → sensory neuron → interneuron → motor neuron → กล้ามเนื้อ",
+      "explanation": "วงจรไขสันหลังตอบสนองได้ก่อนการรับรู้โดยสมอง",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses",
+      "locator": "Cerebellum motor coordination; withdrawal reflex pathway",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q010",
+      "prompt": "เมื่อเพิ่มความแรงของสิ่งเร้าต่อเนื่องที่กระตุ้นเซลล์ประสาทรับความรู้สึกเหนือ threshold ภายในช่วงที่ยังตอบสนองได้ ข้อมูลความแรงมักเข้ารหัสในแอกซอนอย่างไร",
+      "answer": "ความถี่ศักย์งานเพิ่มได้",
+      "explanation": "ความถี่ของศักย์งานเพิ่มได้เมื่อสิ่งเร้าเพิ่ม แต่แอมพลิจูดของศักย์งานเดี่ยวไม่เพิ่มตามความแรงโดยตรง (all-or-none)",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+      "locator": "Voltage-gated channels, phases, propagation, stimulus frequency, refractory period",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q011",
+      "prompt": "เมื่อมองวัตถุใกล้ในตาปกติ เลนส์เปลี่ยนอย่างไร",
+      "answer": "กล้ามเนื้อ ciliary หด เอ็นหย่อน เลนส์นูนขึ้น",
+      "explanation": "การ accommodation ใกล้เพิ่มกำลังหักเหของเลนส์",
+      "source": "https://openstax.org/books/college-physics/pages/26-1-physics-of-the-eye",
+      "locator": "Accommodation and curvature; ciliary/zonular wording requires additional exact passage",
+      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q012",
+      "prompt": "เมื่อแสงน้อยมาก เซลล์ใดมีบทบาทเด่น",
+      "answer": "Rod",
+      "explanation": "rod ไวต่อแสงต่ำแต่ไม่จำแนกสีแบบ cone",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "locator": "Rod/cone roles, optic disc, foveal acuity",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q013",
+      "prompt": "เหตุใดจึงเกิดจุดบอดทางสรีรวิทยา",
+      "answer": "บริเวณ optic disc ไม่มี photoreceptor",
+      "explanation": "เส้นประสาทตาออกจากจอตาที่ optic disc",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "locator": "Rod/cone roles, optic disc, foveal acuity",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q014",
+      "prompt": "เมื่อส่องแสงเข้าตา รูม่านตาปกติเปลี่ยนอย่างไร",
+      "answer": "หดลง",
+      "explanation": "pupillary light reflex ลดแสงที่เข้าสู่ตา",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-2-autonomic-reflexes-and-homeostasis",
+      "locator": "Iris pupil light reflex",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q015",
+      "prompt": "ถ้ากระดูกหูชั้นกลางเคลื่อนผิดปกติ ผลโดยตรงคืออะไร",
+      "answer": "ส่งแรงสั่นไป oval window ลดลง",
+      "explanation": "ossicles ส่งแรงสั่นจากแก้วหูสู่หูชั้นใน",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "locator": "Auditory ossicles, organ of Corti, auditory tube, receptor transduction",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q016",
+      "prompt": "อวัยวะในหูชั้นในส่วนใดมี organ of Corti ซึ่งแปลงแรงสั่นเสียงเป็นสัญญาณประสาทผ่าน hair cell",
+      "answer": "Cochlea",
+      "explanation": "organ of Corti ใน cochlea มี hair cell",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "locator": "Auditory ossicles, organ of Corti, auditory tube, receptor transduction",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q017",
+      "prompt": "ท่อใดช่วยปรับความดันหูชั้นกลางกับคอหอย",
+      "answer": "Eustachian tube",
+      "explanation": "auditory tube เชื่อม middle ear กับ nasopharynx",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "locator": "Auditory ossicles, organ of Corti, auditory tube, receptor transduction",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q018",
+      "prompt": "บริเวณใดของจอตาเหมาะแก่การมองรายละเอียดในแสงสว่าง",
+      "answer": "Fovea centralis",
+      "explanation": "fovea มี cone หนาแน่นและความละเอียดสูง",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "locator": "Rod/cone roles, optic disc, foveal acuity",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q019",
+      "prompt": "สายตาสั้นทั่วไปที่แสงโฟกัสก่อนจอตา ใช้เลนส์แก้ชนิดใด",
+      "answer": "เลนส์เว้า",
+      "explanation": "เลนส์เว้ากระจายแสงให้โฟกัสเลื่อนไปด้านหลัง",
+      "source": "https://openstax.org/books/college-physics/pages/26-2-vision-correction",
+      "locator": "Myopia diverging lens",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q020",
+      "prompt": "การแปลงพลังงานสิ่งเร้าเป็นการเปลี่ยนศักย์ไฟฟ้าที่ตัวรับเรียกว่าอะไร",
+      "answer": "Sensory transduction",
+      "explanation": "receptor เปลี่ยนสิ่งเร้าเป็นสัญญาณที่ระบบประสาทใช้ได้",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "locator": "Auditory ossicles, organ of Corti, auditory tube, receptor transduction",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q021",
+      "prompt": "หลังมื้ออาหารที่มีแป้งมากในคนปกติ ฮอร์โมนใดเพิ่มการนำกลูโคสเข้าเซลล์กล้ามเนื้อและส่งเสริมสะสมไกลโคเจน",
+      "answer": "Insulin",
+      "explanation": "อินซูลินจาก beta cell ส่งเสริมการใช้และเก็บกลูโคส",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+      "locator": "Insulin and glucagon; resistance concept, exact question conditions not independently verified",
+      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q022",
+      "prompt": "อดอาหารระยะสั้น ระดับกลูโคสลดลง ฮอร์โมนใดกระตุ้นตับให้สลายไกลโคเจน",
+      "answer": "Glucagon",
+      "explanation": "glucagon ช่วยเพิ่มกลูโคสในเลือด",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+      "locator": "Insulin and glucagon; resistance concept, exact question conditions not independently verified",
+      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q023",
+      "prompt": "ถ้า T3/T4 ต่ำจากความผิดปกติที่ต่อมไทรอยด์ โดยแกนควบคุมอื่นปกติ TSH มีแนวโน้มอย่างไร",
+      "answer": "สูงขึ้น",
+      "explanation": "negative feedback ลดลงทำให้ TSH เพิ่ม",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+      "locator": "T3/T4 negative feedback, ACTH, prolactin, oxytocin positive feedback and milk ejection",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q024",
+      "prompt": "ข้อใดแยกแหล่งสร้าง ADH กับแหล่งหลั่งเข้าสู่เลือดได้ถูกต้อง",
+      "answer": "Hypothalamus สร้าง posterior pituitary หลั่ง",
+      "explanation": "ADH สังเคราะห์ในเซลล์ประสาท hypothalamus",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+      "locator": "ADH hypothalamic synthesis and posterior pituitary release",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q025",
+      "prompt": "ACTH ออกฤทธิ์หลักต่อโครงสร้างใดเพื่อกระตุ้น cortisol",
+      "answer": "Adrenal cortex",
+      "explanation": "แกน HPA ใช้ ACTH กระตุ้น adrenal cortex",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+      "locator": "T3/T4 negative feedback, ACTH, prolactin, oxytocin positive feedback and milk ejection",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q026",
+      "prompt": "ฮอร์โมน steroid โดยทั่วไปจับตัวรับตำแหน่งใด",
+      "answer": "ภายในเซลล์",
+      "explanation": "สเตียรอยด์ผ่านเยื่อและจับ intracellular receptor",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-chapter-review",
+      "locator": "Hydrophobic intracellular and hydrophilic membrane receptors",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q027",
+      "prompt": "เมื่อ Ca²⁺ ในเลือดลดลง ฮอร์โมนใดมีแนวโน้มสูงขึ้น",
+      "answer": "PTH",
+      "explanation": "PTH ช่วยเพิ่มแคลเซียมในเลือดผ่านกระดูก ไต และ calcitriol",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands",
+      "locator": "PTH, calcium, calcitriol",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q028",
+      "prompt": "เมื่อ aldosterone เพิ่มขึ้นที่ท่อไต ผลที่คาดคืออะไร",
+      "answer": "ดูดกลับ Na⁺ เพิ่มและส่งเสริมการหลั่ง K⁺",
+      "explanation": "aldosterone เพิ่มการขนส่ง Na⁺ และ K⁺ ใน distal nephron",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+      "locator": "Segment transport, countercurrent, aldosterone Na/K",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q029",
+      "prompt": "ฮอร์โมนใดส่งเสริมการสร้างน้ำนมโดยตรง",
+      "answer": "Prolactin",
+      "explanation": "prolactin ส่งเสริมการสร้าง ส่วน oxytocin ขับน้ำนม",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+      "locator": "T3/T4 negative feedback, ACTH, prolactin, oxytocin positive feedback and milk ejection",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q030",
+      "prompt": "การยืดปากมดลูก → oxytocin → มดลูกหดตัวเพิ่ม เป็น feedback ชนิดใด",
+      "answer": "Positive feedback",
+      "explanation": "การตอบสนองขยายสิ่งเร้าจนสิ้นสุดการคลอด",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+      "locator": "T3/T4 negative feedback, ACTH, prolactin, oxytocin positive feedback and milk ejection",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q031",
+      "prompt": "ในไตปกติ สารใดผ่านตัวกรองโกลเมอรูลัสได้น้อยมากเมื่อเทียบกับกลูโคส",
+      "answer": "Albumin",
+      "explanation": "filtration barrier จำกัดโปรตีนขนาดใหญ่",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
+      "locator": "Filtration barrier, pressure, renal handling; exact proteinuria clinical mechanism needs separate passage",
+      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q032",
+      "prompt": "กลูโคสที่ถูกกรองในไตคนปกติถูกดูดกลับเกือบทั้งหมดที่ใด",
+      "answer": "PCT",
+      "explanation": "proximal tubule ดูดกลับกลูโคสโดยอาศัย transporter",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+      "locator": "Segment transport, countercurrent, aldosterone Na/K",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q033",
+      "prompt": "ส่วน descending limb ของ loop of Henle มีคุณสมบัติเด่นใด",
+      "answer": "ยอมให้น้ำผ่านได้มาก",
+      "explanation": "น้ำออกตาม gradient ของ medulla",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+      "locator": "Segment transport, countercurrent, aldosterone Na/K",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q034",
+      "prompt": "thick ascending limb ช่วยสร้าง medullary gradient อย่างไร",
+      "answer": "ขน NaCl ออกและน้ำผ่านได้น้อย",
+      "explanation": "การแยกเกลือออกจากน้ำสร้าง gradient",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+      "locator": "Segment transport, countercurrent, aldosterone Na/K",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q035",
+      "prompt": "เมื่อ ADH สูงขึ้นในคนที่ไตตอบสนองปกติและปัจจัยอื่นคงที่ ปัสสาวะมีแนวโน้มอย่างไร",
+      "answer": "ปริมาตรลด ความเข้มข้นเพิ่ม",
+      "explanation": "ADH เพิ่ม permeability ต่อน้ำใน collecting duct",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-8-endocrine-regulation-of-kidney-function",
+      "locator": "ADH and renin; nonresponsive kidney inference",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q036",
+      "prompt": "ยาเคลื่อนจากเลือดฝอยรอบท่อเข้า lumen ของท่อไต เป็นกระบวนการใด",
+      "answer": "Tubular secretion",
+      "explanation": "secretion มีทิศจากเลือดสู่ท่อ",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
+      "locator": "Filtration barrier, pressure, renal handling; exact proteinuria clinical mechanism needs separate passage",
+      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q037",
+      "prompt": "หาก afferent arteriole หดตัวโดยปัจจัยอื่นคงที่ GFR มีแนวโน้มอย่างไร",
+      "answer": "ลดลง",
+      "explanation": "การไหลเข้าและความดันที่ glomerulus ลดลง",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
+      "locator": "Filtration barrier, pressure, renal handling; exact proteinuria clinical mechanism needs separate passage",
+      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q038",
+      "prompt": "เมื่อ perfusion ของไตลดลง ระบบ RAAS เริ่มจากสารใด",
+      "answer": "Renin",
+      "explanation": "JG cell หลั่ง renin เริ่มลำดับ angiotensin",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-8-endocrine-regulation-of-kidney-function",
+      "locator": "ADH and renin; nonresponsive kidney inference",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q039",
+      "prompt": "การอุดตันของ ureter ข้างหนึ่งขัดขวางการไหลจากที่ใดไปที่ใด",
+      "answer": "Renal pelvis ไป bladder",
+      "explanation": "ureter ลำเลียงปัสสาวะจากไตสู่กระเพาะปัสสาวะ",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport",
+      "locator": "Urine transport to bladder",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q040",
+      "prompt": "เมื่อเกิด metabolic acidosis ไตที่ทำงานปกติช่วยชดเชยอย่างไร",
+      "answer": "ขับกรดสุทธิเพิ่มและรักษา bicarbonate",
+      "explanation": "ไตเพิ่มการขับกรดและสร้างหรือดูดกลับ HCO₃⁻",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-4-acid-base-balance",
+      "locator": "Renal bicarbonate/acid compensation and ventilation effects",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q041",
+      "prompt": "เลือดจากหัวใจห้องล่างขวาไหลไปที่ใดโดยตรง",
+      "answer": "Pulmonary trunk",
+      "explanation": "RV ส่งเลือดไปปอด",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "locator": "RV to pulmonary trunk; LV wall thickness",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q042",
+      "prompt": "ลิ้นใดป้องกันเลือดไหลย้อนจาก LV สู่ LA ขณะ ventricular systole",
+      "answer": "Mitral valve",
+      "explanation": "mitral อยู่ระหว่าง LA กับ LV",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle",
+      "locator": "AV valve and pressure-dependent valve states",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q043",
+      "prompt": "โครงสร้างใดเป็น pacemaker หลักของหัวใจปกติ",
+      "answer": "SA node",
+      "explanation": "SA node เริ่มสัญญาณตามธรรมชาติ",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+      "locator": "SA pacemaker, AV delay, QRS depolarization",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q044",
+      "prompt": "การหน่วงสัญญาณที่ AV node มีประโยชน์ใด",
+      "answer": "ให้ atria ส่งเลือดลง ventricles ก่อนหดตัว",
+      "explanation": "delay ช่วยประสานลำดับการหด",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+      "locator": "SA pacemaker, AV delay, QRS depolarization",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q045",
+      "prompt": "คลื่น QRS ใน ECG ปกติสัมพันธ์กับอะไร",
+      "answer": "Ventricular depolarization",
+      "explanation": "QRS เป็นสัญญาณไฟฟ้าขณะ ventricle depolarize",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+      "locator": "SA pacemaker, AV delay, QRS depolarization",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q046",
+      "prompt": "เหตุใดผนัง LV หนากว่า RV โดยทั่วไป",
+      "answer": "ต้องสร้างความดันส่งเลือดผ่าน systemic circulation",
+      "explanation": "วงจรร่างกายต้องการความดันสูงกว่าวงจรปอด",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "locator": "RV to pulmonary trunk; LV wall thickness",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q047",
+      "prompt": "หาก Hb ต่ำแต่ saturation เท่าเดิม ปริมาณ O₂ ที่จับกับ Hb ต่อเลือดหนึ่งหน่วยเป็นอย่างไร",
+      "answer": "ลดลง",
+      "explanation": "saturation คือสัดส่วนของตำแหน่งจับที่ถูกครอง ไม่ใช่ความจุรวม",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+      "locator": "Hb oxygen carriage, saturation and Bohr effect; graphic fidelity separately pending",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q048",
+      "prompt": "ปลาโดยทั่วไปมีวงจรเลือดแบบใด",
+      "answer": "วงจรเดียวผ่านหัวใจหนึ่งครั้งต่อรอบ",
+      "explanation": "หัวใจ → เหงือก → ร่างกาย → หัวใจ",
+      "source": "https://openstax.org/books/biology-2e/pages/40-1-overview-of-the-circulatory-system",
+      "locator": "Fish single circuit; open circulation",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q049",
+      "prompt": "ระบบหมุนเวียนแบบเปิดแตกต่างจากแบบปิดอย่างไร",
+      "answer": "hemolymph ออกจากหลอดสัมผัสเนื้อเยื่อในช่องร่างกาย",
+      "explanation": "ระบบเปิดไม่ได้จำกัดของเหลวไว้ในหลอดตลอด",
+      "source": "https://openstax.org/books/biology-2e/pages/40-1-overview-of-the-circulatory-system",
+      "locator": "Fish single circuit; open circulation",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q050",
+      "prompt": "ถ้า EDV คงที่แต่ ESV ลดลง SV เปลี่ยนอย่างไร",
+      "answer": "เพิ่มขึ้น",
+      "explanation": "SV = EDV − ESV",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+      "locator": "SV and CO; Q127 fractional change 1.2 × 0.8 = 0.96",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q051",
+      "prompt": "การไหลสวนทางในเหงือกปลามีประโยชน์หลักใด",
+      "answer": "คง gradient O₂ ระหว่างน้ำกับเลือดตลอดแนว",
+      "explanation": "countercurrent ช่วยรักษาแรงขับการแพร่",
+      "source": "https://openstax.org/books/biology-2e/pages/39-1-systems-of-gas-exchange",
+      "locator": "Gill countercurrent and insect tracheae; exact passages not located in this review",
+      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q052",
+      "prompt": "ถุงลมของนกมีหน้าที่หลักใด",
+      "answer": "ช่วยระบายอากาศผ่านปอด",
+      "explanation": "การแลกเปลี่ยนหลักอยู่ในปอด",
+      "source": "https://openstax.org/books/biology-2e/pages/29-5-birds",
+      "locator": "Air sacs and unidirectional flow",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q053",
+      "prompt": "ช่วงหายใจเข้าปกติที่อากาศกำลังไหล กะบังลมและความดันถุงลมเปลี่ยนอย่างไร",
+      "answer": "หดตัว ความดันต่ำกว่าบรรยากาศ",
+      "explanation": "ปริมาตรทรวงอกเพิ่มทำให้ความดันลดชั่วคราว",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+      "locator": "Quiet breathing, surfactant, volumes, CO2 control; no-flow condition requires open airway",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q054",
+      "prompt": "หาก surfactant ลดลง ผลโดยตรงที่คาดคืออะไร",
+      "answer": "แรงตึงผิวถุงลมเพิ่ม",
+      "explanation": "surfactant ลดแรงตึงผิว",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+      "locator": "Quiet breathing, surfactant, volumes, CO2 control; no-flow condition requires open airway",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q055",
+      "prompt": "ถ้า PO₂ ถุงลมสูงกว่าเลือดขาเข้า O₂ แพร่ทิศใด",
+      "answer": "ถุงลม → เลือด",
+      "explanation": "แก๊สแพร่ตาม gradient ความดันย่อย",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
+      "locator": "Partial-pressure gradients; Fick thickness/area quantitative statement needs explicit formula source",
+      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q056",
+      "prompt": "CO₂ เพิ่มและ pH ลดที่เนื้อเยื่อ ผลต่อกราฟ Hb-O₂ เป็นอย่างไร",
+      "answer": "เลื่อนขวาและปล่อย O₂ ง่ายขึ้น",
+      "explanation": "Bohr effect ลด affinity ต่อ O₂",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+      "locator": "Hb oxygen carriage, saturation and Bohr effect; graphic fidelity separately pending",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q057",
+      "prompt": "ความจุใดไม่รวม residual volume",
+      "answer": "Vital capacity",
+      "explanation": "VC = IRV + TV + ERV",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+      "locator": "Quiet breathing, surfactant, volumes, CO2 control; no-flow condition requires open airway",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q058",
+      "prompt": "เมื่อ CO₂ ในเลือดสูงขึ้นโดยปัจจัยอื่นคงที่ กลไกควบคุมปกติตอบสนองอย่างไร",
+      "answer": "เพิ่ม alveolar ventilation",
+      "explanation": "CO₂ ส่งผลต่อ H⁺ และ chemoreceptor กระตุ้นการระบายอากาศ",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+      "locator": "Quiet breathing, surfactant, volumes, CO2 control; no-flow condition requires open airway",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q059",
+      "prompt": "ผนังแลกเปลี่ยนแก๊สหนาขึ้นแต่ gradient และพื้นที่คงที่ อัตราแพร่เปลี่ยนอย่างไร",
+      "answer": "ลดลง",
+      "explanation": "ระยะทางแพร่เพิ่มลดอัตราตามหลัก Fick",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
+      "locator": "Partial-pressure gradients; Fick thickness/area quantitative statement needs explicit formula source",
+      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q060",
+      "prompt": "ในแมลง O₂ ไปเซลล์ส่วนใหญ่ผ่านทางใด",
+      "answer": "Tracheae และ tracheoles",
+      "explanation": "ระบบท่อลมส่งแก๊สโดยตรงสู่เนื้อเยื่อ",
+      "source": "https://openstax.org/books/biology-2e/pages/39-1-systems-of-gas-exchange",
+      "locator": "Gill countercurrent and insect tracheae; exact passages not located in this review",
+      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q061",
+      "prompt": "เมื่อ pH กระเพาะสูงขึ้นจากกรดจัดสู่ใกล้กลาง กิจกรรม pepsin โดยทั่วไปเป็นอย่างไร",
+      "answer": "ลดลง",
+      "explanation": "pepsin ทำงานเหมาะในกรด",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+      "locator": "Pepsin, acid, amylase and lactase substrates",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q062",
+      "prompt": "ห้องใดของกระเพาะสัตว์เคี้ยวเอื้องเป็นกระเพาะแท้ที่หลั่งกรดและเอนไซม์",
+      "answer": "Abomasum",
+      "explanation": "abomasum มีต่อมย่อยอาหาร",
+      "source": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+      "locator": "Ruminant abomasum and gastrovascular cavity opening",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q063",
+      "prompt": "ถ้าขาด lactase สารใดเหลือใน lumen มากขึ้นหลังดื่มนม",
+      "answer": "Lactose",
+      "explanation": "lactase ย่อย lactose เป็น glucose กับ galactose",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+      "locator": "Pepsin, acid, amylase and lactase substrates",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q064",
+      "prompt": "อาหารแป้งเริ่มย่อยทางเคมีที่ปากโดยอะไร",
+      "answer": "Salivary amylase",
+      "explanation": "amylase เริ่ม hydrolysis พันธะในแป้ง",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+      "locator": "Pepsin, acid, amylase and lactase substrates",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q065",
+      "prompt": "สารใดจากกระเพาะทำให้สภาพเหมาะกับ pepsin แต่ไม่ใช่เอนไซม์",
+      "answer": "HCl",
+      "explanation": "HCl ทำให้ pH ต่ำและช่วย activation",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+      "locator": "Pepsin, acid, amylase and lactase substrates",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q066",
+      "prompt": "ไคม์เป็นกรดเข้าสู่ duodenum กระตุ้นฮอร์โมนใดให้ส่งเสริม bicarbonate จากตับอ่อน",
+      "answer": "Secretin",
+      "explanation": "S cell ตอบสนองต่อกรด",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+      "locator": "Secretin and bicarbonate response",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q067",
+      "prompt": "คลื่นหดตัวที่ดัน bolus ไปตามหลอดอาหารเรียกว่าอะไร",
+      "answer": "Peristalsis",
+      "explanation": "คลื่นหดตัวประสานกันส่งอาหารไปข้างหน้า",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-2-digestive-system-processes-and-regulation",
+      "locator": "Peristalsis and mechanical digestion; exact surface-area statement pending",
+      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q068",
+      "prompt": "การเคี้ยวเพิ่มอัตราการย่อยโดยหลักการใด",
+      "answer": "เพิ่มพื้นที่ผิวสัมผัสเอนไซม์",
+      "explanation": "mechanical digestion ทำชิ้นอาหารเล็กลง",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-2-digestive-system-processes-and-regulation",
+      "locator": "Peristalsis and mechanical digestion; exact surface-area statement pending",
+      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q069",
+      "prompt": "โครงสร้างใดในไส้เดือนช่วยบดอาหาร",
+      "answer": "Gizzard",
+      "explanation": "gizzard มีกล้ามเนื้อบด ส่วน crop เก็บอาหาร",
+      "source": "https://extension.colostate.edu/resource/earthworms/",
+      "locator": "Gizzard grinds food; exact crop contrast not independently confirmed",
+      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q070",
+      "prompt": "ถ้าทางเดินอาหารมีช่องเปิดเดียว ผลเชิงโครงสร้างคืออะไร",
+      "answer": "รับอาหารและขับกากผ่านช่องเดียว",
+      "explanation": "incomplete gut เช่น Hydra มีช่องเปิดเดียว",
+      "source": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+      "locator": "Ruminant abomasum and gastrovascular cavity opening",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q071",
+      "prompt": "ต่อมน้ำเหลืองต่างจากม้ามในสิ่งที่กรองอย่างไร",
+      "answer": "ต่อมน้ำเหลืองกรองน้ำเหลือง ม้ามกรองเลือด",
+      "explanation": "lymph node กับ spleen เฝ้าระวังคนละของเหลว",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "locator": "Lymph nodes, spleen, thoracic duct, drainage; edema inference",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q072",
+      "prompt": "ข้อใดเป็นด่านป้องกันเชิงกายภาพขั้นแรก",
+      "answer": "ผิวหนังที่สมบูรณ์",
+      "explanation": "ผิวหนังเป็น barrier ก่อนเชื้อเข้าสู่เนื้อเยื่อ",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response",
+      "locator": "Skin, phagocytosis, NK, lysozyme; exact tears/peptidoglycan passage pending",
+      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q073",
+      "prompt": "เมื่อ macrophage กลืนแบคทีเรีย vesicle ที่มีเชื้อรวมกับอะไรเพื่อย่อย",
+      "answer": "Lysosome",
+      "explanation": "phagosome รวม lysosome เป็น phagolysosome",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response",
+      "locator": "Skin, phagocytosis, NK, lysozyme; exact tears/peptidoglycan passage pending",
+      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q074",
+      "prompt": "เซลล์ใดหลั่ง antibody ปริมาณมากหลัง B cell ถูกกระตุ้น",
+      "answer": "Plasma cell",
+      "explanation": "plasma cell เป็น effector B cell",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies",
+      "locator": "Plasma cells, memory and passive immunity; graph fidelity pending",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q075",
+      "prompt": "กราฟแสดงการตอบสนองต่อ antigen เดิมครั้งแรกและครั้งที่สอง เหตุใดช่วงครั้งที่สองจึงมักสร้าง antibody เร็วกว่า",
+      "answer": "มี memory cells ที่จำเพาะ",
+      "explanation": "เซลล์ความจำตอบสนองได้รวดเร็วกว่า naive",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies",
+      "locator": "Plasma cells, memory and passive immunity; graph fidelity pending",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q076",
+      "prompt": "เมื่อหลอดน้ำเหลืองอุดตันเฉพาะที่ ผลที่คาดคืออะไร",
+      "answer": "ของเหลวคั่งในเนื้อเยื่อ",
+      "explanation": "การคืน interstitial fluid ลดลงทำให้บวม",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "locator": "Lymph nodes, spleen, thoracic duct, drainage; edema inference",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q077",
+      "prompt": "น้ำเหลืองจากขาซ้ายกลับเข้าสู่เลือดผ่านท่อหลักใด",
+      "answer": "Thoracic duct",
+      "explanation": "thoracic duct ระบายร่างกายส่วนล่างทั้งสองข้าง",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "locator": "Lymph nodes, spleen, thoracic duct, drainage; edema inference",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q078",
+      "prompt": "NK cell แตกต่างจาก cytotoxic T cell ในข้อใด",
+      "answer": "เป็นส่วนของ innate immunity",
+      "explanation": "NK มีการรับรู้แบบ innate ไม่ใช้ TCR จำเพาะแบบ T cell",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response",
+      "locator": "Skin, phagocytosis, NK, lysozyme; exact tears/peptidoglycan passage pending",
+      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q079",
+      "prompt": "T cell เจริญและผ่านการคัดเลือกหลักที่ใด",
+      "answer": "Thymus",
+      "explanation": "precursor จากไขกระดูกไปพัฒนาใน thymus",
+      "source": "https://openstax.org/books/microbiology/pages/18-3-t-lymphocytes-and-cellular-immunity",
+      "locator": "T cell maturation thymus",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q080",
+      "prompt": "Lysozyme ในน้ำตาช่วยป้องกันเชื้อโดยกลไกใด",
+      "answer": "ย่อยองค์ประกอบ peptidoglycan ของผนังแบคทีเรีย",
+      "explanation": "lysozyme ทำลายพันธะใน peptidoglycan",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response",
+      "locator": "Skin, phagocytosis, NK, lysozyme; exact tears/peptidoglycan passage pending",
+      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q081",
+      "prompt": "อสุจิถูกสร้างหลักในโครงสร้างใด",
+      "answer": "Seminiferous tubule",
+      "explanation": "การสร้างอสุจิเกิดในหลอดสร้างอสุจิ",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
+      "locator": "Seminiferous tubules, epididymis, meiosis; DNA copy count inferred from chromosome stages",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q082",
+      "prompt": "โครงสร้างใดมีบทบาทในการเจริญและเก็บอสุจิก่อนเดินทางต่อ",
+      "answer": "Epididymis",
+      "explanation": "epididymis ช่วย maturation และ storage",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
+      "locator": "Seminiferous tubules, epididymis, meiosis; DNA copy count inferred from chromosome stages",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q083",
+      "prompt": "primary spermatocyte หลัง S phase มีจำนวนชุดโครโมโซมและ DNA อย่างไร",
+      "answer": "2n 4C",
+      "explanation": "จำลอง DNA เพิ่ม C แต่ยังไม่แบ่ง homologous chromosome",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
+      "locator": "Seminiferous tubules, epididymis, meiosis; DNA copy count inferred from chromosome stages",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q084",
+      "prompt": "เซลล์ที่ตกไข่ในมนุษย์โดยทั่วไปหยุดอยู่ระยะใด",
+      "answer": "Metaphase II ของ meiosis",
+      "explanation": "secondary oocyte หยุด metaphase II จนได้รับการกระตุ้นจากปฏิสนธิ",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK278951/",
+      "locator": "Ovulation, arrest in metaphase II until fertilization",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q085",
+      "prompt": "ตำแหน่งปฏิสนธิที่พบบ่อยในมนุษย์คือที่ใด",
+      "answer": "Ampulla ของ oviduct",
+      "explanation": "อสุจิพบ oocyte ในท่อนำไข่ส่วน ampulla",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+      "locator": "Ampulla, LH surge, progesterone withdrawal",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q086",
+      "prompt": "เหตุการณ์ใดกระตุ้นการตกไข่โดยตรงตามรอบปกติ",
+      "answer": "LH surge",
+      "explanation": "estrogen สูงต่อเนื่องทำให้เกิด LH surge",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+      "locator": "Ampulla, LH surge, progesterone withdrawal",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q087",
+      "prompt": "ระยะใดเริ่มฝังตัวใน endometrium",
+      "answer": "Blastocyst",
+      "explanation": "blastocyst มี trophoblast ช่วยฝังตัว",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development",
+      "locator": "Blastocyst implantation",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q088",
+      "prompt": "หลอดเลือดใดนำเลือดที่มี O₂ สูงกว่าจากรกเข้าสู่ทารก",
+      "answer": "Umbilical vein",
+      "explanation": "เรียก artery/vein ตามทิศสัมพันธ์หัวใจ",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-3-fetal-development",
+      "locator": "Umbilical vessels fetal circulation",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q089",
+      "prompt": "ระบบประสาทมีต้นกำเนิดหลักจาก germ layer ใด",
+      "answer": "Ectoderm",
+      "explanation": "neural tissue พัฒนาจาก ectoderm",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-1-types-of-tissues",
+      "locator": "Germ layer origins",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q090",
+      "prompt": "ถ้าการหลั่ง oxytocin ลดลง แต่ prolactin ปกติ ผลโดยตรงคืออะไร",
+      "answer": "การขับน้ำนมลดลงได้แม้ยังสร้างน้ำนม",
+      "explanation": "oxytocin กระตุ้น myoepithelial cell",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+      "locator": "T3/T4 negative feedback, ACTH, prolactin, oxytocin positive feedback and milk ejection",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q091",
+      "prompt": "โครงสร้างใดส่งแรงกล้ามเนื้อไปยังกระดูก",
+      "answer": "Tendon",
+      "explanation": "tendon เชื่อมกล้ามเนื้อกับกระดูก",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle",
+      "locator": "Tendon and multinucleated skeletal fibers",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q092",
+      "prompt": "โครงสร้างใดช่วยยึดกระดูกกับกระดูกที่ข้อต่อ",
+      "answer": "Ligament",
+      "explanation": "ligament ช่วยความมั่นคงข้อ",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-introduction",
+      "locator": "Ligament bone connections; exact passage not located",
+      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q093",
+      "prompt": "เซลล์ใดสลายเนื้อกระดูก",
+      "answer": "Osteoclast",
+      "explanation": "osteoclast resorb กระดูก",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-4-bone-formation-and-development",
+      "locator": "Osteoclast resorption",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q094",
+      "prompt": "เนื้อเยื่อใดมีลายและโดยทั่วไปมีหลายนิวเคลียสต่อเส้นใย",
+      "answer": "Skeletal muscle",
+      "explanation": "skeletal fiber เกิดจากการรวมเซลล์ต้นกำเนิด",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle",
+      "locator": "Tendon and multinucleated skeletal fibers",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q095",
+      "prompt": "ขณะ sarcomere หดตัวตาม sliding filament ความยาว A band เป็นอย่างไร",
+      "answer": "คงเดิม",
+      "explanation": "A band เท่าความยาว thick filament ซึ่งไม่เปลี่ยน",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
+      "locator": "Sliding filament, troponin, ATP detachment, ACh, SR Ca uptake, energy; H-zone exact passage pending",
+      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q096",
+      "prompt": "ระหว่างการหดตัวตามช่วงปกติ H zone เปลี่ยนอย่างไร",
+      "answer": "แคบลง",
+      "explanation": "การซ้อน actin–myosin เพิ่มขึ้น",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
+      "locator": "Sliding filament, troponin, ATP detachment, ACh, SR Ca uptake, energy; H-zone exact passage pending",
+      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q097",
+      "prompt": "Ca²⁺ ในกล้ามเนื้อโครงร่างจับโปรตีนใดเพื่อเริ่มเปิดตำแหน่งจับ myosin",
+      "answer": "Troponin",
+      "explanation": "Ca²⁺ จับ troponin ทำให้ tropomyosin เคลื่อน",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
+      "locator": "Sliding filament, troponin, ATP detachment, ACh, SR Ca uptake, energy; H-zone exact passage pending",
+      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q098",
+      "prompt": "ATP มีบทบาทใดใน cross-bridge cycle",
+      "answer": "การจับ ATP ทำให้ myosin หลุดจาก actin",
+      "explanation": "ATP binding แยก cross-bridge และ hydrolysis เตรียมหัว myosin",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
+      "locator": "Sliding filament, troponin, ATP detachment, ACh, SR Ca uptake, energy; H-zone exact passage pending",
+      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q099",
+      "prompt": "สารสื่อประสาทหลักที่ NMJ ของกล้ามเนื้อโครงร่างคืออะไร",
+      "answer": "Acetylcholine",
+      "explanation": "motor neuron หลั่ง ACh ที่ motor end plate",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
+      "locator": "Sliding filament, troponin, ATP detachment, ACh, SR Ca uptake, energy; H-zone exact passage pending",
+      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q100",
+      "prompt": "เมื่อยกวัตถุโดยงอข้อศอกแบบง่าย กล้ามเนื้อคู่ใดทำงานตรงข้ามกัน",
+      "answer": "Biceps กับ triceps",
+      "explanation": "biceps ช่วยงอ triceps ช่วยเหยียด",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+      "locator": "Biceps/triceps antagonism",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q101",
+      "prompt": "เมื่ออุณหภูมิแกนกายสูงขึ้น การตอบสนองปกติใดช่วยระบายความร้อน",
+      "answer": "เหงื่อและหลอดเลือดผิวหนังขยาย",
+      "explanation": "การระเหยและการไหลเลือดผิวช่วยสูญเสียความร้อน",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-6-energy-and-heat-balance",
+      "locator": "Skin circulation, sweat evaporation, shivering",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q102",
+      "prompt": "เหตุใดเหงื่อจึงระบายความร้อนได้ดีเมื่ออากาศแห้งและมีการระเหย",
+      "answer": "การระเหยใช้พลังงานความร้อนจากผิว",
+      "explanation": "latent heat ถูกใช้เมื่อของเหลวเป็นไอ",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-6-energy-and-heat-balance",
+      "locator": "Skin circulation, sweat evaporation, shivering",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q103",
+      "prompt": "ดื่มน้ำมากในช่วงสั้นโดยปัจจัยอื่นคงที่ ADH มีแนวโน้มอย่างไร",
+      "answer": "ลดลง",
+      "explanation": "plasma osmolality ลดกระตุ้น ADH น้อยลง",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-8-endocrine-regulation-of-kidney-function",
+      "locator": "ADH and renin; nonresponsive kidney inference",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q104",
+      "prompt": "หายใจระบาย CO₂ มากเกินการสร้าง CO₂ โดยไม่มีการชดเชยทันที pH เลือดเปลี่ยนอย่างไร",
+      "answer": "สูงขึ้น",
+      "explanation": "CO₂ ลดทำให้สมดุล bicarbonate ลด H⁺",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-4-acid-base-balance",
+      "locator": "Renal bicarbonate/acid compensation and ventilation effects",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q105",
+      "prompt": "ขณะออกกำลังกายแบบ aerobic กล้ามเนื้อเพิ่ม ATP production โดยใช้สารใดร่วมกัน",
+      "answer": "สารอาหารและ O₂",
+      "explanation": "cellular respiration ใช้สารอาหารและ O₂",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
+      "locator": "Sliding filament, troponin, ATP detachment, ACh, SR Ca uptake, energy; H-zone exact passage pending",
+      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q106",
+      "prompt": "Calcitriol ช่วยเพิ่ม Ca²⁺ ในเลือดโดยผลใดที่ลำไส้",
+      "answer": "เพิ่มการดูดซึมแคลเซียม",
+      "explanation": "active vitamin D ส่งเสริม intestinal Ca²⁺ absorption",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands",
+      "locator": "PTH, calcium, calcitriol",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q107",
+      "prompt": "แมลงเคลื่อนตรงเข้าหาแสง เป็นพฤติกรรมแบบใด",
+      "answer": "Positive taxis",
+      "explanation": "taxis เป็นการเคลื่อนที่มีทิศสัมพันธ์สิ่งเร้า",
+      "source": "https://openstax.org/books/biology-2e/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior",
+      "locator": "Taxis, kinesis, habituation, operant and classical conditioning",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q108",
+      "prompt": "สัตว์เคลื่อนที่เร็วขึ้นในบริเวณแห้งโดยไม่มุ่งทิศเฉพาะ เป็นพฤติกรรมใด",
+      "answer": "Kinesis",
+      "explanation": "kinesis เปลี่ยนอัตราหรือรูปแบบการเคลื่อนไหวไม่กำหนดทิศ",
+      "source": "https://openstax.org/books/biology-2e/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior",
+      "locator": "Taxis, kinesis, habituation, operant and classical conditioning",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q109",
+      "prompt": "สัตว์ตอบสนองลดลงต่อเสียงซ้ำที่ไม่ก่อผลอันตราย โดยไม่ใช่ความล้า เรียกว่าอะไร",
+      "answer": "Habituation",
+      "explanation": "habituation เป็นการเรียนรู้แบบลดการตอบสนองต่อสิ่งเร้าซ้ำ",
+      "source": "https://openstax.org/books/biology-2e/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior",
+      "locator": "Taxis, kinesis, habituation, operant and classical conditioning",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q110",
+      "prompt": "หนูเพิ่มการกดคันโยกหลังได้รับอาหารเป็นผลตามการกระทำ เป็นการเรียนรู้ชนิดใด",
+      "answer": "Operant conditioning",
+      "explanation": "พฤติกรรมเปลี่ยนตามผลที่ตามมา",
+      "source": "https://openstax.org/books/biology-2e/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior",
+      "locator": "Taxis, kinesis, habituation, operant and classical conditioning",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q111",
+      "prompt": "กราฟสมมติแสดงศักย์งานสองครั้งจากแอกซอนเดิม สมมติสิ่งเร้าทั้งสองครั้งเกิน threshold และพ้น refractory period แล้ว หากสภาพไอออนคงเดิม ยอดของ spike ควรมีลักษณะอย่างไร",
+      "answer": "ยอดใกล้เคียงกัน",
+      "explanation": "all-or-none ใช้กับ spike เดี่ยว",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+      "locator": "Voltage-gated channels, phases, propagation, stimulus frequency, refractory period",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q112",
+      "prompt": "ระหว่าง absolute refractory period กระตุ้น axon ด้วยแรงมากขึ้น ผลคืออะไร",
+      "answer": "ยังไม่สามารถสร้าง spike ใหม่ในบริเวณนั้นได้",
+      "explanation": "Na⁺ channel จำนวนมากอยู่ในสภาพ inactivated",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+      "locator": "Voltage-gated channels, phases, propagation, stimulus frequency, refractory period",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q113",
+      "prompt": "ตัด ventral root แต่ dorsal root และตัวรับยังสมบูรณ์ การตอบสนองของกล้ามเนื้อที่รากนั้นควรเป็นอย่างไร",
+      "answer": "motor output ลดลงหรือหายแม้ afferent ยังเข้าได้",
+      "explanation": "ventral root เป็นทางออก efferent",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+      "locator": "Dorsal sensory and ventral motor spinal roots",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q114",
+      "prompt": "การเปลี่ยนแปลง CO₂ กระตุ้นระบบควบคุมการหายใจโดยอัตโนมัติ ศูนย์ใดมีบทบาทสำคัญ",
+      "answer": "Medulla oblongata",
+      "explanation": "brainstem มีวงจรสร้างและปรับจังหวะหายใจ",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+      "locator": "Quiet breathing, surfactant, volumes, CO2 control; no-flow condition requires open airway",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q115",
+      "prompt": "หาก cone ที่ fovea เสียหาย แต่ rods ส่วนรอบยังทำงาน ผลใดเป็นไปได้มากที่สุด",
+      "answer": "ความคมชัดและการแยกสีที่จุดมองตรงลดลง",
+      "explanation": "fovea มี cone หนาแน่นและบทบาทด้านรายละเอียด",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "locator": "Rod/cone roles, optic disc, foveal acuity",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q116",
+      "prompt": "วัตถุถูกเลื่อนจากใกล้ไปไกลในตาปกติ กล้ามเนื้อ ciliary และเลนส์เปลี่ยนอย่างไร",
+      "answer": "คลายตัว เลนส์แบนลง",
+      "explanation": "การมองไกลใช้กำลังหักเหเลนส์ต่ำกว่า",
+      "source": "https://openstax.org/books/college-physics/pages/26-1-physics-of-the-eye",
+      "locator": "Accommodation and curvature; ciliary/zonular wording requires additional exact passage",
+      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q117",
+      "prompt": "ถ้าเซลล์กล้ามเนื้อตอบสนองต่อ insulin ลดลงหลังอาหาร ผลใดเป็นไปได้แม้มี insulin ในเลือด",
+      "answer": "การนำกลูโคสเข้ากล้ามเนื้อที่กระตุ้นด้วย insulin ลดลง",
+      "explanation": "insulin resistance หมายถึงการตอบสนองต่อฮอร์โมนลดลง",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+      "locator": "Insulin and glucagon; resistance concept, exact question conditions not independently verified",
+      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q118",
+      "prompt": "หากต่อมใต้สมองส่วนหน้าหลั่ง TSH ไม่พอ แต่ hypothalamus และ thyroid ปกติ T3/T4 มีแนวโน้มอย่างไร",
+      "answer": "ลดลง",
+      "explanation": "TSH กระตุ้นการสร้างฮอร์โมนไทรอยด์",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+      "locator": "T3/T4 negative feedback, ACTH, prolactin, oxytocin positive feedback and milk ejection",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q119",
+      "prompt": "ให้ฮอร์โมนเปปไทด์ที่ผ่าน lipid bilayer ไม่ได้กับเซลล์เป้าหมาย การถ่ายทอดสัญญาณเริ่มที่ใดโดยทั่วไป",
+      "answer": "ตัวรับบนเยื่อหุ้มเซลล์",
+      "explanation": "peptide hormone มักส่งสัญญาณผ่าน membrane receptor",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-chapter-review",
+      "locator": "Hydrophobic intracellular and hydrophilic membrane receptors",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q120",
+      "prompt": "ถ้าการหลั่ง PTH ลดลงมากโดยปัจจัยอื่นคงที่ ผลต่อ Ca²⁺ ในเลือดมีแนวโน้มอย่างไร",
+      "answer": "ลดลง",
+      "explanation": "PTH ปกติช่วยเพิ่มระดับ Ca²⁺",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands",
+      "locator": "PTH, calcium, calcitriol",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q121",
+      "prompt": "ถ้า collecting duct ไม่ตอบสนองต่อ ADH ทั้งที่ระดับ ADH สูง จะพบแนวโน้มใด",
+      "answer": "ปัสสาวะมากและเจือจางเมื่อเทียบกับการตอบสนองปกติ",
+      "explanation": "ผลของ ADH ต้องอาศัย receptor และทางส่งสัญญาณที่ไต",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-8-endocrine-regulation-of-kidney-function",
+      "locator": "ADH and renin; nonresponsive kidney inference",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q122",
+      "prompt": "สาร X กรองได้ มีการดูดกลับบางส่วน แต่ไม่หลั่งเข้าสู่ท่อ อัตราขับ X จะเป็นอย่างไรเทียบกับอัตรากรอง",
+      "answer": "ต่ำกว่าอัตรากรอง",
+      "explanation": "excretion = filtration − reabsorption + secretion",
+      "source": "https://www.pearson.com/channels/anp/study-guides/renal-physiology-and-the-urinary-system-study",
+      "locator": "Excretion mass balance",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q123",
+      "prompt": "หาก filtration barrier เสียความสามารถในการกั้นโปรตีน ผลใดเป็นไปได้",
+      "answer": "โปรตีนในปัสสาวะเพิ่ม",
+      "explanation": "โปรตีนผ่านตัวกรองมากขึ้นและอาจเกินการดูดกลับ",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
+      "locator": "Filtration barrier, pressure, renal handling; exact proteinuria clinical mechanism needs separate passage",
+      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q124",
+      "prompt": "เส้นเลือด vasa recta ช่วยรักษา medullary osmotic gradient ด้วยกลไกใด",
+      "answer": "countercurrent exchange",
+      "explanation": "การไหลสวนทางช่วยลดการชะล้าง gradient",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+      "locator": "Segment transport, countercurrent, aldosterone Na/K",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q125",
+      "prompt": "ขณะ RV หดและความดันสูงกว่า RA ลิ้น tricuspid ควรเป็นอย่างไร",
+      "answer": "ปิด",
+      "explanation": "ลิ้นหัวใจทำงานตามความแตกต่างความดัน",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle",
+      "locator": "AV valve and pressure-dependent valve states",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q126",
+      "prompt": "ถ้าความดันใน LV ยังต่ำกว่า aorta แต่สูงกว่า LA ระหว่างเริ่ม systole ลิ้น mitral และ aortic เป็นอย่างไร",
+      "answer": "ทั้งคู่ปิด",
+      "explanation": "ช่วง isovolumetric contraction ลิ้นทั้งคู่ปิด",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle",
+      "locator": "AV valve and pressure-dependent valve states",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q127",
+      "prompt": "ถ้า HR เพิ่ม 20% แต่ SV ลด 20% เทียบฐานเดิม CO เปลี่ยนอย่างไร",
+      "answer": "ลดลง 4%",
+      "explanation": "CO ใหม่ = 1.2 × 0.8 = 0.96 ของเดิม",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+      "locator": "SV and CO; Q127 fractional change 1.2 × 0.8 = 0.96",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q128",
+      "prompt": "เลือดสองตัวอย่างมี Hb เท่ากัน แต่ saturation 95% และ 75% ปริมาณ O₂ ที่จับ Hb ของตัวอย่างหลังเป็นอย่างไร",
+      "answer": "ต่ำกว่า",
+      "explanation": "O₂ ที่จับ Hb แปรตาม saturation เมื่อ Hb คงที่",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+      "locator": "Hb oxygen carriage, saturation and Bohr effect; graphic fidelity separately pending",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q129",
+      "prompt": "ถ้าพื้นที่แลกเปลี่ยนแก๊สลดครึ่งหนึ่งและความหนาเพิ่มสองเท่า โดย gradient เท่าเดิม อัตราแพร่ตาม Fick เหลือเท่าใด",
+      "answer": "หนึ่งในสี่",
+      "explanation": "อัตราแปรตามพื้นที่และผกผันความหนา",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
+      "locator": "Partial-pressure gradients; Fick thickness/area quantitative statement needs explicit formula source",
+      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q130",
+      "prompt": "จากกราฟ Hb–O₂ ที่กำหนด เส้น B เลื่อนไปทางขวาของเส้น A ที่ PO₂ เท่ากันในช่วงกลาง กราฟ B มี saturation เทียบกับ A อย่างไร",
+      "answer": "ต่ำกว่าในช่วงกลางของกราฟ",
+      "explanation": "affinity ลดทำให้ตำแหน่งจับ O₂ ถูกครองน้อยลง",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+      "locator": "Hb oxygen carriage, saturation and Bohr effect; graphic fidelity separately pending",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q131",
+      "prompt": "ถ้า IRV และ ERV คงที่ แต่ TV เพิ่ม 0.2 L นิยาม VC จะเปลี่ยนอย่างไร",
+      "answer": "เพิ่ม 0.2 L",
+      "explanation": "VC เป็นผลรวมของสามปริมาตรดังกล่าว ภายใต้ค่าที่โจทย์กำหนด",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+      "locator": "Quiet breathing, surfactant, volumes, CO2 control; no-flow condition requires open airway",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q132",
+      "prompt": "เมื่อสิ้นสุดการหายใจเข้าปกติและไม่มีการไหลของอากาศ ความดันถุงลมเทียบกับบรรยากาศเป็นอย่างไร",
+      "answer": "เท่ากัน",
+      "explanation": "ไม่มี pressure gradient จึงไม่มีการไหล ณ จุดนั้น",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+      "locator": "Quiet breathing, surfactant, volumes, CO2 control; no-flow condition requires open airway",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q133",
+      "prompt": "สองหลอดทดลองมี lactose เท่ากัน ใส่ lactase ที่ทำงานได้เฉพาะหลอด A ผลิตภัณฑ์ที่เพิ่มใน A คืออะไร",
+      "answer": "Glucose และ galactose",
+      "explanation": "lactase ไฮโดรไลซ์ lactose ให้ monosaccharides สองชนิด",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+      "locator": "Pepsin, acid, amylase and lactase substrates",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q134",
+      "prompt": "ถ้า bicarbonate จากตับอ่อนลดลงมากหลังไคม์กรดเข้าสู่ duodenum ผลใดเป็นไปได้",
+      "answer": "pH ใน duodenum ต่ำลงเทียบปกติ",
+      "explanation": "bicarbonate ช่วย neutralize กรด",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+      "locator": "Secretin and bicarbonate response",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q135",
+      "prompt": "หลอด A มีโปรตีน pepsin และ pH 2 หลอด B เหมือนกันแต่ pH 7 ที่อุณหภูมิเท่ากัน การย่อยช่วงต้นคาดอย่างไร",
+      "answer": "A ย่อยได้มากกว่า B",
+      "explanation": "pepsin ทำงานดีในกรดจัด",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+      "locator": "Pepsin, acid, amylase and lactase substrates",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q136",
+      "prompt": "ถ้าน้ำดีไม่เข้าสู่ลำไส้เล็ก แต่ pancreatic lipase ยังหลั่ง ผลใดคาดได้",
+      "answer": "การย่อยและดูดซึมไขมันสายยาวด้อยลง",
+      "explanation": "เกลือน้ำดีช่วย emulsification และ micelle formation",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+      "locator": "Bile and micelles; exact passage not independently located",
+      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q137",
+      "prompt": "ถ้าได้รับแอนติเจน A แล้วภายหลังได้รับ B ที่ไม่ cross-react กับ A ครั้งแรก การตอบสนองต่อ B โดยทั่วไปเป็นอย่างไร",
+      "answer": "primary response ต่อ B",
+      "explanation": "ความจำ adaptive มีความจำเพาะ",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies",
+      "locator": "Plasma cells, memory and passive immunity; graph fidelity pending",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q138",
+      "prompt": "หลังได้รับแอนติบอดีสำเร็จรูปโดยไม่รับแอนติเจนร่วม ผลใดเป็นลักษณะเด่น",
+      "answer": "คุ้มกันชั่วคราวโดยไม่สร้าง memory จากการรับ antibody เอง",
+      "explanation": "passive immunity ให้โมเลกุลพร้อมทำงาน",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies",
+      "locator": "Plasma cells, memory and passive immunity; graph fidelity pending",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q139",
+      "prompt": "ถ้าพยาธิสภาพทำให้ม้ามทำงานลดลง บทบาทใดได้รับผลโดยตรง",
+      "answer": "การกำจัดเซลล์เม็ดเลือดเก่าและเฝ้าระวัง antigen ในเลือด",
+      "explanation": "spleen กรองเลือดและเกี่ยวข้องกับ immune response",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "locator": "Lymph nodes, spleen, thoracic duct, drainage; edema inference",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q140",
+      "prompt": "ถ้า lysosomal enzyme ใน phagocyte ทำงานลดลง แต่ยังกลืนอนุภาคได้ ขั้นใดบกพร่องเด่น",
+      "answer": "การย่อยสิ่งที่กลืนภายในเซลล์",
+      "explanation": "phagolysosome ต้องอาศัยเอนไซม์เพื่อย่อย",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response",
+      "locator": "Skin, phagocytosis, NK, lysozyme; exact tears/peptidoglycan passage pending",
+      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q141",
+      "prompt": "หลัง meiosis I ของ primary spermatocyte จำนวนชุดโครโมโซม (ploidy) และปริมาณ DNA ต่อเซลล์เป็นอย่างไร ตามลำดับ",
+      "answer": "n 2C",
+      "explanation": "homolog แยกแต่ sister chromatids ยังติดกัน",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
+      "locator": "Seminiferous tubules, epididymis, meiosis; DNA copy count inferred from chromosome stages",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q142",
+      "prompt": "กราฟแสดง progesterone ในรอบตัวอย่างที่ไม่ตั้งครรภ์ เมื่อ corpus luteum เสื่อมลงช่วงท้ายรอบ ผลต่อเยื่อบุมดลูกคืออะไร",
+      "answer": "progesterone ลดส่งเสริมการหลุดลอกชั้น functional",
+      "explanation": "การถอนฮอร์โมนรังไข่นำไปสู่ menstruation",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+      "locator": "Ampulla, LH surge, progesterone withdrawal",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q143",
+      "prompt": "การแลกเปลี่ยนแก๊สที่รก เลือดทารกที่มี O₂ ต่ำกว่าจะออกจากทารกผ่านอะไร",
+      "answer": "Umbilical arteries",
+      "explanation": "สายสะดือมีสอง arteries นำเลือดไปสู่รก",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-3-fetal-development",
+      "locator": "Umbilical vessels fetal circulation",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q144",
+      "prompt": "หากศึกษาการเกิดเนื้อเยื่อจากชั้น mesoderm กลุ่มใดสอดคล้องที่สุด",
+      "answer": "กล้ามเนื้อ กระดูก และเลือด",
+      "explanation": "mesoderm ให้กำเนิดระบบกล้ามเนื้อกระดูกและไหลเวียน",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-1-types-of-tissues",
+      "locator": "Germ layer origins",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q145",
+      "prompt": "ถ้าระยะ Z–Z ลดลง แต่ myosin และ actin ยาวเท่าเดิม ผลใดถูกต้อง",
+      "answer": "การซ้อนทับ filament เพิ่มขึ้นในช่วงปกติ",
+      "explanation": "sliding filament ทำให้ overlap เพิ่ม",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
+      "locator": "Sliding filament, troponin, ATP detachment, ACh, SR Ca uptake, energy; H-zone exact passage pending",
+      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q146",
+      "prompt": "ถ้าการปล่อย Ca²⁺ จาก sarcoplasmic reticulum ถูกยับยั้งแม้มีศักย์งาน กล้ามเนื้อโครงร่างจะเป็นอย่างไร",
+      "answer": "การหดตัวลดลง",
+      "explanation": "Ca²⁺ ใน cytosol ต้องเพิ่มเพื่อเปิดตำแหน่งจับ",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
+      "locator": "Sliding filament, troponin, ATP detachment, ACh, SR Ca uptake, energy; H-zone exact passage pending",
+      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q147",
+      "prompt": "ระยะคลายตัวของ skeletal muscle ต้องอาศัยกระบวนการใด",
+      "answer": "สูบ Ca²⁺ กลับ SR โดยใช้ ATP",
+      "explanation": "SERCA ช่วยลด cytosolic Ca²⁺",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
+      "locator": "Sliding filament, troponin, ATP detachment, ACh, SR Ca uptake, energy; H-zone exact passage pending",
+      "key_point_status": "PARTIAL_SOURCE_REVIEW",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q148",
+      "prompt": "ถ้า triceps หดตัวเด่นและ biceps คลายลงในข้อศอกที่เคลื่อนได้อย่างอิสระ ผลหลักคืออะไร",
+      "answer": "เหยียดข้อศอก",
+      "explanation": "triceps สร้างแรงเหยียดข้อศอก",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+      "locator": "Biceps/triceps antagonism",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q149",
+      "prompt": "อุณหภูมิภายนอกต่ำกว่าร่างกายมาก ร่างกายตอบสนองแบบใดเพื่อลดการสูญเสียความร้อนและเพิ่มการสร้างความร้อน",
+      "answer": "หลอดเลือดผิวหดและสั่น",
+      "explanation": "vasoconstriction ลดการถ่ายเทความร้อนและ shivering สร้างความร้อน",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-6-energy-and-heat-balance",
+      "locator": "Skin circulation, sweat evaporation, shivering",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q150",
+      "prompt": "สัตว์ได้ยินเสียงก่อนให้อาหารซ้ำหลายครั้ง จนเสียงอย่างเดียวกระตุ้นน้ำลาย เป็นการเรียนรู้ใด",
+      "answer": "Classical conditioning",
+      "explanation": "เสียงกลายเป็น conditioned stimulus หลังจับคู่กับอาหาร",
+      "source": "https://openstax.org/books/biology-2e/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior",
+      "locator": "Taxis, kinesis, habituation, operant and classical conditioning",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": null,
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q151",
+      "prompt": "หัวใจเต้น 60 ครั้ง/นาที และ stroke volume 60 mL/ครั้ง จงหา CO",
+      "answer": "3.6 L/min",
+      "explanation": "CO = 60 × 60 ÷ 1000 = 3.6 L/min",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+      "locator": "CO = HR × SV",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": {
+        "inputs": [
+          60,
+          60
+        ],
+        "value": 3.6,
+        "unit": "L/min",
+        "unique_correct": true
+      },
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q152",
+      "prompt": "กำหนด EDV = 110 mL และ ESV = 40 mL จงหา SV",
+      "answer": "70 mL",
+      "explanation": "SV = EDV − ESV = 70 mL",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+      "locator": "SV = EDV − ESV",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": {
+        "inputs": [
+          110,
+          40
+        ],
+        "value": 70,
+        "unit": "mL",
+        "unique_correct": true
+      },
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q153",
+      "prompt": "TV=0.4, IRV=2.2, ERV=0.8, RV=1.1 L จงหา VC",
+      "answer": "3.4 L",
+      "explanation": "VC = TV + IRV + ERV = 3.4 L; ไม่รวม RV",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+      "locator": "VC = TV + IRV + ERV",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": {
+        "inputs": [
+          0.4,
+          2.2,
+          0.8,
+          1.1
+        ],
+        "value": 3.4000000000000004,
+        "unit": "L",
+        "unique_correct": true
+      },
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q154",
+      "prompt": "TV=0.4, IRV=2.2, ERV=0.8, RV=1.1 L จงหา FRC",
+      "answer": "1.9 L",
+      "explanation": "FRC = ERV + RV = 1.9 L",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+      "locator": "FRC = ERV + RV",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": {
+        "inputs": [
+          0.4,
+          2.2,
+          0.8,
+          1.1
+        ],
+        "value": 1.9000000000000001,
+        "unit": "L",
+        "unique_correct": true
+      },
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q155",
+      "prompt": "สาร X ถูกกรอง 100 mg/min ดูดกลับ 70 mg/min และหลั่งเข้าท่อ 5 mg/min อัตราขับเท่าใด",
+      "answer": "35 mg/min",
+      "explanation": "excretion = filtration − reabsorption + secretion = 35 mg/min",
+      "source": "https://www.pearson.com/channels/anp/study-guides/renal-physiology-and-the-urinary-system-study",
+      "locator": "Excretion = filtration − reabsorption + secretion",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": {
+        "inputs": [
+          100,
+          70,
+          5
+        ],
+        "value": 35,
+        "unit": "mg/min",
+        "unique_correct": true
+      },
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q156",
+      "prompt": "สมมติ TV=500 mL, anatomical dead space=150 mL, หายใจ 12 ครั้ง/นาที และไม่มี alveolar dead space จงหา alveolar ventilation",
+      "answer": "4.2 L/min",
+      "explanation": "VA = (TV − VD) × f = 4.2 L/min",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK482501/",
+      "locator": "Function: VA = (VT − VD) × RR; physiological dead space",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": {
+        "inputs": [
+          500,
+          150,
+          12
+        ],
+        "value": 4.2,
+        "unit": "L/min",
+        "unique_correct": true
+      },
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q157",
+      "prompt": "หัวใจเต้น 70 ครั้ง/นาที และ stroke volume 65 mL/ครั้ง จงหา CO",
+      "answer": "4.55 L/min",
+      "explanation": "CO = 70 × 65 ÷ 1000 = 4.55 L/min",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+      "locator": "CO = HR × SV",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": {
+        "inputs": [
+          70,
+          65
+        ],
+        "value": 4.55,
+        "unit": "L/min",
+        "unique_correct": true
+      },
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q158",
+      "prompt": "กำหนด EDV = 120 mL และ ESV = 43 mL จงหา SV",
+      "answer": "77 mL",
+      "explanation": "SV = EDV − ESV = 77 mL",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+      "locator": "SV = EDV − ESV",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": {
+        "inputs": [
+          120,
+          43
+        ],
+        "value": 77,
+        "unit": "mL",
+        "unique_correct": true
+      },
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q159",
+      "prompt": "TV=0.45, IRV=2.3, ERV=0.9, RV=1.15 L จงหา VC",
+      "answer": "3.65 L",
+      "explanation": "VC = TV + IRV + ERV = 3.65 L; ไม่รวม RV",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+      "locator": "VC = TV + IRV + ERV",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": {
+        "inputs": [
+          0.45,
+          2.3,
+          0.9,
+          1.15
+        ],
+        "value": 3.65,
+        "unit": "L",
+        "unique_correct": true
+      },
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q160",
+      "prompt": "TV=0.45, IRV=2.3, ERV=0.9, RV=1.15 L จงหา FRC",
+      "answer": "2.05 L",
+      "explanation": "FRC = ERV + RV = 2.05 L",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+      "locator": "FRC = ERV + RV",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": {
+        "inputs": [
+          0.45,
+          2.3,
+          0.9,
+          1.15
+        ],
+        "value": 2.05,
+        "unit": "L",
+        "unique_correct": true
+      },
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q161",
+      "prompt": "สาร X ถูกกรอง 110 mg/min ดูดกลับ 73 mg/min และหลั่งเข้าท่อ 6 mg/min อัตราขับเท่าใด",
+      "answer": "43 mg/min",
+      "explanation": "excretion = filtration − reabsorption + secretion = 43 mg/min",
+      "source": "https://www.pearson.com/channels/anp/study-guides/renal-physiology-and-the-urinary-system-study",
+      "locator": "Excretion = filtration − reabsorption + secretion",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": {
+        "inputs": [
+          110,
+          73,
+          6
+        ],
+        "value": 43,
+        "unit": "mg/min",
+        "unique_correct": true
+      },
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q162",
+      "prompt": "สมมติ TV=550 mL, anatomical dead space=150 mL, หายใจ 13 ครั้ง/นาที และไม่มี alveolar dead space จงหา alveolar ventilation",
+      "answer": "5.2 L/min",
+      "explanation": "VA = (TV − VD) × f = 5.2 L/min",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK482501/",
+      "locator": "Function: VA = (VT − VD) × RR; physiological dead space",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": {
+        "inputs": [
+          550,
+          150,
+          13
+        ],
+        "value": 5.2,
+        "unit": "L/min",
+        "unique_correct": true
+      },
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q163",
+      "prompt": "หัวใจเต้น 80 ครั้ง/นาที และ stroke volume 70 mL/ครั้ง จงหา CO",
+      "answer": "5.6 L/min",
+      "explanation": "CO = 80 × 70 ÷ 1000 = 5.6 L/min",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+      "locator": "CO = HR × SV",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": {
+        "inputs": [
+          80,
+          70
+        ],
+        "value": 5.6,
+        "unit": "L/min",
+        "unique_correct": true
+      },
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q164",
+      "prompt": "กำหนด EDV = 130 mL และ ESV = 46 mL จงหา SV",
+      "answer": "84 mL",
+      "explanation": "SV = EDV − ESV = 84 mL",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+      "locator": "SV = EDV − ESV",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": {
+        "inputs": [
+          130,
+          46
+        ],
+        "value": 84,
+        "unit": "mL",
+        "unique_correct": true
+      },
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q165",
+      "prompt": "TV=0.5, IRV=2.4, ERV=1, RV=1.2 L จงหา VC",
+      "answer": "3.9 L",
+      "explanation": "VC = TV + IRV + ERV = 3.9 L; ไม่รวม RV",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+      "locator": "VC = TV + IRV + ERV",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": {
+        "inputs": [
+          0.5,
+          2.4,
+          1,
+          1.2
+        ],
+        "value": 3.9,
+        "unit": "L",
+        "unique_correct": true
+      },
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q166",
+      "prompt": "TV=0.5, IRV=2.4, ERV=1, RV=1.2 L จงหา FRC",
+      "answer": "2.2 L",
+      "explanation": "FRC = ERV + RV = 2.2 L",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+      "locator": "FRC = ERV + RV",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": {
+        "inputs": [
+          0.5,
+          2.4,
+          1,
+          1.2
+        ],
+        "value": 2.2,
+        "unit": "L",
+        "unique_correct": true
+      },
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q167",
+      "prompt": "สาร X ถูกกรอง 120 mg/min ดูดกลับ 76 mg/min และหลั่งเข้าท่อ 7 mg/min อัตราขับเท่าใด",
+      "answer": "51 mg/min",
+      "explanation": "excretion = filtration − reabsorption + secretion = 51 mg/min",
+      "source": "https://www.pearson.com/channels/anp/study-guides/renal-physiology-and-the-urinary-system-study",
+      "locator": "Excretion = filtration − reabsorption + secretion",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": {
+        "inputs": [
+          120,
+          76,
+          7
+        ],
+        "value": 51,
+        "unit": "mg/min",
+        "unique_correct": true
+      },
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q168",
+      "prompt": "สมมติ TV=600 mL, anatomical dead space=150 mL, หายใจ 14 ครั้ง/นาที และไม่มี alveolar dead space จงหา alveolar ventilation",
+      "answer": "6.3 L/min",
+      "explanation": "VA = (TV − VD) × f = 6.3 L/min",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK482501/",
+      "locator": "Function: VA = (VT − VD) × RR; physiological dead space",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": {
+        "inputs": [
+          600,
+          150,
+          14
+        ],
+        "value": 6.3,
+        "unit": "L/min",
+        "unique_correct": true
+      },
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q169",
+      "prompt": "หัวใจเต้น 90 ครั้ง/นาที และ stroke volume 75 mL/ครั้ง จงหา CO",
+      "answer": "6.75 L/min",
+      "explanation": "CO = 90 × 75 ÷ 1000 = 6.75 L/min",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+      "locator": "CO = HR × SV",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": {
+        "inputs": [
+          90,
+          75
+        ],
+        "value": 6.75,
+        "unit": "L/min",
+        "unique_correct": true
+      },
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q170",
+      "prompt": "กำหนด EDV = 140 mL และ ESV = 49 mL จงหา SV",
+      "answer": "91 mL",
+      "explanation": "SV = EDV − ESV = 91 mL",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+      "locator": "SV = EDV − ESV",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": {
+        "inputs": [
+          140,
+          49
+        ],
+        "value": 91,
+        "unit": "mL",
+        "unique_correct": true
+      },
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q171",
+      "prompt": "TV=0.55, IRV=2.5, ERV=1.1, RV=1.25 L จงหา VC",
+      "answer": "4.15 L",
+      "explanation": "VC = TV + IRV + ERV = 4.15 L; ไม่รวม RV",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+      "locator": "VC = TV + IRV + ERV",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": {
+        "inputs": [
+          0.55,
+          2.5,
+          1.1,
+          1.25
+        ],
+        "value": 4.15,
+        "unit": "L",
+        "unique_correct": true
+      },
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q172",
+      "prompt": "TV=0.55, IRV=2.5, ERV=1.1, RV=1.25 L จงหา FRC",
+      "answer": "2.35 L",
+      "explanation": "FRC = ERV + RV = 2.35 L",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+      "locator": "FRC = ERV + RV",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": {
+        "inputs": [
+          0.55,
+          2.5,
+          1.1,
+          1.25
+        ],
+        "value": 2.35,
+        "unit": "L",
+        "unique_correct": true
+      },
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q173",
+      "prompt": "สาร X ถูกกรอง 130 mg/min ดูดกลับ 79 mg/min และหลั่งเข้าท่อ 8 mg/min อัตราขับเท่าใด",
+      "answer": "59 mg/min",
+      "explanation": "excretion = filtration − reabsorption + secretion = 59 mg/min",
+      "source": "https://www.pearson.com/channels/anp/study-guides/renal-physiology-and-the-urinary-system-study",
+      "locator": "Excretion = filtration − reabsorption + secretion",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": {
+        "inputs": [
+          130,
+          79,
+          8
+        ],
+        "value": 59,
+        "unit": "mg/min",
+        "unique_correct": true
+      },
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q174",
+      "prompt": "สมมติ TV=650 mL, anatomical dead space=150 mL, หายใจ 15 ครั้ง/นาที และไม่มี alveolar dead space จงหา alveolar ventilation",
+      "answer": "7.5 L/min",
+      "explanation": "VA = (TV − VD) × f = 7.5 L/min",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK482501/",
+      "locator": "Function: VA = (VT − VD) × RR; physiological dead space",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": {
+        "inputs": [
+          650,
+          150,
+          15
+        ],
+        "value": 7.5,
+        "unit": "L/min",
+        "unique_correct": true
+      },
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q175",
+      "prompt": "หัวใจเต้น 100 ครั้ง/นาที และ stroke volume 80 mL/ครั้ง จงหา CO",
+      "answer": "8 L/min",
+      "explanation": "CO = 100 × 80 ÷ 1000 = 8 L/min",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+      "locator": "CO = HR × SV",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": {
+        "inputs": [
+          100,
+          80
+        ],
+        "value": 8,
+        "unit": "L/min",
+        "unique_correct": true
+      },
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q176",
+      "prompt": "กำหนด EDV = 150 mL และ ESV = 52 mL จงหา SV",
+      "answer": "98 mL",
+      "explanation": "SV = EDV − ESV = 98 mL",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+      "locator": "SV = EDV − ESV",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": {
+        "inputs": [
+          150,
+          52
+        ],
+        "value": 98,
+        "unit": "mL",
+        "unique_correct": true
+      },
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q177",
+      "prompt": "TV=0.6, IRV=2.6, ERV=1.2, RV=1.3 L จงหา VC",
+      "answer": "4.4 L",
+      "explanation": "VC = TV + IRV + ERV = 4.4 L; ไม่รวม RV",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+      "locator": "VC = TV + IRV + ERV",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": {
+        "inputs": [
+          0.6,
+          2.6,
+          1.2,
+          1.3
+        ],
+        "value": 4.4,
+        "unit": "L",
+        "unique_correct": true
+      },
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q178",
+      "prompt": "TV=0.6, IRV=2.6, ERV=1.2, RV=1.3 L จงหา FRC",
+      "answer": "2.5 L",
+      "explanation": "FRC = ERV + RV = 2.5 L",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+      "locator": "FRC = ERV + RV",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": {
+        "inputs": [
+          0.6,
+          2.6,
+          1.2,
+          1.3
+        ],
+        "value": 2.5,
+        "unit": "L",
+        "unique_correct": true
+      },
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q179",
+      "prompt": "สาร X ถูกกรอง 140 mg/min ดูดกลับ 82 mg/min และหลั่งเข้าท่อ 9 mg/min อัตราขับเท่าใด",
+      "answer": "67 mg/min",
+      "explanation": "excretion = filtration − reabsorption + secretion = 67 mg/min",
+      "source": "https://www.pearson.com/channels/anp/study-guides/renal-physiology-and-the-urinary-system-study",
+      "locator": "Excretion = filtration − reabsorption + secretion",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": {
+        "inputs": [
+          140,
+          82,
+          9
+        ],
+        "value": 67,
+        "unit": "mg/min",
+        "unique_correct": true
+      },
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    },
+    {
+      "id": "Q180",
+      "prompt": "สมมติ TV=700 mL, anatomical dead space=150 mL, หายใจ 16 ครั้ง/นาที และไม่มี alveolar dead space จงหา alveolar ventilation",
+      "answer": "8.8 L/min",
+      "explanation": "VA = (TV − VD) × f = 8.8 L/min",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK482501/",
+      "locator": "Function: VA = (VT − VD) × RR; physiological dead space",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED",
+      "calculation": {
+        "inputs": [
+          700,
+          150,
+          16
+        ],
+        "value": 8.8,
+        "unit": "L/min",
+        "unique_correct": true
+      },
+      "final_status": "PENDING",
+      "limits": "Source key-point mapping only; not independent review of every distractor, visual or TCAS70 curriculum alignment."
+    }
+  ],
+  "simulation": [
+    {
+      "title": "Action potential",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+      "locator": "Ion channels and phases; illustrative mV only",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED_QUALITATIVE",
+      "default_visual_inspected": true,
+      "ci_default_min_max_finite": true,
+      "final_status": "PENDING",
+      "limits": "Not an empirical model validation or full curriculum/clinical sign-off"
+    },
+    {
+      "title": "Blood glucose",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+      "locator": "Qualitative insulin/glucagon normal-response model",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED_QUALITATIVE",
+      "default_visual_inspected": true,
+      "ci_default_min_max_finite": true,
+      "final_status": "PENDING",
+      "limits": "Not an empirical model validation or full curriculum/clinical sign-off"
+    },
+    {
+      "title": "ADH & Kidney",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-8-endocrine-regulation-of-kidney-function",
+      "locator": "Normal ADH response and renal gradient assumed",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED_QUALITATIVE",
+      "default_visual_inspected": true,
+      "ci_default_min_max_finite": true,
+      "final_status": "PENDING",
+      "limits": "Not an empirical model validation or full curriculum/clinical sign-off"
+    },
+    {
+      "title": "Thyroid feedback",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+      "locator": "Intact HPT feedback; thyroid-driven change",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED_QUALITATIVE",
+      "default_visual_inspected": true,
+      "ci_default_min_max_finite": true,
+      "final_status": "PENDING",
+      "limits": "Not an empirical model validation or full curriculum/clinical sign-off"
+    },
+    {
+      "title": "Cardiac output",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+      "locator": "CO formula; independent input assumptions",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED_QUALITATIVE",
+      "default_visual_inspected": true,
+      "ci_default_min_max_finite": true,
+      "final_status": "PENDING",
+      "limits": "Not an empirical model validation or full curriculum/clinical sign-off"
+    },
+    {
+      "title": "Breathing mechanism",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+      "locator": "Quiet breathing; open airway pressure condition",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED_QUALITATIVE",
+      "default_visual_inspected": true,
+      "ci_default_min_max_finite": true,
+      "final_status": "PENDING",
+      "limits": "Not an empirical model validation or full curriculum/clinical sign-off"
+    },
+    {
+      "title": "Lung volumes",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+      "locator": "VC TLC FRC IC formulas",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED_QUALITATIVE",
+      "default_visual_inspected": true,
+      "ci_default_min_max_finite": true,
+      "final_status": "PENDING",
+      "limits": "Not an empirical model validation or full curriculum/clinical sign-off"
+    },
+    {
+      "title": "Oxygen dissociation curve",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK54103/",
+      "locator": "Hill model illustrative; shift qualitative; not clinical prediction",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED_QUALITATIVE",
+      "default_visual_inspected": true,
+      "ci_default_min_max_finite": true,
+      "final_status": "PENDING",
+      "limits": "Not an empirical model validation or full curriculum/clinical sign-off"
+    },
+    {
+      "title": "Digestive enzymes",
+      "source": "https://openstax.org/books/biology-2e/pages/6-5-enzymes",
+      "locator": "Qualitative pH/temp effects; Gaussian curve illustrative not fitted empirical data",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED_QUALITATIVE",
+      "default_visual_inspected": true,
+      "ci_default_min_max_finite": true,
+      "final_status": "PENDING",
+      "limits": "Not an empirical model validation or full curriculum/clinical sign-off"
+    },
+    {
+      "title": "Immune response",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies",
+      "locator": "Same antigen memory response; repeat note corrected",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED_QUALITATIVE",
+      "default_visual_inspected": true,
+      "ci_default_min_max_finite": true,
+      "final_status": "PENDING",
+      "limits": "Not an empirical model validation or full curriculum/clinical sign-off"
+    },
+    {
+      "title": "Menstrual cycle",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+      "locator": "Illustrative cycle timing not personal prediction",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED_QUALITATIVE",
+      "default_visual_inspected": true,
+      "ci_default_min_max_finite": true,
+      "final_status": "PENDING",
+      "limits": "Not an empirical model validation or full curriculum/clinical sign-off"
+    },
+    {
+      "title": "Muscle contraction",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
+      "locator": "Sliding filament, A band fixed, I/H change; schematic not quantitative anatomy",
+      "key_point_status": "SOURCE_KEY_POINT_SUPPORTED_QUALITATIVE",
+      "default_visual_inspected": true,
+      "ci_default_min_max_finite": true,
+      "final_status": "PENDING",
+      "limits": "Not an empirical model validation or full curriculum/clinical sign-off"
+    }
+  ],
+  "limits": "Question-specific source key-point screening based on retrieved passages or indexed excerpts, not complete distractor, graph, or curriculum verification; all final statuses pending."
+}
