@@ -34,6 +34,20 @@ ck('All original final status pending',all(x['final_status']=='PENDING' for x in
 ck('RC3.2 cache and title','human-biology-atlas-v1.0-rc3.2' in (R/'sw.js').read_text() and '<title>Human Biology Atlas • V1.0-RC3.2</title>' in h)
 ck('Old service worker identical except cache version',(R/'sw.js').read_text().replace('v1.0-rc3.2','v1.0-rc3.1')==old('sw.js'))
 ck('Original PWA identity and assets unchanged',not subprocess.check_output(['git','diff','--name-only',BASE,'HEAD','--','manifest.webmanifest','icon-192.png','icon-512.png'],cwd=R).strip())
+# Independent runtime-register validation (historical columns are never rewritten)
+full=read('audit/rc32/CONNECTION_RUNTIME_REGISTER.csv')
+target=read('audit/rc32/TARGET_RUNTIME_REGISTER.csv')
+claims=read('audit/rc32/CONNECTION_RUNTIME_CLAIMS.csv')
+E={x['id']:x for x in d['links']}
+def row_ok(x):
+    e=E[x['connection_id']]
+    return (x['runtime_label'],x['runtime_description'],x['runtime_reference_ids'],x['runtime_reference_urls'],x['runtime_change_state'],x['runtime_final_academic_status'])==(e['label'],e['desc'],';'.join(e['refs']),';'.join(d['refs'][k][1] for k in e['refs']),'IMPLEMENTED_PARTIAL' if e['id'] in applied else 'UNCHANGED','PENDING')
+ck('Runtime register exact 929 unique IDs',len(full)==len({x['connection_id'] for x in full})==929 and {x['connection_id'] for x in full}==set(E))
+ck('Runtime register text and references exact',all(row_ok(x) for x in full))
+ck('Priority 2 runtime register exact 114 rows',len(target)==114 and {x['connection_id'] for x in target}==ids and all(row_ok(x) for x in target))
+ck('Priority 2 runtime rows identical to full register',{x['connection_id']:x for x in target}=={x['connection_id']:x for x in full if x['connection_id'] in ids})
+ck('Runtime claims exact 1858 unique fields',len(claims)==1858 and {(x['connection_id'],x['field']) for x in claims}=={(i,f) for i in E for f in ('label','description')})
+ck('Runtime claims actual text and statuses',all(x['runtime_text']==E[x['connection_id']]['label' if x['field']=='label' else 'desc'] and x['runtime_reference_ids']==';'.join(E[x['connection_id']]['refs']) and x['runtime_change_state']==('IMPLEMENTED_PARTIAL' if x['connection_id'] in applied else 'UNCHANGED') and x['final_academic_status']=='PENDING' for x in claims))
 (R/'qa/RC32_STATIC_RESULTS.json').write_text(json.dumps(results,indent=2))
 (R/'qa/dataset.json').write_text(json.dumps(d,ensure_ascii=False))
 (R/'qa/index.html').write_text(h)
