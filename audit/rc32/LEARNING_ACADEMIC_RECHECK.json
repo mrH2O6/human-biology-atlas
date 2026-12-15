@@ -1,0 +1,1753 @@
+{
+  "exam": [
+    {
+      "id": "Q001",
+      "node": "ap",
+      "answer": 4,
+      "selected_answer": "การเกิด depolarization ของศักย์งานถูกยับยั้ง",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q002",
+      "node": "ap",
+      "answer": 4,
+      "selected_answer": "K⁺ ไหลออกและช่อง Na⁺ ถูก inactivate",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q003",
+      "node": "myelin",
+      "answer": 4,
+      "selected_answer": "ความเร็วการนำสัญญาณลดลง",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q004",
+      "node": "dorsal",
+      "answer": 3,
+      "selected_answer": "สัญญาณรับความรู้สึกเข้าสู่ไขสันหลังลดลง",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q005",
+      "node": "cerebellum",
+      "answer": 0,
+      "selected_answer": "Cerebellum",
+      "status": "PROMPT_OPTIONS_KEY_EXPLANATION_READ_PENDING_SOURCE_CLOSURE",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q006",
+      "node": "sym",
+      "answer": 4,
+      "selected_answer": "อัตราหัวใจเพิ่มขึ้น",
+      "status": "KEY_POINT_SOURCE_RECHECKED",
+      "source": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK430888/table/article-18030.table0/",
+        "37"
+      ],
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q007",
+      "node": "para",
+      "answer": 2,
+      "selected_answer": "Parasympathetic",
+      "status": "KEY_POINT_SOURCE_RECHECKED",
+      "source": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK430888/table/article-18030.table0/",
+        "39"
+      ],
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q008",
+      "node": "terminal",
+      "answer": 0,
+      "selected_answer": "การหลั่งสารสื่อประสาทลดลง",
+      "status": "PROMPT_OPTIONS_KEY_EXPLANATION_READ_PENDING_SOURCE_CLOSURE",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q009",
+      "node": "motor",
+      "answer": 2,
+      "selected_answer": "ตัวรับ → sensory neuron → interneuron → motor neuron → กล้ามเนื้อ",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q010",
+      "node": "ap",
+      "answer": 1,
+      "selected_answer": "ความถี่ศักย์งานเพิ่มได้",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q011",
+      "node": "ciliary",
+      "answer": 3,
+      "selected_answer": "กล้ามเนื้อ ciliary หด เอ็นหย่อน เลนส์นูนขึ้น",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q012",
+      "node": "rod",
+      "answer": 2,
+      "selected_answer": "Rod",
+      "status": "PROMPT_OPTIONS_KEY_EXPLANATION_READ_PENDING_SOURCE_CLOSURE",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q013",
+      "node": "blindspot",
+      "answer": 2,
+      "selected_answer": "บริเวณ optic disc ไม่มี photoreceptor",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q014",
+      "node": "iris",
+      "answer": 1,
+      "selected_answer": "หดลง",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q015",
+      "node": "ossicles",
+      "answer": 3,
+      "selected_answer": "ส่งแรงสั่นไป oval window ลดลง",
+      "status": "KEY_POINT_SOURCE_RECHECKED",
+      "source": [
+        "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation",
+        "41–54"
+      ],
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q016",
+      "node": "cochlea",
+      "answer": 3,
+      "selected_answer": "Cochlea",
+      "status": "KEY_POINT_SOURCE_RECHECKED",
+      "source": [
+        "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation",
+        "61–62"
+      ],
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q017",
+      "node": "eustachian",
+      "answer": 2,
+      "selected_answer": "Eustachian tube",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q018",
+      "node": "fovea",
+      "answer": 3,
+      "selected_answer": "Fovea centralis",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q019",
+      "node": "lens",
+      "answer": 3,
+      "selected_answer": "เลนส์เว้า",
+      "status": "PROMPT_OPTIONS_KEY_EXPLANATION_READ_PENDING_SOURCE_CLOSURE",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q020",
+      "node": "transduction",
+      "answer": 0,
+      "selected_answer": "Sensory transduction",
+      "status": "KEY_POINT_SOURCE_RECHECKED",
+      "source": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+        "33–49"
+      ],
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q021",
+      "node": "insulin",
+      "answer": 0,
+      "selected_answer": "Insulin",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q022",
+      "node": "glucagon",
+      "answer": 0,
+      "selected_answer": "Glucagon",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q023",
+      "node": "t3t4",
+      "answer": 0,
+      "selected_answer": "สูงขึ้น",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q024",
+      "node": "post",
+      "answer": 0,
+      "selected_answer": "Hypothalamus สร้าง posterior pituitary หลั่ง",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q025",
+      "node": "acth",
+      "answer": 2,
+      "selected_answer": "Adrenal cortex",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q026",
+      "node": "steroid",
+      "answer": 0,
+      "selected_answer": "ภายในเซลล์",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q027",
+      "node": "pth",
+      "answer": 0,
+      "selected_answer": "PTH",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q028",
+      "node": "aldo",
+      "answer": 4,
+      "selected_answer": "ดูดกลับ Na⁺ เพิ่มและส่งเสริมการหลั่ง K⁺",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q029",
+      "node": "prl",
+      "answer": 3,
+      "selected_answer": "Prolactin",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q030",
+      "node": "oxy",
+      "answer": 2,
+      "selected_answer": "Positive feedback",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q031",
+      "node": "glomerulus",
+      "answer": 3,
+      "selected_answer": "Albumin",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q032",
+      "node": "pct",
+      "answer": 4,
+      "selected_answer": "PCT",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q033",
+      "node": "descending",
+      "answer": 3,
+      "selected_answer": "ยอมให้น้ำผ่านได้มาก",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q034",
+      "node": "ascending",
+      "answer": 1,
+      "selected_answer": "ขน NaCl ออกและน้ำผ่านได้น้อย",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q035",
+      "node": "duct",
+      "answer": 1,
+      "selected_answer": "ปริมาตรลด ความเข้มข้นเพิ่ม",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q036",
+      "node": "secretion",
+      "answer": 2,
+      "selected_answer": "Tubular secretion",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q037",
+      "node": "afferent",
+      "answer": 0,
+      "selected_answer": "ลดลง",
+      "status": "PROMPT_OPTIONS_KEY_EXPLANATION_READ_PENDING_SOURCE_CLOSURE",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q038",
+      "node": "raas",
+      "answer": 2,
+      "selected_answer": "Renin",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q039",
+      "node": "ureter",
+      "answer": 3,
+      "selected_answer": "Renal pelvis ไป bladder",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q040",
+      "node": "renalph",
+      "answer": 4,
+      "selected_answer": "ขับกรดสุทธิเพิ่มและรักษา bicarbonate",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q041",
+      "node": "rv5",
+      "answer": 1,
+      "selected_answer": "Pulmonary trunk",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q042",
+      "node": "mit5",
+      "answer": 1,
+      "selected_answer": "Mitral valve",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q043",
+      "node": "sa5",
+      "answer": 1,
+      "selected_answer": "SA node",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q044",
+      "node": "av5",
+      "answer": 1,
+      "selected_answer": "ให้ atria ส่งเลือดลง ventricles ก่อนหดตัว",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q045",
+      "node": "vendep5",
+      "answer": 2,
+      "selected_answer": "Ventricular depolarization",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q046",
+      "node": "heart5",
+      "answer": 3,
+      "selected_answer": "ต้องสร้างความดันส่งเลือดผ่าน systemic circulation",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q047",
+      "node": "hb5",
+      "answer": 0,
+      "selected_answer": "ลดลง",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q048",
+      "node": "fishcirc",
+      "answer": 1,
+      "selected_answer": "วงจรเดียวผ่านหัวใจหนึ่งครั้งต่อรอบ",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q049",
+      "node": "opencl",
+      "answer": 4,
+      "selected_answer": "hemolymph ออกจากหลอดสัมผัสเนื้อเยื่อในช่องร่างกาย",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q050",
+      "node": "sv5",
+      "answer": 2,
+      "selected_answer": "เพิ่มขึ้น",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q051",
+      "node": "counterg6",
+      "answer": 3,
+      "selected_answer": "คง gradient O₂ ระหว่างน้ำกับเลือดตลอดแนว",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q052",
+      "node": "airsac6",
+      "answer": 1,
+      "selected_answer": "ช่วยระบายอากาศผ่านปอด",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q053",
+      "node": "dia6",
+      "answer": 1,
+      "selected_answer": "หดตัว ความดันต่ำกว่าบรรยากาศ",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q054",
+      "node": "surf6",
+      "answer": 1,
+      "selected_answer": "แรงตึงผิวถุงลมเพิ่ม",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q055",
+      "node": "alve6",
+      "answer": 0,
+      "selected_answer": "ถุงลม → เลือด",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q056",
+      "node": "bohr6",
+      "answer": 3,
+      "selected_answer": "เลื่อนขวาและปล่อย O₂ ง่ายขึ้น",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q057",
+      "node": "vc6",
+      "answer": 1,
+      "selected_answer": "Vital capacity",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q058",
+      "node": "medulla",
+      "answer": 4,
+      "selected_answer": "เพิ่ม alveolar ventilation",
+      "status": "PROMPT_OPTIONS_KEY_EXPLANATION_READ_PENDING_SOURCE_CLOSURE",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q059",
+      "node": "mem6",
+      "answer": 2,
+      "selected_answer": "ลดลง",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q060",
+      "node": "tracheole6",
+      "answer": 1,
+      "selected_answer": "Tracheae และ tracheoles",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q061",
+      "node": "pepsin7",
+      "answer": 0,
+      "selected_answer": "ลดลง",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q062",
+      "node": "abomasum7",
+      "answer": 2,
+      "selected_answer": "Abomasum",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q063",
+      "node": "lactase7",
+      "answer": 1,
+      "selected_answer": "Lactose",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q064",
+      "node": "salivary7",
+      "answer": 4,
+      "selected_answer": "Salivary amylase",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q065",
+      "node": "stomach7n",
+      "answer": 4,
+      "selected_answer": "HCl",
+      "status": "PROMPT_OPTIONS_KEY_EXPLANATION_READ_PENDING_SOURCE_CLOSURE",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q066",
+      "node": "secretin",
+      "answer": 3,
+      "selected_answer": "Secretin",
+      "status": "PROMPT_OPTIONS_KEY_EXPLANATION_READ_PENDING_SOURCE_CLOSURE",
+      "source": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK537284/",
+        "60; bicarbonate action still needs exact locator"
+      ],
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q067",
+      "node": "peristalsis7",
+      "answer": 3,
+      "selected_answer": "Peristalsis",
+      "status": "KEY_POINT_SOURCE_RECHECKED",
+      "source": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+        "173–174"
+      ],
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q068",
+      "node": "oral7",
+      "answer": 1,
+      "selected_answer": "เพิ่มพื้นที่ผิวสัมผัสเอนไซม์",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q069",
+      "node": "gizzard7",
+      "answer": 1,
+      "selected_answer": "Gizzard",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q070",
+      "node": "incomplete7",
+      "answer": 3,
+      "selected_answer": "รับอาหารและขับกากผ่านช่องเดียว",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q071",
+      "node": "lymphnode8",
+      "answer": 3,
+      "selected_answer": "ต่อมน้ำเหลืองกรองน้ำเหลือง ม้ามกรองเลือด",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q072",
+      "node": "firstline8",
+      "answer": 3,
+      "selected_answer": "ผิวหนังที่สมบูรณ์",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q073",
+      "node": "macrophage8",
+      "answer": 4,
+      "selected_answer": "Lysosome",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q074",
+      "node": "plasmacell8",
+      "answer": 3,
+      "selected_answer": "Plasma cell",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q075",
+      "node": "memoryb8",
+      "answer": 2,
+      "selected_answer": "มี memory cells ที่จำเพาะ",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q076",
+      "node": "lymphcap8",
+      "answer": 1,
+      "selected_answer": "ของเหลวคั่งในเนื้อเยื่อ",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q077",
+      "node": "rightduct8",
+      "answer": 3,
+      "selected_answer": "Thoracic duct",
+      "status": "KEY_POINT_SOURCE_RECHECKED",
+      "source": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+        "57–58"
+      ],
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q078",
+      "node": "innateroot8",
+      "answer": 2,
+      "selected_answer": "เป็นส่วนของ innate immunity",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q079",
+      "node": "lymphorgroot8",
+      "answer": 3,
+      "selected_answer": "Thymus",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q080",
+      "node": "lysozyme8",
+      "answer": 4,
+      "selected_answer": "ย่อยองค์ประกอบ peptidoglycan ของผนังแบคทีเรีย",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q081",
+      "node": "tubule9",
+      "answer": 2,
+      "selected_answer": "Seminiferous tubule",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q082",
+      "node": "epi9",
+      "answer": 0,
+      "selected_answer": "Epididymis",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q083",
+      "node": "primarysp9",
+      "answer": 2,
+      "selected_answer": "2n 4C",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q084",
+      "node": "secondary9",
+      "answer": 1,
+      "selected_answer": "Metaphase II ของ meiosis",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q085",
+      "node": "ampulla9",
+      "answer": 0,
+      "selected_answer": "Ampulla ของ oviduct",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q086",
+      "node": "ovulation9",
+      "answer": 0,
+      "selected_answer": "LH surge",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q087",
+      "node": "implant9",
+      "answer": 3,
+      "selected_answer": "Blastocyst",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q088",
+      "node": "umbvein9",
+      "answer": 2,
+      "selected_answer": "Umbilical vein",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q089",
+      "node": "ectod9",
+      "answer": 2,
+      "selected_answer": "Ectoderm",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q090",
+      "node": "milkprod9",
+      "answer": 1,
+      "selected_answer": "การขับน้ำนมลดลงได้แม้ยังสร้างน้ำนม",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q091",
+      "node": "tendon9",
+      "answer": 1,
+      "selected_answer": "Tendon",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q092",
+      "node": "ligament9",
+      "answer": 3,
+      "selected_answer": "Ligament",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q093",
+      "node": "osteoc9",
+      "answer": 4,
+      "selected_answer": "Osteoclast",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q094",
+      "node": "skelem9",
+      "answer": 4,
+      "selected_answer": "Skeletal muscle",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q095",
+      "node": "aband9",
+      "answer": 0,
+      "selected_answer": "คงเดิม",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q096",
+      "node": "hzone9",
+      "answer": 4,
+      "selected_answer": "แคบลง",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q097",
+      "node": "troponin9",
+      "answer": 2,
+      "selected_answer": "Troponin",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q098",
+      "node": "atp9",
+      "answer": 4,
+      "selected_answer": "การจับ ATP ทำให้ myosin หลุดจาก actin",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q099",
+      "node": "nmj9",
+      "answer": 1,
+      "selected_answer": "Acetylcholine",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q100",
+      "node": "biceps9",
+      "answer": 2,
+      "selected_answer": "Biceps กับ triceps",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q101",
+      "node": "thermo",
+      "answer": 1,
+      "selected_answer": "เหงื่อและหลอดเลือดผิวหนังขยาย",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q102",
+      "node": "sweat",
+      "answer": 1,
+      "selected_answer": "การระเหยใช้พลังงานความร้อนจากผิว",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q103",
+      "node": "water",
+      "answer": 1,
+      "selected_answer": "ลดลง",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q104",
+      "node": "buffer",
+      "answer": 4,
+      "selected_answer": "สูงขึ้น",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q105",
+      "node": "exercise9",
+      "answer": 1,
+      "selected_answer": "สารอาหารและ O₂",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q106",
+      "node": "calcbone9",
+      "answer": 0,
+      "selected_answer": "เพิ่มการดูดซึมแคลเซียม",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q107",
+      "node": "taxis9",
+      "answer": 4,
+      "selected_answer": "Positive taxis",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q108",
+      "node": "kinesis9",
+      "answer": 3,
+      "selected_answer": "Kinesis",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q109",
+      "node": "habituation9",
+      "answer": 1,
+      "selected_answer": "Habituation",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q110",
+      "node": "operant9",
+      "answer": 2,
+      "selected_answer": "Operant conditioning",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q111",
+      "node": "ap",
+      "answer": 2,
+      "selected_answer": "ยอดใกล้เคียงกัน",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q112",
+      "node": "axon",
+      "answer": 0,
+      "selected_answer": "ยังไม่สามารถสร้าง spike ใหม่ในบริเวณนั้นได้",
+      "status": "KEY_POINT_SOURCE_RECHECKED",
+      "source": [
+        "https://openstax.org/books/anatomy-and-physiology/pages/12-4-the-action-potential",
+        "absolute refractory paragraph retrieved excerpt"
+      ],
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q113",
+      "node": "ventral",
+      "answer": 2,
+      "selected_answer": "motor output ลดลงหรือหายแม้ afferent ยังเข้าได้",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q114",
+      "node": "medulla",
+      "answer": 1,
+      "selected_answer": "Medulla oblongata",
+      "status": "PROMPT_OPTIONS_KEY_EXPLANATION_READ_PENDING_SOURCE_CLOSURE",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q115",
+      "node": "cone",
+      "answer": 1,
+      "selected_answer": "ความคมชัดและการแยกสีที่จุดมองตรงลดลง",
+      "status": "PROMPT_OPTIONS_KEY_EXPLANATION_READ_PENDING_SOURCE_CLOSURE",
+      "source": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+        "93; foveal cone-specific support still needs exact source"
+      ],
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q116",
+      "node": "accommodation",
+      "answer": 4,
+      "selected_answer": "คลายตัว เลนส์แบนลง",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q117",
+      "node": "insulin",
+      "answer": 4,
+      "selected_answer": "การนำกลูโคสเข้ากล้ามเนื้อที่กระตุ้นด้วย insulin ลดลง",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q118",
+      "node": "tsh",
+      "answer": 4,
+      "selected_answer": "ลดลง",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q119",
+      "node": "memrec",
+      "answer": 2,
+      "selected_answer": "ตัวรับบนเยื่อหุ้มเซลล์",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q120",
+      "node": "pth",
+      "answer": 0,
+      "selected_answer": "ลดลง",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q121",
+      "node": "duct",
+      "answer": 0,
+      "selected_answer": "ปัสสาวะมากและเจือจางเมื่อเทียบกับการตอบสนองปกติ",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q122",
+      "node": "reabsorption",
+      "answer": 3,
+      "selected_answer": "ต่ำกว่าอัตรากรอง",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q123",
+      "node": "filterbar",
+      "answer": 3,
+      "selected_answer": "โปรตีนในปัสสาวะเพิ่ม",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q124",
+      "node": "vasarecta",
+      "answer": 0,
+      "selected_answer": "countercurrent exchange",
+      "status": "PROMPT_OPTIONS_KEY_EXPLANATION_READ_PENDING_SOURCE_CLOSURE",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q125",
+      "node": "tri5",
+      "answer": 1,
+      "selected_answer": "ปิด",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q126",
+      "node": "lv5",
+      "answer": 0,
+      "selected_answer": "ทั้งคู่ปิด",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q127",
+      "node": "co5",
+      "answer": 1,
+      "selected_answer": "ลดลง 4%",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q128",
+      "node": "hb5",
+      "answer": 3,
+      "selected_answer": "ต่ำกว่า",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q129",
+      "node": "alve6",
+      "answer": 4,
+      "selected_answer": "หนึ่งในสี่",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q130",
+      "node": "bohr6",
+      "answer": 3,
+      "selected_answer": "ต่ำกว่าในช่วงกลางของกราฟ",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q131",
+      "node": "vc6",
+      "answer": 4,
+      "selected_answer": "เพิ่ม 0.2 L",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q132",
+      "node": "dia6",
+      "answer": 2,
+      "selected_answer": "เท่ากัน",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q133",
+      "node": "lactase7",
+      "answer": 1,
+      "selected_answer": "Glucose และ galactose",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q134",
+      "node": "secretin",
+      "answer": 0,
+      "selected_answer": "pH ใน duodenum ต่ำลงเทียบปกติ",
+      "status": "PROMPT_OPTIONS_KEY_EXPLANATION_READ_PENDING_SOURCE_CLOSURE",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q135",
+      "node": "pepsin7",
+      "answer": 1,
+      "selected_answer": "A ย่อยได้มากกว่า B",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q136",
+      "node": "mechanical7",
+      "answer": 3,
+      "selected_answer": "การย่อยและดูดซึมไขมันสายยาวด้อยลง",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q137",
+      "node": "memoryb8",
+      "answer": 3,
+      "selected_answer": "primary response ต่อ B",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q138",
+      "node": "plasmacell8",
+      "answer": 2,
+      "selected_answer": "คุ้มกันชั่วคราวโดยไม่สร้าง memory จากการรับ antibody เอง",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q139",
+      "node": "lymphnode8",
+      "answer": 0,
+      "selected_answer": "การกำจัดเซลล์เม็ดเลือดเก่าและเฝ้าระวัง antigen ในเลือด",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q140",
+      "node": "macrophage8",
+      "answer": 3,
+      "selected_answer": "การย่อยสิ่งที่กลืนภายในเซลล์",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q141",
+      "node": "primarysp9",
+      "answer": 0,
+      "selected_answer": "n 2C",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q142",
+      "node": "cycle9",
+      "answer": 3,
+      "selected_answer": "progesterone ลดส่งเสริมการหลุดลอกชั้น functional",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q143",
+      "node": "umbart9",
+      "answer": 4,
+      "selected_answer": "Umbilical arteries",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q144",
+      "node": "mesod9",
+      "answer": 3,
+      "selected_answer": "กล้ามเนื้อ กระดูก และเลือด",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q145",
+      "node": "sarcomere9",
+      "answer": 4,
+      "selected_answer": "การซ้อนทับ filament เพิ่มขึ้นในช่วงปกติ",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q146",
+      "node": "sr9",
+      "answer": 2,
+      "selected_answer": "การหดตัวลดลง",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q147",
+      "node": "relax9",
+      "answer": 4,
+      "selected_answer": "สูบ Ca²⁺ กลับ SR โดยใช้ ATP",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q148",
+      "node": "antagon9",
+      "answer": 0,
+      "selected_answer": "เหยียดข้อศอก",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q149",
+      "node": "thermo",
+      "answer": 1,
+      "selected_answer": "หลอดเลือดผิวหดและสั่น",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q150",
+      "node": "classical9",
+      "answer": 0,
+      "selected_answer": "Classical conditioning",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q151",
+      "node": "co5",
+      "answer": 0,
+      "selected_answer": "3.6 L/min",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q152",
+      "node": "sv5",
+      "answer": 1,
+      "selected_answer": "70 mL",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q153",
+      "node": "vc6",
+      "answer": 0,
+      "selected_answer": "3.4 L",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q154",
+      "node": "vc6",
+      "answer": 4,
+      "selected_answer": "1.9 L",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q155",
+      "node": "secretion",
+      "answer": 0,
+      "selected_answer": "35 mg/min",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q156",
+      "node": "vent6",
+      "answer": 0,
+      "selected_answer": "4.2 L/min",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q157",
+      "node": "co5",
+      "answer": 2,
+      "selected_answer": "4.55 L/min",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q158",
+      "node": "sv5",
+      "answer": 2,
+      "selected_answer": "77 mL",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q159",
+      "node": "vc6",
+      "answer": 0,
+      "selected_answer": "3.65 L",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q160",
+      "node": "vc6",
+      "answer": 3,
+      "selected_answer": "2.05 L",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q161",
+      "node": "secretion",
+      "answer": 3,
+      "selected_answer": "43 mg/min",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q162",
+      "node": "vent6",
+      "answer": 2,
+      "selected_answer": "5.2 L/min",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q163",
+      "node": "co5",
+      "answer": 1,
+      "selected_answer": "5.6 L/min",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q164",
+      "node": "sv5",
+      "answer": 1,
+      "selected_answer": "84 mL",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q165",
+      "node": "vc6",
+      "answer": 2,
+      "selected_answer": "3.9 L",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q166",
+      "node": "vc6",
+      "answer": 3,
+      "selected_answer": "2.2 L",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q167",
+      "node": "secretion",
+      "answer": 0,
+      "selected_answer": "51 mg/min",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q168",
+      "node": "vent6",
+      "answer": 0,
+      "selected_answer": "6.3 L/min",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q169",
+      "node": "co5",
+      "answer": 4,
+      "selected_answer": "6.75 L/min",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q170",
+      "node": "sv5",
+      "answer": 3,
+      "selected_answer": "91 mL",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q171",
+      "node": "vc6",
+      "answer": 1,
+      "selected_answer": "4.15 L",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q172",
+      "node": "vc6",
+      "answer": 3,
+      "selected_answer": "2.35 L",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q173",
+      "node": "secretion",
+      "answer": 3,
+      "selected_answer": "59 mg/min",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q174",
+      "node": "vent6",
+      "answer": 0,
+      "selected_answer": "7.5 L/min",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q175",
+      "node": "co5",
+      "answer": 3,
+      "selected_answer": "8 L/min",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q176",
+      "node": "sv5",
+      "answer": 4,
+      "selected_answer": "98 mL",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q177",
+      "node": "vc6",
+      "answer": 1,
+      "selected_answer": "4.4 L",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q178",
+      "node": "vc6",
+      "answer": 2,
+      "selected_answer": "2.5 L",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q179",
+      "node": "secretion",
+      "answer": 2,
+      "selected_answer": "67 mg/min",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    },
+    {
+      "id": "Q180",
+      "node": "vent6",
+      "answer": 4,
+      "selected_answer": "8.8 L/min",
+      "status": "NOT_REVIEWED_THIS_CHECKPOINT",
+      "source": null,
+      "final_status": "PENDING"
+    }
+  ],
+  "simulations": [
+    {
+      "name": "Action potential",
+      "code_read": true,
+      "run27_selected_invariant_pass": true,
+      "academic_status": "STATIC_CONCEPT_READ_PENDING_SOURCE_CLOSURE",
+      "note": "Illustrative voltages; no universal threshold.",
+      "final_status": "PENDING"
+    },
+    {
+      "name": "Blood glucose",
+      "code_read": true,
+      "run27_selected_invariant_pass": true,
+      "academic_status": "STATIC_CONCEPT_READ_PENDING_SOURCE_CLOSURE",
+      "note": "Normal qualitative responses, not prediction.",
+      "final_status": "PENDING"
+    },
+    {
+      "name": "ADH & Kidney",
+      "code_read": true,
+      "run27_selected_invariant_pass": true,
+      "academic_status": "STATIC_CONCEPT_READ_PENDING_SOURCE_CLOSURE",
+      "note": "Intact gradient and fixed other factors.",
+      "final_status": "PENDING"
+    },
+    {
+      "name": "Thyroid feedback",
+      "code_read": true,
+      "run27_selected_invariant_pass": true,
+      "academic_status": "KEY_POINT_SOURCE_RECHECKED",
+      "note": "TRH/TSH negative feedback §17.3 line 94.",
+      "final_status": "PENDING"
+    },
+    {
+      "name": "Cardiac output",
+      "code_read": true,
+      "run27_selected_invariant_pass": true,
+      "academic_status": "KEY_POINT_SOURCE_RECHECKED",
+      "note": "HR×SV/1000; NBK532904 cardiac output equation excerpt.",
+      "final_status": "PENDING"
+    },
+    {
+      "name": "Breathing mechanism",
+      "code_read": true,
+      "run27_selected_invariant_pass": true,
+      "academic_status": "STATIC_CONCEPT_READ_PENDING_SOURCE_CLOSURE",
+      "note": "Quiet breathing; open-airway assumption.",
+      "final_status": "PENDING"
+    },
+    {
+      "name": "Lung volumes",
+      "code_read": true,
+      "run27_selected_invariant_pass": true,
+      "academic_status": "STATIC_CONCEPT_READ_PENDING_SOURCE_CLOSURE",
+      "note": "Arithmetic formulas; no direct RV by simple spirometry.",
+      "final_status": "PENDING"
+    },
+    {
+      "name": "Oxygen dissociation curve",
+      "code_read": true,
+      "run27_selected_invariant_pass": true,
+      "academic_status": "STATIC_CONCEPT_READ_PENDING_SOURCE_CLOSURE",
+      "note": "Hill model synthetic P50/n.",
+      "final_status": "PENDING"
+    },
+    {
+      "name": "Digestive enzymes",
+      "code_read": true,
+      "run27_selected_invariant_pass": true,
+      "academic_status": "STATIC_CONCEPT_READ_PENDING_SOURCE_CLOSURE",
+      "note": "Synthetic Gaussian curves, not experimental data.",
+      "final_status": "PENDING"
+    },
+    {
+      "name": "Immune response",
+      "code_read": true,
+      "run27_selected_invariant_pass": true,
+      "academic_status": "STATIC_CONCEPT_READ_PENDING_SOURCE_CLOSURE",
+      "note": "Synthetic antibody curves.",
+      "final_status": "PENDING"
+    },
+    {
+      "name": "Menstrual cycle",
+      "code_read": true,
+      "run27_selected_invariant_pass": true,
+      "academic_status": "KEY_POINT_SOURCE_RECHECKED",
+      "note": "Illustrative cycle, §27.2 lines 139,146–148; not ovulation prediction.",
+      "final_status": "PENDING"
+    },
+    {
+      "name": "Muscle contraction",
+      "code_read": true,
+      "run27_selected_invariant_pass": true,
+      "academic_status": "STATIC_CONCEPT_READ_PENDING_SOURCE_CLOSURE",
+      "note": "Geometry schematic; constant A band; no measured lengths.",
+      "final_status": "PENDING"
+    }
+  ],
+  "limits": "Key-point evidence, not final academic certification; full 180 question source audit and simulation visual/source closure pending."
+}

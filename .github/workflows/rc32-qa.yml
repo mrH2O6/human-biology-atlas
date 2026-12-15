@@ -32,6 +32,9 @@ jobs:
       - name: Evidence register integrity and SVG diagnostics
         if: always()
         run: python qa/qa_rc32_evidence_svg.py
+      - name: Expanded SVG coverage classification
+        if: always()
+        run: python qa/qa_rc32_svg_coverage.py
       - name: Semantic presentation and simulation invariants
         if: always()
         run: python qa/qa_rc32_semantic_patch.py
@@ -54,6 +57,9 @@ jobs:
           mkdir -p /tmp/rc32-delivery
           zip -j /tmp/rc32-delivery/RC32_PARTIAL_CANDIDATE_Web.zip index.html sw.js manifest.webmanifest icon-192.png icon-512.png
           git archive --format=zip --output=/tmp/rc32-delivery/RC32_PARTIAL_CANDIDATE_Source.zip HEAD
+      - name: Validate candidate package bytes and CRC
+        if: always()
+        run: python qa/qa_rc32_package_integrity.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:

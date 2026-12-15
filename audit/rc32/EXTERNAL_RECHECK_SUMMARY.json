@@ -1,0 +1,33 @@
+{
+  "parent": "64c55ed8450dfffd9044d9257e6bf43277e70ea8",
+  "new_source_rechecks": 67,
+  "partial_key_points": [
+    "e31",
+    "e54"
+  ],
+  "prior_specific_flags_preserved": 19,
+  "specific_key_point_rechecks": [
+    "dg7_034",
+    "e134",
+    "dg7_115",
+    "i8_013",
+    "dg7_089",
+    "dg7_102",
+    "dg7_112",
+    "s6",
+    "s12",
+    "s26",
+    "e02",
+    "e03",
+    "e25",
+    "e28",
+    "e36",
+    "e37",
+    "e63",
+    "e93",
+    "e114"
+  ],
+  "unrechecked_from_67": [],
+  "final_academic_verified": 0,
+  "limits": "Sources accessed this turn as page passages or indexed excerpts; the prior 28 reviews are retained, not freshly rerun. Source coverage is not full academic certification."
+}
