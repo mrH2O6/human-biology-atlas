@@ -14,11 +14,23 @@ def check(name, fn):
     (ROOT/'qa'/'NATIVE_RESULTS.json').write_text(json.dumps(results,indent=2))
 def gitfile(path):
     return subprocess.check_output(['git','show',f'{BASE}:{path}'],cwd=ROOT)
+class FreshReleaseHandler(SimpleHTTPRequestHandler):
+    # A release switch can occur within the same second. SimpleHTTPRequestHandler
+    # uses second-resolution Last-Modified and can incorrectly answer 304.
+    def send_head(self):
+        for key in ('If-Modified-Since', 'If-None-Match'):
+            if key in self.headers:
+                del self.headers[key]
+        return super().send_head()
+    def end_headers(self):
+        self.send_header('Cache-Control', 'no-store, max-age=0')
+        super().end_headers()
+
 with tempfile.TemporaryDirectory() as td:
     root=Path(td)
     files=['index.html','sw.js','manifest.webmanifest','icon-192.png','icon-512.png']
     for p in files:(root/p).write_bytes(gitfile(p))
-    server=ThreadingHTTPServer(('127.0.0.1',0),functools.partial(SimpleHTTPRequestHandler,directory=str(root)))
+    server=ThreadingHTTPServer(('127.0.0.1',0),functools.partial(FreshReleaseHandler,directory=str(root)))
     threading.Thread(target=server.serve_forever,daemon=True).start()
     url=f'http://127.0.0.1:{server.server_port}/'
     try:
@@ -46,9 +58,19 @@ with tempfile.TemporaryDirectory() as td:
             key=pg.evaluate("Learning10.key")
             raw=pg.evaluate("(k)=>localStorage.getItem(k)",key)
             check('Native RC3 learning fixture stored',lambda:bool(raw) and len(before['events'])>0 and 'brain' in before['bookmarks'] and before['draft'] is not None)
+            # Record the actual old controller before replacing the HTTP release.
+            pg.evaluate("()=>{window.__rc3Controller=navigator.serviceWorker.controller}")
             for p in files: shutil.copyfile(ROOT/p,root/p)
             pg.evaluate("async()=>{const r=await navigator.serviceWorker.getRegistration();await r.update()}")
-            pg.wait_for_function("async()=> (await caches.keys()).includes('human-biology-atlas-v1.0-rc3.1') && !(await caches.keys()).includes('human-biology-atlas-v1.0-rc3')",timeout=30000)
+            pg.wait_for_function("()=>!!navigator.serviceWorker.controller && navigator.serviceWorker.controller!==window.__rc3Controller && navigator.serviceWorker.controller.state==='activated'",timeout=30000)
+            pg.wait_for_function("""async()=>{
+                const keys=await caches.keys();
+                if(!keys.includes('human-biology-atlas-v1.0-rc3.1') || keys.includes('human-biology-atlas-v1.0-rc3')) return false;
+                const c=await caches.open('human-biology-atlas-v1.0-rc3.1');
+                const response=await c.match(new URL('index.html',location.href).href);
+                return !!response && (await response.text()).includes('<title>Human Biology Atlas • V1.0-RC3.1</title>');
+            }""",timeout=30000)
+            check('New controller and candidate cache verified before reload',lambda:pg.evaluate("()=>navigator.serviceWorker.controller!==window.__rc3Controller && navigator.serviceWorker.controller.state==='activated'"))
             pg.reload()
             pg.locator('#startupNotice').wait_for(state='hidden',timeout=20000)
             check('RC3.1 delivered after service worker update',lambda:'RC3.1' in pg.title())
