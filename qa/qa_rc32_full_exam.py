@@ -13,7 +13,12 @@ with sync_playwright() as pw:
     pg=b.new_page(viewport={'width':1180,'height':820})
     errors=[]
     pg.on('pageerror',lambda e:errors.append(str(e)))
-    pg.locator if False else None
+    dialogs=[]
+    def accept_submit(dialog):
+        dialogs.append(dialog.message)
+        if dialog.type=='confirm' and dialog.message=='ส่งข้อสอบและดูเฉลย?': dialog.accept()
+        else: dialog.dismiss()
+    pg.on('dialog',accept_submit)
     pg.set_content(h.replace('<head>','<head>'+shim,1),wait_until='domcontentloaded')
     pg.locator('#startupNotice').wait_for(state='hidden',timeout=20000)
     pg.locator('[data-mode10=exam]').click()
@@ -37,8 +42,15 @@ with sync_playwright() as pw:
                 a=c[0];peak=min(range(len(a)),key=lambda j:a[j][1]);ok=17<=peak<=23 and a[-1][1]>a[peak][1]
             else:ok=False
             graphs[q['id']]={'pass':ok,'curve_count':len(c)}
+    draft=pg.evaluate("()=>Learning10.progress().draft")
+    checks['all correct choices saved before submit']=bool(draft) and all(draft['answers'].get(q['id'])==q['answer'] for q in Q)
     pg.locator('[data-action10=finishExam]').click()
-    checks['all stored answer keys score correctly']=pg.evaluate("()=>Learning10.progress().events.filter(e=>e.kind==='exam'&&e.ok).length===180")
+    events=pg.evaluate("()=>Learning10.progress().events.filter(e=>e.kind==='exam')")
+    checks['submit confirmation explicitly accepted']=dialogs==['ส่งข้อสอบและดูเฉลย?']
+    checks['all stored answer keys score correctly']=len(events)==180 and all(e['ok'] for e in events) and {e['qid']:e['choice'] for e in events}=={q['id']:q['answer'] for q in Q}
+    checks['draft cleared after submit']=pg.evaluate("()=>Learning10.progress().draft===null")
+    checks['persisted progress valid']=pg.evaluate("()=>Learning10.validate(JSON.parse(localStorage.getItem(Learning10.key)),true).events.length===180")
+    print('EXAM EVENT DIAGNOSTICS',json.dumps({'before_submit':len(draft['answers']) if draft else 0,'after_submit':len(events),'correct':sum(e['ok'] for e in events),'dialogs':dialogs},ensure_ascii=False),flush=True)
     checks['all prompt option and visual presence matches']=all(all(r[k] for k in ('prompt_match','options_match','visual_match')) for r in rows)
     checks['all four rendered graph invariants']=len(graphs)==4 and all(g['pass'] for g in graphs.values())
     checks['no page errors']=not errors
