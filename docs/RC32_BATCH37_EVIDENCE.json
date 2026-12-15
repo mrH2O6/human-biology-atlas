@@ -34,22 +34,1525 @@
       },
       "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
       "local": "Chromium n9 actual SVG/detail: CAUSAL, path M123 254 H232, marker url(#arr); screenshot inspected",
-      "status": "PENDING_CI"
+      "status": "FIXED_RUN38_VERIFIED"
     },
     {
       "id": "RC32-017",
       "source": "https://www.ncbi.nlm.nih.gov/books/NBK279054/",
       "locator": "Follicular phase, last few days of cycle decline of ovarian steroids and inhibin A",
       "local": "28 actual slider cursor states passed; FSH relative day21 12.51, day24 16.49, day28 29.03, day1 30; progesterone falls 77 to 13.65 day21–28; day28 screenshot inspected",
-      "status": "PENDING_CI"
+      "status": "FIXED_RUN38_VERIFIED"
     },
     {
       "id": "enzyme_scope",
       "source": "https://openstax.org/books/biology-2e/pages/6-5-enzymes",
       "additional": "https://openstax.org/books/biology-ap-courses/pages/6-5-enzymes",
       "local": "23643 independent Python numerical checks, zero mismatches; 9 representative actual UI states pass; pepsin optimum screenshot inspected",
-      "status": "PENDING_CI"
+      "status": "FIXED_RUN38_VERIFIED"
     }
   ],
-  "limits": "No new final signoff until CI and post-download verification. Prior Run36 outer and nested ZIP checksums/CRC and 5 web files byte-match reconfirmed."
+  "limits": "No new final signoff until CI and post-download verification. Prior Run36 outer and nested ZIP checksums/CRC and 5 web files byte-match reconfirmed.",
+  "exam": {
+    "rows": [
+      {
+        "id": "Q004",
+        "prompt": "รากหลังของไขสันหลังเสียหายเฉพาะที่ ผลโดยตรงคืออะไร",
+        "answer_index": 3,
+        "explanation": "dorsal root นำ afferent ส่วน ventral root นำ efferent",
+        "options": [
+          {
+            "index": 0,
+            "text": "การมองเห็นหายทั้งหมด",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Vision does not use local dorsal root",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-introduction",
+            "locator": "withdrawal reflex, sensory dorsal root"
+          },
+          {
+            "index": 1,
+            "text": "การสร้าง ADH หยุด",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "ADH originates in hypothalamic neurons",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+            "locator": "36–55,79–85"
+          },
+          {
+            "index": 2,
+            "text": "สัญญาณมอเตอร์ออกทางรากหลังเพิ่ม",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Dorsal root is afferent not motor output",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-introduction",
+            "locator": "withdrawal reflex, sensory dorsal root"
+          },
+          {
+            "index": 3,
+            "text": "สัญญาณรับความรู้สึกเข้าสู่ไขสันหลังลดลง",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Local damage reduces afferent input",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-introduction",
+            "locator": "withdrawal reflex, sensory dorsal root"
+          },
+          {
+            "index": 4,
+            "text": "กล้ามเนื้อหัวใจหยุดเสมอ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "No obligatory cardiac arrest",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-introduction",
+            "locator": "withdrawal reflex, sensory dorsal root"
+          }
+        ],
+        "scope": "CORE neural/sensory IPST ch18; optics supporting application",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; unrelated distractor exclusions are mechanistic reasoning; editorial topic mapping only."
+      },
+      {
+        "id": "Q005",
+        "prompt": "ผู้เรียนทดลองจำลองสมองส่วนที่ควบคุมความแม่นยำในการเอื้อมมือ ส่วนใดเกี่ยวข้องมากที่สุด",
+        "answer_index": 0,
+        "explanation": "สมองน้อยประสานการเคลื่อนไหวและการทรงตัว",
+        "options": [
+          {
+            "index": 0,
+            "text": "Cerebellum",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Cerebellar feedback coordinates accurate motion",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses",
+            "locator": "motor coordination"
+          },
+          {
+            "index": 1,
+            "text": "Thalamus เพียงอย่างเดียว",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Thalamus alone insufficient",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses",
+            "locator": "motor coordination"
+          },
+          {
+            "index": 2,
+            "text": "Thyroid",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Thyroid regulates metabolism",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland",
+            "locator": "50–51 text"
+          },
+          {
+            "index": 3,
+            "text": "Pituitary",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Pituitary endocrine not reaching coordination",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+            "locator": "36–55,79–85"
+          },
+          {
+            "index": 4,
+            "text": "Medulla เพียงอย่างเดียว",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Medulla not sole precision controller",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses",
+            "locator": "motor coordination"
+          }
+        ],
+        "scope": "CORE neural/sensory IPST ch18; optics supporting application",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; unrelated distractor exclusions are mechanistic reasoning; editorial topic mapping only."
+      },
+      {
+        "id": "Q006",
+        "prompt": "เมื่อ sympathetic ทำงานมากขึ้นในภาวะเฉียบพลัน ข้อใดเป็นแนวโน้มทั่วไป",
+        "answer_index": 4,
+        "explanation": "sympathetic เตรียมร่างกายรับภาวะต้องการพลังงาน",
+        "options": [
+          {
+            "index": 0,
+            "text": "การหลั่งน้ำลายใสเพิ่มเด่น",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Watery salivation mainly parasympathetic",
+            "source": "https://openstax.org/books/biology-2e/pages/35-4-the-peripheral-nervous-system",
+            "locator": "48–55 Fig35.27"
+          },
+          {
+            "index": 1,
+            "text": "หลอดลมตีบลงทั่วไป",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Bronchi typically dilate",
+            "source": "https://openstax.org/books/biology-2e/pages/35-4-the-peripheral-nervous-system",
+            "locator": "48–55 Fig35.27"
+          },
+          {
+            "index": 2,
+            "text": "การย่อยอาหารเพิ่มขึ้นเสมอ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Digestion generally suppressed",
+            "source": "https://openstax.org/books/biology-2e/pages/35-4-the-peripheral-nervous-system",
+            "locator": "48–55 Fig35.27"
+          },
+          {
+            "index": 3,
+            "text": "รูม่านตาหดลง",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Pupil typically dilates",
+            "source": "https://openstax.org/books/biology-2e/pages/35-4-the-peripheral-nervous-system",
+            "locator": "48–55 Fig35.27"
+          },
+          {
+            "index": 4,
+            "text": "อัตราหัวใจเพิ่มขึ้น",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Heart rate generally increases",
+            "source": "https://openstax.org/books/biology-2e/pages/35-4-the-peripheral-nervous-system",
+            "locator": "48–55 Fig35.27"
+          }
+        ],
+        "scope": "CORE neural/sensory IPST ch18; optics supporting application",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; unrelated distractor exclusions are mechanistic reasoning; editorial topic mapping only."
+      },
+      {
+        "id": "Q007",
+        "prompt": "หลังรับประทานอาหารและพักผ่อน ระบบใดส่งเสริมการเคลื่อนไหวทางเดินอาหาร",
+        "answer_index": 2,
+        "explanation": "parasympathetic ส่งเสริม rest and digest",
+        "options": [
+          {
+            "index": 0,
+            "text": "Somatic motor เพียงอย่างเดียว",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Somatic alone not autonomic gut control",
+            "source": "https://openstax.org/books/biology-2e/pages/35-4-the-peripheral-nervous-system",
+            "locator": "48–55 Fig35.27"
+          },
+          {
+            "index": 1,
+            "text": "Sympathetic เป็นหลัก",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Sympathetic generally inhibits digestion",
+            "source": "https://openstax.org/books/biology-2e/pages/35-4-the-peripheral-nervous-system",
+            "locator": "48–55 Fig35.27"
+          },
+          {
+            "index": 2,
+            "text": "Parasympathetic",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Parasympathetic promotes digestion",
+            "source": "https://openstax.org/books/biology-2e/pages/35-4-the-peripheral-nervous-system",
+            "locator": "48–55 Fig35.27"
+          },
+          {
+            "index": 3,
+            "text": "CNS ไม่เกี่ยวข้อง",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "CNS participates through ANS",
+            "source": "https://openstax.org/books/biology-2e/pages/35-4-the-peripheral-nervous-system",
+            "locator": "48–55 Fig35.27"
+          },
+          {
+            "index": 4,
+            "text": "ระบบไตโดยตรง",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Kidney is not direct neural regulator",
+            "source": "https://openstax.org/books/biology-2e/pages/35-4-the-peripheral-nervous-system",
+            "locator": "48–55 Fig35.27"
+          }
+        ],
+        "scope": "CORE neural/sensory IPST ch18; optics supporting application",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; unrelated distractor exclusions are mechanistic reasoning; editorial topic mapping only."
+      },
+      {
+        "id": "Q009",
+        "prompt": "ลำดับ reflex ถอนมือจากของร้อนแบบ polysynaptic ที่เหมาะสมคือข้อใด",
+        "answer_index": 2,
+        "explanation": "วงจรไขสันหลังตอบสนองได้ก่อนการรับรู้โดยสมอง",
+        "options": [
+          {
+            "index": 0,
+            "text": "motor → receptor → sensory",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Motor first reverses arc",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses",
+            "locator": "102–104"
+          },
+          {
+            "index": 1,
+            "text": "สมองน้อย → ต่อมไทรอยด์ → ตัวรับ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Cerebellum/thyroid not local relay",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses",
+            "locator": "102–104"
+          },
+          {
+            "index": 2,
+            "text": "ตัวรับ → sensory neuron → interneuron → motor neuron → กล้ามเนื้อ",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Receptor–afferent–interneuron–efferent–muscle",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses",
+            "locator": "102–104"
+          },
+          {
+            "index": 3,
+            "text": "ต่อมใต้สมอง → ไต → กล้ามเนื้อ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Pituitary/kidney not relay",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses",
+            "locator": "102–104"
+          },
+          {
+            "index": 4,
+            "text": "กล้ามเนื้อ → sensory neuron → ตัวรับ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Muscle first reverses arc",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses",
+            "locator": "102–104"
+          }
+        ],
+        "scope": "CORE neural/sensory IPST ch18; optics supporting application",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; unrelated distractor exclusions are mechanistic reasoning; editorial topic mapping only."
+      },
+      {
+        "id": "Q011",
+        "prompt": "เมื่อมองวัตถุใกล้ในตาปกติ เลนส์เปลี่ยนอย่างไร",
+        "answer_index": 3,
+        "explanation": "การ accommodation ใกล้เพิ่มกำลังหักเหของเลนส์",
+        "options": [
+          {
+            "index": 0,
+            "text": "เลนส์แบนลงเสมอ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Near lens rounds not flattens",
+            "source": "https://www.ncbi.nlm.nih.gov/books/NBK11079/",
+            "locator": "35–46"
+          },
+          {
+            "index": 1,
+            "text": "จอตาเลื่อนไปหน้า",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Retina does not move forward",
+            "source": "https://www.ncbi.nlm.nih.gov/books/NBK11079/",
+            "locator": "35–46"
+          },
+          {
+            "index": 2,
+            "text": "รูม่านตาเป็นตัวหักเหหลักแทนเลนส์",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Pupil aperture not principal refractor",
+            "source": "https://www.ncbi.nlm.nih.gov/books/NBK11079/",
+            "locator": "35–46"
+          },
+          {
+            "index": 3,
+            "text": "กล้ามเนื้อ ciliary หด เอ็นหย่อน เลนส์นูนขึ้น",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Ciliary contraction slackens zonules and rounds lens",
+            "source": "https://www.ncbi.nlm.nih.gov/books/NBK11079/",
+            "locator": "35–46"
+          },
+          {
+            "index": 4,
+            "text": "กล้ามเนื้อคลาย เอ็นตึง เลนส์นูนขึ้น",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Relaxation increases tension and flattens lens",
+            "source": "https://www.ncbi.nlm.nih.gov/books/NBK11079/",
+            "locator": "35–46"
+          }
+        ],
+        "scope": "CORE neural/sensory IPST ch18; optics supporting application",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; unrelated distractor exclusions are mechanistic reasoning; editorial topic mapping only."
+      },
+      {
+        "id": "Q012",
+        "prompt": "เมื่อแสงน้อยมาก เซลล์ใดมีบทบาทเด่น",
+        "answer_index": 2,
+        "explanation": "rod ไวต่อแสงต่ำแต่ไม่จำแนกสีแบบ cone",
+        "options": [
+          {
+            "index": 0,
+            "text": "Ciliary muscle",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Ciliary muscle not photoreceptor",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+            "locator": "181–194,206"
+          },
+          {
+            "index": 1,
+            "text": "Ossicle",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Ossicles auditory",
+            "source": "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation",
+            "locator": "44–45,57–61"
+          },
+          {
+            "index": 2,
+            "text": "Rod",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Rods support dim vision",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+            "locator": "181–194,206"
+          },
+          {
+            "index": 3,
+            "text": "Cone เท่านั้น",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Cones require brighter conditions",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+            "locator": "181–194,206"
+          },
+          {
+            "index": 4,
+            "text": "Taste bud",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Taste buds chemical sensation",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+            "locator": "40,58,64–65"
+          }
+        ],
+        "scope": "CORE neural/sensory IPST ch18; optics supporting application",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; unrelated distractor exclusions are mechanistic reasoning; editorial topic mapping only."
+      },
+      {
+        "id": "Q013",
+        "prompt": "เหตุใดจึงเกิดจุดบอดทางสรีรวิทยา",
+        "answer_index": 2,
+        "explanation": "เส้นประสาทตาออกจากจอตาที่ optic disc",
+        "options": [
+          {
+            "index": 0,
+            "text": "กระจกตาโปร่งใส",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Corneal transparency not disc defect",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+            "locator": "181–194,206"
+          },
+          {
+            "index": 1,
+            "text": "ม่านตามีสี",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Iris pigment unrelated",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+            "locator": "181–194,206"
+          },
+          {
+            "index": 2,
+            "text": "บริเวณ optic disc ไม่มี photoreceptor",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Optic disc lacks photoreceptors",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+            "locator": "181–194,206"
+          },
+          {
+            "index": 3,
+            "text": "เลนส์ไม่มีหลอดเลือด",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Lens avascularity unrelated",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+            "locator": "181–194,206"
+          },
+          {
+            "index": 4,
+            "text": "มี cone หนาแน่นที่สุด",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Fovea rather than optic disc high acuity",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+            "locator": "181–194,206"
+          }
+        ],
+        "scope": "CORE neural/sensory IPST ch18; optics supporting application",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; unrelated distractor exclusions are mechanistic reasoning; editorial topic mapping only."
+      },
+      {
+        "id": "Q014",
+        "prompt": "เมื่อส่องแสงเข้าตา รูม่านตาปกติเปลี่ยนอย่างไร",
+        "answer_index": 1,
+        "explanation": "pupillary light reflex ลดแสงที่เข้าสู่ตา",
+        "options": [
+          {
+            "index": 0,
+            "text": "เลนส์หลุด",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Lens remains attached",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+            "locator": "181–194,206"
+          },
+          {
+            "index": 1,
+            "text": "หดลง",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Circular iris contracts constricting pupil",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-3-central-control",
+            "locator": "pupillary reflex pathways"
+          },
+          {
+            "index": 2,
+            "text": "จอตาหนาขึ้นทันที",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "No acute retinal thickening mechanism",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+            "locator": "181–194,206"
+          },
+          {
+            "index": 3,
+            "text": "ขยายเสมอ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Dilation opposite bright-light reflex",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-3-central-control",
+            "locator": "pupillary reflex pathways"
+          },
+          {
+            "index": 4,
+            "text": "กระจกตาหดเป็นช่อง",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Pupil aperture in iris not cornea",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+            "locator": "181–194,206"
+          }
+        ],
+        "scope": "CORE neural/sensory IPST ch18; optics supporting application",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; unrelated distractor exclusions are mechanistic reasoning; editorial topic mapping only."
+      },
+      {
+        "id": "Q015",
+        "prompt": "ถ้ากระดูกหูชั้นกลางเคลื่อนผิดปกติ ผลโดยตรงคืออะไร",
+        "answer_index": 3,
+        "explanation": "ossicles ส่งแรงสั่นจากแก้วหูสู่หูชั้นใน",
+        "options": [
+          {
+            "index": 0,
+            "text": "เซลล์ cone ถูกทำลาย",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "No direct destruction of cones",
+            "source": "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation",
+            "locator": "44–45,57–61"
+          },
+          {
+            "index": 1,
+            "text": "การรับกลิ่นดีขึ้น",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "No direct olfactory enhancement",
+            "source": "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation",
+            "locator": "44–45,57–61"
+          },
+          {
+            "index": 2,
+            "text": "การได้ยินเพิ่มทุกความถี่",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "No obligatory hearing enhancement",
+            "source": "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation",
+            "locator": "44–45,57–61"
+          },
+          {
+            "index": 3,
+            "text": "ส่งแรงสั่นไป oval window ลดลง",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Impaired transmission reduces vibration at oval window",
+            "source": "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation",
+            "locator": "44–45,57–61"
+          },
+          {
+            "index": 4,
+            "text": "การสร้าง endolymph หยุดเสมอ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "No obligatory endolymph cessation",
+            "source": "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation",
+            "locator": "44–45,57–61"
+          }
+        ],
+        "scope": "CORE neural/sensory IPST ch18; optics supporting application",
+        "final_status": "PENDING",
+        "limits": "Abnormal movement is broad; clarify impaired transmission before closure."
+      },
+      {
+        "id": "Q016",
+        "prompt": "อวัยวะในหูชั้นในส่วนใดมี organ of Corti ซึ่งแปลงแรงสั่นเสียงเป็นสัญญาณประสาทผ่าน hair cell",
+        "answer_index": 3,
+        "explanation": "organ of Corti ใน cochlea มี hair cell",
+        "options": [
+          {
+            "index": 0,
+            "text": "Pinna เพียงอย่างเดียว",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Pinna outer ear",
+            "source": "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation",
+            "locator": "44–45,57–61"
+          },
+          {
+            "index": 1,
+            "text": "Cornea",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Cornea eye",
+            "source": "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation",
+            "locator": "44–45,57–61"
+          },
+          {
+            "index": 2,
+            "text": "Seminal vesicle",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Seminal vesicle reproductive",
+            "source": "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation",
+            "locator": "44–45,57–61"
+          },
+          {
+            "index": 3,
+            "text": "Cochlea",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Corti organ in cochlea",
+            "source": "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation",
+            "locator": "44–45,57–61"
+          },
+          {
+            "index": 4,
+            "text": "Eustachian tube",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Auditory tube middle ear connection",
+            "source": "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation",
+            "locator": "44–45,57–61"
+          }
+        ],
+        "scope": "CORE neural/sensory IPST ch18; optics supporting application",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; unrelated distractor exclusions are mechanistic reasoning; editorial topic mapping only."
+      },
+      {
+        "id": "Q017",
+        "prompt": "ท่อใดช่วยปรับความดันหูชั้นกลางกับคอหอย",
+        "answer_index": 2,
+        "explanation": "auditory tube เชื่อม middle ear กับ nasopharynx",
+        "options": [
+          {
+            "index": 0,
+            "text": "Cochlear duct",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Cochlear duct inner ear",
+            "source": "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation",
+            "locator": "44–45,57–61"
+          },
+          {
+            "index": 1,
+            "text": "Vas deferens",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Vas deferens sperm pathway",
+            "source": "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation",
+            "locator": "44–45,57–61"
+          },
+          {
+            "index": 2,
+            "text": "Eustachian tube",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Auditory tube connects middle ear to pharynx",
+            "source": "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation",
+            "locator": "44–45,57–61"
+          },
+          {
+            "index": 3,
+            "text": "Optic nerve",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Optic nerve visual signal",
+            "source": "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation",
+            "locator": "44–45,57–61"
+          },
+          {
+            "index": 4,
+            "text": "Ureter",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Ureter urine pathway",
+            "source": "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation",
+            "locator": "44–45,57–61"
+          }
+        ],
+        "scope": "CORE neural/sensory IPST ch18; optics supporting application",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; unrelated distractor exclusions are mechanistic reasoning; editorial topic mapping only."
+      },
+      {
+        "id": "Q018",
+        "prompt": "บริเวณใดของจอตาเหมาะแก่การมองรายละเอียดในแสงสว่าง",
+        "answer_index": 3,
+        "explanation": "fovea มี cone หนาแน่นและความละเอียดสูง",
+        "options": [
+          {
+            "index": 0,
+            "text": "Optic disc",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Disc lacks receptors",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+            "locator": "181–194,206"
+          },
+          {
+            "index": 1,
+            "text": "Iris",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Iris regulates aperture",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+            "locator": "181–194,206"
+          },
+          {
+            "index": 2,
+            "text": "Sclera",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Sclera outer coat",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+            "locator": "181–194,206"
+          },
+          {
+            "index": 3,
+            "text": "Fovea centralis",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Fovea greatest acuity",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+            "locator": "181–194,206"
+          },
+          {
+            "index": 4,
+            "text": "Choroid เพียงอย่างเดียว",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Choroid vascular support",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+            "locator": "181–194,206"
+          }
+        ],
+        "scope": "CORE neural/sensory IPST ch18; optics supporting application",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; unrelated distractor exclusions are mechanistic reasoning; editorial topic mapping only."
+      },
+      {
+        "id": "Q019",
+        "prompt": "สายตาสั้นทั่วไปที่แสงโฟกัสก่อนจอตา ใช้เลนส์แก้ชนิดใด",
+        "answer_index": 3,
+        "explanation": "เลนส์เว้ากระจายแสงให้โฟกัสเลื่อนไปด้านหลัง",
+        "options": [
+          {
+            "index": 0,
+            "text": "ปริซึมอย่างเดียว",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Prism alone not refractive correction",
+            "source": "https://openstax.org/books/college-physics-2e/pages/26-2-vision-correction",
+            "locator": "myopia correction"
+          },
+          {
+            "index": 1,
+            "text": "เลนส์นูน",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Convex converges wrong direction",
+            "source": "https://openstax.org/books/college-physics-2e/pages/26-2-vision-correction",
+            "locator": "myopia correction"
+          },
+          {
+            "index": 2,
+            "text": "กระจกนูน",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Mirror not corrective spectacle lens",
+            "source": "https://openstax.org/books/college-physics-2e/pages/26-2-vision-correction",
+            "locator": "myopia correction"
+          },
+          {
+            "index": 3,
+            "text": "เลนส์เว้า",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Concave lens diverges shifting focal plane back",
+            "source": "https://openstax.org/books/college-physics-2e/pages/26-2-vision-correction",
+            "locator": "myopia correction"
+          },
+          {
+            "index": 4,
+            "text": "แผ่นทึบ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Opaque plate blocks light",
+            "source": "https://openstax.org/books/college-physics-2e/pages/26-2-vision-correction",
+            "locator": "myopia correction"
+          }
+        ],
+        "scope": "CORE neural/sensory IPST ch18; optics supporting application",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; unrelated distractor exclusions are mechanistic reasoning; editorial topic mapping only."
+      },
+      {
+        "id": "Q020",
+        "prompt": "การแปลงพลังงานสิ่งเร้าเป็นการเปลี่ยนศักย์ไฟฟ้าที่ตัวรับเรียกว่าอะไร",
+        "answer_index": 0,
+        "explanation": "receptor เปลี่ยนสิ่งเร้าเป็นสัญญาณที่ระบบประสาทใช้ได้",
+        "options": [
+          {
+            "index": 0,
+            "text": "Sensory transduction",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Stimulus converted to membrane-potential response",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+            "locator": "40,58,64–65"
+          },
+          {
+            "index": 1,
+            "text": "Ovulation",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Ovulation oocyte release",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+            "locator": "40,58,64–65"
+          },
+          {
+            "index": 2,
+            "text": "Glycogenesis",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Glycogenesis glycogen storage",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+            "locator": "40,58,64–65"
+          },
+          {
+            "index": 3,
+            "text": "Filtration",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Filtration separation across barrier",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+            "locator": "40,58,64–65"
+          },
+          {
+            "index": 4,
+            "text": "Opsonization",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Opsonization tagging for phagocytosis",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+            "locator": "40,58,64–65"
+          }
+        ],
+        "scope": "CORE neural/sensory IPST ch18; optics supporting application",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; unrelated distractor exclusions are mechanistic reasoning; editorial topic mapping only."
+      },
+      {
+        "id": "Q021",
+        "prompt": "หลังมื้ออาหารที่มีแป้งมากในคนปกติ ฮอร์โมนใดเพิ่มการนำกลูโคสเข้าเซลล์กล้ามเนื้อและส่งเสริมสะสมไกลโคเจน",
+        "answer_index": 0,
+        "explanation": "อินซูลินจาก beta cell ส่งเสริมการใช้และเก็บกลูโคส",
+        "options": [
+          {
+            "index": 0,
+            "text": "Insulin",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Insulin promotes muscle glucose uptake and storage",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+            "locator": "45–67"
+          },
+          {
+            "index": 1,
+            "text": "Glucagon",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Glucagon promotes fasting liver output",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+            "locator": "45–67"
+          },
+          {
+            "index": 2,
+            "text": "ADH",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "ADH water balance",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+            "locator": "36–55,79–85"
+          },
+          {
+            "index": 3,
+            "text": "Melatonin",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Melatonin circadian regulation",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones",
+            "locator": "Table17.2; receptor classes"
+          },
+          {
+            "index": 4,
+            "text": "TSH",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "TSH thyroid hormone release",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+            "locator": "36–55,79–85"
+          }
+        ],
+        "scope": "CORE endocrine IPST ch20",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; unrelated distractor exclusions are mechanistic reasoning; editorial topic mapping only."
+      },
+      {
+        "id": "Q022",
+        "prompt": "อดอาหารระยะสั้น ระดับกลูโคสลดลง ฮอร์โมนใดกระตุ้นตับให้สลายไกลโคเจน",
+        "answer_index": 0,
+        "explanation": "glucagon ช่วยเพิ่มกลูโคสในเลือด",
+        "options": [
+          {
+            "index": 0,
+            "text": "Glucagon",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Glucagon stimulates hepatic glycogen breakdown",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+            "locator": "45–67"
+          },
+          {
+            "index": 1,
+            "text": "Oxytocin",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Oxytocin contraction/milk ejection",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+            "locator": "36–55,79–85"
+          },
+          {
+            "index": 2,
+            "text": "Insulin",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Insulin promotes uptake and storage",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+            "locator": "45–67"
+          },
+          {
+            "index": 3,
+            "text": "Calcitonin",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Calcitonin calcium regulation",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands",
+            "locator": "31–38"
+          },
+          {
+            "index": 4,
+            "text": "Prolactin",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Prolactin milk production",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+            "locator": "36–55,79–85"
+          }
+        ],
+        "scope": "CORE endocrine IPST ch20",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; unrelated distractor exclusions are mechanistic reasoning; editorial topic mapping only."
+      },
+      {
+        "id": "Q023",
+        "prompt": "ถ้า T3/T4 ต่ำจากความผิดปกติที่ต่อมไทรอยด์ โดยแกนควบคุมอื่นปกติ TSH มีแนวโน้มอย่างไร",
+        "answer_index": 0,
+        "explanation": "negative feedback ลดลงทำให้ TSH เพิ่ม",
+        "options": [
+          {
+            "index": 0,
+            "text": "สูงขึ้น",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Low thyroid hormone feedback raises TSH with intact axis",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland",
+            "locator": "50–51 text"
+          },
+          {
+            "index": 1,
+            "text": "กลายเป็น ADH",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "TSH does not become ADH",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland",
+            "locator": "50–51 text"
+          },
+          {
+            "index": 2,
+            "text": "ไม่เปลี่ยนเพราะไม่มี feedback",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Axis has feedback",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland",
+            "locator": "50–51 text"
+          },
+          {
+            "index": 3,
+            "text": "หยุดสร้างทั้งหมด",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Primary thyroid defect does not stop TSH synthesis",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland",
+            "locator": "50–51 text"
+          },
+          {
+            "index": 4,
+            "text": "ต่ำลงเสมอ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "TSH tends to rise not fall",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland",
+            "locator": "50–51 text"
+          }
+        ],
+        "scope": "CORE endocrine IPST ch20",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; unrelated distractor exclusions are mechanistic reasoning; editorial topic mapping only."
+      },
+      {
+        "id": "Q024",
+        "prompt": "ข้อใดแยกแหล่งสร้าง ADH กับแหล่งหลั่งเข้าสู่เลือดได้ถูกต้อง",
+        "answer_index": 0,
+        "explanation": "ADH สังเคราะห์ในเซลล์ประสาท hypothalamus",
+        "options": [
+          {
+            "index": 0,
+            "text": "Hypothalamus สร้าง posterior pituitary หลั่ง",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Hypothalamic synthesis posterior pituitary release",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+            "locator": "36–55,79–85"
+          },
+          {
+            "index": 1,
+            "text": "Thyroid สร้าง ต่อมหมวกไตหลั่ง",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Thyroid/adrenal not pair",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+            "locator": "36–55,79–85"
+          },
+          {
+            "index": 2,
+            "text": "ไตสร้าง hypothalamus หลั่ง",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Kidney target not source",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+            "locator": "36–55,79–85"
+          },
+          {
+            "index": 3,
+            "text": "Anterior pituitary สร้าง ไตหลั่ง",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Anterior pituitary not synthesis and kidney not release",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+            "locator": "36–55,79–85"
+          },
+          {
+            "index": 4,
+            "text": "ตับสร้าง ตับอ่อนหลั่ง",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Liver/pancreas not pair",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+            "locator": "36–55,79–85"
+          }
+        ],
+        "scope": "CORE endocrine IPST ch20",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; unrelated distractor exclusions are mechanistic reasoning; editorial topic mapping only."
+      },
+      {
+        "id": "Q025",
+        "prompt": "ACTH ออกฤทธิ์หลักต่อโครงสร้างใดเพื่อกระตุ้น cortisol",
+        "answer_index": 2,
+        "explanation": "แกน HPA ใช้ ACTH กระตุ้น adrenal cortex",
+        "options": [
+          {
+            "index": 0,
+            "text": "Pancreatic beta cell",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Beta cells insulin",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+            "locator": "45–67"
+          },
+          {
+            "index": 1,
+            "text": "Thyroid follicle",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Thyroid follicles TSH target",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+            "locator": "36–55,79–85"
+          },
+          {
+            "index": 2,
+            "text": "Adrenal cortex",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "ACTH stimulates adrenal cortical cortisol",
+            "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK557556/",
+            "locator": "123–124"
+          },
+          {
+            "index": 3,
+            "text": "Parathyroid",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Parathyroid calcium regulation",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands",
+            "locator": "31–38"
+          },
+          {
+            "index": 4,
+            "text": "Adrenal medulla",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Medulla catecholamines not cortisol",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones",
+            "locator": "Table17.2; receptor classes"
+          }
+        ],
+        "scope": "CORE endocrine IPST ch20",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; unrelated distractor exclusions are mechanistic reasoning; editorial topic mapping only."
+      },
+      {
+        "id": "Q026",
+        "prompt": "ฮอร์โมน steroid โดยทั่วไปจับตัวรับตำแหน่งใด",
+        "answer_index": 0,
+        "explanation": "สเตียรอยด์ผ่านเยื่อและจับ intracellular receptor",
+        "options": [
+          {
+            "index": 0,
+            "text": "ภายในเซลล์",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Classical steroid receptors intracellular",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones",
+            "locator": "Table17.2; receptor classes"
+          },
+          {
+            "index": 1,
+            "text": "ใน lumen ไตเท่านั้น",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Renal lumen not general receptor site",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones",
+            "locator": "Table17.2; receptor classes"
+          },
+          {
+            "index": 2,
+            "text": "ในน้ำดี",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Bile not receptor site",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones",
+            "locator": "Table17.2; receptor classes"
+          },
+          {
+            "index": 3,
+            "text": "บนเม็ดเลือดแดงเท่านั้น",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Not restricted to erythrocytes",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones",
+            "locator": "Table17.2; receptor classes"
+          },
+          {
+            "index": 4,
+            "text": "ภายนอกผิวหนัง",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "External skin not receptor site",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones",
+            "locator": "Table17.2; receptor classes"
+          }
+        ],
+        "scope": "CORE endocrine IPST ch20",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; unrelated distractor exclusions are mechanistic reasoning; editorial topic mapping only."
+      },
+      {
+        "id": "Q027",
+        "prompt": "เมื่อ Ca²⁺ ในเลือดลดลง ฮอร์โมนใดมีแนวโน้มสูงขึ้น",
+        "answer_index": 0,
+        "explanation": "PTH ช่วยเพิ่มแคลเซียมในเลือดผ่านกระดูก ไต และ calcitriol",
+        "options": [
+          {
+            "index": 0,
+            "text": "PTH",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Low calcium stimulates PTH",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands",
+            "locator": "31–38"
+          },
+          {
+            "index": 1,
+            "text": "Insulin",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Insulin glucose",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+            "locator": "45–67"
+          },
+          {
+            "index": 2,
+            "text": "LH",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "LH gonadal function",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+            "locator": "36–55,79–85"
+          },
+          {
+            "index": 3,
+            "text": "ADH",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "ADH water",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+            "locator": "36–55,79–85"
+          },
+          {
+            "index": 4,
+            "text": "Gastrin",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Gastrin gastric secretion",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones",
+            "locator": "Table17.2; receptor classes"
+          }
+        ],
+        "scope": "CORE endocrine IPST ch20",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; unrelated distractor exclusions are mechanistic reasoning; editorial topic mapping only."
+      }
+    ],
+    "new_verified": 21,
+    "new_reviewed": 22,
+    "cumulative_verified": 60,
+    "remaining": 120
+  },
+  "visual": {
+    "rows": [
+      {
+        "id": "n8",
+        "source": "terminal",
+        "target": "calcium",
+        "label": "เปิดช่อง Ca²⁺",
+        "description": "depolarization เปิด voltage-gated Ca2+ channel",
+        "view": "synapse",
+        "path": "M204 112 Q110 146 101 230",
+        "marker_end": "url(#arr)",
+        "dash": "9 4",
+        "semantic": "CAUSAL",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+        "locator": "Figure12.27",
+        "observation": "AP arrival opens membrane Ca channel",
+        "screenshot": "n8_review.png",
+        "scope": "CORE ch18 functional schematic only; not physical anatomical nerve trajectory",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION"
+      },
+      {
+        "id": "n9",
+        "source": "calcium",
+        "target": "vesicle",
+        "label": "กระตุ้น vesicle fusion",
+        "description": "Ca²⁺ ไหลผ่านช่องเข้าสู่ cytosol ของปลายแอกซอน แล้วกระตุ้น vesicle ให้หลอมรวมกับเยื่อหุ้มเซลล์ ไม่ใช่ Ca²⁺ ไหลเข้า vesicle",
+        "view": "synapse",
+        "path": "M123 254 H232",
+        "marker_end": "url(#arr)",
+        "dash": "9 4",
+        "semantic": "CAUSAL",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+        "locator": "Figure12.27",
+        "observation": "Ca entry into cytosol triggers fusion; dashed causal arrow, corrected label/detail",
+        "screenshot": "n9_review.png",
+        "scope": "CORE ch18 functional schematic only; not physical anatomical nerve trajectory",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION"
+      },
+      {
+        "id": "n19",
+        "source": "sym",
+        "target": "hearttarget",
+        "label": "อัตรา ↑",
+        "description": "เพิ่มอัตราและแรงบีบหัวใจ",
+        "view": "autonomic",
+        "path": "M70 136 V238 H184",
+        "marker_end": "url(#arr)",
+        "dash": "9 4",
+        "semantic": "CAUSAL",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+        "locator": "67–78,177",
+        "observation": "Sym to heart: rate and force rise",
+        "screenshot": "n19_review.png",
+        "scope": "CORE ch18 functional schematic only; not physical anatomical nerve trajectory",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION"
+      },
+      {
+        "id": "n20",
+        "source": "para",
+        "target": "hearttarget",
+        "label": "อัตรา ↓",
+        "description": "ลดอัตราหัวใจ",
+        "view": "autonomic",
+        "path": "M430 136 V238 H316",
+        "marker_end": "url(#arr)",
+        "dash": "9 4",
+        "semantic": "CAUSAL",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+        "locator": "73–78",
+        "observation": "Para to heart: rate decreases",
+        "screenshot": "n20_review.png",
+        "scope": "CORE ch18 functional schematic only; not physical anatomical nerve trajectory",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION"
+      },
+      {
+        "id": "n21",
+        "source": "sym",
+        "target": "gut",
+        "label": "การเคลื่อนไหว ↓",
+        "description": "ลดการเคลื่อนไหวทางเดินอาหารโดยทั่วไป",
+        "view": "autonomic",
+        "path": "M130 136 V492 H184",
+        "marker_end": "url(#arr)",
+        "dash": "9 4",
+        "semantic": "CAUSAL",
+        "source_reference": "https://www.ncbi.nlm.nih.gov/books/NBK539845/",
+        "locator": "GI peristalsis",
+        "observation": "Sym to gut: general decrease",
+        "screenshot": "n21_review.png",
+        "scope": "CORE ch18 functional schematic only; not physical anatomical nerve trajectory",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION"
+      },
+      {
+        "id": "n22",
+        "source": "para",
+        "target": "gut",
+        "label": "การเคลื่อนไหว ↑",
+        "description": "เพิ่มการเคลื่อนไหวโดยทั่วไป",
+        "view": "autonomic",
+        "path": "M370 136 V492 H316",
+        "marker_end": "url(#arr)",
+        "dash": "9 4",
+        "semantic": "CAUSAL",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-3-central-control",
+        "locator": "vagal digestive function",
+        "observation": "Para to gut: general increase",
+        "screenshot": "n22_review.png",
+        "scope": "CORE ch18 functional schematic only; not physical anatomical nerve trajectory",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION"
+      },
+      {
+        "id": "n23",
+        "source": "sym",
+        "target": "pupil",
+        "label": "ขยาย",
+        "description": "กล้ามเนื้อ radial หดตัว",
+        "view": "autonomic",
+        "path": "M100 136 V365 H184",
+        "marker_end": "url(#arr)",
+        "dash": "9 4",
+        "semantic": "CAUSAL",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-2-autonomic-reflexes-and-homeostasis",
+        "locator": "pupillary control",
+        "observation": "Radial iris contraction dilates pupil",
+        "screenshot": "n23_review.png",
+        "scope": "CORE ch18 functional schematic only; not physical anatomical nerve trajectory",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION"
+      },
+      {
+        "id": "n24",
+        "source": "para",
+        "target": "pupil",
+        "label": "หด",
+        "description": "กล้ามเนื้อ circular หดตัว",
+        "view": "autonomic",
+        "path": "M400 136 V365 H316",
+        "marker_end": "url(#arr)",
+        "dash": "9 4",
+        "semantic": "CAUSAL",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-2-autonomic-reflexes-and-homeostasis",
+        "locator": "88–93",
+        "observation": "Circular iris contraction constricts pupil",
+        "screenshot": "n24_review.png",
+        "scope": "CORE ch18 functional schematic only; not physical anatomical nerve trajectory",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION"
+      },
+      {
+        "id": "n1",
+        "source": "stim",
+        "target": "sensory",
+        "label": "แปลงสิ่งเร้าเป็นสัญญาณ",
+        "description": "ตัวรับแปลงสิ่งเร้าเป็น graded potential; หากเป็นปลายประสาทเองจะเกิดสัญญาณในเซลล์นั้น หากเป็นเซลล์รับความรู้สึกแยกจะสื่อสารกับ sensory neuron",
+        "view": "reflex",
+        "path": "M250 119 V139",
+        "marker_end": "url(#arr)",
+        "dash": null,
+        "semantic": "TRANSDUCTION",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+        "locator": "40; receptor types",
+        "observation": "Receptor may be neuron ending or separate cell, detail qualifies",
+        "screenshot": "n1_review.png",
+        "scope": "CORE ch18 functional schematic only; not physical anatomical nerve trajectory",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION"
+      },
+      {
+        "id": "n2",
+        "source": "sensory",
+        "target": "inter",
+        "label": "ส่งต่อในวงจรรีเฟล็กซ์",
+        "description": "ใน withdrawal reflex ใยรับความรู้สึกเข้าสู่ไขสันหลังทาง dorsal root แล้วส่งสัญญาณผ่าน synapse ให้ interneuron",
+        "view": "reflex",
+        "path": "M250 193 V253",
+        "marker_end": "url(#arr)",
+        "dash": null,
+        "semantic": "NEURAL",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses",
+        "locator": "102–104",
+        "observation": "Afferent enters cord schematic, synapses with interneuron",
+        "screenshot": "n2_review.png",
+        "scope": "CORE ch18 functional schematic only; not physical anatomical nerve trajectory",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION"
+      }
+    ],
+    "new_verified": 10,
+    "cumulative_verified": 28,
+    "remaining_final": 86,
+    "screened": 114
+  },
+  "queue": {
+    "rows": [
+      {
+        "id": "e124",
+        "source_id": "tsh",
+        "target_id": "memrec",
+        "label": "ตัวรับเยื่อหุ้ม",
+        "description": "TSH จับตัวรับบนเซลล์ follicular",
+        "source": "https://www.ncbi.nlm.nih.gov/books/NBK28/",
+        "locator": "TSH receptor basal surface",
+        "finding": "TSHR cell-surface GPCR on follicular cells",
+        "scope": "SUPPORT receptor specificity; CORE hormone target concept ch20/17",
+        "status": "KEY_POINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "e125",
+        "source_id": "acth",
+        "target_id": "memrec",
+        "label": "ตัวรับเยื่อหุ้ม",
+        "description": "ACTH จับตัวรับบนเซลล์ adrenal cortex",
+        "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK557556/",
+        "locator": "123–124",
+        "finding": "ACTH binds cortical membrane GPCR",
+        "scope": "SUPPORT receptor specificity; CORE hormone target concept ch20/17",
+        "status": "KEY_POINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "e126",
+        "source_id": "gh",
+        "target_id": "memrec",
+        "label": "ตัวรับเยื่อหุ้ม",
+        "description": "GH จับตัวรับโปรตีนบนเยื่อหุ้ม",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4075164/",
+        "locator": "GH receptor section",
+        "finding": "GH binds transmembrane cytokine receptor",
+        "scope": "SUPPORT receptor specificity; CORE hormone target concept ch20/17",
+        "status": "KEY_POINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "e132",
+        "source_id": "progesterone",
+        "target_id": "intrarec",
+        "label": "ตัวรับภายใน",
+        "description": "Progesterone ออกฤทธิ์หลักผ่านตัวรับภายในเซลล์เป้าหมายและควบคุมการแสดงออกของยีน",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones",
+        "locator": "Table17.2; intracellular receptors",
+        "finding": "Classical progesterone nuclear receptor",
+        "scope": "SUPPORT receptor specificity; CORE hormone target concept ch20/17",
+        "status": "KEY_POINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "e133",
+        "source_id": "calcitriol",
+        "target_id": "intrarec",
+        "label": "ตัวรับภายใน",
+        "description": "Calcitriol ออกฤทธิ์หลักผ่านตัวรับภายในเซลล์เป้าหมายและควบคุมการแสดงออกของยีน",
+        "source": "https://www.ncbi.nlm.nih.gov/mesh/68018167",
+        "locator": "definition",
+        "finding": "Calcitriol binds VDR regulating transcription",
+        "scope": "SUPPORT receptor specificity; CORE hormone target concept ch20/17",
+        "status": "KEY_POINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "e135",
+        "source_id": "adh",
+        "target_id": "memrec",
+        "label": "ตัวรับเยื่อหุ้ม",
+        "description": "ADH จับ V2 receptor บนเซลล์ท่อรวม",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4520882/",
+        "locator": "short-term regulation",
+        "finding": "ADH binds basolateral V2R collecting duct",
+        "scope": "SUPPORT receptor specificity; CORE hormone target concept ch20/17",
+        "status": "KEY_POINT_SUPPORTED",
+        "final_status": "PENDING"
+      }
+    ],
+    "new_unique": 6,
+    "cumulative_unique": 34,
+    "remaining_without_keypoint_review": 332,
+    "final_pending": 366
+  },
+  "simulation": {
+    "rows": [
+      {
+        "id": 10,
+        "title": "Menstrual cycle",
+        "states": 28,
+        "ui_pass": 28,
+        "visual_states": 5,
+        "source": "https://www.ncbi.nlm.nih.gov/books/NBK279054/",
+        "locator": "96–98,105",
+        "finding": "FSH rises days24–28 with progesterone decline; five screenshots inspected. Relative Gaussian illustrative model, no clinical data or personal timing prediction.",
+        "final_status": "VERIFIED_QUALITATIVE_MODEL"
+      },
+      {
+        "id": 8,
+        "title": "Digestive enzymes",
+        "states": 23643,
+        "calculation_mismatches": 0,
+        "ui_pass": 9,
+        "visual_states": 9,
+        "source": "https://openstax.org/books/biology-2e/pages/6-5-enzymes",
+        "additional": [
+          "https://openstax.org/books/biology-ap-courses/pages/6-5-enzymes",
+          "https://pubs.rsc.org/en/content/articlehtml/2014/fo/c3fo60702j",
+          "https://iubmb.onlinelibrary.wiley.com/doi/10.1002/bmb.21825"
+        ],
+        "locator": "pH and temperature; enzyme specific optima",
+        "finding": "All discrete calc combinations compared to independent Python; nine actual representative UI states visually inspected. Model scores not empirical activity, illustrative optima and no time-dependent irreversible denaturation.",
+        "final_status": "VERIFIED_QUALITATIVE_MODEL"
+      }
+    ],
+    "new_verified": 2,
+    "cumulative_verified": 12,
+    "remaining": 0,
+    "scope": "Educational qualitative/formula validation only"
+  },
+  "curriculum": {
+    "blueprint": "https://mytcas.com/blueprint/a-level-66-bio/",
+    "ipst": [
+      "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/"
+    ],
+    "scope": "Official headings reopened; ch13 digestion ch18 neural/sensory ch20 endocrine ch21 reproduction. Editorial mapping; full item-level and textbook review incomplete."
+  },
+  "qa": {
+    "run37": {
+      "id": 49568726948,
+      "job": 152628050832,
+      "conclusion": "failure",
+      "cause": "Screenshot of hidden #atlas in Simulation mode timed out; log inspected; QA-only fix restores Explore mode."
+    },
+    "run38": {
+      "id": 49569198237,
+      "job": 152629749075,
+      "commit": "6c3cad288e75de48169ae12cca86276ff5b31a81",
+      "conclusion": "success",
+      "static": "24/24",
+      "closure": "31/31",
+      "semantic": "133/133",
+      "browser": "2062/2062",
+      "learning": "53/53",
+      "native": "10/10",
+      "cycle_ui": "28/28",
+      "enzyme_grid": "23643/23643",
+      "enzyme_ui": "9/9",
+      "full_exam": "PASS",
+      "artifact": 16895196829
+    }
+  },
+  "package": {
+    "outer_sha256": "2034268a07ac348f4099dd6660fb02a0adb11b8a9a35058bd5b23b4fbf230f36",
+    "web_sha256": "9a417de3a2824def92fbd8d873c8456f78577ef1c5d0eb91bada2a8e4a787132",
+    "source_sha256": "c88f2f4f287fc03561ad239034872601fd9ec02bd5284112b120b9478453d0cf",
+    "web_files": 5,
+    "source_files": 75,
+    "crc": "PASS",
+    "web_source_byte_match": true,
+    "local_html_byte_match": true,
+    "limits": "Artifact predates docs-only checkpoint."
+  },
+  "local_evidence": {
+    "file": "RC32-batch37-evidence.zip",
+    "sha256": "cd882c58664f2259d327c8dc29cced8b5b225eff7e5a359c767cc78de1dac9c5",
+    "entries": 47,
+    "crc": "PASS",
+    "scope": "Local screenshots, scripts/results and CI result JSON; separate attachment"
+  },
+  "followup": [
+    {
+      "id": "Q015",
+      "status": "OPEN_EDITORIAL",
+      "finding": "Abnormal ossicle movement broad; narrow to impaired vibration transmission."
+    },
+    {
+      "id": "n6",
+      "status": "PENDING",
+      "finding": "Axon initial segment geometry unresolved."
+    }
+  ]
 }
