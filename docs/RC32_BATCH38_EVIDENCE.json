@@ -19,7 +19,7 @@
   "changes": [
     {
       "id": "Q015",
-      "status": "PENDING_CI",
+      "status": "FIXED_RUN39_VERIFIED",
       "source": "https://www.nidcd.nih.gov/health/otosclerosis",
       "additional": "https://www.ncbi.nlm.nih.gov/books/NBK562205/",
       "patches": [
@@ -35,7 +35,7 @@
     },
     {
       "id": "n6",
-      "status": "PENDING_CI",
+      "status": "FIXED_RUN39_VERIFIED",
       "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
       "local": {
         "segment": "M250 264 V288",
@@ -44,6 +44,1075 @@
         "semantic": "CAUSAL",
         "screenshot": "n6.png"
       }
+    }
+  ],
+  "exam": {
+    "rows": [
+      {
+        "id": "Q015",
+        "prompt": "ถ้ากระดูกโกลน (stapes) ยึดติดจนสั่นได้น้อยลง ผลโดยตรงที่คาดคืออะไร",
+        "answer_index": 3,
+        "explanation": "กระดูกหูส่งแรงสั่นจากแก้วหูผ่าน stapes ไปยัง oval window; เมื่อ stapes ยึดติด การส่งแรงสั่นเข้าสู่หูชั้นในจึงลดลง",
+        "options": [
+          {
+            "index": 0,
+            "text": "เซลล์ cone ถูกทำลาย",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://www.ncbi.nlm.nih.gov/books/NBK562205/",
+            "locator": "Continuing Education Activity: fixation impairs sound transmission",
+            "rationale": "Retinal cones are not directly destroyed by stapes fixation."
+          },
+          {
+            "index": 1,
+            "text": "การรับกลิ่นดีขึ้น",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://www.ncbi.nlm.nih.gov/books/NBK562205/",
+            "locator": "Continuing Education Activity: fixation impairs sound transmission",
+            "rationale": "No direct improvement in olfaction follows reduced stapes mobility."
+          },
+          {
+            "index": 2,
+            "text": "การได้ยินเพิ่มทุกความถี่",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://www.ncbi.nlm.nih.gov/books/NBK562205/",
+            "locator": "Continuing Education Activity: fixation impairs sound transmission",
+            "rationale": "Impaired sound conduction does not improve hearing at every frequency."
+          },
+          {
+            "index": 3,
+            "text": "ส่งแรงสั่นไป oval window ลดลง",
+            "verdict": "KEY_SUPPORTED",
+            "source": "https://www.ncbi.nlm.nih.gov/books/NBK562205/",
+            "locator": "Continuing Education Activity: fixation impairs sound transmission",
+            "rationale": "Fixation reduces mechanical vibration transmission into the oval window and cochlea."
+          },
+          {
+            "index": 4,
+            "text": "การสร้าง endolymph หยุดเสมอ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://www.ncbi.nlm.nih.gov/books/NBK562205/",
+            "locator": "Continuing Education Activity: fixation impairs sound transmission",
+            "rationale": "No obligatory cessation of endolymph production follows middle-ear fixation."
+          }
+        ],
+        "scope": "CORE: auditory mechanics; fixation as application, IPST ch18",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; exclusion of unrelated distractors is mechanistic inference, not direct experimental proof of every false alternative."
+      },
+      {
+        "id": "Q029",
+        "prompt": "ฮอร์โมนใดส่งเสริมการสร้างน้ำนมโดยตรง",
+        "answer_index": 3,
+        "explanation": "prolactin ส่งเสริมการสร้าง ส่วน oxytocin ขับน้ำนม",
+        "options": [
+          {
+            "index": 0,
+            "text": "Calcitonin",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology/pages/17-2-hormones",
+            "locator": "Table 17.2; hormone principal effects",
+            "rationale": "Calcitonin regulates plasma calcium."
+          },
+          {
+            "index": 1,
+            "text": "TSH",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology/pages/17-2-hormones",
+            "locator": "Table 17.2; hormone principal effects",
+            "rationale": "TSH stimulates thyroid hormone secretion."
+          },
+          {
+            "index": 2,
+            "text": "Oxytocin",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+            "locator": "103–105; prolactin and milk ejection",
+            "rationale": "Oxytocin drives milk ejection rather than directly producing milk."
+          },
+          {
+            "index": 3,
+            "text": "Prolactin",
+            "verdict": "KEY_SUPPORTED",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+            "locator": "103–105; prolactin and milk ejection",
+            "rationale": "Prolactin stimulates milk production in mammary glands."
+          },
+          {
+            "index": 4,
+            "text": "Glucagon",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology/pages/17-2-hormones",
+            "locator": "Table 17.2; hormone principal effects",
+            "rationale": "Glucagon raises blood glucose."
+          }
+        ],
+        "scope": "CORE: hormone actions, IPST ch20/21",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; exclusion of unrelated distractors is mechanistic inference, not direct experimental proof of every false alternative."
+      },
+      {
+        "id": "Q030",
+        "prompt": "การยืดปากมดลูก → oxytocin → มดลูกหดตัวเพิ่ม เป็น feedback ชนิดใด",
+        "answer_index": 2,
+        "explanation": "การตอบสนองขยายสิ่งเร้าจนสิ้นสุดการคลอด",
+        "options": [
+          {
+            "index": 0,
+            "text": "การกรอง",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-5-homeostasis",
+            "locator": "Positive feedback, childbirth",
+            "rationale": "Filtration does not classify a stimulus-response loop."
+          },
+          {
+            "index": 1,
+            "text": "การแพร่แบบอำนวย",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-5-homeostasis",
+            "locator": "Positive feedback, childbirth",
+            "rationale": "Facilitated diffusion is a membrane transport mechanism."
+          },
+          {
+            "index": 2,
+            "text": "Positive feedback",
+            "verdict": "KEY_SUPPORTED",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-5-homeostasis",
+            "locator": "Positive feedback, childbirth",
+            "rationale": "Oxytocin-driven contraction increases cervical stretch and reinforces the stimulus until delivery."
+          },
+          {
+            "index": 3,
+            "text": "Negative feedback",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-5-homeostasis",
+            "locator": "Positive feedback, childbirth",
+            "rationale": "Negative feedback opposes the initial change, not amplifies it."
+          },
+          {
+            "index": 4,
+            "text": "ไม่มี feedback",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-5-homeostasis",
+            "locator": "Positive feedback, childbirth",
+            "rationale": "The described self-amplifying loop is feedback."
+          }
+        ],
+        "scope": "CORE: positive feedback, IPST ch20/21",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; exclusion of unrelated distractors is mechanistic inference, not direct experimental proof of every false alternative."
+      },
+      {
+        "id": "Q031",
+        "prompt": "ในไตปกติ สารใดผ่านตัวกรองโกลเมอรูลัสได้น้อยมากเมื่อเทียบกับกลูโคส",
+        "answer_index": 3,
+        "explanation": "filtration barrier จำกัดโปรตีนขนาดใหญ่",
+        "options": [
+          {
+            "index": 0,
+            "text": "Urea",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+            "locator": "Table 25.5, 41–53, 65–85",
+            "rationale": "Urea is a small filtered solute."
+          },
+          {
+            "index": 1,
+            "text": "กลูโคส",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+            "locator": "Table 25.5, 41–53, 65–85",
+            "rationale": "Glucose crosses the filter in normal physiology."
+          },
+          {
+            "index": 2,
+            "text": "น้ำ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+            "locator": "Table 25.5, 41–53, 65–85",
+            "rationale": "Water is filtered into Bowman space."
+          },
+          {
+            "index": 3,
+            "text": "Albumin",
+            "verdict": "KEY_SUPPORTED",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
+            "locator": "69–73; filtration barrier and size",
+            "rationale": "Albumin is substantially restricted compared with glucose; not a claim of absolute zero filtration."
+          },
+          {
+            "index": 4,
+            "text": "Na⁺",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+            "locator": "Table 25.5, 41–53, 65–85",
+            "rationale": "Sodium ions are small filtered solutes."
+          }
+        ],
+        "scope": "CORE: filtration; IPST ch17",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; exclusion of unrelated distractors is mechanistic inference, not direct experimental proof of every false alternative."
+      },
+      {
+        "id": "Q032",
+        "prompt": "กลูโคสที่ถูกกรองในไตคนปกติถูกดูดกลับเกือบทั้งหมดที่ใด",
+        "answer_index": 4,
+        "explanation": "proximal tubule ดูดกลับกลูโคสโดยอาศัย transporter",
+        "options": [
+          {
+            "index": 0,
+            "text": "Bowman capsule",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+            "locator": "Table 25.5, 41–53, 65–85",
+            "rationale": "Bowman capsule receives filtrate, rather than being the main site of glucose recovery."
+          },
+          {
+            "index": 1,
+            "text": "Bladder",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport",
+            "locator": "33–37; urethra, ureter sections",
+            "rationale": "Bladder stores urine."
+          },
+          {
+            "index": 2,
+            "text": "Ureter",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-diversion",
+            "locator": "Ureteral stent paragraph; kidney-to-bladder flow",
+            "rationale": "Ureter transports urine."
+          },
+          {
+            "index": 3,
+            "text": "Renal pelvis",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-diversion",
+            "locator": "Ureteral stent paragraph; kidney-to-bladder flow",
+            "rationale": "Renal pelvis collects urine."
+          },
+          {
+            "index": 4,
+            "text": "PCT",
+            "verdict": "KEY_SUPPORTED",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+            "locator": "Table 25.5, 41–53, 65–85",
+            "rationale": "PCT recovers almost all filtered glucose under normal conditions."
+          }
+        ],
+        "scope": "CORE: nephron reabsorption; IPST ch17",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; exclusion of unrelated distractors is mechanistic inference, not direct experimental proof of every false alternative."
+      },
+      {
+        "id": "Q034",
+        "prompt": "thick ascending limb ช่วยสร้าง medullary gradient อย่างไร",
+        "answer_index": 1,
+        "explanation": "การแยกเกลือออกจากน้ำสร้าง gradient",
+        "options": [
+          {
+            "index": 0,
+            "text": "ขับน้ำเข้าเลือดที่กระเพาะ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+            "locator": "114–116",
+            "rationale": "The stomach is not part of this nephron mechanism."
+          },
+          {
+            "index": 1,
+            "text": "ขน NaCl ออกและน้ำผ่านได้น้อย",
+            "verdict": "KEY_SUPPORTED",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+            "locator": "114–116",
+            "rationale": "Thick ascending limb actively recovers NaCl and is essentially water-impermeable, contributing to medullary gradient."
+          },
+          {
+            "index": 2,
+            "text": "ขนแต่น้ำออก",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+            "locator": "114–116",
+            "rationale": "Water-only removal is not the thick ascending limb function."
+          },
+          {
+            "index": 3,
+            "text": "สร้างโปรตีนพลาสมา",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+            "locator": "114–116",
+            "rationale": "Plasma protein synthesis is not its function."
+          },
+          {
+            "index": 4,
+            "text": "กรองเม็ดเลือดแดง",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
+            "locator": "69–73; filtration barrier and size",
+            "rationale": "Glomerular filtration, not this limb, handles plasma filtration; erythrocytes are normally retained."
+          }
+        ],
+        "scope": "CORE loop of Henle; countercurrent transport details SUPPORT; IPST ch17",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; exclusion of unrelated distractors is mechanistic inference, not direct experimental proof of every false alternative."
+      },
+      {
+        "id": "Q035",
+        "prompt": "เมื่อ ADH สูงขึ้นในคนที่ไตตอบสนองปกติและปัจจัยอื่นคงที่ ปัสสาวะมีแนวโน้มอย่างไร",
+        "answer_index": 1,
+        "explanation": "ADH เพิ่ม permeability ต่อน้ำใน collecting duct",
+        "options": [
+          {
+            "index": 0,
+            "text": "ทั้งสองลดเสมอ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+            "locator": "146–149",
+            "rationale": "Urine volume and concentration do not both decline with increased ADH under the premise."
+          },
+          {
+            "index": 1,
+            "text": "ปริมาตรลด ความเข้มข้นเพิ่ม",
+            "verdict": "KEY_SUPPORTED",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+            "locator": "146–149",
+            "rationale": "Volume falls and concentration rises as water reabsorption increases."
+          },
+          {
+            "index": 2,
+            "text": "ไม่มีการเปลี่ยนแปลง",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+            "locator": "146–149",
+            "rationale": "A responsive kidney changes water handling."
+          },
+          {
+            "index": 3,
+            "text": "ปริมาตรเพิ่ม ความเข้มข้นลด",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+            "locator": "146–149",
+            "rationale": "Volume rise and concentration fall is the opposite expected trend."
+          },
+          {
+            "index": 4,
+            "text": "ทั้งสองเพิ่มเสมอ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+            "locator": "146–149",
+            "rationale": "Both do not necessarily rise; expected volume falls."
+          }
+        ],
+        "scope": "CORE ADH feedback; IPST ch17/20",
+        "final_status": "PENDING_EDITORIAL",
+        "limits": "The key is physiologically correct; stem should name both volume and concentration explicitly before final closure."
+      },
+      {
+        "id": "Q036",
+        "prompt": "ยาเคลื่อนจากเลือดฝอยรอบท่อหน่วยไตเข้าสู่ช่องภายในท่อหน่วยไต (renal tubule lumen) เป็นกระบวนการใด",
+        "answer_index": 2,
+        "explanation": "Tubular secretion คือการเคลื่อนสารจากเลือดฝอยรอบท่อหน่วยไตเข้าสู่ช่องภายในท่อหน่วยไต ไม่ใช่ท่อไต (ureter)",
+        "options": [
+          {
+            "index": 0,
+            "text": "Tubular reabsorption",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+            "locator": "Table 25.5, 41–53, 65–85",
+            "rationale": "Reabsorption goes from tubule lumen toward blood."
+          },
+          {
+            "index": 1,
+            "text": "Osmoregulation ของเหงือก",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+            "locator": "Table 25.5, 41–53, 65–85",
+            "rationale": "Gill osmoregulation is not this renal process."
+          },
+          {
+            "index": 2,
+            "text": "Tubular secretion",
+            "verdict": "KEY_SUPPORTED",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+            "locator": "Table 25.5, 41–53, 65–85",
+            "rationale": "Transfer from blood to tubule lumen is tubular secretion; some drugs use this pathway."
+          },
+          {
+            "index": 3,
+            "text": "Ventilation",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+            "locator": "Table 25.5, 41–53, 65–85",
+            "rationale": "Ventilation is air movement."
+          },
+          {
+            "index": 4,
+            "text": "Glomerular filtration เท่านั้น",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
+            "locator": "69–73; filtration barrier and size",
+            "rationale": "Glomerular filtration moves fluid across glomerular barrier into Bowman space, not exclusively the described peritubular transport."
+          }
+        ],
+        "scope": "CORE: secretion vs reabsorption; IPST ch17",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; exclusion of unrelated distractors is mechanistic inference, not direct experimental proof of every false alternative."
+      },
+      {
+        "id": "Q037",
+        "prompt": "หาก afferent arteriole หดตัวโดยปัจจัยอื่นคงที่ GFR มีแนวโน้มอย่างไร",
+        "answer_index": 0,
+        "explanation": "การไหลเข้าและความดันที่ glomerulus ลดลง",
+        "options": [
+          {
+            "index": 0,
+            "text": "ลดลง",
+            "verdict": "KEY_SUPPORTED",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-7-regulation-of-renal-blood-flow",
+            "locator": "31–43",
+            "rationale": "With other factors held fixed, afferent constriction reduces glomerular pressure and filtration."
+          },
+          {
+            "index": 1,
+            "text": "เพิ่มขึ้น",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-7-regulation-of-renal-blood-flow",
+            "locator": "31–43",
+            "rationale": "Increased GFR is opposite the expected direction."
+          },
+          {
+            "index": 2,
+            "text": "ขึ้นกับ ADH เท่านั้น",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-7-regulation-of-renal-blood-flow",
+            "locator": "31–43",
+            "rationale": "GFR depends on filtration pressures, not solely ADH."
+          },
+          {
+            "index": 3,
+            "text": "คงเดิมเสมอ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-7-regulation-of-renal-blood-flow",
+            "locator": "31–43",
+            "rationale": "GFR is not guaranteed unchanged when afferent resistance changes."
+          },
+          {
+            "index": 4,
+            "text": "เป็นศูนย์เสมอ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-7-regulation-of-renal-blood-flow",
+            "locator": "31–43",
+            "rationale": "Partial constriction need not abolish filtration."
+          }
+        ],
+        "scope": "SUPPORT: hemodynamic application of filtration; IPST ch17",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; exclusion of unrelated distractors is mechanistic inference, not direct experimental proof of every false alternative."
+      },
+      {
+        "id": "Q038",
+        "prompt": "เมื่อ perfusion ของไตลดลง ระบบ RAAS เริ่มจากสารใด",
+        "answer_index": 2,
+        "explanation": "JG cell หลั่ง renin เริ่มลำดับ angiotensin",
+        "options": [
+          {
+            "index": 0,
+            "text": "Insulin",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology/pages/17-2-hormones",
+            "locator": "Table 17.2; hormone principal effects",
+            "rationale": "Insulin controls glucose, not initiation of RAAS."
+          },
+          {
+            "index": 1,
+            "text": "Pepsin",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-7-regulation-of-renal-blood-flow",
+            "locator": "31–43",
+            "rationale": "Pepsin is a gastric digestive enzyme, not RAAS trigger."
+          },
+          {
+            "index": 2,
+            "text": "Renin",
+            "verdict": "KEY_SUPPORTED",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-7-regulation-of-renal-blood-flow",
+            "locator": "31–43",
+            "rationale": "Reduced renal perfusion can trigger renin release from juxtaglomerular cells."
+          },
+          {
+            "index": 3,
+            "text": "Oxytocin",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology/pages/17-2-hormones",
+            "locator": "Table 17.2; hormone principal effects",
+            "rationale": "Oxytocin is unrelated to initiation of RAAS."
+          },
+          {
+            "index": 4,
+            "text": "Amylase",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-7-regulation-of-renal-blood-flow",
+            "locator": "31–43",
+            "rationale": "Amylase is a digestive enzyme, not RAAS trigger."
+          }
+        ],
+        "scope": "CORE renin mechanism; RAAS detailed sequence SUPPORT; IPST ch17",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; exclusion of unrelated distractors is mechanistic inference, not direct experimental proof of every false alternative."
+      },
+      {
+        "id": "Q039",
+        "prompt": "การอุดตันของ ureter ข้างหนึ่งขัดขวางการไหลจากที่ใดไปที่ใด",
+        "answer_index": 3,
+        "explanation": "ureter ลำเลียงปัสสาวะจากไตสู่กระเพาะปัสสาวะ",
+        "options": [
+          {
+            "index": 0,
+            "text": "Liver ไป gallbladder",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-diversion",
+            "locator": "Ureteral stent paragraph; kidney-to-bladder flow",
+            "rationale": "Bile transport is not ureter function."
+          },
+          {
+            "index": 1,
+            "text": "Glomerulus ไป afferent arteriole",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-7-regulation-of-renal-blood-flow",
+            "locator": "31–43",
+            "rationale": "Afferent flow supplies glomerular capillaries rather than conveying urine."
+          },
+          {
+            "index": 2,
+            "text": "Aorta ไป atrium",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-diversion",
+            "locator": "Ureteral stent paragraph; kidney-to-bladder flow",
+            "rationale": "Systemic blood flow is not ureter function."
+          },
+          {
+            "index": 3,
+            "text": "Renal pelvis ไป bladder",
+            "verdict": "KEY_SUPPORTED",
+            "source": "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-diversion",
+            "locator": "Ureteral stent paragraph; kidney-to-bladder flow",
+            "rationale": "Ureter carries urine from renal pelvis to bladder; unilateral obstruction affects that side."
+          },
+          {
+            "index": 4,
+            "text": "Bladder ไปภายนอก",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport",
+            "locator": "33–37; urethra, ureter sections",
+            "rationale": "Bladder to outside is urethral transport."
+          }
+        ],
+        "scope": "CORE urinary anatomy; IPST ch17",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; exclusion of unrelated distractors is mechanistic inference, not direct experimental proof of every false alternative."
+      },
+      {
+        "id": "Q040",
+        "prompt": "เมื่อเกิด metabolic acidosis ไตที่ทำงานปกติช่วยชดเชยอย่างไร",
+        "answer_index": 4,
+        "explanation": "ไตเพิ่มการขับกรดและสร้างหรือดูดกลับ HCO₃⁻",
+        "options": [
+          {
+            "index": 0,
+            "text": "หยุดกรองทุกสาร",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7062220/",
+            "locator": "Renal net acid excretion and bicarbonate regeneration",
+            "rationale": "Normal renal acid response does not require stopping all filtration."
+          },
+          {
+            "index": 1,
+            "text": "หยุดขับ H⁺",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7062220/",
+            "locator": "Renal net acid excretion and bicarbonate regeneration",
+            "rationale": "Net acid excretion rises, not cessation of H+ removal."
+          },
+          {
+            "index": 2,
+            "text": "ขับ bicarbonate เพิ่มเพื่อให้ pH ลด",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7062220/",
+            "locator": "Renal net acid excretion and bicarbonate regeneration",
+            "rationale": "Bicarbonate is conserved/regenerated rather than deliberately lost to lower pH."
+          },
+          {
+            "index": 3,
+            "text": "สร้าง CO₂ ที่ปอด",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7062220/",
+            "locator": "Renal net acid excretion and bicarbonate regeneration",
+            "rationale": "Lungs eliminate CO2; the renal response is acid excretion and bicarbonate balance."
+          },
+          {
+            "index": 4,
+            "text": "ขับกรดสุทธิเพิ่มและรักษา bicarbonate",
+            "verdict": "KEY_SUPPORTED",
+            "source": "https://journals.physiology.org/doi/full/10.1152/advan.00054.2009",
+            "locator": "Adaptive renal response to metabolic acidosis: NH4+ excretion",
+            "rationale": "A normally functioning kidney increases net acid removal and conserves or generates bicarbonate."
+          }
+        ],
+        "scope": "SUPPORT: renal response to acid load (distinct from rapid respiratory compensation); IPST ch17",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; exclusion of unrelated distractors is mechanistic inference, not direct experimental proof of every false alternative."
+      },
+      {
+        "id": "Q041",
+        "prompt": "เลือดจากหัวใจห้องล่างขวาไหลไปที่ใดโดยตรง",
+        "answer_index": 1,
+        "explanation": "RV ส่งเลือดไปปอด",
+        "options": [
+          {
+            "index": 0,
+            "text": "Pulmonary vein",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+            "locator": "159–169; valve locations and flow",
+            "rationale": "Pulmonary veins return blood to left atrium."
+          },
+          {
+            "index": 1,
+            "text": "Pulmonary trunk",
+            "verdict": "KEY_SUPPORTED",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle",
+            "locator": "Ventricular systole: pulmonary trunk and aorta",
+            "rationale": "Right ventricle ejects through pulmonary valve into pulmonary trunk."
+          },
+          {
+            "index": 2,
+            "text": "Aorta",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle",
+            "locator": "Ventricular systole: pulmonary trunk and aorta",
+            "rationale": "Aorta receives left ventricular ejection."
+          },
+          {
+            "index": 3,
+            "text": "Vena cava",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+            "locator": "159–169; valve locations and flow",
+            "rationale": "Venae cavae return blood to right atrium."
+          },
+          {
+            "index": 4,
+            "text": "Left atrium",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+            "locator": "159–169; valve locations and flow",
+            "rationale": "Left atrium receives pulmonary venous blood."
+          }
+        ],
+        "scope": "CORE: heart circulation; IPST ch15",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; exclusion of unrelated distractors is mechanistic inference, not direct experimental proof of every false alternative."
+      },
+      {
+        "id": "Q042",
+        "prompt": "ลิ้นใดป้องกันเลือดไหลย้อนจาก LV สู่ LA ขณะ ventricular systole",
+        "answer_index": 1,
+        "explanation": "mitral อยู่ระหว่าง LA กับ LV",
+        "options": [
+          {
+            "index": 0,
+            "text": "Pulmonary valve",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+            "locator": "159–169; valve locations and flow",
+            "rationale": "Pulmonary valve guards right ventricular outflow."
+          },
+          {
+            "index": 1,
+            "text": "Mitral valve",
+            "verdict": "KEY_SUPPORTED",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+            "locator": "159–169; valve locations and flow",
+            "rationale": "Mitral valve closes during ventricular systole to prevent LV-to-LA backflow."
+          },
+          {
+            "index": 2,
+            "text": "Tricuspid valve",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+            "locator": "159–169; valve locations and flow",
+            "rationale": "Tricuspid valve separates right atrium and right ventricle."
+          },
+          {
+            "index": 3,
+            "text": "Aortic valve",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+            "locator": "159–169; valve locations and flow",
+            "rationale": "Aortic valve guards LV-to-aorta outflow."
+          },
+          {
+            "index": 4,
+            "text": "Venous valve",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+            "locator": "159–169; valve locations and flow",
+            "rationale": "Venous valves are not the left atrioventricular valve."
+          }
+        ],
+        "scope": "CORE: valves and circulation; IPST ch15",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; exclusion of unrelated distractors is mechanistic inference, not direct experimental proof of every false alternative."
+      },
+      {
+        "id": "Q043",
+        "prompt": "โครงสร้างใดเป็น pacemaker หลักของหัวใจปกติ",
+        "answer_index": 1,
+        "explanation": "SA node เริ่มสัญญาณตามธรรมชาติ",
+        "options": [
+          {
+            "index": 0,
+            "text": "Purkinje fiber เท่านั้น",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+            "locator": "54–59; normal pacemaker",
+            "rationale": "Purkinje fibers conduct impulses downstream; not the normal primary pacemaker."
+          },
+          {
+            "index": 1,
+            "text": "SA node",
+            "verdict": "KEY_SUPPORTED",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+            "locator": "54–59; normal pacemaker",
+            "rationale": "SA node establishes normal cardiac rhythm."
+          },
+          {
+            "index": 2,
+            "text": "AV node เท่านั้น",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+            "locator": "54–59; normal pacemaker",
+            "rationale": "AV node is downstream and not the primary pacemaker in normal sinus rhythm."
+          },
+          {
+            "index": 3,
+            "text": "Aortic valve",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+            "locator": "159–169; valve locations and flow",
+            "rationale": "Aortic valve is mechanical, not pacemaker tissue."
+          },
+          {
+            "index": 4,
+            "text": "Chordae tendineae",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+            "locator": "159–169; valve locations and flow",
+            "rationale": "Chordae tendineae mechanically support AV valves, not impulse initiation."
+          }
+        ],
+        "scope": "CORE: cardiac conduction; IPST ch15",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; exclusion of unrelated distractors is mechanistic inference, not direct experimental proof of every false alternative."
+      }
+    ],
+    "new_reviewed": 15,
+    "new_verified": 14,
+    "cumulative_verified": 74,
+    "remaining": 106
+  },
+  "visual": {
+    "rows": [
+      {
+        "id": "n6",
+        "source": "soma",
+        "target": "axon",
+        "label": "เริ่ม AP",
+        "description": "ถ้าถึง threshold ที่ initial segment",
+        "view": "neuron",
+        "path": "M250 222 Q220 241.5 250 261",
+        "marker_end": "url(#arr)",
+        "dash": "9 4",
+        "semantic": "CAUSAL",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+        "locator": "Action potential initiated at beginning of axon (initial segment)",
+        "observation": "Highlighted segment M250 264 V288 before first myelin at y289; causal arrow tip y261 approaches proximal axon; threshold text explicit. No change to data or anchors.",
+        "screenshot": "n6.png",
+        "scope": "CORE, IPST ch18; functional/structural schematic, not microanatomical trajectory",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION"
+      },
+      {
+        "id": "s1",
+        "source": "cornea",
+        "target": "lens",
+        "label": "หักเหแสง",
+        "description": "แสงผ่านกระจกตา น้ำช่องหน้า และรูม่านตาไปเลนส์; ลูกศรแสดงเส้นทางแสง ไม่ใช่สัญญาณประสาท",
+        "view": "eye",
+        "path": "M111 320 Q147 350 183 320",
+        "marker_end": "url(#arr)",
+        "dash": null,
+        "semantic": "OPTICAL",
+        "source_reference": "https://openstax.org/books/biology-2e/pages/36-5-vision",
+        "locator": "Trace light through eye",
+        "observation": "Curved arrow points cornea-to-lens but its path bends below central pupil; exact optical path through pupil requires targeted review. Do not imply literal ray trace.",
+        "screenshot": "s1.png",
+        "scope": "CORE, IPST ch18; functional/structural schematic, not microanatomical trajectory",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "s6",
+        "source": "rod",
+        "target": "bipolarret",
+        "label": "สัญญาณแบบ graded",
+        "description": "การรับแสงทำให้การหลั่ง glutamate ของ rod เปลี่ยน",
+        "view": "retina",
+        "path": "M161.42062497421213 230.13782890665075 Q176.35284961159664 309.784333822199 241.97421878223483 357.32771386668657",
+        "marker_end": "url(#arr)",
+        "dash": null,
+        "semantic": "NEURAL",
+        "source_reference": "https://openstax.org/books/biology-2e/pages/36-5-vision",
+        "locator": "79–84 retinal processing",
+        "observation": "Rod-to-bipolar graded signal is a functional schematic; indirect rod pathways and detailed synaptic sites not represented.",
+        "screenshot": "s6.png",
+        "scope": "CORE, IPST ch18; functional/structural schematic, not microanatomical trajectory",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION"
+      },
+      {
+        "id": "s7",
+        "source": "cone",
+        "target": "bipolarret",
+        "label": "สัญญาณแบบ graded",
+        "description": "cone ส่งสัญญาณให้ bipolar cell",
+        "view": "retina",
+        "path": "M338.57937502578784 230.13782890665075 Q272.9580058551496 277.68120895113833 258.02578121776514 357.32771386668657",
+        "marker_end": "url(#arr)",
+        "dash": null,
+        "semantic": "NEURAL",
+        "source_reference": "https://openstax.org/books/biology-2e/pages/36-5-vision",
+        "locator": "79–84 retinal processing",
+        "observation": "Cone-to-bipolar graded signal, no implication that all bipolar subtypes respond identically.",
+        "screenshot": "s7.png",
+        "scope": "CORE, IPST ch18; functional/structural schematic, not microanatomical trajectory",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION"
+      },
+      {
+        "id": "s8",
+        "source": "bipolarret",
+        "target": "ganglionret",
+        "label": "ส่งต่อสัญญาณ",
+        "description": "bipolar cell สื่อสารกับ ganglion cell ผ่านไซแนปส์",
+        "view": "retina",
+        "path": "M250 382 Q220 413.5 250 445",
+        "marker_end": "url(#arr)",
+        "dash": null,
+        "semantic": "NEURAL",
+        "source_reference": "https://openstax.org/books/biology-2e/pages/36-5-vision",
+        "locator": "79–84 retinal processing",
+        "observation": "Bipolar-to-ganglion arrow directed downward toward ganglion layer, simplified functional signal chain.",
+        "screenshot": "s8.png",
+        "scope": "CORE, IPST ch18; functional/structural schematic, not microanatomical trajectory",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION"
+      },
+      {
+        "id": "s9",
+        "source": "ganglionret",
+        "target": "optic",
+        "label": "แอกซอนรวมกัน",
+        "description": "แอกซอนของ ganglion cells รวมเป็น optic nerve",
+        "view": "retina",
+        "path": "M260.10725680793814 466.4686443570804 Q307.5649820063067 532.4595614752103 387.36592899007735 547.9141945536495",
+        "marker_end": null,
+        "dash": "2 5",
+        "semantic": "STRUCTURE",
+        "source_reference": "https://openstax.org/books/biology-2e/pages/36-5-vision",
+        "locator": "81–83: ganglion axons leave as optic nerve",
+        "observation": "Dotted connector has no arrowhead, structural aggregation not blood or nerve-signal flow.",
+        "screenshot": "s9.png",
+        "scope": "CORE, IPST ch18; functional/structural schematic, not microanatomical trajectory",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION"
+      }
+    ],
+    "new_reviewed": 6,
+    "new_verified": 5,
+    "cumulative_verified": 33,
+    "remaining_final": 81,
+    "screened": 114
+  },
+  "queue": {
+    "rows": [
+      {
+        "id": "r4_077",
+        "source_id": "fever",
+        "target_id": "hypo",
+        "label": "set point เพิ่ม",
+        "description": "pyrogens กระตุ้นการเปลี่ยน set point ชั่วคราว",
+        "source": "https://www.ncbi.nlm.nih.gov/books/NBK562334/",
+        "locator": "Physiology of fever; PGE2 hypothalamic set point",
+        "finding": "Pyrogen-induced increase in hypothalamic temperature set point; transient rather than direct heat generation.",
+        "scope": "CORE: thermoregulation; PGE2 detail SUPPORT",
+        "status": "KEY_POINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "r4_078",
+        "source_id": "ammonia",
+        "target_id": "ureacycle",
+        "label": "ไนโตรเจนเข้าสู่วัฏจักร",
+        "description": "ตับเปลี่ยนไนโตรเจนจากแอมโมเนียและ aspartate เป็น urea",
+        "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK513323/",
+        "locator": "Cellular Level, steps 1 and 3",
+        "finding": "Ammonia provides first nitrogen and aspartate supplies second nitrogen for hepatic urea.",
+        "scope": "CORE: nitrogen waste conversion; cycle intermediates SUPPORT",
+        "status": "KEY_POINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "r4_079",
+        "source_id": "ureacycle",
+        "target_id": "urea",
+        "label": "สร้างยูเรีย",
+        "description": "ผลิต urea แล้วส่งเข้าสู่เลือด",
+        "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK513323/",
+        "locator": "Cellular Level, step 5",
+        "finding": "Arginase reaction yields urea; hepatic urea enters systemic circulation for excretion (release pathway not independently inspected).",
+        "scope": "CORE: urea formation; enzymatic steps SUPPORT",
+        "status": "PARTIAL_KEY_POINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "r4_083",
+        "source_id": "stone",
+        "target_id": "ureter",
+        "label": "อาจอุดกั้น",
+        "description": "นิ่วที่เคลื่อนเข้าท่อไตอาจขัดขวางการไหล",
+        "source": "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-diversion",
+        "locator": "Ureteral stent paragraph",
+        "finding": "A kidney stone can obstruct a ureter and impede urine flow.",
+        "scope": "CORE application: excretory abnormalities",
+        "status": "KEY_POINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "r4_084",
+        "source_id": "uti",
+        "target_id": "bladder",
+        "label": "ตำแหน่งติดเชื้อ",
+        "description": "กระเพาะปัสสาวะเป็นตำแหน่งติดเชื้อที่พบบ่อย",
+        "source": "https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-infection-uti-in-adults",
+        "locator": "Definition & Facts",
+        "finding": "Bladder infection is the most common UTI type.",
+        "scope": "CORE application: urinary abnormalities",
+        "status": "KEY_POINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "r4_086",
+        "source_id": "failure",
+        "target_id": "acidbase",
+        "label": "รบกวน pH",
+        "description": "ความสามารถขับกรดลดลงอาจทำให้เกิด metabolic acidosis",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7062220/",
+        "locator": "Renal net acid excretion and CKD acid retention",
+        "finding": "Loss of renal excretory capacity may cause acid retention and metabolic acidosis.",
+        "scope": "SUPPORT: pathophysiological application of acid-base regulation",
+        "status": "KEY_POINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "r4_087",
+        "source_id": "failure",
+        "target_id": "epo",
+        "label": "อาจสร้างลดลง",
+        "description": "การทำงานไตเรื้อรังบกพร่องอาจลด EPO",
+        "source": "https://www.niddk.nih.gov/health-information/kidney-disease/anemia",
+        "locator": "Causes of anemia in CKD",
+        "finding": "Damaged kidneys may produce less erythropoietin, impairing marrow erythropoiesis.",
+        "scope": "CORE hormone function; disease application SUPPORT",
+        "status": "KEY_POINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "r4_091",
+        "source_id": "urinedilute",
+        "target_id": "water",
+        "label": "ขับน้ำส่วนเกิน",
+        "description": "เมื่อ ADH ลด การขับน้ำเพิ่มช่วยปรับ osmolality กลับเข้าสู่ช่วงปกติ",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+        "locator": "146–149",
+        "finding": "Reduced ADH decreases collecting-duct water recovery, promoting dilute urine and water excretion under normal renal function.",
+        "scope": "CORE: water balance, IPST ch17/20",
+        "status": "KEY_POINT_SUPPORTED",
+        "final_status": "PENDING"
+      }
+    ],
+    "new_unique": 8,
+    "cumulative_unique": 42,
+    "remaining_without_keypoint_review": 324,
+    "final_pending": 366
+  },
+  "simulation": {
+    "prior_verified": 12,
+    "cumulative_verified": 12,
+    "new_verified": 0,
+    "remaining": 0,
+    "scope": "Prior scoped educational validation retained. Run39 source comparison confirms simulation code unchanged and controlled regression passed."
+  },
+  "curriculum": {
+    "blueprint": "https://mytcas.com/blueprint/a-level-66-bio/",
+    "locator": "Section 3 items 2,4,6,7,8; 12–14 questions total for whole section",
+    "ipst": [
+      "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+      "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/"
+    ],
+    "scope": "IPST chapters 15 heart, 17 human excretion/nephron/homeostasis, 18 nervous system and sense organs; endocrine/reproduction headings, detailed applications editorial SUPPORT. Not complete item-level curriculum audit or guarantee of TCAS70 exam."
+  },
+  "qa": {
+    "run39": {
+      "id": 49572187124,
+      "job": 152640429251,
+      "commit": "7e893cde372a4475f941e59de149bf747598abb2",
+      "conclusion": "success",
+      "static": "24/24",
+      "closure": "32/32",
+      "semantic": "133/133",
+      "browser": "2062/2062",
+      "learning": "53/53",
+      "native": "10/10",
+      "full_exam_checks": "8/8",
+      "artifact": 16896260925
+    }
+  },
+  "package": {
+    "outer_sha256": "198b3c94bc3dd1170eafbb7d415f64747c7a79b97c61bea12853a58b517a7815",
+    "web_sha256": "c40861d79cfaeed1a7e1b54fbea11d1351f64ff82675b4670921945ce35e108b",
+    "source_sha256": "40a60700ae4f4e68000d967b273e1ca8c06f7699b7d6571662b71cf070123b3c",
+    "web_files": 5,
+    "source_files": 76,
+    "crc": "PASS",
+    "web_source_byte_match": true,
+    "local_html_byte_match": true,
+    "dataset_byte_match": true,
+    "question_delta": [
+      "Q015"
+    ],
+    "simulation_code_unchanged": true,
+    "limits": "Artifact predates this docs-only checkpoint"
+  },
+  "local_evidence": {
+    "file": "RC32-batch38-evidence.zip",
+    "sha256": "63138c6dc71e1526f6a77d1802338e482978937f432eb97d4b9e6f172c937138",
+    "entries": 23,
+    "crc": "PASS",
+    "scope": "Six real local screenshots and contact sheet, local review script/results, actual downloaded CI JSON and browser results; separate conversation attachment"
+  },
+  "followup": [
+    {
+      "id": "Q035",
+      "status": "OPEN_EDITORIAL",
+      "finding": "Explicitly ask about urine volume and concentration; existing distractors both/ทั้งสอง have an implicit antecedent."
+    },
+    {
+      "id": "s1",
+      "status": "PENDING_OPTICAL_PATH",
+      "finding": "Current curved cornea-to-lens arrow bends below central pupil; inspect and clarify optical trajectory before final verification."
     }
   ]
 }
