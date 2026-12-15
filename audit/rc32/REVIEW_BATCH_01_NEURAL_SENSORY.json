@@ -1,0 +1,510 @@
+[
+  {
+    "id": "l12",
+    "relation": "descending neural pathway",
+    "reason": "สัญญาณลงจากก้านสมองผ่าน tract ไปวงจรไขสันหลัง ไม่ใช่ทุกการสั่งการจาก medulla โดยตรง",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses",
+    "locator": "Motor responses / withdrawal reflex / descending tracts",
+    "textbook_locator": "",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "n1",
+    "relation": "transduction / conditional relay",
+    "reason": "ตัวรับอาจเป็นปลายเซลล์ประสาทเองหรือเซลล์แยกต่างหาก จึงไม่จำเป็นต้องมี synapse",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+    "locator": "Sensory perception introduction and receptor types",
+    "textbook_locator": "",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false,
+    "label": "แปลงสิ่งเร้าเป็นสัญญาณ",
+    "desc": "ตัวรับแปลงสิ่งเร้าเป็น graded potential; หากเป็นปลายประสาทเองจะเกิดสัญญาณในเซลล์นั้น หากเป็นเซลล์รับความรู้สึกแยกจะสื่อสารกับ sensory neuron"
+  },
+  {
+    "id": "n2",
+    "relation": "afferent synaptic relay",
+    "reason": "ใน withdrawal reflex ใยรับความรู้สึก synapse กับ interneuron; ไม่ใช่รีเฟล็กซ์ทุกชนิด",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses",
+    "locator": "Motor responses / withdrawal reflex / descending tracts",
+    "textbook_locator": "",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false,
+    "label": "ส่งต่อในวงจรรีเฟล็กซ์",
+    "desc": "ใน withdrawal reflex ใยรับความรู้สึกเข้าสู่ไขสันหลังทาง dorsal root แล้วส่งสัญญาณผ่าน synapse ให้ interneuron"
+  },
+  {
+    "id": "n5",
+    "relation": "graded electrotonic signal",
+    "reason": "graded potential แพร่จาก dendrite และมีการรวมสัญญาณบริเวณ soma",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+    "locator": "Graded potentials / chemical synapses",
+    "textbook_locator": "",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "n6",
+    "relation": "threshold-dependent AP initiation",
+    "reason": "initial segment เป็นบริเวณเริ่ม AP ตาม threshold ไม่ใช่ soma ส่ง AP ออกโดยตรง",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+    "locator": "Action potential phases and propagation",
+    "textbook_locator": "",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "n7",
+    "relation": "AP propagation",
+    "reason": "AP ถูกสร้างซ้ำตามเยื่อแอกซอนจนถึง terminal; ไม่ใช่การไหลของ Na⁺ จาก soma ไปตลอดแอกซอน",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+    "locator": "Action potential phases and propagation",
+    "textbook_locator": "180 (printed 166)",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "n8",
+    "relation": "voltage-dependent channel gating",
+    "reason": "depolarization ที่ปลายประสาทเปิด Ca²⁺ channel บนเยื่อ presynaptic",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+    "locator": "Graded potentials / chemical synapses",
+    "textbook_locator": "",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "n9",
+    "relation": "Ca²⁺-dependent fusion",
+    "reason": "Ca²⁺ ไหลเข้า cytosol แล้วกระตุ้น vesicle fusion ไม่ใช่ช่องไอออนเคลื่อนไปยัง vesicle",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+    "locator": "Graded potentials / chemical synapses",
+    "textbook_locator": "",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "n10",
+    "relation": "neurotransmitter release",
+    "reason": "สารสื่อประสาทถูกปล่อยโดย fusion ของเยื่อ vesicle กับเยื่อ presynaptic",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+    "locator": "Graded potentials / chemical synapses",
+    "textbook_locator": "",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "n11",
+    "relation": "diffusion / receptor binding",
+    "reason": "สารสื่อประสาทแพร่ข้าม cleft แล้วจับตัวรับ ไม่ใช่ cleft ส่งสัญญาณไฟฟ้า",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+    "locator": "Graded potentials / chemical synapses",
+    "textbook_locator": "",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "n12",
+    "relation": "conditional excitatory effect",
+    "reason": "EPSP เพิ่มโอกาสเกิด AP; ขึ้นกับ receptor และ conductance",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+    "locator": "Graded potentials / chemical synapses",
+    "textbook_locator": "",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "n13",
+    "relation": "conditional inhibitory effect",
+    "reason": "IPSP ลดโอกาสเกิด AP; ไม่จำเป็นต้องเกิด hyperpolarization เสมอ",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+    "locator": "Graded potentials / chemical synapses",
+    "textbook_locator": "",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "n16",
+    "relation": "AP phase sequence",
+    "reason": "Na⁺ channel inactivation ร่วมกับ K⁺ efflux ทำให้ repolarization",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+    "locator": "Action potential phases and propagation",
+    "textbook_locator": "",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "n17",
+    "relation": "AP phase sequence",
+    "reason": "K⁺ channel ปิดช้าทำให้ศักย์ต่ำกว่าระยะพักชั่วคราว",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+    "locator": "Action potential phases and propagation",
+    "textbook_locator": "",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "n18",
+    "relation": "recovery to resting potential",
+    "reason": "เมื่อ K⁺ conductance ลดลงสู่ระดับพัก ศักย์กลับสู่ baseline; pump รักษา gradient ระยะยาว",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+    "locator": "Action potential phases and propagation",
+    "textbook_locator": "",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "n19",
+    "relation": "positive autonomic regulation",
+    "reason": "sympathetic เพิ่มอัตราและแรงบีบโดยเฉพาะ myocardium; มี ganglionic relay",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-2-autonomic-reflexes-and-homeostasis",
+    "locator": "Autonomic reflexes / competing reflexes",
+    "textbook_locator": "190 (printed 176)",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "n20",
+    "relation": "negative autonomic regulation",
+    "reason": "vagal parasympathetic ลดอัตราผ่าน muscarinic receptors โดยเฉพาะ SA node",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-2-autonomic-reflexes-and-homeostasis",
+    "locator": "Autonomic reflexes / competing reflexes",
+    "textbook_locator": "190 (printed 176)",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "n21",
+    "relation": "negative autonomic regulation",
+    "reason": "ผลสุทธิโดยทั่วไปลด GI motility ไม่ครอบคลุมทุกส่วนของระบบ",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-2-autonomic-reflexes-and-homeostasis",
+    "locator": "Autonomic reflexes / competing reflexes",
+    "textbook_locator": "190 (printed 176)",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "n22",
+    "relation": "positive autonomic regulation",
+    "reason": "โดยทั่วไป parasympathetic เพิ่ม GI motility ผ่านวงจร enteric",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-2-autonomic-reflexes-and-homeostasis",
+    "locator": "Autonomic reflexes / competing reflexes",
+    "textbook_locator": "190 (printed 176)",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "n23",
+    "relation": "positive contraction / pupil dilation",
+    "reason": "กล้ามเนื้อ radial ของ iris หด รูม่านตาขยาย; ไม่ใช่รูม่านตาเป็นกล้ามเนื้อ",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-2-autonomic-reflexes-and-homeostasis",
+    "locator": "Autonomic reflexes / competing reflexes",
+    "textbook_locator": "190 (printed 176)",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "n24",
+    "relation": "positive contraction / pupil constriction",
+    "reason": "กล้ามเนื้อ circular ของ iris หด รูม่านตาแคบลง",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-2-autonomic-reflexes-and-homeostasis",
+    "locator": "Autonomic reflexes / competing reflexes",
+    "textbook_locator": "190 (printed 176)",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "s1",
+    "relation": "optical path",
+    "reason": "แสงผ่าน cornea และ aqueous humor ผ่าน pupil ไป lens; ไม่ใช่ neural signal",
+    "source": "https://openstax.org/books/biology-2e/pages/36-5-vision",
+    "locator": "Retinal processing and optic nerve",
+    "textbook_locator": "",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "s6",
+    "relation": "graded synaptic signal",
+    "reason": "แสงทำให้ rod hyperpolarize และ glutamate ลดลง; ผลต่อ ON/OFF bipolar ต่างกัน ต้องมีหลักฐานเฉพาะเพิ่ม",
+    "source": "https://openstax.org/books/biology-2e/pages/36-5-vision",
+    "locator": "Retinal processing and optic nerve",
+    "textbook_locator": "",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": true
+  },
+  {
+    "id": "s7",
+    "relation": "graded synaptic signal",
+    "reason": "cone ส่ง graded signal โดยเปลี่ยนการหลั่ง glutamate; ไม่เหมารวมเป็นการกระตุ้นทุก bipolar",
+    "source": "https://openstax.org/books/biology-2e/pages/36-5-vision",
+    "locator": "Retinal processing and optic nerve",
+    "textbook_locator": "",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "s8",
+    "relation": "synaptic relay",
+    "reason": "bipolar สื่อสารกับ ganglion โดยมี local modulation; ganglion สร้าง AP",
+    "source": "https://openstax.org/books/biology-2e/pages/36-5-vision",
+    "locator": "Retinal processing and optic nerve",
+    "textbook_locator": "",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "s9",
+    "relation": "axon composition",
+    "reason": "optic nerve ประกอบด้วยแอกซอนของ ganglion cells ไม่ใช่ synapse ระหว่างสอง node",
+    "source": "https://openstax.org/books/biology-2e/pages/36-5-vision",
+    "locator": "Retinal processing and optic nerve",
+    "textbook_locator": "",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "s10",
+    "relation": "multistage visual pathway",
+    "reason": "เส้นทางหลัก retina–chiasm–tract–LGN; ลูกศรย่อทางเดินไม่ใช่เส้นตรง",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+    "locator": "Sensory pathways / central processing",
+    "textbook_locator": "",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "s11",
+    "relation": "neural projection",
+    "reason": "LGN ส่งสัญญาณผ่าน optic radiations สู่ visual cortex; การแปลผลเกิดที่ cortex ไม่ใช่ thalamus แปลภาพทั้งหมด",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+    "locator": "Sensory pathways / central processing",
+    "textbook_locator": "",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false,
+    "label": "ส่งต่อไป visual cortex",
+    "desc": "LGN ของ thalamus ส่งข้อมูลผ่าน optic radiations ไป primary visual cortex ที่ occipital lobe"
+  },
+  {
+    "id": "s12",
+    "relation": "multistage reflex afferent",
+    "reason": "ทางเดิน pupillary reflex เข้า midbrain pretectal region; ระบุหลักฐาน nucleus เพิ่ม",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+    "locator": "Sensory pathways / central processing",
+    "textbook_locator": "",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": true
+  },
+  {
+    "id": "s14",
+    "relation": "acoustic transfer",
+    "reason": "pinna รวมคลื่นเสียงเข้าช่องหูภายนอก",
+    "source": "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation",
+    "locator": "Hearing pathway / vestibular sensation",
+    "textbook_locator": "",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "s15",
+    "relation": "acoustic to mechanical transfer",
+    "reason": "คลื่นความดันในอากาศกระตุ้น tympanic membrane ให้สั่น",
+    "source": "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation",
+    "locator": "Hearing pathway / vestibular sensation",
+    "textbook_locator": "",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "s16",
+    "relation": "mechanical transfer",
+    "reason": "แรงสั่นผ่าน malleus incus stapes ตามลำดับ",
+    "source": "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation",
+    "locator": "Hearing pathway / vestibular sensation",
+    "textbook_locator": "195 (printed 181)",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "s17",
+    "relation": "mechanical transfer",
+    "reason": "ฐาน stapes เคลื่อนที่ที่ oval window",
+    "source": "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation",
+    "locator": "Hearing pathway / vestibular sensation",
+    "textbook_locator": "195 (printed 181)",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "s18",
+    "relation": "mechanical to fluid pressure",
+    "reason": "oval window ทำให้เกิด pressure wave ใน perilymph",
+    "source": "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation",
+    "locator": "Hearing pathway / vestibular sensation",
+    "textbook_locator": "195 (printed 181)",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "s19",
+    "relation": "fluid to membrane mechanics",
+    "reason": "ตำแหน่งที่ basilar membrane สั่นมากที่สุดขึ้นกับความถี่",
+    "source": "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation",
+    "locator": "Hearing pathway / vestibular sensation",
+    "textbook_locator": "195 (printed 181)",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "s22",
+    "relation": "multistage auditory pathway",
+    "reason": "cochlear division ผ่าน brainstem, midbrain, thalamus สู่ auditory cortex; ไม่ใช่ vestibular input",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+    "locator": "Sensory pathways / central processing",
+    "textbook_locator": "",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "s26",
+    "relation": "vestibular neural pathway",
+    "reason": "vestibular input ถึง nuclei และ cerebellum ทั้งทางตรงและทางอ้อม; locator เฉพาะรอตรวจ",
+    "source": "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation",
+    "locator": "Hearing pathway / vestibular sensation",
+    "textbook_locator": "",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": true
+  },
+  {
+    "id": "s28",
+    "relation": "axonal projection / synapse",
+    "reason": "olfactory neuron ส่ง axon ผ่าน cribriform plate ไป synapse ใน bulb",
+    "source": "https://openstax.org/books/biology-2e/pages/36-3-taste-and-smell",
+    "locator": "Olfactory and taste receptor pathways",
+    "textbook_locator": "",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "s29",
+    "relation": "olfactory projection",
+    "reason": "mitral/tufted cells ส่งต่อกลิ่นจาก bulb ไป primary olfactory cortex",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+    "locator": "Sensory pathways / central processing",
+    "textbook_locator": "",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "s30",
+    "relation": "sensory cell to afferent",
+    "reason": "เซลล์รับรสส่งสัญญาณไป afferents ของ VII IX X ตามตำแหน่ง; ไม่ใช่ receptor neuron ทุกเซลล์",
+    "source": "https://openstax.org/books/biology-2e/pages/36-3-taste-and-smell",
+    "locator": "Olfactory and taste receptor pathways",
+    "textbook_locator": "",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "s31",
+    "relation": "multistage gustatory pathway",
+    "reason": "ผ่าน nucleus of solitary tract แล้ว thalamus ก่อน gustatory cortex",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+    "locator": "Sensory pathways / central processing",
+    "textbook_locator": "",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "s32",
+    "relation": "receptor as neuronal ending",
+    "reason": "free nerve ending เป็นปลายของ afferent neuron เอง ไม่ใช่เซลล์ที่ synapse ให้ sensory neuron",
+    "source": "https://openstax.org/books/biology-2e/pages/36-2-somatosensation",
+    "locator": "Cutaneous mechanoreceptors",
+    "textbook_locator": "",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false,
+    "label": "รับสิ่งเร้าที่ปลายประสาท",
+    "desc": "ปลายประสาทอิสระเป็นส่วนของ sensory neuron; เมื่อรับสิ่งเร้าที่เหมาะสม เช่น อุณหภูมิหรือสิ่งเร้าที่ก่อความเจ็บปวด จะเปลี่ยนสัญญาณในเซลล์นั้น"
+  },
+  {
+    "id": "s33",
+    "relation": "mechanotransduction in afferent",
+    "reason": "Meissner corpuscle มีปลาย afferent ภายใน รับสัมผัสเบาและการสั่นต่ำ ไม่จำเป็นต้องมี synapse แยก",
+    "source": "https://openstax.org/books/biology-2e/pages/36-2-somatosensation",
+    "locator": "Cutaneous mechanoreceptors",
+    "textbook_locator": "",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "s34",
+    "relation": "mechanotransduction in afferent",
+    "reason": "Pacinian ตอบสนองแรงกดเปลี่ยนเร็วและการสั่นความถี่สูง",
+    "source": "https://openstax.org/books/biology-2e/pages/36-2-somatosensation",
+    "locator": "Cutaneous mechanoreceptors",
+    "textbook_locator": "",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "s35",
+    "relation": "receptor complex / afferent",
+    "reason": "Merkel cell–neurite complex ตอบสนองสัมผัสคงอยู่; ไม่เหมารวมกับ free ending",
+    "source": "https://openstax.org/books/biology-2e/pages/36-2-somatosensation",
+    "locator": "Cutaneous mechanoreceptors",
+    "textbook_locator": "",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "s36",
+    "relation": "mechanotransduction in afferent",
+    "reason": "Ruffini endings ตอบสนองการยืดผิว; ไม่ใช่สัญญาณจากกล้ามเนื้อโดยตรง",
+    "source": "https://openstax.org/books/biology-2e/pages/36-2-somatosensation",
+    "locator": "Cutaneous mechanoreceptors",
+    "textbook_locator": "",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "s37",
+    "relation": "afferent spinal entry",
+    "reason": "ผิวลำตัวและแขนขาเข้า dorsal root; ใบหน้าแยกทาง cranial",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+    "locator": "Sensory pathways / central processing",
+    "textbook_locator": "",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "s38",
+    "relation": "multistage ascending pathway",
+    "reason": "ผ่าน ascending tract และ thalamus ไป somatosensory cortex ไม่ใช่ไขสันหลังส่งตรง",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+    "locator": "Sensory pathways / central processing",
+    "textbook_locator": "",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "s40",
+    "relation": "conditional transduction",
+    "reason": "มีทั้ง receptor neuron และ specialized receptor cell จึงต้องระบุสองกลไก",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+    "locator": "Sensory perception introduction and receptor types",
+    "textbook_locator": "",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  },
+  {
+    "id": "s41",
+    "relation": "multistage afferent pathway",
+    "reason": "การรับรู้เกี่ยวข้องหลายสถานี; สัญญาณบางส่วนใช้ใน reflex โดยไม่เกิด conscious perception",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+    "locator": "Sensory pathways / central processing",
+    "textbook_locator": "",
+    "scope": "Key-point partial; topic/excerpt accessed; exact independent clause review pending",
+    "specific_pending": false
+  }
+]
