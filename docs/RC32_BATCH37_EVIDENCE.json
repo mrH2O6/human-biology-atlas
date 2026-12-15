@@ -1,0 +1,55 @@
+{
+  "parent": "7b292d108bead862c0b15749b402c4cdeb398551",
+  "release": "HOLD",
+  "prior_verified": {
+    "connections": 18,
+    "exam": 39,
+    "simulation": 10,
+    "queue_keypoints": 28
+  },
+  "changes": [
+    {
+      "id": "RC32-016",
+      "before": {
+        "id": "n9",
+        "a": "calcium",
+        "b": "vesicle",
+        "label": "Ca²⁺ เข้า",
+        "desc": "Ca2+ กระตุ้นการหลอมรวม vesicle",
+        "refs": [
+          "NC"
+        ],
+        "kind": "nerve"
+      },
+      "after": {
+        "id": "n9",
+        "a": "calcium",
+        "b": "vesicle",
+        "label": "กระตุ้น vesicle fusion",
+        "desc": "Ca²⁺ ไหลผ่านช่องเข้าสู่ cytosol ของปลายแอกซอน แล้วกระตุ้น vesicle ให้หลอมรวมกับเยื่อหุ้มเซลล์ ไม่ใช่ Ca²⁺ ไหลเข้า vesicle",
+        "refs": [
+          "NC"
+        ],
+        "kind": "nerve"
+      },
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+      "local": "Chromium n9 actual SVG/detail: CAUSAL, path M123 254 H232, marker url(#arr); screenshot inspected",
+      "status": "PENDING_CI"
+    },
+    {
+      "id": "RC32-017",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK279054/",
+      "locator": "Follicular phase, last few days of cycle decline of ovarian steroids and inhibin A",
+      "local": "28 actual slider cursor states passed; FSH relative day21 12.51, day24 16.49, day28 29.03, day1 30; progesterone falls 77 to 13.65 day21–28; day28 screenshot inspected",
+      "status": "PENDING_CI"
+    },
+    {
+      "id": "enzyme_scope",
+      "source": "https://openstax.org/books/biology-2e/pages/6-5-enzymes",
+      "additional": "https://openstax.org/books/biology-ap-courses/pages/6-5-enzymes",
+      "local": "23643 independent Python numerical checks, zero mismatches; 9 representative actual UI states pass; pepsin optimum screenshot inspected",
+      "status": "PENDING_CI"
+    }
+  ],
+  "limits": "No new final signoff until CI and post-download verification. Prior Run36 outer and nested ZIP checksums/CRC and 5 web files byte-match reconfirmed."
+}

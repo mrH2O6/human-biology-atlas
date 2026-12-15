@@ -64,9 +64,36 @@ with sync_playwright() as pw:
     checks['Oxygen curve grid and affinity order 303 states']=oxygen_grid=={'n':303,'fail':0}
     muscle_grid=pg.evaluate("""()=>{let s=Learning10.simulations[11],n=0,fail=0;for(let c=0;c<=100;c++){let a=s.calc({c}).metrics.map(x=>parseFloat(x[1]));let length=2800-8*c,expected=[length/1000,1.4,(length-1400)/1000,(length-1900)/1000];if(a.some((v,i)=>Math.abs(v-expected[i])>.005000001))fail++;n++}return {n,fail}}""")
     checks['Muscle sarcomere geometry grid 101 states']=muscle_grid=={'n':101,'fail':0}
+    pg.locator('#simIndex').select_option('10')
+    cycle_states=[]
+    for day in range(1,29):
+        pg.locator('[data-sim=day]').fill(str(day))
+        state=pg.evaluate("""d=>{const svg=document.querySelector('#simOutput svg'),curves=[...svg.querySelectorAll('polyline')].map(e=>e.getAttribute('points').split(' ').map(p=>p.split(',').map(Number)));return {day:d,values:curves.map(c=>(245-c[(d-1)*10][1])/2.1),cursor:[...svg.querySelectorAll('path')].at(-1).getAttribute('d'),text:document.querySelector('#simOutput').innerText}}""",day)
+        cycle_states.append(state)
+        if day in [1,14,21,24,28]: pg.locator('#simOutput').screenshot(path=str(R/('qa/preview_rc32_cycle_%d.png'%day)))
+    checks['Cycle cursor 28 days and late luteal FSH rebound']=all(abs(float(x['cursor'].split()[0][1:])-(55+(x['day']-1)/27*480))<1e-6 for x in cycle_states) and all(cycle_states[i]['values'][1]<cycle_states[i+1]['values'][1] for i in range(23,27)) and cycle_states[27]['values'][3]<cycle_states[20]['values'][3] and abs(cycle_states[0]['values'][1]-cycle_states[27]['values'][1])<3
+    import math
+    enzyme_values=pg.evaluate("""()=>{let s=Learning10.simulations[8],a=[];for(let e=0;e<3;e++)for(let ph=10;ph<=120;ph++)for(let t=0;t<=70;t++)a.push(parseInt(s.calc({enzyme:e,ph:ph/10,temp:t}).metrics[1][1]));return a}""")
+    expected_enzyme=[math.floor(100*math.exp(-((ph/10-[2,7,8][e])**2)/5-((t-37)**2)/(100 if t>37 else 450))+.5) for e in range(3) for ph in range(10,121) for t in range(71)]
+    enzyme_grid={'count':len(enzyme_values),'mismatch':sum(a!=b for a,b in zip(enzyme_values,expected_enzyme)),'bounded':all(0<=a<=100 for a in enzyme_values)}
+    checks['Enzyme independent numerical grid']=enzyme_grid=={'count':23643,'mismatch':0,'bounded':True}
+    pg.locator('#simIndex').select_option('8')
+    enzyme_ui=[]
+    for e in range(3):
+        for ph,t in [(1,0),([2,7,8][e],37),(12,70)]:
+            for key,val in [('enzyme',e),('ph',ph),('temp',t)]: pg.locator('[data-sim='+key+']').fill(str(val))
+            item=pg.evaluate("""()=>({text:document.querySelector('#simOutput').innerText,point:document.querySelector('#simOutput svg circle')?.getAttribute('cy'),curve:document.querySelector('#simOutput svg polyline')?.getAttribute('points')})""")
+            score=expected_enzyme[(e*111+round(ph*10)-10)*71+t]
+            enzyme_ui.append({'enzyme':e,'ph':ph,'temp':t,'pass':f'{score}%' in item['text'] and item['point'] is not None and item['curve'] is not None})
+            pg.locator('#simOutput').screenshot(path=str(R/('qa/preview_rc32_enzyme_%d_%d_%d.png'%(e,ph,t))))
+    checks['Enzyme representative UI and limitations']=all(x['pass'] for x in enzyme_ui) and 'ไม่ใช่อัตราปฏิกิริยาที่วัดจริง' in item['text']
+    pg.evaluate("()=>{changeView('synapse');if(!arrows)$('toggleEdges').click();showEdge('n9')}")
+    n9=pg.evaluate("""()=>({edge:E.n9,detail:document.querySelector('.edgebox').innerText,semantic:document.querySelector('.rc32-semantic').dataset.semantic,path:document.querySelector('[data-edge=n9] .edgevisible')?.getAttribute('d')})""")
+    checks['n9 causal wording and visible route']=n9['edge']['label']=='กระตุ้น vesicle fusion' and 'cytosol' in n9['detail'] and 'ไม่ใช่ Ca²⁺ ไหลเข้า vesicle' in n9['detail'] and n9['semantic']=='CAUSAL' and bool(n9['path'])
+    pg.locator('#atlas').screenshot(path=str(R/'qa/preview_rc32_n9_fixed.png'))
     checks['no page errors']=not errors
     b.close()
-result={'checks':checks,'breath_states':breath_states,'oxygen_grid':oxygen_grid,'muscle_grid':muscle_grid,'lung_legend':lung_legend,'lung_grid':lung_grid,'cardiac_rounding':rounding,'simulations':sims,'errors':errors,'limits':'Chromium actual UI and sample/default/endpoints, not biological certification or exhaustive slider combinations.'}
+result={'checks':checks,'cycle_states':cycle_states,'enzyme_grid':enzyme_grid,'enzyme_ui':enzyme_ui,'n9':n9,'breath_states':breath_states,'oxygen_grid':oxygen_grid,'muscle_grid':muscle_grid,'lung_legend':lung_legend,'lung_grid':lung_grid,'cardiac_rounding':rounding,'simulations':sims,'errors':errors,'limits':'Chromium actual UI and sample/default/endpoints, not biological certification or exhaustive slider combinations.'}
 (R/'qa/RC32_CLOSURE_RESULTS.json').write_text(json.dumps(result,ensure_ascii=False,indent=2))
 print('CLOSURE QA',len(checks),'PASS',sum(checks.values()),'FAIL',[k for k,v in checks.items() if not v],flush=True)
 assert all(checks.values())

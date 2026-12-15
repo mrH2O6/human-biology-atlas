@@ -13,7 +13,8 @@ records=[r for p in paths for r in json.loads(p.read_text())]
 checks={}
 checks['six batch files']=len(paths)==6
 checks['exact 114 unique evidence IDs']=len(records)==114 and {r['id'] for r in records}==target and len(target)==114
-checks['evidence runtime snapshots match']=all(r.get('runtime')==E[r['id']] for r in records)
+followup=json.loads((A/'APPLIED_CHANGESET_RC32.json').read_text())[-1]
+checks['historical evidence snapshots and n9 follow-up match']=followup['id']=='n9' and followup['after']==E['n9'] and all(r.get('runtime')==(followup['before'] if r['id']=='n9' else E[r['id']]) for r in records)
 checks['pending final status preserved']=all(r['final_status']=='PENDING' for r in records)
 checks['locator fields present']=all(r.get('textbook',{}).get('locator') and r.get('academic',{}).get('url') and r.get('academic',{}).get('locator') for r in records)
 # Geometry is a diagnostic, not academic certification. Only inspect rendered paths.

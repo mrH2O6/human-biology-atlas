@@ -32,6 +32,26 @@
     [
       "function breathSvg(p){let incoming=p===2,ex=p===0;return `<svg viewBox=\"0 0 360 220\" role=\"img\" aria-label=\"ภาพกะบังลมและปอดแบบย่อ\"><path d=\"M70 45Q180 8 290 45L315 183H45Z\" fill=\"#304252\" stroke=\"#9eb5c3\"/><ellipse cx=\"118\" cy=\"111\" rx=\"${incoming?51:42}\" ry=\"${incoming?72:58}\" fill=\"#c58c98\"/><ellipse cx=\"242\" cy=\"111\" rx=\"${incoming?51:42}\" ry=\"${incoming?72:58}\" fill=\"#c58c98\"/><path d=\"M180 20V85L118 111M180 85L242 111\" stroke=\"#9ed9ce\" stroke-width=\"9\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"${incoming?'M65 187Q180 171 295 187':ex?'M65 181Q180 94 295 181':'M65 185Q180 146 295 185'}\" stroke=\"#dfbb77\" stroke-width=\"9\" fill=\"none\"/><text x=\"180\" y=\"211\" text-anchor=\"middle\" fill=\"#dceaf3\" font-size=\"13\">Diaphragm · schematic</text>${p===1?'':`<path d=\"${incoming?'M180 5V55M172 45L180 55L188 45':'M180 55V5M172 15L180 5L188 15'}\" stroke=\"#82e4c9\" stroke-width=\"3\" fill=\"none\"/>`}</svg>`;}",
       "function breathSvg(p){const flow=p===2?'in':p===0?'out':'none',size=[46,42,46,51][p],height=[52,40,52,66][p],center=[103,98,103,108][p],diaphragm=['M65 185Q180 130 295 185','M65 181Q180 94 295 181','M65 185Q180 130 295 185','M65 187Q180 171 295 187'][p];return `<svg viewBox=\"0 0 360 220\" role=\"img\" aria-label=\"ภาพกะบังลมและปอดแบบย่อ\" data-breath-phase=\"${p}\" data-airflow=\"${flow}\"><path d=\"M70 45Q180 8 290 45L315 183H45Z\" fill=\"#304252\" stroke=\"#9eb5c3\"/><ellipse class=\"breath-lung\" cx=\"118\" cy=\"${center}\" rx=\"${size}\" ry=\"${height}\" fill=\"#c58c98\"/><ellipse class=\"breath-lung\" cx=\"242\" cy=\"${center}\" rx=\"${size}\" ry=\"${height}\" fill=\"#c58c98\"/><path d=\"M180 20V85L118 111M180 85L242 111\" stroke=\"#9ed9ce\" stroke-width=\"9\" stroke-linecap=\"round\" fill=\"none\"/><path class=\"breath-diaphragm\" d=\"${diaphragm}\" stroke=\"#dfbb77\" stroke-width=\"9\" fill=\"none\"/><text x=\"180\" y=\"211\" text-anchor=\"middle\" fill=\"#dceaf3\" font-size=\"13\">Diaphragm · schematic</text>${flow==='none'?'':`<path class=\"breath-flow\" d=\"${flow==='in'?'M180 5V55M172 45L180 55L188 45':'M180 55V5M172 15L180 5L188 15'}\" stroke=\"#82e4c9\" stroke-width=\"3\" fill=\"none\"/>`}</svg>`;}"
+    ],
+    [
+      "{\"id\":\"n9\",\"a\":\"calcium\",\"b\":\"vesicle\",\"label\":\"Ca²⁺ เข้า\",\"desc\":\"Ca2+ กระตุ้นการหลอมรวม vesicle\",\"refs\":[\"NC\"],\"kind\":\"nerve\"}",
+      "{\"id\":\"n9\",\"a\":\"calcium\",\"b\":\"vesicle\",\"label\":\"กระตุ้น vesicle fusion\",\"desc\":\"Ca²⁺ ไหลผ่านช่องเข้าสู่ cytosol ของปลายแอกซอน แล้วกระตุ้น vesicle ให้หลอมรวมกับเยื่อหุ้มเซลล์ ไม่ใช่ Ca²⁺ ไหลเข้า vesicle\",\"refs\":[\"NC\"],\"kind\":\"nerve\"}"
+    ],
+    [
+      "note('Ca²⁺ เข้า → exocytosis → diffusion → receptor',654)",
+      "note('Ca²⁺ เข้า cytosol → vesicle fusion → exocytosis',654)"
+    ],
+    [
+      "x=>12+15*g(x,3,3)+20*g(x,13.5,1.1)",
+      "x=>12+18*g(x,1,3)+18*g(x,29,3)+20*g(x,13.5,1.1)"
+    ],
+    [
+      "กราฟสมมติแยกสเกลสัมพัทธ์ ไม่เปรียบเทียบความเข้มข้นระหว่างฮอร์โมน ไม่ใช้ทำนายวันตกไข่",
+      "กราฟสมมติรอบ 28 วัน แยกสเกลสัมพัทธ์ ไม่เปรียบเทียบความเข้มข้นระหว่างฮอร์โมน; ปลาย luteal เมื่อ progesterone, estrogen และ inhibin A ลดลง FSH เริ่มเพิ่มขึ้นเพื่อรอบถัดไป; ไม่ใช้ทำนายวันตกไข่"
+    ],
+    [
+      "กราฟ Gaussian สมมติแสดงแนวโน้ม pH และอุณหภูมิเท่านั้น ค่า optimum และรูปโค้งไม่ใช่ค่าทดลอง; การเสียสภาพจริงขึ้นกับชนิดและเวลาสัมผัส",
+      "กราฟ Gaussian สมมติแสดงแนวโน้มเท่านั้น (pH ตัวอย่าง 2/7/8 และ 37°C ทุกชนิด); ร้อยละเป็นคะแนนสัมพัทธ์ของโมเดล ไม่ใช่อัตราปฏิกิริยาที่วัดจริง; ไม่จำลองการเสียสภาพถาวรตามเวลา ค่า optimum จริงขึ้นกับชนิดและเงื่อนไขทดลอง"
     ]
   ],
   "scope": [
@@ -41,10 +61,11 @@
     "RC32-012 breathing no-flow caveat open airway",
     "RC32-013: round integer HR×SV mL/min to hundredths of L/min before decimal formatting",
     "RC32-014: lung volume chart fixed color-key legend prevents overlapping labels at low volumes",
-    "RC32-015: four quiet breathing states distinguish end expiration and end inspiration, no-flow endpoints and lung volume"
+    "RC32-015: four quiet breathing states distinguish end expiration and end inspiration, no-flow endpoints and lung volume",
+    "RC32-016 n9 causal label and cytosol clarification; RC32-017 late luteal FSH rebound; enzyme model limitation"
   ],
-  "runtime_dataset_unchanged": true,
+  "runtime_dataset_unchanged": false,
   "question_bank_unchanged": true,
   "release_gate": "HOLD",
-  "latest_parent": "8e64baf07c3f8469aaee19bc8cd3a031b383cf51"
+  "latest_parent": "7b292d108bead862c0b15749b402c4cdeb398551"
 }
