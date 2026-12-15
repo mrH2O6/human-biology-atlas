@@ -38,3 +38,7 @@ Next: verify exact textbook and external claim passages for all 114, separate co
 - Commits 96eea6b and fb2bb26: 17 digestive/immune evidence rows recovered, seven textbook page renders reopened, direct key point on 3 rows and general textbook context on 14. External source locators and editorial CORE/SUPPORT assessments recorded; individual source locator accuracy still requires final review. All final statuses PENDING.
 - Durable evidence records: 45/114 unique IDs (12 neural + 16 vascular + 17 digestive/immune). Remaining 69: 9 nervous, 29 sensory, 31 endocrine. These counts measure records, not certification.
 - Technical QA 2145/2145 from Run 49530067061; no new runtime edits. SVG/Exam/Simulation semantic review and actual devices pending. Release HOLD; no main merge.
+
+## Batch 06 nervous checkpoint
+- ab31ac2993ad9b821a729691a91d4275bda3628d: 9 additional nervous evidence records, rendered book pages and external references recorded; final PENDING.
+- Durable records 54/114; remaining 60 (29 sensory +31 endocrine). All 21 nervous IDs now have an evidence record. No runtime modification. Run 49530067061 remains verified technical result, 2145/2145. Release HOLD.
