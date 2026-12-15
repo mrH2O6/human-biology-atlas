@@ -33,3 +33,8 @@ Next: verify exact textbook and external claim passages for all 114, separate co
 - Batch 03 (12 IDs) and Batch 04 (16 IDs) recorded; 28/114 evidence records, not final verification. Batch 05 file lookup returned 404; 17 proposed records from prior chat not yet persisted. No claim of 45/114 durable records until read-back.
 - Run 49530067061 at 212e3a48c2c376ec0449e9bb75b04aebb9e03daf completed successfully; previously inspected logs: static 20/20 (including 6 runtime register assertions), regression 2062/2062, learning 53/53, native 10/10, total 2145/2145. Artifact https://github.com/mrH2O6/human-biology-atlas/actions/runs/49530067061/artifacts/16873596109 . This supersedes earlier pending CI status above. No final academic verification or real-device tests.
 - Resume: recover Batch 05 with independently inspected evidence where possible; keep missing sources explicit. Release HOLD.
+
+## Batch 05 recovered and read back
+- Commits 96eea6b and fb2bb26: 17 digestive/immune evidence rows recovered, seven textbook page renders reopened, direct key point on 3 rows and general textbook context on 14. External source locators and editorial CORE/SUPPORT assessments recorded; individual source locator accuracy still requires final review. All final statuses PENDING.
+- Durable evidence records: 45/114 unique IDs (12 neural + 16 vascular + 17 digestive/immune). Remaining 69: 9 nervous, 29 sensory, 31 endocrine. These counts measure records, not certification.
+- Technical QA 2145/2145 from Run 49530067061; no new runtime edits. SVG/Exam/Simulation semantic review and actual devices pending. Release HOLD; no main merge.
