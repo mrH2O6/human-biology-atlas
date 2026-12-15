@@ -1,0 +1,57 @@
+from pathlib import Path
+import json, time, re
+from playwright.sync_api import sync_playwright
+R=Path(__file__).resolve().parent.parent
+h=(R/'index.html').read_text()
+patch=json.loads((R/'audit/rc32/SEMANTIC_PRESENTATION_PATCH.json').read_text())
+classes={id:k for k,ids in patch['groups'].items() for id in ids}
+results=[]
+def ck(n,v):
+    results.append({'test':n,'passed':bool(v)});print(n,bool(v),flush=True)
+now=int(time.time()*1000)
+legacy={'id':'legacy-q077','kind':'exam','node':'rightduct8','qid':'Q077','choice':3,'ok':True,'at':now-10000,'system':'i'}
+fixture={'schema':1,'events':[legacy],'bookmarks':['rightduct8'],'draft':{'id':'rc32-q077','ids':['Q077'],'answers':{'Q077':3},'started':now-1000,'deadline':now+600000,'index':0}}
+shim='<script>window.__store='+json.dumps({'human-biology-atlas-learning-v1':json.dumps(fixture)})+';Object.defineProperty(window,"localStorage",{configurable:true,value:{getItem:k=>window.__store[k]??null,setItem:(k,v)=>{window.__store[k]=String(v)},removeItem:k=>delete window.__store[k]}});</script>'
+with sync_playwright() as pw:
+    b=pw.chromium.launch(args=['--no-sandbox'])
+    pg=b.new_page(viewport={'width':1180,'height':820})
+    errors=[];pg.on('pageerror',lambda e:errors.append(str(e)));pg.on('dialog',lambda d:d.accept())
+    pg.set_content(h.replace('<head>','<head>'+shim,1),wait_until='domcontentloaded')
+    pg.locator('#startupNotice').wait_for(state='hidden',timeout=20000)
+    ck('Legacy Q077 event and draft load',pg.evaluate("()=>Learning10.progress().events.some(e=>e.id==='legacy-q077'&&e.node==='rightduct8')&&Learning10.progress().draft.ids[0]==='Q077'"))
+    pg.evaluate("()=>{$('search').value='__qa_no_match__';renderList()}")
+    for id,k in classes.items():
+        ck('Semantic detail '+id,pg.evaluate("""({id,k})=>{showEdge(id);const el=document.querySelector('.edgebox .rc32-semantic');return el?.dataset.semantic===k&&document.querySelector('.edgebox h3').textContent===E[id].label&&[...document.querySelectorAll('.edgebox [data-organ]')].map(x=>x.dataset.organ).join('|')===E[id].a+'|'+E[id].b}""",dict(id=id,k=k)))
+    ck('No semantic metadata assigned to other 815 edges',pg.evaluate("()=>DATA.links.filter(e=>rc32Semantic(e)).length===114"))
+    # Check actual SVG DOM on every rendered edge in default and endpoint views.
+    style=pg.evaluate("""()=>{const seen=new Set(),bad=[];function capture(){for(const g of document.querySelectorAll('#edges [data-edge]')){const e=E[g.dataset.edge],sem=rc32Semantic(e);if(!sem)continue;const p=g.querySelector('.edgevisible');seen.add(e.id);if(!p||g.dataset.semantic!==sem.key||p.hasAttribute('marker-end')!==sem.arrow||(sem.dash&&p.getAttribute('stroke-dasharray')!==sem.dash))bad.push(e.id+'@'+state.view)}}if(!arrows)$('toggleEdges').click();for(const v of Object.keys(VIEWS)){changeView(v);capture();const ends=[...new Set(DATA.links.filter(e=>rc32Semantic(e)&&anchors[e.a]&&anchors[e.b]).flatMap(e=>[e.a,e.b]))];for(const id of ends){select(id,v);capture()}}return {seen:[...seen],bad}}""")
+    ck('Rendered semantic styles match overlay',bool(style['seen']) and not style['bad'])
+    print('STYLE unique visible',len(style['seen']),'mismatches',style['bad'],flush=True)
+    pg.locator('[data-mode10=exam]').click()
+    pg.locator('[data-action10=resumeExam]').click()
+    pg.locator('[data-action10=finishExam]').click()
+    ck('Q077 exam review links correct thoracic duct',pg.locator('#learnContent [data-open-node=thoracic7]').count()==1 and pg.locator('#learnContent [data-open-node=rightduct8]').count()==0)
+    ck('Q077 question identity and score unchanged',pg.evaluate("()=>{let q=Learning10.questions().find(x=>x.id==='Q077');let p=Learning10.progress();return q.node==='rightduct8'&&q.answer===3&&p.events.some(e=>e.id==='legacy-q077'&&e.ok)&&p.events.some(e=>e.qid==='Q077'&&e.id!=='legacy-q077'&&e.ok&&e.node==='rightduct8')}"))
+    pg.locator('#learnContent [data-open-node=thoracic7]').click()
+    ck('Q077 review click reaches thoracic duct',pg.evaluate("()=>state.id==='thoracic7'&&Learning10.mode()==='explore'"))
+    # Independent semantic expectations for actual simulation output. These
+    # assert selected directional/formula invariants, not full physiology.
+    cases=[
+    ('AP phase ordering',"""()=>{let s=Learning10.simulations[0];return [0,1,2,3,4].map(phase=>s.calc({phase}).metrics[1][1]).join('|')==='-70 mV|-55 mV|30 mV|-60 mV|-80 mV'}"""),
+    ('Glucose opposite hormone responses',"""()=>{let s=Learning10.simulations[1];return s.calc({state:0}).metrics[0][1]==='ลด'&&s.calc({state:2}).metrics[0][1]==='เพิ่ม'&&s.calc({state:2}).metrics[1][1]==='ลด'}"""),
+    ('ADH high osmolality raises water retention',"""()=>{let m=Learning10.simulations[2].calc({state:2}).metrics;return m[0][1]==='เพิ่ม'&&m[1][1]==='เพิ่ม'&&m[2][1]==='ลด'&&m[3][1]==='เพิ่ม'}"""),
+    ('Thyroid negative feedback',"""()=>{let s=Learning10.simulations[3];return s.calc({state:2}).metrics.slice(0,2).every(x=>x[1]==='ลด')&&s.calc({state:0}).metrics.slice(0,2).every(x=>x[1]==='เพิ่ม')}"""),
+    ('CO units formula',"""()=>Learning10.simulations[4].calc({hr:100,sv:70}).metrics[0][1]==='7.00 L/min'"""),
+    ('Breathing pressure gradient',"""()=>{let s=Learning10.simulations[5];return s.calc({phase:2}).metrics[1][1]==='ต่ำกว่า'&&s.calc({phase:0}).metrics[1][1]==='สูงกว่า'&&s.calc({phase:1}).metrics[2][1]==='ไม่ไหล'}"""),
+    ('Lung volume formulas',"""()=>Learning10.simulations[6].calc({tv:.5,irv:3,erv:1.1,rv:1.2}).metrics.map(x=>x[1]).join('|')==='4.6 L|5.8 L|2.3 L|3.5 L'"""),
+    ('O2 right shift decreases saturation',"""()=>{let s=Learning10.simulations[7],f=shift=>parseFloat(s.calc({po:40,shift}).metrics[0][1]);return f(0)>f(1)&&f(1)>f(2)}"""),
+    ('Enzyme illustrative optimum',"""()=>{let s=Learning10.simulations[8],f=ph=>parseFloat(s.calc({enzyme:0,ph,temp:37}).metrics[1][1]);return f(2)>f(7)&&f(2)===100}"""),
+    ('Immune repeat response labels',"""()=>{let s=Learning10.simulations[9];return s.calc({repeat:0}).metrics[0][1]==='Primary'&&s.calc({repeat:1}).metrics[0][1]==='Primary + Secondary'}"""),
+    ('Cycle phase labels',"""()=>{let s=Learning10.simulations[10];return s.calc({day:3}).metrics[0][1].includes('Menstruation')&&s.calc({day:14}).metrics[0][1]==='Periovulatory'&&s.calc({day:21}).metrics[0][1]==='Luteal'}"""),
+    ('Sarcomere shortening constant A band',"""()=>{let s=Learning10.simulations[11],a=s.calc({c:0}).metrics,z=s.calc({c:100}).metrics;return a[1][1]===z[1][1]&&[0,2,3].every(i=>parseFloat(a[i][1])>parseFloat(z[i][1]))}""")]
+    for name,fn in cases:ck(name,pg.evaluate(fn))
+    ck('No page errors',not errors)
+    b.close()
+(R/'qa'/'RC32_SEMANTIC_PATCH_RESULTS.json').write_text(json.dumps({'checks':results,'rendered_style_coverage':style,'limits':'Selected simulation invariants and rendered styles only; not academic certification'},ensure_ascii=False,indent=2))
+print('SEMANTIC PATCH TOTAL',len(results),'PASS',sum(x['passed'] for x in results),flush=True)
+if not all(x['passed'] for x in results):raise SystemExit(1)
