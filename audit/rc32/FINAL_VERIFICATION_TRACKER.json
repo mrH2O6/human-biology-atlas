@@ -1390,11 +1390,11 @@
     "current_review": {
       "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
       "date": "2026-12-15",
-      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537284/",
-      "locator": "149–150",
-      "assessment": "Gastrin acts directly on parietal cells and indirectly by ECL histamine.",
-      "access": "PAGE_PASSAGE",
-      "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK534822/?report=reader",
+      "locator": "Function: direct parietal action and indirect ECL histamine action",
+      "assessment": "Both paths supported; indirect route major.",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN",
+      "limitations": "External key-point evidence only, textbook/curriculum and integrated visual/learning verification remain pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
     "final_status": "PENDING",
@@ -1407,9 +1407,18 @@
         "book_note": "Prior book locators retained.",
         "date": "2026-12-15",
         "access": "PAGE_PASSAGE_OR_SEARCH_EXCERPT_AS_LOCATED"
+      },
+      {
+        "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+        "date": "2026-12-15",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK537284/",
+        "locator": "149–150",
+        "assessment": "Gastrin acts directly on parietal cells and indirectly by ECL histamine.",
+        "access": "PAGE_PASSAGE",
+        "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
       }
     ],
-    "specific_evidence_resolution": "KEY_POINT_SOURCE_RECHECKED_FINAL_GATE_PENDING"
+    "specific_evidence_resolution": "EXTERNAL_KEY_POINT_CLOSURE_SUPPORTED_FINAL_GATE_PENDING"
   },
   {
     "id": "dg7_091",
@@ -1644,11 +1653,11 @@
     "current_review": {
       "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
       "date": "2026-12-15",
-      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
-      "locator": "46,53,57–58; PMC11880616 right venous angle paragraph",
-      "assessment": "Intestinal lymph returns to venous blood via thoracic duct; right lymphatic duct normally drains right venous confluence. Anatomical variability retained.",
-      "access": "PAGE_PASSAGE",
-      "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
+      "url": "https://pubs.rsna.org/radiographics/doi/full/10.1148/rg.210104",
+      "locator": "Intestinal/lumbar lymphatics → cisterna chyli → thoracic duct → left venous angle",
+      "assessment": "Return to venous system; variation exists.",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN",
+      "limitations": "External key-point evidence only, textbook/curriculum and integrated visual/learning verification remain pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
     "final_status": "PENDING",
@@ -1661,9 +1670,18 @@
         "book_note": "133 render reopened; prior p118 locator retained.",
         "date": "2026-12-15",
         "access": "PAGE_PASSAGE_OR_SEARCH_EXCERPT_AS_LOCATED"
+      },
+      {
+        "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+        "date": "2026-12-15",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+        "locator": "46,53,57–58; PMC11880616 right venous angle paragraph",
+        "assessment": "Intestinal lymph returns to venous blood via thoracic duct; right lymphatic duct normally drains right venous confluence. Anatomical variability retained.",
+        "access": "PAGE_PASSAGE",
+        "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
       }
     ],
-    "specific_evidence_resolution": "KEY_POINT_SOURCE_RECHECKED_FINAL_GATE_PENDING"
+    "specific_evidence_resolution": "EXTERNAL_KEY_POINT_CLOSURE_SUPPORTED_FINAL_GATE_PENDING"
   },
   {
     "id": "i8_013",
@@ -1700,11 +1718,11 @@
     "current_review": {
       "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
       "date": "2026-12-15",
-      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
-      "locator": "46,53,57–58; PMC11880616 right venous angle paragraph",
-      "assessment": "Intestinal lymph returns to venous blood via thoracic duct; right lymphatic duct normally drains right venous confluence. Anatomical variability retained.",
-      "access": "PAGE_PASSAGE",
-      "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7465742/",
+      "locator": "Introduction: right upper region drainage to right lymphatic duct/right venous angle; variation paragraph",
+      "assessment": "Typical anatomy, not invariant.",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN",
+      "limitations": "External key-point evidence only, textbook/curriculum and integrated visual/learning verification remain pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
     "final_status": "PENDING",
@@ -1717,9 +1735,18 @@
         "book_note": "133 rechecked: subclavian return, exact venous angle not explicit.",
         "date": "2026-12-15",
         "access": "PAGE_PASSAGE_OR_SEARCH_EXCERPT_AS_LOCATED"
+      },
+      {
+        "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+        "date": "2026-12-15",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+        "locator": "46,53,57–58; PMC11880616 right venous angle paragraph",
+        "assessment": "Intestinal lymph returns to venous blood via thoracic duct; right lymphatic duct normally drains right venous confluence. Anatomical variability retained.",
+        "access": "PAGE_PASSAGE",
+        "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
       }
     ],
-    "specific_evidence_resolution": "KEY_POINT_SOURCE_RECHECKED_FINAL_GATE_PENDING"
+    "specific_evidence_resolution": "EXTERNAL_KEY_POINT_CLOSURE_SUPPORTED_FINAL_GATE_PENDING"
   },
   {
     "id": "i8_014",
@@ -1955,10 +1982,10 @@
       "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
       "date": "2026-12-15",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK470209/",
-      "locator": "Introduction",
-      "assessment": "Reabsorbed bile acids enter portal blood and return to liver.",
-      "access": "INDEXED_PASSAGE",
-      "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
+      "locator": "Introduction: ileal absorption and portal return",
+      "assessment": "Bile acids, not all bile contents, recirculate.",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN",
+      "limitations": "External key-point evidence only, textbook/curriculum and integrated visual/learning verification remain pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
     "final_status": "PENDING",
@@ -1971,9 +1998,18 @@
         "book_note": "Prior book locators retained.",
         "date": "2026-12-15",
         "access": "PAGE_PASSAGE_OR_SEARCH_EXCERPT_AS_LOCATED"
+      },
+      {
+        "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+        "date": "2026-12-15",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK470209/",
+        "locator": "Introduction",
+        "assessment": "Reabsorbed bile acids enter portal blood and return to liver.",
+        "access": "INDEXED_PASSAGE",
+        "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
       }
     ],
-    "specific_evidence_resolution": "KEY_POINT_SOURCE_RECHECKED_FINAL_GATE_PENDING"
+    "specific_evidence_resolution": "EXTERNAL_KEY_POINT_CLOSURE_SUPPORTED_FINAL_GATE_PENDING"
   },
   {
     "id": "dg7_100",
@@ -2062,10 +2098,10 @@
       "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
       "date": "2026-12-15",
       "url": "https://pubmed.ncbi.nlm.nih.gov/24561718/",
-      "locator": "Abstract; PMC4885742 experimental findings; OpenStax §23.2 lines 124–128",
-      "assessment": "ICC mechanism supports qualified segmentation; neural blockade finding is animal experimental evidence, not universal human independence. Prior review PMC11281822 retrieval blocked by CAPTCHA; independent primary source supports correction.",
-      "access": "INDEXED_ABSTRACT",
-      "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
+      "locator": "Abstract: typical segmentation after total nerve blockade; ICC-MP and ICC-DMP; https://www.nature.com/articles/ncomms4326 abstract",
+      "assessment": "Animal experimental evidence supports ICC contribution; ENS not sole cause. No universal claim about human motility.",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN",
+      "limitations": "External key-point evidence only, textbook/curriculum and integrated visual/learning verification remain pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
     "final_status": "PENDING",
@@ -2095,9 +2131,18 @@
           }
         ],
         "assessment": "RC32-010: ENS modulates segmentation; ICC pacemaker activity contributes, and experimental segmentation can persist under nerve blockade. Animal evidence not a claim of complete human neural independence."
+      },
+      {
+        "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+        "date": "2026-12-15",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24561718/",
+        "locator": "Abstract; PMC4885742 experimental findings; OpenStax §23.2 lines 124–128",
+        "assessment": "ICC mechanism supports qualified segmentation; neural blockade finding is animal experimental evidence, not universal human independence. Prior review PMC11281822 retrieval blocked by CAPTCHA; independent primary source supports correction.",
+        "access": "INDEXED_ABSTRACT",
+        "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
       }
     ],
-    "specific_evidence_resolution": "KEY_POINT_SOURCE_RECHECKED_FINAL_GATE_PENDING"
+    "specific_evidence_resolution": "EXTERNAL_KEY_POINT_CLOSURE_SUPPORTED_FINAL_GATE_PENDING"
   },
   {
     "id": "dg7_112",
@@ -2135,10 +2180,10 @@
       "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
       "date": "2026-12-15",
       "url": "https://pubmed.ncbi.nlm.nih.gov/3949984/",
-      "locator": "Human study abstract",
-      "assessment": "Physiologic post-meal CCK slows gastric emptying.",
-      "access": "INDEXED_ABSTRACT",
-      "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
+      "locator": "Human study abstract: postprandial physiological concentrations delay gastric emptying",
+      "assessment": "Physiological CCK helps slow emptying.",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN",
+      "limitations": "External key-point evidence only, textbook/curriculum and integrated visual/learning verification remain pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
     "final_status": "PENDING",
@@ -2151,9 +2196,18 @@
         "book_note": "Prior book locators retained.",
         "date": "2026-12-15",
         "access": "PAGE_PASSAGE_OR_SEARCH_EXCERPT_AS_LOCATED"
+      },
+      {
+        "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+        "date": "2026-12-15",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3949984/",
+        "locator": "Human study abstract",
+        "assessment": "Physiologic post-meal CCK slows gastric emptying.",
+        "access": "INDEXED_ABSTRACT",
+        "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
       }
     ],
-    "specific_evidence_resolution": "KEY_POINT_SOURCE_RECHECKED_FINAL_GATE_PENDING"
+    "specific_evidence_resolution": "EXTERNAL_KEY_POINT_CLOSURE_SUPPORTED_FINAL_GATE_PENDING"
   },
   {
     "id": "l12",
@@ -2683,11 +2737,11 @@
     "current_review": {
       "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
       "date": "2026-12-15",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2474471/",
-      "locator": "Differences in Rod and Cone Kinetics",
-      "assessment": "Light hyperpolarizes rods and reduces glutamate release; not necessarily zero.",
-      "access": "INDEXED_PASSAGE",
-      "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK10806/",
+      "locator": "Phototransduction: light hyperpolarizes rod/cone and changes transmitter release",
+      "assessment": "Graded release, not AP in rod; runtime states release changes.",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN",
+      "limitations": "External key-point evidence only, textbook/curriculum and integrated visual/learning verification remain pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
     "final_status": "PENDING",
@@ -2700,9 +2754,18 @@
         "book_note": "184 rechecked: rods/cones and optics, not glutamate detail.",
         "date": "2026-12-15",
         "access": "PAGE_PASSAGE_OR_SEARCH_EXCERPT_AS_LOCATED"
+      },
+      {
+        "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+        "date": "2026-12-15",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2474471/",
+        "locator": "Differences in Rod and Cone Kinetics",
+        "assessment": "Light hyperpolarizes rods and reduces glutamate release; not necessarily zero.",
+        "access": "INDEXED_PASSAGE",
+        "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
       }
     ],
-    "specific_evidence_resolution": "KEY_POINT_SOURCE_RECHECKED_FINAL_GATE_PENDING"
+    "specific_evidence_resolution": "EXTERNAL_KEY_POINT_CLOSURE_SUPPORTED_FINAL_GATE_PENDING"
   },
   {
     "id": "s7",
@@ -2992,11 +3055,11 @@
     "current_review": {
       "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
       "date": "2026-12-15",
-      "url": "https://www.ncbi.nlm.nih.gov/books/NBK553169/",
-      "locator": "77,83–86",
-      "assessment": "Afferent fibers bypass LGN to midbrain pretectal nucleus.",
-      "access": "PAGE_PASSAGE",
-      "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK553169/?report=classic",
+      "locator": "Pupillary light reflex diagram: retinal ganglion axons via optic nerve reach pretectal nuclei",
+      "assessment": "Afferent route via chiasm/tract, not direct nerve-to-muscle.",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN",
+      "limitations": "External key-point evidence only, textbook/curriculum and integrated visual/learning verification remain pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
     "final_status": "PENDING",
@@ -3009,9 +3072,18 @@
         "book_note": "184 rechecked: iris muscles and autonomic pupil response, not pretectal route.",
         "date": "2026-12-15",
         "access": "PAGE_PASSAGE_OR_SEARCH_EXCERPT_AS_LOCATED"
+      },
+      {
+        "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+        "date": "2026-12-15",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK553169/",
+        "locator": "77,83–86",
+        "assessment": "Afferent fibers bypass LGN to midbrain pretectal nucleus.",
+        "access": "PAGE_PASSAGE",
+        "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
       }
     ],
-    "specific_evidence_resolution": "KEY_POINT_SOURCE_RECHECKED_FINAL_GATE_PENDING"
+    "specific_evidence_resolution": "EXTERNAL_KEY_POINT_CLOSURE_SUPPORTED_FINAL_GATE_PENDING"
   },
   {
     "id": "s14",
@@ -3406,10 +3478,10 @@
       "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
       "date": "2026-12-15",
       "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
-      "locator": "134–136",
-      "assessment": "Vestibular branch projects to brainstem/cerebellum; distinguish from cochlear branch.",
-      "access": "PAGE_PASSAGE",
-      "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
+      "locator": "Vestibular signals to brainstem and cerebellum",
+      "assessment": "Vestibular not cochlear branch.",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN",
+      "limitations": "External key-point evidence only, textbook/curriculum and integrated visual/learning verification remain pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
     "final_status": "PENDING",
@@ -3422,9 +3494,18 @@
         "book_note": "Prior textbook locator retained.",
         "date": "2026-12-15",
         "access": "PAGE_PASSAGE_OR_SEARCH_EXCERPT_AS_LOCATED"
+      },
+      {
+        "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+        "date": "2026-12-15",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+        "locator": "134–136",
+        "assessment": "Vestibular branch projects to brainstem/cerebellum; distinguish from cochlear branch.",
+        "access": "PAGE_PASSAGE",
+        "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
       }
     ],
-    "specific_evidence_resolution": "KEY_POINT_SOURCE_RECHECKED_FINAL_GATE_PENDING"
+    "specific_evidence_resolution": "EXTERNAL_KEY_POINT_CLOSURE_SUPPORTED_FINAL_GATE_PENDING"
   },
   {
     "id": "s28",
@@ -4166,10 +4247,10 @@
       "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
       "date": "2026-12-15",
       "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
-      "locator": "98,100",
-      "assessment": "CRH and GnRH are hypothalamic hormones.",
-      "access": "PAGE_PASSAGE",
-      "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
+      "locator": "lines 98–100",
+      "assessment": "CRH and GnRH hypothalamic secretion.",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN",
+      "limitations": "External key-point evidence only, textbook/curriculum and integrated visual/learning verification remain pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
     "final_status": "PENDING",
@@ -4182,9 +4263,18 @@
         "book_note": "194 rechecked: releasing hormone overview, CRH not individually named.",
         "date": "2026-12-15",
         "access": "PAGE_PASSAGE_OR_SEARCH_EXCERPT_AS_LOCATED"
+      },
+      {
+        "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+        "date": "2026-12-15",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+        "locator": "98,100",
+        "assessment": "CRH and GnRH are hypothalamic hormones.",
+        "access": "PAGE_PASSAGE",
+        "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
       }
     ],
-    "specific_evidence_resolution": "KEY_POINT_SOURCE_RECHECKED_FINAL_GATE_PENDING"
+    "specific_evidence_resolution": "EXTERNAL_KEY_POINT_CLOSURE_SUPPORTED_FINAL_GATE_PENDING"
   },
   {
     "id": "e03",
@@ -4226,10 +4316,10 @@
       "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
       "date": "2026-12-15",
       "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
-      "locator": "98,100",
-      "assessment": "CRH and GnRH are hypothalamic hormones.",
-      "access": "PAGE_PASSAGE",
-      "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
+      "locator": "lines 98–100",
+      "assessment": "CRH and GnRH hypothalamic secretion.",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN",
+      "limitations": "External key-point evidence only, textbook/curriculum and integrated visual/learning verification remain pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
     "final_status": "PENDING",
@@ -4242,9 +4332,18 @@
         "book_note": "Prior book locators retained.",
         "date": "2026-12-15",
         "access": "PAGE_PASSAGE_OR_SEARCH_EXCERPT_AS_LOCATED"
+      },
+      {
+        "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+        "date": "2026-12-15",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+        "locator": "98,100",
+        "assessment": "CRH and GnRH are hypothalamic hormones.",
+        "access": "PAGE_PASSAGE",
+        "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
       }
     ],
-    "specific_evidence_resolution": "KEY_POINT_SOURCE_RECHECKED_FINAL_GATE_PENDING"
+    "specific_evidence_resolution": "EXTERNAL_KEY_POINT_CLOSURE_SUPPORTED_FINAL_GATE_PENDING"
   },
   {
     "id": "e04",
@@ -4481,11 +4580,11 @@
     "current_review": {
       "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
       "date": "2026-12-15",
-      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
-      "locator": "82–84",
-      "assessment": "Ovarian follicular granulosa/theca cooperation produces estrogen.",
-      "access": "PAGE_PASSAGE",
-      "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK278951/",
+      "locator": "FSH-mediated granulosa aromatase/follicle estradiol; https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system lines 142–143",
+      "assessment": "Follicular granulosa/theca cooperation; not sole estrogen source.",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN",
+      "limitations": "External key-point evidence only, textbook/curriculum and integrated visual/learning verification remain pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
     "final_status": "PENDING",
@@ -4498,9 +4597,18 @@
         "book_note": "Prior book locators retained.",
         "date": "2026-12-15",
         "access": "PAGE_PASSAGE_OR_SEARCH_EXCERPT_AS_LOCATED"
+      },
+      {
+        "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+        "date": "2026-12-15",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+        "locator": "82–84",
+        "assessment": "Ovarian follicular granulosa/theca cooperation produces estrogen.",
+        "access": "PAGE_PASSAGE",
+        "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
       }
     ],
-    "specific_evidence_resolution": "KEY_POINT_SOURCE_RECHECKED_FINAL_GATE_PENDING"
+    "specific_evidence_resolution": "EXTERNAL_KEY_POINT_CLOSURE_SUPPORTED_FINAL_GATE_PENDING"
   },
   {
     "id": "e26",
@@ -4635,11 +4743,11 @@
     "current_review": {
       "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
       "date": "2026-12-15",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/1909611/",
-      "locator": "Human granulosa culture abstract; Endotext NBK279054 retrieved excerpt, follicular inhibin B and luteal inhibin A",
-      "assessment": "Granulosa and corpus luteum produce inhibin; suppression of FSH, subtype/stage dependence.",
-      "access": "INDEXED_ABSTRACT",
-      "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4930927/",
+      "locator": "Fig 6 and ovarian cycle text: follicular granulosa inhibin B downregulates pituitary FSH; corpus luteum high inhibin",
+      "assessment": "Both source contexts supported.",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN",
+      "limitations": "External key-point evidence only, textbook/curriculum and integrated visual/learning verification remain pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
     "final_status": "PENDING",
@@ -4652,9 +4760,18 @@
         "book_note": "Prior book locators retained; subtype detail supplemental.",
         "date": "2026-12-15",
         "access": "PAGE_PASSAGE_OR_SEARCH_EXCERPT_AS_LOCATED"
+      },
+      {
+        "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+        "date": "2026-12-15",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1909611/",
+        "locator": "Human granulosa culture abstract; Endotext NBK279054 retrieved excerpt, follicular inhibin B and luteal inhibin A",
+        "assessment": "Granulosa and corpus luteum produce inhibin; suppression of FSH, subtype/stage dependence.",
+        "access": "INDEXED_ABSTRACT",
+        "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
       }
     ],
-    "specific_evidence_resolution": "KEY_POINT_SOURCE_RECHECKED_FINAL_GATE_PENDING"
+    "specific_evidence_resolution": "EXTERNAL_KEY_POINT_CLOSURE_SUPPORTED_FINAL_GATE_PENDING"
   },
   {
     "id": "e30",
@@ -4740,19 +4857,28 @@
       "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
     },
     "current_review": {
-      "key_point_status": "INDEPENDENT_RECHECK_PARTIAL_KEY_POINT",
+      "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
       "date": "2026-12-15",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11384998/",
-      "locator": "Hormone regulation of intra-thymic T-cell migration and survival",
-      "assessment": "Thymic peptide hormones including thymosin contribute to maturation. Specific thymosin family mechanisms not independently resolved; retain qualified wording.",
-      "access": "INDEXED_PASSAGE",
-      "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7583557/",
+      "locator": "Thymosins paragraph: thymosin-alpha1 produced by TECs; promotes lymphocyte maturation and T-cell function; mechanism not completely understood; https://pubmed.ncbi.nlm.nih.gov/394636/ abstract",
+      "assessment": "Current broad wording supported as subset; specifically alpha1 mechanism unresolved, not all thymosin family identical.",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN",
+      "limitations": "External key-point evidence only, textbook/curriculum and integrated visual/learning verification remain pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
     "final_status": "PENDING",
     "review_history": [
       {
         "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+      },
+      {
+        "key_point_status": "INDEPENDENT_RECHECK_PARTIAL_KEY_POINT",
+        "date": "2026-12-15",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11384998/",
+        "locator": "Hormone regulation of intra-thymic T-cell migration and survival",
+        "assessment": "Thymic peptide hormones including thymosin contribute to maturation. Specific thymosin family mechanisms not independently resolved; retain qualified wording.",
+        "access": "INDEXED_PASSAGE",
+        "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
       }
     ]
   },
@@ -4889,11 +5015,11 @@
     "current_review": {
       "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
       "date": "2026-12-15",
-      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537284/",
-      "locator": "58–60,67",
-      "assessment": "S cell duodenal acid response and I cell duodenal/jejunal nutrient digestion-product response.",
-      "access": "PAGE_PASSAGE",
-      "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK537284/?report=printable",
+      "locator": "GI hormone cell types; duodenal acid releases secretin; I cells duodenum/jejunum stimulated by lipid/protein digestion products",
+      "assessment": "Distinguish S/I cells and region.",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN",
+      "limitations": "External key-point evidence only, textbook/curriculum and integrated visual/learning verification remain pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
     "final_status": "PENDING",
@@ -4906,9 +5032,18 @@
         "book_note": "194 rechecked: intestinal secretin listed, no S-cell subtype.",
         "date": "2026-12-15",
         "access": "PAGE_PASSAGE_OR_SEARCH_EXCERPT_AS_LOCATED"
+      },
+      {
+        "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+        "date": "2026-12-15",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK537284/",
+        "locator": "58–60,67",
+        "assessment": "S cell duodenal acid response and I cell duodenal/jejunal nutrient digestion-product response.",
+        "access": "PAGE_PASSAGE",
+        "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
       }
     ],
-    "specific_evidence_resolution": "KEY_POINT_SOURCE_RECHECKED_FINAL_GATE_PENDING"
+    "specific_evidence_resolution": "EXTERNAL_KEY_POINT_CLOSURE_SUPPORTED_FINAL_GATE_PENDING"
   },
   {
     "id": "e37",
@@ -4945,11 +5080,11 @@
     "current_review": {
       "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
       "date": "2026-12-15",
-      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537284/",
-      "locator": "58–60,67",
-      "assessment": "S cell duodenal acid response and I cell duodenal/jejunal nutrient digestion-product response.",
-      "access": "PAGE_PASSAGE",
-      "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK537284/?report=printable",
+      "locator": "GI hormone cell types; duodenal acid releases secretin; I cells duodenum/jejunum stimulated by lipid/protein digestion products",
+      "assessment": "Distinguish S/I cells and region.",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN",
+      "limitations": "External key-point evidence only, textbook/curriculum and integrated visual/learning verification remain pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
     "final_status": "PENDING",
@@ -4962,9 +5097,18 @@
         "book_note": "194 rechecked: intestinal CCK listed, no I-cell subtype.",
         "date": "2026-12-15",
         "access": "PAGE_PASSAGE_OR_SEARCH_EXCERPT_AS_LOCATED"
+      },
+      {
+        "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+        "date": "2026-12-15",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK537284/",
+        "locator": "58–60,67",
+        "assessment": "S cell duodenal acid response and I cell duodenal/jejunal nutrient digestion-product response.",
+        "access": "PAGE_PASSAGE",
+        "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
       }
     ],
-    "specific_evidence_resolution": "KEY_POINT_SOURCE_RECHECKED_FINAL_GATE_PENDING"
+    "specific_evidence_resolution": "EXTERNAL_KEY_POINT_CLOSURE_SUPPORTED_FINAL_GATE_PENDING"
   },
   {
     "id": "e38",
@@ -5099,19 +5243,28 @@
       "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
     },
     "current_review": {
-      "key_point_status": "INDEPENDENT_RECHECK_PARTIAL_KEY_POINT",
+      "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
       "date": "2026-12-15",
-      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
-      "locator": "81–86",
-      "assessment": "IGF-1 supports growth/protein formation; specific number and size clause needs more explicit source.",
-      "access": "PAGE_PASSAGE",
-      "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7052063/",
+      "locator": "IGF-I effects on satellite-cell proliferation, protein synthesis and myotube size; https://journals.physiology.org/doi/full/10.1152/physrev.00006.2012 cell proliferation and growth; https://www.ncbi.nlm.nih.gov/books/NBK279056/?report=classic Physiology of IGF-I",
+      "assessment": "Cell growth and proliferation effects supported in responsive tissues, not a universal response of every cell.",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN",
+      "limitations": "External key-point evidence only, textbook/curriculum and integrated visual/learning verification remain pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
     "final_status": "PENDING",
     "review_history": [
       {
         "key_point_status": "PRIOR_RECORD_RETAINED_NOT_INDEPENDENTLY_RECHECKED_THIS_TURN"
+      },
+      {
+        "key_point_status": "INDEPENDENT_RECHECK_PARTIAL_KEY_POINT",
+        "date": "2026-12-15",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+        "locator": "81–86",
+        "assessment": "IGF-1 supports growth/protein formation; specific number and size clause needs more explicit source.",
+        "access": "PAGE_PASSAGE",
+        "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
       }
     ]
   },
@@ -5301,11 +5454,11 @@
     "current_review": {
       "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
       "date": "2026-12-15",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4251280/",
-      "locator": "Luteal phase LH support passage",
-      "assessment": "LH supports corpus luteum steroidogenic function in natural cycle; pregnancy rescue distinct.",
-      "access": "INDEXED_PASSAGE",
-      "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
+      "url": "https://www.asrm.org/practice-guidance/practice-committee-documents/diagnosis-and-treatment-of-luteal-phase-deciency-a-committee-opinion/",
+      "locator": "Physiology of normal luteal function: progesterone pulses respond to LH; https://pubmed.ncbi.nlm.nih.gov/20034416/ abstract",
+      "assessment": "LH supports normal nonpregnant luteal function.",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN",
+      "limitations": "External key-point evidence only, textbook/curriculum and integrated visual/learning verification remain pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
     "final_status": "PENDING",
@@ -5318,9 +5471,18 @@
         "book_note": "Prior book locators retained.",
         "date": "2026-12-15",
         "access": "PAGE_PASSAGE_OR_SEARCH_EXCERPT_AS_LOCATED"
+      },
+      {
+        "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+        "date": "2026-12-15",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4251280/",
+        "locator": "Luteal phase LH support passage",
+        "assessment": "LH supports corpus luteum steroidogenic function in natural cycle; pregnancy rescue distinct.",
+        "access": "INDEXED_PASSAGE",
+        "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
       }
     ],
-    "specific_evidence_resolution": "KEY_POINT_SOURCE_RECHECKED_FINAL_GATE_PENDING"
+    "specific_evidence_resolution": "EXTERNAL_KEY_POINT_CLOSURE_SUPPORTED_FINAL_GATE_PENDING"
   },
   {
     "id": "e67",
@@ -5508,11 +5670,11 @@
     "current_review": {
       "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
       "date": "2026-12-15",
-      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537259/?report=printable",
-      "locator": "Mechanism of action, reflex bradycardia paragraph",
-      "assessment": "Direct beta-1 stimulation vs net reflex heart-rate response; context matters.",
-      "access": "INDEXED_PASSAGE",
-      "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK507716/",
+      "locator": "Mechanism: beta1 cardiac effects; https://www.ncbi.nlm.nih.gov/books/NBK537259/ alpha1 vasoconstriction and beta1 action; https://openstax.org/books/anatomy-and-physiology-2e/pages/20-4-homeostatic-regulation-of-the-vascular-system baroreceptor mechanism",
+      "assessment": "Direct receptor effect supported; net HR depends on reflex, context; source-level wording retained.",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN",
+      "limitations": "External key-point evidence only, textbook/curriculum and integrated visual/learning verification remain pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
     "final_status": "PENDING",
@@ -5525,9 +5687,18 @@
         "book_note": "Prior book locators retained.",
         "date": "2026-12-15",
         "access": "PAGE_PASSAGE_OR_SEARCH_EXCERPT_AS_LOCATED"
+      },
+      {
+        "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+        "date": "2026-12-15",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK537259/?report=printable",
+        "locator": "Mechanism of action, reflex bradycardia paragraph",
+        "assessment": "Direct beta-1 stimulation vs net reflex heart-rate response; context matters.",
+        "access": "INDEXED_PASSAGE",
+        "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
       }
     ],
-    "specific_evidence_resolution": "KEY_POINT_SOURCE_RECHECKED_FINAL_GATE_PENDING"
+    "specific_evidence_resolution": "EXTERNAL_KEY_POINT_CLOSURE_SUPPORTED_FINAL_GATE_PENDING"
   },
   {
     "id": "e110",
@@ -5613,11 +5784,11 @@
     "current_review": {
       "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
       "date": "2026-12-15",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/32694767/",
-      "locator": "Abstract",
-      "assessment": "Leptin from adipose signals energy status primarily through hypothalamic neurons.",
-      "access": "INDEXED_ABSTRACT",
-      "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
+      "url": "https://www.nature.com/articles/s42255-019-0095-y",
+      "locator": "Review abstract: adipose-derived leptin acts primarily on hypothalamic neurons",
+      "assessment": "Energy signal, not guaranteed body-weight change.",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN",
+      "limitations": "External key-point evidence only, textbook/curriculum and integrated visual/learning verification remain pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
     "final_status": "PENDING",
@@ -5630,9 +5801,18 @@
         "book_note": "Prior general book context, supplemental.",
         "date": "2026-12-15",
         "access": "PAGE_PASSAGE_OR_SEARCH_EXCERPT_AS_LOCATED"
+      },
+      {
+        "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+        "date": "2026-12-15",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32694767/",
+        "locator": "Abstract",
+        "assessment": "Leptin from adipose signals energy status primarily through hypothalamic neurons.",
+        "access": "INDEXED_ABSTRACT",
+        "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
       }
     ],
-    "specific_evidence_resolution": "KEY_POINT_SOURCE_RECHECKED_FINAL_GATE_PENDING"
+    "specific_evidence_resolution": "EXTERNAL_KEY_POINT_CLOSURE_SUPPORTED_FINAL_GATE_PENDING"
   },
   {
     "id": "e134",
@@ -5669,11 +5849,11 @@
     "current_review": {
       "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
       "date": "2026-12-15",
-      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537284/",
-      "locator": "149–150",
-      "assessment": "Gastrin acts directly on parietal cells and indirectly by ECL histamine.",
-      "access": "PAGE_PASSAGE",
-      "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK534822/?report=reader",
+      "locator": "Function: direct parietal action and indirect ECL histamine action",
+      "assessment": "Both paths supported; indirect route major.",
+      "access": "RETRIEVED_PASSAGE_OR_INDEXED_EXCERPT_THIS_TURN",
+      "limitations": "External key-point evidence only, textbook/curriculum and integrated visual/learning verification remain pending."
     },
     "remaining": "Exact individual source closure where not rechecked; curriculum detail, geometry, dependent exam/simulation and release review remain pending.",
     "final_status": "PENDING",
@@ -5686,8 +5866,17 @@
         "book_note": "194 rechecked: gastrin stimulates gastric juice, no ECL mechanism.",
         "date": "2026-12-15",
         "access": "PAGE_PASSAGE_OR_SEARCH_EXCERPT_AS_LOCATED"
+      },
+      {
+        "key_point_status": "INDEPENDENT_RECHECK_KEY_POINT_SUPPORTED",
+        "date": "2026-12-15",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK537284/",
+        "locator": "149–150",
+        "assessment": "Gastrin acts directly on parietal cells and indirectly by ECL histamine.",
+        "access": "PAGE_PASSAGE",
+        "limitations": "External claim evidence only; prior book/curriculum records retained. SVG, dependent exam/simulation, and final academic release remain pending."
       }
     ],
-    "specific_evidence_resolution": "KEY_POINT_SOURCE_RECHECKED_FINAL_GATE_PENDING"
+    "specific_evidence_resolution": "EXTERNAL_KEY_POINT_CLOSURE_SUPPORTED_FINAL_GATE_PENDING"
   }
 ]

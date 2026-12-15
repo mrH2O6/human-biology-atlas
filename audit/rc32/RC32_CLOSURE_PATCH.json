@@ -1,0 +1,30 @@
+{
+  "base_commit": "989d61a3aafa5d401601169ccd7da4d4b06306a2",
+  "patches": [
+    [
+      "route('n11','M250 410 V421',262,414);return a+note('Ca²⁺ เข้า → exocytosis → diffusion → receptor',648)",
+      "route('n11','M250 410 V421',262,414);route('n12','M250 480 V550',259,522);route('n13','M280 480 Q387 496 387 550',359,510);return a+note('EPSP / IPSP ขึ้นกับชนิด receptor และไอออน',630)+note('Ca²⁺ เข้า → exocytosis → diffusion → receptor',654)"
+    ],
+    [
+      "<p>${esc(e.desc)}</p><div class=\"gridbuttons\">",
+      "<p>${esc(e.desc)}</p>${sem&&!document.querySelector('#edges [data-edge=\"'+e.id+'\"]')?`<p class=\"footnote rc32-view-note\">${arrows?'ความสัมพันธ์นี้แสดงในรายละเอียด ไม่ใช่เส้นกายวิภาคในมุมมองนี้':'ปิดการแสดงลูกศรอยู่'}</p>`:''}<div class=\"gridbuttons\">"
+    ],
+    [
+      "note:'กราฟสมมติ ไม่ใช่ระดับ antibody ที่วัดจริง; ได้รับ antigen เดิมที่วัน 0 และ 30'",
+      "note:'กราฟสมมติ ไม่ใช่ระดับ antibody ที่วัดจริง; '+(v.repeat?'ได้รับ antigen เดิมที่วัน 0 และ 30':'ได้รับ antigen ที่วัน 0 เท่านั้น')"
+    ],
+    [
+      "การหายใจปกติ ไม่ใช่ forced expiration; ความดันถุงลมเท่าบรรยากาศเมื่อไม่มีการไหล",
+      "การหายใจปกติ ไม่ใช่ forced expiration; เมื่อทางเดินหายใจเปิดและไม่มีการไหล ความดันถุงลมเท่าบรรยากาศ"
+    ]
+  ],
+  "scope": [
+    "n12/n13 conditional PSP causal routes in synapse",
+    "detail note for target connections not drawn in selected view, distinguishing arrows disabled",
+    "RC32-011 immune repeat note uses actual model state",
+    "RC32-012 breathing no-flow caveat open airway"
+  ],
+  "runtime_dataset_unchanged": true,
+  "question_bank_unchanged": true,
+  "release_gate": "HOLD"
+}

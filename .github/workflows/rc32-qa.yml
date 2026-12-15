@@ -35,6 +35,9 @@ jobs:
       - name: Expanded SVG coverage classification
         if: always()
         run: python qa/qa_rc32_svg_coverage.py
+      - name: Controlled SVG and simulation closure QA
+        if: always()
+        run: python qa/qa_rc32_closure.py
       - name: Semantic presentation and simulation invariants
         if: always()
         run: python qa/qa_rc32_semantic_patch.py
