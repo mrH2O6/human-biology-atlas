@@ -1,0 +1,1324 @@
+[
+  {
+    "id": "s1",
+    "runtime": {
+      "id": "s1",
+      "a": "cornea",
+      "b": "lens",
+      "label": "หักเหแสง",
+      "desc": "แสงผ่านกระจกตา น้ำช่องหน้า และรูม่านตาไปเลนส์; ลูกศรแสดงเส้นทางแสง ไม่ใช่สัญญาณประสาท",
+      "refs": [
+        "VI"
+      ],
+      "kind": "optics"
+    },
+    "textbook": {
+      "printed_pages": [
+        183,
+        184,
+        185
+      ],
+      "pdf_pages": [
+        197,
+        198,
+        199
+      ],
+      "locator": "fig 27 eye, fig 29 accommodation; not every intermediate named in text",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "PARTIAL"
+    },
+    "academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK553169/",
+      "locator": "Anatomy and Physiology; NBK537180 light path",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Optical transfer, cornea and lens refract; pupil is aperture, not a nerve.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "s6",
+    "runtime": {
+      "id": "s6",
+      "a": "rod",
+      "b": "bipolarret",
+      "label": "สัญญาณแบบ graded",
+      "desc": "การรับแสงทำให้การหลั่ง glutamate ของ rod เปลี่ยน",
+      "refs": [
+        "VI"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_pages": [
+        184,
+        185,
+        186
+      ],
+      "pdf_pages": [
+        198,
+        199,
+        200
+      ],
+      "locator": "rod photopigment and morphology; glutamate not explicit",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "PARTIAL"
+    },
+    "academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK553169/",
+      "locator": "Introduction phototransduction; Biology 2e 36.5 lines 70–72",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE receptor; SUPPORT synaptic detail",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Light hyperpolarizes rod and reduces glutamate; avoid all-or-none wording.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "s7",
+    "runtime": {
+      "id": "s7",
+      "a": "cone",
+      "b": "bipolarret",
+      "label": "สัญญาณแบบ graded",
+      "desc": "cone ส่งสัญญาณให้ bipolar cell",
+      "refs": [
+        "VI"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_pages": [
+        184,
+        186
+      ],
+      "pdf_pages": [
+        198,
+        200
+      ],
+      "locator": "cone types and photopigments; bipolar relay not explicit",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "PARTIAL"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/biology-2e/pages/36-5-vision",
+      "locator": "Retinal Processing lines 79–84",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE receptor; SUPPORT relay",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Cone signals modulate bipolar cells; graded, not ganglion AP.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "s8",
+    "runtime": {
+      "id": "s8",
+      "a": "bipolarret",
+      "b": "ganglionret",
+      "label": "ส่งต่อสัญญาณ",
+      "desc": "bipolar cell สื่อสารกับ ganglion cell ผ่านไซแนปส์",
+      "refs": [
+        "VI"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_pages": [
+        184,
+        186
+      ],
+      "pdf_pages": [
+        198,
+        200
+      ],
+      "locator": "retina receptor context; bipolar-ganglion relay not located",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "CONTEXT"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/biology-2e/pages/36-5-vision",
+      "locator": "Retinal Processing lines 79–84",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "SUPPORT",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Bipolar-to-ganglion synaptic relay, with amacrine modulation possible.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "s9",
+    "runtime": {
+      "id": "s9",
+      "a": "ganglionret",
+      "b": "optic",
+      "label": "แอกซอนรวมกัน",
+      "desc": "แอกซอนของ ganglion cells รวมเป็น optic nerve",
+      "refs": [
+        "VI"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_pages": [
+        184
+      ],
+      "pdf_pages": [
+        198
+      ],
+      "locator": "blind spot/optic nerve; axonal identity not explicit",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "PARTIAL"
+    },
+    "academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK553169/",
+      "locator": "Optic Nerve, Chiasm, and Tracts",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE optic nerve; SUPPORT cellular origin",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Ganglion axons form optic nerve; part-whole/axon convergence.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "s10",
+    "runtime": {
+      "id": "s10",
+      "a": "optic",
+      "b": "thalamus",
+      "label": "ทางเดินการมองเห็น",
+      "desc": "ทางหลักผ่าน optic chiasm และ optic tract ไป LGN ของ thalamus",
+      "refs": [
+        "CP"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_pages": [
+        184,
+        186
+      ],
+      "pdf_pages": [
+        198,
+        200
+      ],
+      "locator": "optic nerve / vision general; chiasm and LGN not located",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "CONTEXT"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+      "locator": "Visual pathway lines 71–72",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "SUPPORT",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Main route via chiasm and tract to LGN; not all fibers.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "s11",
+    "runtime": {
+      "id": "s11",
+      "a": "thalamus",
+      "b": "occipital",
+      "label": "ส่งต่อไป visual cortex",
+      "desc": "LGN ของ thalamus ส่งข้อมูลผ่าน optic radiations ไป primary visual cortex ที่ occipital lobe",
+      "refs": [
+        "CP",
+        "RC32_s11"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_pages": [
+        184,
+        186
+      ],
+      "pdf_pages": [
+        198,
+        200
+      ],
+      "locator": "retinal context; LGN radiation not located",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "CONTEXT"
+    },
+    "academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK553169/",
+      "locator": "Lateral Geniculate Nucleus; Calcarine Cortex",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "SUPPORT",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "LGN axons reach primary visual cortex via optic radiations.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "s12",
+    "runtime": {
+      "id": "s12",
+      "a": "optic",
+      "b": "midbrain",
+      "label": "รีเฟล็กซ์แสง",
+      "desc": "ใยประสาทบางส่วนส่งข้อมูลไป pretectal region ใน midbrain",
+      "refs": [
+        "CP"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_pages": [
+        184
+      ],
+      "pdf_pages": [
+        198
+      ],
+      "locator": "fig 28 pupillary reflex; pretectal region not named",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "PARTIAL"
+    },
+    "academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK553169/",
+      "locator": "Mechanism of the Pupillary Light Reflex",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE reflex; SUPPORT nuclei",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Subset of optic tract fibers reach pretectal nuclei; indirect reflex.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "s14",
+    "runtime": {
+      "id": "s14",
+      "a": "pinna",
+      "b": "earcanal",
+      "label": "นำเสียง",
+      "desc": "ใบหูรวบรวมคลื่นเสียงสู่ช่องหู",
+      "refs": [
+        "HE"
+      ],
+      "kind": "mechanical"
+    },
+    "textbook": {
+      "printed_pages": [
+        179,
+        180
+      ],
+      "pdf_pages": [
+        193,
+        194
+      ],
+      "locator": "ear paragraph and fig 21 pinna/canal",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "DIRECT"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "locator": "Audition lines 101–102",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Auricle directs sound to ear canal; mechanical wave.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "s15",
+    "runtime": {
+      "id": "s15",
+      "a": "earcanal",
+      "b": "eardrum",
+      "label": "คลื่นเสียง",
+      "desc": "คลื่นความดันทำให้แก้วหูสั่น",
+      "refs": [
+        "HE"
+      ],
+      "kind": "mechanical"
+    },
+    "textbook": {
+      "printed_pages": [
+        179,
+        181
+      ],
+      "pdf_pages": [
+        193,
+        195
+      ],
+      "locator": "outer ear paragraph and sound passage",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "DIRECT"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "locator": "Audition line 102",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Pressure wave vibrates tympanic membrane.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "s16",
+    "runtime": {
+      "id": "s16",
+      "a": "eardrum",
+      "b": "ossicles",
+      "label": "แรงสั่น",
+      "desc": "แก้วหูส่งแรงสั่นสู่ malleus แล้ว incus และ stapes",
+      "refs": [
+        "HE"
+      ],
+      "kind": "mechanical"
+    },
+    "textbook": {
+      "printed_pages": [
+        179,
+        180,
+        181
+      ],
+      "pdf_pages": [
+        193,
+        194,
+        195
+      ],
+      "locator": "ossicle paragraph and figs 21–23",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "DIRECT"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "locator": "Audition line 103",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Malleus-incus-stapes serial vibration.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "s17",
+    "runtime": {
+      "id": "s17",
+      "a": "ossicles",
+      "b": "oval",
+      "label": "stapes สั่น",
+      "desc": "ฐาน stapes ถ่ายทอดแรงสั่นไป oval window",
+      "refs": [
+        "HE"
+      ],
+      "kind": "mechanical"
+    },
+    "textbook": {
+      "printed_pages": [
+        180,
+        181
+      ],
+      "pdf_pages": [
+        194,
+        195
+      ],
+      "locator": "fig 22 and sound pathway",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "DIRECT"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation",
+      "locator": "lines 48,53–54",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Stapes moves oval window, transfers mechanical energy.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "s18",
+    "runtime": {
+      "id": "s18",
+      "a": "oval",
+      "b": "cochlea",
+      "label": "คลื่นของเหลว",
+      "desc": "การสั่นก่อคลื่นความดันภายใน cochlea",
+      "refs": [
+        "HE"
+      ],
+      "kind": "mechanical"
+    },
+    "textbook": {
+      "printed_pages": [
+        180,
+        181
+      ],
+      "pdf_pages": [
+        194,
+        195
+      ],
+      "locator": "cochlear fluid and sound pathway paragraph",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "DIRECT"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation",
+      "locator": "lines 48–51",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Oval window produces cochlear pressure waves.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "s19",
+    "runtime": {
+      "id": "s19",
+      "a": "cochlea",
+      "b": "basilar",
+      "label": "สั่นตามความถี่",
+      "desc": "การเคลื่อนของคลื่นทำให้ basilar membrane สั่นตามตำแหน่ง",
+      "refs": [
+        "HE"
+      ],
+      "kind": "mechanical"
+    },
+    "textbook": {
+      "printed_pages": [
+        181
+      ],
+      "pdf_pages": [
+        195
+      ],
+      "locator": "last paragraph frequency-dependent basilar response",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "DIRECT"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation",
+      "locator": "lines 49–51,67–69",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Basilar location of peak vibration depends on frequency.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "s22",
+    "runtime": {
+      "id": "s22",
+      "a": "auditory",
+      "b": "temporal",
+      "label": "แปลผลเสียง",
+      "desc": "ส่วน cochlear ผ่านหลายสถานีใน brainstem และ thalamus ก่อนถึง auditory cortex",
+      "refs": [
+        "CP"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_pages": [
+        181
+      ],
+      "pdf_pages": [
+        195
+      ],
+      "locator": "CN VIII auditory signal; thalamic relays not specified",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "PARTIAL"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+      "locator": "lines 51,55–56",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE hearing; SUPPORT relays",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Cochlear branch via cochlear nuclei, midbrain and MGN to temporal cortex.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "s26",
+    "runtime": {
+      "id": "s26",
+      "a": "auditory",
+      "b": "cerebellum",
+      "label": "ประสานสมดุล",
+      "desc": "ส่วน vestibular เชื่อม vestibular nuclei และ cerebellum",
+      "refs": [
+        "HE"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_pages": [
+        180,
+        182
+      ],
+      "pdf_pages": [
+        194,
+        196
+      ],
+      "locator": "vestibular apparatus and movement figures; central relays not verified from book",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "PARTIAL"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "locator": "lines 135–136; central processing 14.2 line 58",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE balance; SUPPORT relays",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Vestibular branch, not cochlear branch, transmits balance information to brainstem and cerebellum.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "s28",
+    "runtime": {
+      "id": "s28",
+      "a": "olfneuron",
+      "b": "olfbulb",
+      "label": "ผ่าน cribriform plate",
+      "desc": "แอกซอนของเซลล์รับกลิ่นผ่านแผ่นกระดูกและ synapse ใน bulb",
+      "refs": [
+        "TS"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_pages": [
+        187
+      ],
+      "pdf_pages": [
+        201
+      ],
+      "locator": "fig 31 olfactory receptor axons/bulb; cribriform plate not named",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "PARTIAL"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "locator": "lines 88,92–93",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE smell; SUPPORT bone name",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Axons pass cribriform foramina and synapse in bulb.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "s29",
+    "runtime": {
+      "id": "s29",
+      "a": "olfbulb",
+      "b": "olfcortex",
+      "label": "ส่งต่อกลิ่น",
+      "desc": "เซลล์ส่งออกใน bulb ส่งสัญญาณไป primary olfactory cortex",
+      "refs": [
+        "CP"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_pages": [
+        187
+      ],
+      "pdf_pages": [
+        201
+      ],
+      "locator": "fig 31 bulb and brain; primary cortex not labelled",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "PARTIAL"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "locator": "line 88",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "SUPPORT",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Bulb output reaches primary olfactory cortex; distinguish receptor axons from bulb projection neurons.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "s30",
+    "runtime": {
+      "id": "s30",
+      "a": "tastecell",
+      "b": "tastepath",
+      "label": "ส่งสัญญาณรส",
+      "desc": "เซลล์รับรสสื่อสารกับใยประสาท CN VII, IX, X ตามตำแหน่ง",
+      "refs": [
+        "TS"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_pages": [
+        187,
+        188
+      ],
+      "pdf_pages": [
+        201,
+        202
+      ],
+      "locator": "taste bud, receptor cells fig 32–33; VII IX X not verified here",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "PARTIAL"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "locator": "lines 79–80",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE taste; SUPPORT nerve numbers",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Gustatory cells communicate with afferents of VII, IX, X.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "s31",
+    "runtime": {
+      "id": "s31",
+      "a": "tastepath",
+      "b": "thalamus",
+      "label": "ผ่าน brainstem",
+      "desc": "ทางเดินรับรสผ่าน nucleus of solitary tract ไป thalamus และ gustatory cortex",
+      "refs": [
+        "CP"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_pages": [
+        187,
+        188
+      ],
+      "pdf_pages": [
+        201,
+        202
+      ],
+      "locator": "taste receptor context; central relays not specified",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "CONTEXT"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+      "locator": "line 50",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "SUPPORT",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Solitary nucleus to thalamus to gustatory cortex. Vagal contribution checked separately for s30.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "s32",
+    "runtime": {
+      "id": "s32",
+      "a": "freeending",
+      "b": "sensory",
+      "label": "รับสิ่งเร้าที่ปลายประสาท",
+      "desc": "ปลายประสาทอิสระเป็นส่วนของ sensory neuron; เมื่อรับสิ่งเร้าที่เหมาะสม เช่น อุณหภูมิหรือสิ่งเร้าที่ก่อความเจ็บปวด จะเปลี่ยนสัญญาณในเซลล์นั้น",
+      "refs": [
+        "SK",
+        "RC32_s32"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_pages": [
+        179
+      ],
+      "pdf_pages": [
+        193
+      ],
+      "locator": "skin paragraph/fig 20 free endings and pain",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "PARTIAL"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "locator": "lines 33–37,160",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Free ending is sensory neuron terminal; appropriate stimuli include pain and temperature.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "s33",
+    "runtime": {
+      "id": "s33",
+      "a": "meissner",
+      "b": "sensory",
+      "label": "สัมผัสเบา",
+      "desc": "ตัวรับส่งข้อมูลผ่าน afferent neuron",
+      "refs": [
+        "SK"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_pages": [
+        179
+      ],
+      "pdf_pages": [
+        193
+      ],
+      "locator": "skin paragraph Meissner light touch",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "DIRECT"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/biology-2e/pages/36-2-somatosensation",
+      "locator": "lines 45,52",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Meissner responds to fine touch and low-frequency vibration; afferent ending.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "s34",
+    "runtime": {
+      "id": "s34",
+      "a": "pacinian",
+      "b": "sensory",
+      "label": "สั่น / แรงกดเปลี่ยน",
+      "desc": "ตัวรับส่งข้อมูลผ่าน afferent neuron",
+      "refs": [
+        "SK"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_pages": [
+        179
+      ],
+      "pdf_pages": [
+        193
+      ],
+      "locator": "skin paragraph Pacinian deep pressure",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "PARTIAL"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/biology-2e/pages/36-2-somatosensation",
+      "locator": "lines 58–60",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Pacinian detects transient pressure and high frequency vibration; not sustained pressure.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "s35",
+    "runtime": {
+      "id": "s35",
+      "a": "merkel",
+      "b": "sensory",
+      "label": "แรงกดคงที่",
+      "desc": "ข้อมูลจาก Merkel complex ไป afferent neuron",
+      "refs": [
+        "SK"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_pages": [
+        179
+      ],
+      "pdf_pages": [
+        193
+      ],
+      "locator": "skin paragraph Merkel continuous touch",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "DIRECT"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/biology-2e/pages/36-2-somatosensation",
+      "locator": "lines 39–41",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Merkel complex slow-adapting, fine sustained touch/edges.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "s36",
+    "runtime": {
+      "id": "s36",
+      "a": "ruffini",
+      "b": "sensory",
+      "label": "การยืด",
+      "desc": "ตัวรับส่งข้อมูลการยืดผิว",
+      "refs": [
+        "SK"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_pages": [
+        179
+      ],
+      "pdf_pages": [
+        193
+      ],
+      "locator": "skin paragraph Ruffini grouped with pressure; stretch not explicit",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "PARTIAL"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/biology-2e/pages/36-2-somatosensation",
+      "locator": "lines 45,56",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE; SUPPORT receptor nuance",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Ruffini skin stretch supported by external source; distinction from pressure noted.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "s37",
+    "runtime": {
+      "id": "s37",
+      "a": "sensory",
+      "b": "spinal",
+      "label": "เข้าสู่ CNS",
+      "desc": "สัญญาณจากผิวลำตัวและแขนขาเข้าสู่ไขสันหลังทาง dorsal root; ใบหน้าใช้ทางเดิน cranial nerve",
+      "refs": [
+        "CP"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_pages": [
+        177,
+        179
+      ],
+      "pdf_pages": [
+        191,
+        193
+      ],
+      "locator": "sensory receptor context; dorsal root and facial distinction not explicit here",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "CONTEXT"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+      "locator": "lines 32–37",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE pathway; SUPPORT face distinction",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Body sensory afferents via spinal routes; face via trigeminal system.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "s38",
+    "runtime": {
+      "id": "s38",
+      "a": "spinal",
+      "b": "parietal",
+      "label": "แปลผลสัมผัส",
+      "desc": "ทางเดินขึ้นผ่านสถานีประสาทและ thalamus ไป somatosensory cortex",
+      "refs": [
+        "CP"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_pages": [
+        177,
+        179
+      ],
+      "pdf_pages": [
+        191,
+        193
+      ],
+      "locator": "somatosensory context; ascending relays not explicit",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "CONTEXT"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+      "locator": "lines 35–37,49",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "SUPPORT",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Ascending pathways relay to thalamus then somatosensory cortex.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "s40",
+    "runtime": {
+      "id": "s40",
+      "a": "transduction",
+      "b": "sensory",
+      "label": "ส่งข้อมูลสู่ CNS",
+      "desc": "ตัวรับที่เป็นเซลล์เฉพาะอาจส่งสารสื่อประสาทให้เซลล์ประสาทรับความรู้สึก ส่วนตัวรับที่เป็นปลายประสาทส่งสัญญาณตามแอกซอนของตน",
+      "refs": [
+        "SP"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_pages": [
+        177,
+        187
+      ],
+      "pdf_pages": [
+        191,
+        201
+      ],
+      "locator": "sensory receptors and taste cell illustration; conditional pathways not fully explicit",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "PARTIAL"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "locator": "lines 33–37,79–80,92–93",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE concept; SUPPORT cell distinction",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Distinct receptor cells relay to neurons; receptor neurons conduct via own axon.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "s41",
+    "runtime": {
+      "id": "s41",
+      "a": "sensory",
+      "b": "brain",
+      "label": "การรับรู้",
+      "desc": "สัญญาณจากตัวรับหลายชนิดผ่านวงจรประสาทในไขสันหลังหรือก้านสมองและสมองเพื่อการรับรู้ ไม่ใช่เส้นตรงเสมอ",
+      "refs": [
+        "CP"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_pages": [
+        177,
+        179,
+        187
+      ],
+      "pdf_pages": [
+        191,
+        193,
+        201
+      ],
+      "locator": "sensory systems context; no one direct pathway",
+      "access": "RENDER_CONTACT_SHEET_INSPECTED; selected pages 179–181,184–185,187 individually read",
+      "coverage": "PARTIAL"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+      "locator": "lines 31–37,49–58,96–97",
+      "access": "WEB_PASSAGE_OR_SEARCH_RESULT_READ_2026-12-15",
+      "limitations": "Key point only; exact independent clause review pending"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "chapter 18 lines 54–56",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Multiple modality-dependent pathways and central processing; not all signals consciously perceived.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  }
+]
