@@ -1,0 +1,395 @@
+[
+  {
+    "id": "l12",
+    "runtime": {
+      "id": "l12",
+      "a": "medulla",
+      "b": "spinal",
+      "label": "สัญญาณประสาทลงสู่ไขสันหลัง",
+      "kind": "nerve",
+      "desc": "ทางเดินประสาทจากก้านสมองลงไขสันหลังช่วยควบคุมการทำงานและการเคลื่อนไหว",
+      "refs": [
+        "N"
+      ]
+    },
+    "textbook": {
+      "printed_pages": [
+        171,
+        173,
+        175
+      ],
+      "pdf_pages": [
+        185,
+        187,
+        189
+      ],
+      "locator": "Brain diagram and medulla discussion; descending tract not specified",
+      "access": "DIRECT_RENDER_INSPECTED",
+      "coverage": "PARTIAL_CONTEXT"
+    },
+    "academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK554542/?report=printable",
+      "locator": "Structure and Function, Reticulospinal Tract",
+      "access": "WEB_PASSAGE_OR_TABLE_INSPECTED_2026-12-15"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "Chapter 18 lines 46–53",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6 line 58",
+      "scope": "SUPPORT",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Medullary descending tract regulates spinal motor circuits; graph not a single axon.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "n1",
+    "runtime": {
+      "id": "n1",
+      "a": "stim",
+      "b": "sensory",
+      "label": "แปลงสิ่งเร้าเป็นสัญญาณ",
+      "desc": "ตัวรับแปลงสิ่งเร้าเป็น graded potential; หากเป็นปลายประสาทเองจะเกิดสัญญาณในเซลล์นั้น หากเป็นเซลล์รับความรู้สึกแยกจะสื่อสารกับ sensory neuron",
+      "refs": [
+        "NR",
+        "RC32_n1"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_pages": [
+        177
+      ],
+      "pdf_pages": [
+        191
+      ],
+      "locator": "Sensory neuron and sense organ, receptor potential",
+      "access": "DIRECT_RENDER_INSPECTED",
+      "coverage": "PARTIAL_CONTEXT"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "locator": "lines 33–45, structural receptor types",
+      "access": "WEB_PASSAGE_OR_TABLE_INSPECTED_2026-12-15"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "Chapter 18 lines 46–53",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6 line 58",
+      "scope": "CORE concept; SUPPORT cell distinction",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Transduction in receptor ending or distinct receptor cell; relay differs.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "n2",
+    "runtime": {
+      "id": "n2",
+      "a": "sensory",
+      "b": "inter",
+      "label": "ส่งต่อในวงจรรีเฟล็กซ์",
+      "desc": "ใน withdrawal reflex ใยรับความรู้สึกเข้าสู่ไขสันหลังทาง dorsal root แล้วส่งสัญญาณผ่าน synapse ให้ interneuron",
+      "refs": [
+        "NR",
+        "RC32_n2"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_pages": [
+        175
+      ],
+      "pdf_pages": [
+        189
+      ],
+      "locator": "Dorsal horn figure and PNS sensory route; withdrawal synapse not specified",
+      "access": "DIRECT_RENDER_INSPECTED",
+      "coverage": "PARTIAL_CONTEXT"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses",
+      "locator": "lines 102–106; §14.2 lines 35–38",
+      "access": "WEB_PASSAGE_OR_TABLE_INSPECTED_2026-12-15"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "Chapter 18 lines 46–53",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6 line 58",
+      "scope": "CORE reflex; SUPPORT specific circuit",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Withdrawal includes spinal interneuron; dorsal root appropriate for limb.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "n19",
+    "runtime": {
+      "id": "n19",
+      "a": "sym",
+      "b": "hearttarget",
+      "label": "อัตรา ↑",
+      "desc": "เพิ่มอัตราและแรงบีบหัวใจ",
+      "refs": [
+        "AN"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_pages": [
+        176
+      ],
+      "pdf_pages": [
+        190
+      ],
+      "locator": "Table 3 heart row: stronger and faster beat",
+      "access": "DIRECT_RENDER_INSPECTED",
+      "coverage": "DIRECT_KEY_POINT"
+    },
+    "academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK430888/table/article-18030.table0/",
+      "locator": "Table 1 heart contractility and rate",
+      "access": "WEB_PASSAGE_OR_TABLE_INSPECTED_2026-12-15"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "Chapter 18 lines 46–53",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6 line 58",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Sympathetic activation raises rate and contractility.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "n20",
+    "runtime": {
+      "id": "n20",
+      "a": "para",
+      "b": "hearttarget",
+      "label": "อัตรา ↓",
+      "desc": "ลดอัตราหัวใจ",
+      "refs": [
+        "AN"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_pages": [
+        176
+      ],
+      "pdf_pages": [
+        190
+      ],
+      "locator": "Table 3 heart row",
+      "access": "DIRECT_RENDER_INSPECTED",
+      "coverage": "DIRECT_KEY_POINT"
+    },
+    "academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK430888/table/article-18030.table0/",
+      "locator": "Table 1 heart rate",
+      "access": "WEB_PASSAGE_OR_TABLE_INSPECTED_2026-12-15"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "Chapter 18 lines 46–53",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6 line 58",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Parasympathetic slows rate.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "n21",
+    "runtime": {
+      "id": "n21",
+      "a": "sym",
+      "b": "gut",
+      "label": "การเคลื่อนไหว ↓",
+      "desc": "ลดการเคลื่อนไหวทางเดินอาหารโดยทั่วไป",
+      "refs": [
+        "AN"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_pages": [
+        176
+      ],
+      "pdf_pages": [
+        190
+      ],
+      "locator": "Table 3 intestinal function row",
+      "access": "DIRECT_RENDER_INSPECTED",
+      "coverage": "PARTIAL_CONTEXT"
+    },
+    "academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK430888/table/article-18030.table0/",
+      "locator": "Table 1 GI motility",
+      "access": "WEB_PASSAGE_OR_TABLE_INSPECTED_2026-12-15"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "Chapter 18 lines 46–53",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6 line 58",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Generally decreases GI motility; book row describes overall function.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "n22",
+    "runtime": {
+      "id": "n22",
+      "a": "para",
+      "b": "gut",
+      "label": "การเคลื่อนไหว ↑",
+      "desc": "เพิ่มการเคลื่อนไหวโดยทั่วไป",
+      "refs": [
+        "AN"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_pages": [
+        176
+      ],
+      "pdf_pages": [
+        190
+      ],
+      "locator": "Table 3 intestinal function row",
+      "access": "DIRECT_RENDER_INSPECTED",
+      "coverage": "PARTIAL_CONTEXT"
+    },
+    "academic": {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK430888/table/article-18030.table0/",
+      "locator": "Table 1 GI motility",
+      "access": "WEB_PASSAGE_OR_TABLE_INSPECTED_2026-12-15"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "Chapter 18 lines 46–53",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6 line 58",
+      "scope": "CORE",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Generally increases GI motility; book row describes overall function.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "n23",
+    "runtime": {
+      "id": "n23",
+      "a": "sym",
+      "b": "pupil",
+      "label": "ขยาย",
+      "desc": "กล้ามเนื้อ radial หดตัว",
+      "refs": [
+        "AN"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_pages": [
+        176
+      ],
+      "pdf_pages": [
+        190
+      ],
+      "locator": "Table 3 pupil dilation; radial muscle not named",
+      "access": "DIRECT_RENDER_INSPECTED",
+      "coverage": "PARTIAL_CONTEXT"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-2-autonomic-reflexes-and-homeostasis",
+      "locator": "lines 83–84",
+      "access": "WEB_PASSAGE_OR_TABLE_INSPECTED_2026-12-15"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "Chapter 18 lines 46–53",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6 line 58",
+      "scope": "CORE response; SUPPORT muscle mechanism",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Radial iris smooth muscle contracts and pupil widens.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  },
+  {
+    "id": "n24",
+    "runtime": {
+      "id": "n24",
+      "a": "para",
+      "b": "pupil",
+      "label": "หด",
+      "desc": "กล้ามเนื้อ circular หดตัว",
+      "refs": [
+        "AN"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_pages": [
+        176
+      ],
+      "pdf_pages": [
+        190
+      ],
+      "locator": "Table 3 pupil constriction; circular muscle not named",
+      "access": "DIRECT_RENDER_INSPECTED",
+      "coverage": "PARTIAL_CONTEXT"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-2-autonomic-reflexes-and-homeostasis",
+      "locator": "lines 84–85",
+      "access": "WEB_PASSAGE_OR_TABLE_INSPECTED_2026-12-15"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+      "ipst_locator": "Chapter 18 lines 46–53",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "section 3 item 6 line 58",
+      "scope": "CORE response; SUPPORT muscle mechanism",
+      "scope_status": "TOPIC_LEVEL_EDITORIAL_TIER"
+    },
+    "assessment": "Circular iris smooth muscle contracts and pupil narrows.",
+    "final_status": "PENDING",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING"
+  }
+]
