@@ -87,7 +87,9 @@ with sync_playwright() as pw:
             enzyme_ui.append({'enzyme':e,'ph':ph,'temp':t,'pass':f'{score}%' in item['text'] and item['point'] is not None and item['curve'] is not None})
             pg.locator('#simOutput').screenshot(path=str(R/('qa/preview_rc32_enzyme_%d_%d_%d.png'%(e,ph,t))))
     checks['Enzyme representative UI and limitations']=all(x['pass'] for x in enzyme_ui) and 'ไม่ใช่อัตราปฏิกิริยาที่วัดจริง' in item['text']
+    pg.locator('[data-mode10=explore]').click()
     pg.evaluate("()=>{changeView('synapse');if(!arrows)$('toggleEdges').click();showEdge('n9')}")
+    pg.locator('#atlas').wait_for(state='visible',timeout=10000)
     n9=pg.evaluate("""()=>({edge:E.n9,detail:document.querySelector('.edgebox').innerText,semantic:document.querySelector('.rc32-semantic').dataset.semantic,path:document.querySelector('[data-edge=n9] .edgevisible')?.getAttribute('d')})""")
     checks['n9 causal wording and visible route']=n9['edge']['label']=='กระตุ้น vesicle fusion' and 'cytosol' in n9['detail'] and 'ไม่ใช่ Ca²⁺ ไหลเข้า vesicle' in n9['detail'] and n9['semantic']=='CAUSAL' and bool(n9['path'])
     pg.locator('#atlas').screenshot(path=str(R/'qa/preview_rc32_n9_fixed.png'))
