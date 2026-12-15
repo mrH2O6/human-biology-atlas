@@ -32,6 +32,9 @@ jobs:
       - name: Evidence register integrity and SVG diagnostics
         if: always()
         run: python qa/qa_rc32_evidence_svg.py
+      - name: Semantic presentation and simulation invariants
+        if: always()
+        run: python qa/qa_rc32_semantic_patch.py
       - name: Browser regression
         if: always()
         run: |
