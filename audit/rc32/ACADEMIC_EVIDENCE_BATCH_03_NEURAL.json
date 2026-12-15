@@ -1,0 +1,470 @@
+[
+  {
+    "id": "n5",
+    "runtime": {
+      "id": "n5",
+      "a": "dendrite",
+      "b": "soma",
+      "label": "รับข้อมูล",
+      "desc": "graded potential ส่งผลต่อตัวเซลล์",
+      "refs": [
+        "NT"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_page": 164,
+      "pdf_page": 178,
+      "locator": "graded potential, paragraph 2",
+      "access": "DIRECT_RENDER_INSPECTED"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+      "locator": "§12.5 lines 33,42,45–49",
+      "access": "PASSAGE_READ_2026-12-15"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/bio-m6b5-003/",
+      "ipst_locator": "Project 14 M6 book5 neural cell part 2 topic description, lines 37–48",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 6, lines 46–65",
+      "scope": "CORE concept; soma integration detail supportive",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "semantic_assessment": "Dendritic graded changes influence integration; soma endpoint is conceptual, not a separate synapse.",
+    "content_status": "CLAIM_KEY_POINT_SUPPORTED_WITH_LIMITS",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "n6",
+    "runtime": {
+      "id": "n6",
+      "a": "soma",
+      "b": "axon",
+      "label": "เริ่ม AP",
+      "desc": "ถ้าถึง threshold ที่ initial segment",
+      "refs": [
+        "NA"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_page": 164,
+      "pdf_page": 178,
+      "locator": "threshold paragraph",
+      "access": "DIRECT_RENDER_INSPECTED"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+      "locator": "§12.5 lines 45–48; §12.4 propagation",
+      "access": "PASSAGE_READ_2026-12-15"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/bio-m6b5-003/",
+      "ipst_locator": "Project 14 M6 book5 neural cell part 2 topic description, lines 37–48",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 6, lines 46–65",
+      "scope": "CORE threshold; SUPPORT initial segment",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "semantic_assessment": "Threshold initiates AP at axon initial segment in typical neuron; graph soma→axon is conceptual; book does not specify initial segment here.",
+    "content_status": "CLAIM_KEY_POINT_SUPPORTED_WITH_LIMITS",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "n7",
+    "runtime": {
+      "id": "n7",
+      "a": "axon",
+      "b": "terminal",
+      "label": "นำ AP",
+      "desc": "AP แพร่ตามแอกซอนสู่ปลาย",
+      "refs": [
+        "NA"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_page": 165,
+      "pdf_page": 179,
+      "locator": "paragraphs below figure 8",
+      "access": "DIRECT_RENDER_INSPECTED"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+      "locator": "§12.4 lines 103–108",
+      "access": "PASSAGE_READ_2026-12-15"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/bio-m6b5-003/",
+      "ipst_locator": "Project 14 M6 book5 neural cell part 2 topic description, lines 37–48",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 6, lines 46–65",
+      "scope": "CORE",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "semantic_assessment": "AP travels down axon; physiological forward propagation. Book contrasts continuous/saltatory.",
+    "content_status": "CLAIM_KEY_POINT_SUPPORTED_WITH_LIMITS",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "n8",
+    "runtime": {
+      "id": "n8",
+      "a": "terminal",
+      "b": "calcium",
+      "label": "เปิดช่อง Ca²⁺",
+      "desc": "depolarization เปิด voltage-gated Ca2+ channel",
+      "refs": [
+        "NC"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_page": 167,
+      "pdf_page": 181,
+      "locator": "chemical synapse step 1",
+      "access": "DIRECT_RENDER_INSPECTED"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+      "locator": "§12.5 line 70",
+      "access": "PASSAGE_READ_2026-12-15"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/bio-m6b5-003/",
+      "ipst_locator": "Project 14 M6 book5 neural cell part 2 topic description, lines 37–48",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 6, lines 46–65",
+      "scope": "CORE",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "semantic_assessment": "AP at terminal opens voltage-gated calcium channels; terminal→calcium is causal, not an anatomical connection.",
+    "content_status": "CLAIM_KEY_POINT_SUPPORTED_WITH_LIMITS",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "n9",
+    "runtime": {
+      "id": "n9",
+      "a": "calcium",
+      "b": "vesicle",
+      "label": "Ca²⁺ เข้า",
+      "desc": "Ca2+ กระตุ้นการหลอมรวม vesicle",
+      "refs": [
+        "NC"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_page": 167,
+      "pdf_page": 181,
+      "locator": "chemical synapse step 2",
+      "access": "DIRECT_RENDER_INSPECTED"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+      "locator": "§12.5 line 70",
+      "access": "PASSAGE_READ_2026-12-15"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/bio-m6b5-003/",
+      "ipst_locator": "Project 14 M6 book5 neural cell part 2 topic description, lines 37–48",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 6, lines 46–65",
+      "scope": "CORE",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "semantic_assessment": "Entering Ca2+ promotes vesicle fusion with membrane; not Ca2+ transport into vesicle.",
+    "content_status": "CLAIM_KEY_POINT_SUPPORTED_WITH_LIMITS",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "n10",
+    "runtime": {
+      "id": "n10",
+      "a": "vesicle",
+      "b": "cleft",
+      "label": "exocytosis",
+      "desc": "สารสื่อประสาทถูกปล่อยสู่ช่องว่าง",
+      "refs": [
+        "NC"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_page": 167,
+      "pdf_page": 181,
+      "locator": "chemical synapse step 2",
+      "access": "DIRECT_RENDER_INSPECTED"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+      "locator": "§12.5 lines 70,74–75",
+      "access": "PASSAGE_READ_2026-12-15"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/bio-m6b5-003/",
+      "ipst_locator": "Project 14 M6 book5 neural cell part 2 topic description, lines 37–48",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 6, lines 46–65",
+      "scope": "CORE",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "semantic_assessment": "Vesicle fusion releases neurotransmitter, not vesicle, into cleft.",
+    "content_status": "CLAIM_KEY_POINT_SUPPORTED_WITH_LIMITS",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "n11",
+    "runtime": {
+      "id": "n11",
+      "a": "cleft",
+      "b": "receptor",
+      "label": "แพร่และจับ",
+      "desc": "สารสื่อประสาทจับ receptor ที่เหมาะสม",
+      "refs": [
+        "NC"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_page": 167,
+      "pdf_page": 181,
+      "locator": "chemical synapse step 3",
+      "access": "DIRECT_RENDER_INSPECTED"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+      "locator": "§12.5 lines 71,75",
+      "access": "PASSAGE_READ_2026-12-15"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/bio-m6b5-003/",
+      "ipst_locator": "Project 14 M6 book5 neural cell part 2 topic description, lines 37–48",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 6, lines 46–65",
+      "scope": "CORE",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "semantic_assessment": "Neurotransmitter crosses cleft then binds suitable receptor; cleft itself does not bind.",
+    "content_status": "CLAIM_KEY_POINT_SUPPORTED_WITH_LIMITS",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "n12",
+    "runtime": {
+      "id": "n12",
+      "a": "receptor",
+      "b": "epsp",
+      "label": "อาจกระตุ้น",
+      "desc": "ขึ้นกับ receptor และไอออน",
+      "refs": [
+        "NC"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_page": 167,
+      "pdf_page": 181,
+      "locator": "chemical synapse step 3",
+      "access": "DIRECT_RENDER_INSPECTED"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+      "locator": "§12.5 lines 34–43",
+      "access": "PASSAGE_READ_2026-12-15"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/bio-m6b5-003/",
+      "ipst_locator": "Project 14 M6 book5 neural cell part 2 topic description, lines 37–48",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 6, lines 46–65",
+      "scope": "CORE concept; EPSP terminology supportive",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "semantic_assessment": "Receptor/ion effects determine whether excitation occurs; conditional wording appropriate.",
+    "content_status": "CLAIM_KEY_POINT_SUPPORTED_WITH_LIMITS",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "n13",
+    "runtime": {
+      "id": "n13",
+      "a": "receptor",
+      "b": "ipsp",
+      "label": "อาจยับยั้ง",
+      "desc": "ขึ้นกับ receptor และไอออน",
+      "refs": [
+        "NC"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_page": 167,
+      "pdf_page": 181,
+      "locator": "chemical synapse step 3",
+      "access": "DIRECT_RENDER_INSPECTED"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+      "locator": "§12.5 lines 34–43",
+      "access": "PASSAGE_READ_2026-12-15"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/bio-m6b5-003/",
+      "ipst_locator": "Project 14 M6 book5 neural cell part 2 topic description, lines 37–48",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 6, lines 46–65",
+      "scope": "CORE concept; IPSP terminology supportive",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "semantic_assessment": "Receptor/ion effects may inhibit; do not imply every inhibition is hyperpolarizing.",
+    "content_status": "CLAIM_KEY_POINT_SUPPORTED_WITH_LIMITS",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "n16",
+    "runtime": {
+      "id": "n16",
+      "a": "depol",
+      "b": "repol",
+      "label": "K⁺ ออก",
+      "desc": "Na⁺ channel inactivation และ K⁺ conductance ที่เพิ่มขึ้นทำให้ศักย์ลดลง",
+      "refs": [
+        "NA"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_page": 164,
+      "pdf_page": 178,
+      "locator": "AP step 3; p165 fig 8",
+      "access": "DIRECT_RENDER_INSPECTED"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+      "locator": "§12.4 lines 94–96",
+      "access": "PASSAGE_READ_2026-12-15"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/bio-m6b5-003/",
+      "ipst_locator": "Project 14 M6 book5 neural cell part 2 topic description, lines 37–48",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 6, lines 46–65",
+      "scope": "CORE",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "semantic_assessment": "Na channel inactivation plus increased K efflux repolarizes membrane.",
+    "content_status": "CLAIM_KEY_POINT_SUPPORTED_WITH_LIMITS",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "n17",
+    "runtime": {
+      "id": "n17",
+      "a": "repol",
+      "b": "hyper",
+      "label": "K⁺ ออกต่อ",
+      "desc": "K+ channel ปิดช้า",
+      "refs": [
+        "NA"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_page": 164,
+      "pdf_page": 178,
+      "locator": "AP step 4; p165 fig 8",
+      "access": "DIRECT_RENDER_INSPECTED"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+      "locator": "§12.4 line 97",
+      "access": "PASSAGE_READ_2026-12-15"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/bio-m6b5-003/",
+      "ipst_locator": "Project 14 M6 book5 neural cell part 2 topic description, lines 37–48",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 6, lines 46–65",
+      "scope": "CORE",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "semantic_assessment": "Delayed K channel closure allows continued K efflux and undershoot.",
+    "content_status": "CLAIM_KEY_POINT_SUPPORTED_WITH_LIMITS",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING",
+    "final_status": "PENDING"
+  },
+  {
+    "id": "n18",
+    "runtime": {
+      "id": "n18",
+      "a": "hyper",
+      "b": "rest",
+      "label": "กลับสู่พัก",
+      "desc": "K+ conductance กลับสู่ระดับพัก",
+      "refs": [
+        "NA"
+      ],
+      "kind": "nerve"
+    },
+    "textbook": {
+      "printed_page": 164,
+      "pdf_page": 178,
+      "locator": "AP step 4; p165 fig 8",
+      "access": "DIRECT_RENDER_INSPECTED"
+    },
+    "academic": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+      "locator": "§12.4 line 97",
+      "access": "PASSAGE_READ_2026-12-15"
+    },
+    "curriculum": {
+      "ipst_url": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/bio-m6b5-003/",
+      "ipst_locator": "Project 14 M6 book5 neural cell part 2 topic description, lines 37–48",
+      "mytcas_url": "https://mytcas.com/blueprint/a-level-66-bio/",
+      "mytcas_locator": "Section 3 item 6, lines 46–65",
+      "scope": "CORE; source nuance recorded",
+      "scope_status": "TOPIC_ALIGNED_NOT_ITEM_GUARANTEE"
+    },
+    "semantic_assessment": "K conductance returns toward resting level; leak channels and pump maintain gradients. Book emphasizes pump; modern physiology clarifies closure.",
+    "content_status": "CLAIM_KEY_POINT_SUPPORTED_WITH_LIMITS",
+    "svg": "PENDING",
+    "exam": "PENDING",
+    "simulation": "PENDING",
+    "final_status": "PENDING"
+  }
+]
