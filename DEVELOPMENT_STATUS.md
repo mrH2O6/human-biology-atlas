@@ -2,32 +2,29 @@
 Date: 2026-12-15 ICT
 Canonical branch: development/rc32-priority2
 Production baseline: 168cf9c479beb6c8943d1e7d1697b5b58f8f8099
-Recovered checkpoint: 76757304eb1c8cec0ff76bdda16ccc905897b402
 Release gate: HOLD. No merge or deployment authorized.
 
-## Progress / academic validation
-- Prior batches contain 114 unique Priority 2 IDs (50+64), exact set previously compared to RC3.1. All key-point partial, zero final verified. Prior specific evidence flags: 19; prior remaining initial review queue: 366. Neither queue count means complete validation.
-- Secondary overlay copied verbatim in ed10de18e930484afaf00ef1ce3284536167a0fb; provenance d8ff09d205786727d87e60561823f6b58cb25472. Eleven preliminary neural rows; evidence locators require independent confirmation. No final certification.
-- 8/12 proposed changes implemented: n1, s11, s32, e34, e35, e36, e37, c5_037. Candidate text only; exact source passage, textbook page, curriculum scope and dependent SVG/exam/simulation validation still pending. Source URLs in dataset are provisional and must be reopened. This turn's web retrieval did not return inspectable evidence in the retained record; do not treat it as verified. The uploaded textbook was not reopened successfully this turn. Do not assert full 581-page review.
-- 4 proposals held: n2, e28, e31, i8_027. Keep original runtime values until evidence/semantic category resolved. In particular i8_027 is part-whole plus function, not necessarily a blood-flow edge.
-- Existing RC32 TARGET_AUDIT and cumulative CONNECTION_AUDIT are proposed review registers, NOT a reflection of applied runtime changes for all 12. Reconcile before delivery. Original audit/recovery files remain untouched; HISTORICAL_STATUS_UNAVAILABLE retained.
-- Candidate index read back: 982 nodes, 929 connections, eight new RC32 reference IDs. No claim of actual user learning history preservation until migration QA.
-## QA / bug log
-- RC32-001 OPEN: full per-clause evidence and IPST/myTCAS mapping incomplete, all 114 final pending.
-- RC32-002 OPEN: 4 proposed changes withheld; cumulative audit/runtime reconciliation pending.
-- RC32-003 OPEN: actual SVG, dependent exam/simulation and real iPad/Windows device checks pending.
-- RC32-004 OPEN: CI workflow added at 2bede79e7ba3ca1efb80443dcb3408c09f0469e2; immediate push-run query returned no run. No QA pass asserted. Recheck Actions; inspect logs and artifacts. Fix failures before candidate delivery.
-- RC32-005 OPEN: original historical evidence incomplete; preserve flags.
-## Changelog
-- ed10de1: copied secondary overlay.
-- 96824f4: candidate index with eight proposed changes; display version RC3.2.
-- 02c3d53: cache bump.
-- e6be7b7: native RC3.1 -> RC3.2 migration test.
-- e804e3e: static exact-delta test.
-- 2bede79: candidate Actions workflow; packages labeled partial candidate only.
-## Next steps
-1. Confirm exact source passages and textbook pages for all 114, including 8 provisional runtime changes; correct or revert unsupported claims.
-2. Resolve held four changes and all specific evidence; synchronize cumulative and claim registers with actual runtime, preserving originals.
-3. Inspect CI logs, rerun on final candidate, test semantic SVG/Exam/Simulation, package source/web/report artifacts. Do not equate technical tests with academic approval.
-4. User real-device acceptance and explicit approval only after release gate.
-No main modification or merge. No final release package yet.
+## Content and academic validation
+- 114/114 prior key-point reviews, 0 final academically verified. Prior 19 specific evidence flags and 366 remaining initial-review queue preserved; historical unavailable flags remain unchanged.
+- 12/12 proposals now applied (n1, n2, s11, s32, e28, e31, e34, e35, e36, e37, c5_037, i8_027). Applied changeset differs from proposal wording for e31 and i8_027; actual source URLs recorded in APPLIED_CHANGESET_RC32.json. All remain partial. External-source retrieval was attempted but exact passages are not independently documented in the retained evidence for this checkpoint; do not certify URLs/claims as fully verified. Uploaded full textbook not successfully reopened in this turn; curriculum and exact page/claim validation pending. In particular verify i8_027 visual legacy blood-kind semantics and e31 thymosin wording before release.
+- Secondary overlay retained verbatim. Original recovery and prior RC32 proposal registers preserved.
+- Runtime reconciled registers created: CONNECTION_RUNTIME_REGISTER.csv (929), TARGET_RUNTIME_REGISTER.csv (114), CONNECTION_RUNTIME_CLAIMS.csv (1858). Generated directly from runtime dataset. Final status PENDING throughout. These are runtime snapshots not final academic certification.
+## Technical QA
+- Earlier eight-change candidate run 49517952564 success; native migration 10/10 and learning 53/53 confirmed.
+- Twelve-change run 49528699192 at 3e2733e6bc2229690b369bcd8b26dc81568085cc: logs inspected, static 14/14, regression 2062/2062, learning 53/53, native migration/offline 10/10, total 2139/2139. No uncaught JS errors. Synthetic Chromium native localStorage history, not actual user/device history. Original audit/recovery byte-identical, 982 nodes unchanged, 929 edge IDs/endpoints/kinds/order unchanged, 180 questions unchanged, exact 12 changed edges verified.
+- Artifact https://github.com/mrH2O6/human-biology-atlas/actions/runs/49528699192/artifacts/16872586748 ; GitHub logged SHA256 81c7dc747268ab389ca6db830b18f7f86d9562efcb1c19e52fec8286c3db89bb. ZIP contents not independently downloaded/extracted/checksum verified. Package predates final runtime registers.
+- Subsequent registry commits 53f6ea6, d2ee747, 8c4365a; run 49528965986 success; runs 49529035922 and 49529046832 in progress at last check. No assertion of final-head CI result yet.
+## Bug log
+- RC32-001 OPEN: exact claim evidence and curriculum validation incomplete for 114; no final verification.
+- RC32-002 PARTIAL: 12 applied and runtime registers generated; need independently test register snapshots against dataset, resolve semantic edge geometry and source evidence.
+- RC32-003 OPEN: actual iPad/Windows device tests and academic SVG/exam/simulation review pending (functional simulation/exam tests passed).
+- RC32-004 FIXED: runs 49528123837 and 49528542339 failed static checks because eight-edge expectations stale; 3e2733e updates assertions against applied 12-edge changeset; run 49528699192 confirms resolution.
+- RC32-005 OPEN: historical unavailable flags preserved, original evidence gaps remain.
+- RC32-006 OPEN nonblocking: Node.js 20 deprecation warnings in Actions; review action upgrades separately.
+## Changelog / resume
+- Previous status at dd241254a0e49dab7dda873cd3e00f1d22f19266.
+- ef03eeb: implement remaining 4, revise refs and wording.
+- ccb8e78: applied changeset persisted.
+- 3e2733e: update static tests.
+- 53f6ea6, d2ee747, 8c4365a: runtime reconciled registers.
+Next: verify exact textbook and external claim passages for all 114, separate core/support, validate geometry and dependent exam/simulation semantics, verify registry snapshots in CI, inspect newest run and package from full checkpoint, complete reports, device acceptance and explicit owner release approval. Never merge main without gate and approval.
