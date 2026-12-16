@@ -1,0 +1,1667 @@
+{
+  "parent": "57be795281fb02f95b7044c6477eb37bcaeab129",
+  "release": "HOLD",
+  "prior_verified": {
+    "connections": 40,
+    "exam": 88,
+    "simulation": 12,
+    "queue_keypoints": 64
+  },
+  "exam": {
+    "rows": [
+      {
+        "id": "Q051",
+        "prompt": "การไหลสวนทางในเหงือกปลามีประโยชน์หลักใด",
+        "answer_index": 3,
+        "explanation": "countercurrent ช่วยรักษาแรงขับการแพร่",
+        "scope": "CORE",
+        "source": "https://blended-learning.resources.wjec.co.uk/en/el20-21_20-2/1/4",
+        "locator": "Countercurrent and concurrent blood flow in fish gills",
+        "access": "RETRIEVED_INDEXED_PASSAGE_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "ให้เลือดกับน้ำผสมกัน",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Water and blood are separated by gill epithelium."
+          },
+          {
+            "index": 1,
+            "text": "ทำให้ O₂ เท่ากันตั้งแต่ต้น",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Counterflow avoids initial equilibration."
+          },
+          {
+            "index": 2,
+            "text": "หยุดการแพร่ CO₂",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Counterflow does not stop CO₂ diffusion."
+          },
+          {
+            "index": 3,
+            "text": "คง gradient O₂ ระหว่างน้ำกับเลือดตลอดแนว",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Maintains oxygen driving difference along lamella."
+          },
+          {
+            "index": 4,
+            "text": "สร้าง O₂ จากน้ำ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "O₂ diffuses from water; no O₂ synthesis."
+          }
+        ],
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level item; false option exclusion uses mechanistic inference. Q059 assumes nonzero driving pressure.",
+        "recheck_source": "https://onlinelibrary.wiley.com/doi/full/10.1111%2Fraq.12835",
+        "recheck_locator": "Gill exchange paragraph: lamellar blood counter to water; supports maintained driving force in standard model; WJEC URL returned JavaScript shell, replaced for this recheck.",
+        "recheck_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "run42_rendered_match": true
+      },
+      {
+        "id": "Q052",
+        "prompt": "ถุงลมของนกมีหน้าที่หลักใด",
+        "answer_index": 1,
+        "explanation": "การแลกเปลี่ยนหลักอยู่ในปอด",
+        "scope": "CORE",
+        "source": "https://openstax.org/books/biology-2e/pages/29-5-birds",
+        "locator": "Avian respiratory system",
+        "access": "RETRIEVED_INDEXED_PASSAGE_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "สร้างเม็ดเลือด",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Air sacs are not blood-forming organs."
+          },
+          {
+            "index": 1,
+            "text": "ช่วยระบายอากาศผ่านปอด",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Air sacs assist airflow through lungs."
+          },
+          {
+            "index": 2,
+            "text": "ย่อยอาหาร",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Not digestive structures."
+          },
+          {
+            "index": 3,
+            "text": "สูบเลือด",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Not a blood pump."
+          },
+          {
+            "index": 4,
+            "text": "แลกเปลี่ยนแก๊สหลักแทน parabronchi",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Pulmonary air capillaries are the principal exchange site."
+          }
+        ],
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level item; false option exclusion uses mechanistic inference. Q059 assumes nonzero driving pressure.",
+        "recheck_source": "https://www.sciencedirect.com/science/article/pii/0034568774900449",
+        "recheck_locator": "Abstract: air sacs ventilate lung; parabronchi exchange gas. Corroboration https://pmc.ncbi.nlm.nih.gov/articles/PMC11864839/.",
+        "recheck_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "run42_rendered_match": true
+      },
+      {
+        "id": "Q059",
+        "prompt": "เมื่อผนังแลกเปลี่ยนแก๊สหนาขึ้น โดยผลต่างความดันย่อยของแก๊สระหว่างสองด้านของผนัง พื้นที่ผิว และสมบัติการแพร่ของแก๊สผ่านผนังคงที่ อัตราการแพร่ของแก๊สเปลี่ยนอย่างไร",
+        "answer_index": 2,
+        "explanation": "ตามกฎของ Fick อัตราการแพร่แปรผกผันกับความหนาของผนัง เมื่อผลต่างความดันย่อย พื้นที่ และสัมประสิทธิ์การแพร่ผ่านผนังคงที่ ผนังหนาขึ้นจึงทำให้อัตราการแพร่ลดลง",
+        "scope": "SUPPORT",
+        "source": "https://www.ncbi.nlm.nih.gov/books/NBK54103/",
+        "locator": "Fick's Law of Diffusion; Eq. 4.1",
+        "access": "RETRIEVED_INDEXED_PASSAGE_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "เพิ่มขึ้น",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "At fixed nonzero driving difference increasing thickness cannot raise flux."
+          },
+          {
+            "index": 1,
+            "text": "กลับทิศเสมอ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Thickness does not change sign of pressure difference."
+          },
+          {
+            "index": 2,
+            "text": "ลดลง",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Rate decreases as 1/thickness."
+          },
+          {
+            "index": 3,
+            "text": "เป็นอนันต์",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Finite positive thickness cannot give infinite rate."
+          },
+          {
+            "index": 4,
+            "text": "คงเดิม",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Fixed pressure difference, not fixed spatial gradient, rules out unchanged rate."
+          }
+        ],
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level item; false option exclusion uses mechanistic inference. Q059 assumes nonzero driving pressure.",
+        "recheck_source": "https://www.ncbi.nlm.nih.gov/books/NBK54103/",
+        "recheck_locator": "Fick law §4.1: rate ∝ K A ΔP/thickness; ordinary nonzero gas-exchange gradient assumed. Actual corrected prompt and original key/options match downloaded runtime.",
+        "recheck_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "run42_rendered_match": true
+      },
+      {
+        "id": "Q061",
+        "prompt": "เมื่อ pH กระเพาะสูงขึ้นจากกรดจัดสู่ใกล้กลาง กิจกรรม pepsin โดยทั่วไปเป็นอย่างไร",
+        "answer_index": 0,
+        "explanation": "pepsin ทำงานเหมาะในกรด",
+        "scope": "CORE",
+        "source": "https://openstax.org/books/biology-ap-courses/pages/6-5-enzymes",
+        "locator": "pH effects: pepsin acidic optimum",
+        "access": "RETRIEVED_INDEXED_PASSAGE_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "ลดลง",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Approaching neutral pH reduces usual pepsin activity."
+          },
+          {
+            "index": 1,
+            "text": "เท่าเดิมทุก pH",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Activity is pH-dependent."
+          },
+          {
+            "index": 2,
+            "text": "กลายเป็น lipase",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "pH does not change enzyme substrate specificity into lipase."
+          },
+          {
+            "index": 3,
+            "text": "เพิ่มไม่จำกัด",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Activity cannot rise without limit as pH moves away from optimum."
+          },
+          {
+            "index": 4,
+            "text": "สร้าง HCl",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Pepsin hydrolyzes proteins; HCl is secreted by parietal cells."
+          }
+        ],
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level item; false option exclusion uses mechanistic inference. Q059 assumes nonzero driving pressure.",
+        "recheck_source": "https://www.ncbi.nlm.nih.gov/books/NBK537005/?report=reader",
+        "recheck_locator": "Issues of Concern: optimum pH 1.5–2, inactive above 6; book printed p56 graph.",
+        "recheck_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "run42_rendered_match": true
+      },
+      {
+        "id": "Q062",
+        "prompt": "ห้องใดของกระเพาะสัตว์เคี้ยวเอื้องเป็นกระเพาะแท้ที่หลั่งกรดและเอนไซม์",
+        "answer_index": 2,
+        "explanation": "abomasum มีต่อมย่อยอาหาร",
+        "scope": "CORE",
+        "source": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+        "locator": "Ruminants: fourth chamber digestion; printed book p109 fig5",
+        "access": "RETRIEVED_INDEXED_PASSAGE_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "Omasum",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Omasum is not the true glandular stomach."
+          },
+          {
+            "index": 1,
+            "text": "Crop",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Crop is not a ruminant chamber."
+          },
+          {
+            "index": 2,
+            "text": "Abomasum",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Abomasum is the true stomach."
+          },
+          {
+            "index": 3,
+            "text": "Rumen",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Rumen mainly hosts fermentation."
+          },
+          {
+            "index": 4,
+            "text": "Reticulum",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Reticulum is not the true glandular stomach."
+          }
+        ],
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level item; false option exclusion uses mechanistic inference. Q059 assumes nonzero driving pressure.",
+        "recheck_source": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+        "recheck_locator": "§Ruminants lines 68–75; true glandular abomasum, book printed p109 fig5",
+        "recheck_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "run42_rendered_match": true
+      },
+      {
+        "id": "Q063",
+        "prompt": "ถ้าขาด lactase สารใดเหลือใน lumen มากขึ้นหลังดื่มนม",
+        "answer_index": 1,
+        "explanation": "lactase ย่อย lactose เป็น glucose กับ galactose",
+        "scope": "CORE",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+        "locator": "Carbohydrate digestion: lactase substrate/products",
+        "access": "RETRIEVED_INDEXED_PASSAGE_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "DNA",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "DNA not substrate."
+          },
+          {
+            "index": 1,
+            "text": "Lactose",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Undigested lactose increases."
+          },
+          {
+            "index": 2,
+            "text": "Starch",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Starch not substrate."
+          },
+          {
+            "index": 3,
+            "text": "Triglyceride เท่านั้น",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Triglyceride not lactase substrate."
+          },
+          {
+            "index": 4,
+            "text": "Glucose จากแป้งเท่านั้น",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Glucose from starch not the undigested substrate."
+          }
+        ],
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level item; false option exclusion uses mechanistic inference. Q059 assumes nonzero driving pressure.",
+        "recheck_source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+        "recheck_locator": "Lactase splits lactose into glucose and galactose; book printed p12, p117, p119",
+        "recheck_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "run42_rendered_match": true
+      },
+      {
+        "id": "Q064",
+        "prompt": "อาหารแป้งเริ่มย่อยทางเคมีที่ปากโดยอะไร",
+        "answer_index": 4,
+        "explanation": "amylase เริ่ม hydrolysis พันธะในแป้ง",
+        "scope": "CORE",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+        "locator": "Salivary enzymes table; printed book p117/119",
+        "access": "RETRIEVED_INDEXED_PASSAGE_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "Bile",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Bile emulsifies lipids."
+          },
+          {
+            "index": 1,
+            "text": "Lactase",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Lactase hydrolyzes lactose."
+          },
+          {
+            "index": 2,
+            "text": "Trypsin",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Trypsin hydrolyzes protein."
+          },
+          {
+            "index": 3,
+            "text": "Pepsin",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Pepsin hydrolyzes protein."
+          },
+          {
+            "index": 4,
+            "text": "Salivary amylase",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Salivary amylase hydrolyzes starch in the mouth."
+          }
+        ],
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level item; false option exclusion uses mechanistic inference. Q059 assumes nonzero driving pressure.",
+        "recheck_source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+        "recheck_locator": "Salivary enzymes table; book printed pp111,117,119",
+        "recheck_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "run42_rendered_match": true
+      },
+      {
+        "id": "Q065",
+        "prompt": "สารใดจากกระเพาะทำให้สภาพเหมาะกับ pepsin แต่ไม่ใช่เอนไซม์",
+        "answer_index": 4,
+        "explanation": "HCl ทำให้ pH ต่ำและช่วย activation",
+        "scope": "CORE",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach",
+        "locator": "Gastric glands; printed book pp112–113",
+        "access": "RETRIEVED_INDEXED_PASSAGE_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "Pepsinogen",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Pepsinogen is an enzyme precursor, not the acid."
+          },
+          {
+            "index": 1,
+            "text": "Trypsin",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Trypsin is a protease."
+          },
+          {
+            "index": 2,
+            "text": "Lipase",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Lipase is an enzyme."
+          },
+          {
+            "index": 3,
+            "text": "Amylase",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Amylase is an enzyme."
+          },
+          {
+            "index": 4,
+            "text": "HCl",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "HCl acidifies gastric contents and promotes pepsin activation."
+          }
+        ],
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level item; false option exclusion uses mechanistic inference. Q059 assumes nonzero driving pressure.",
+        "recheck_source": "https://www.ncbi.nlm.nih.gov/books/NBK537005/?report=reader",
+        "recheck_locator": "HCl promotes acidic conditions and pepsinogen activation; book printed pp112–113",
+        "recheck_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "run42_rendered_match": true
+      },
+      {
+        "id": "Q066",
+        "prompt": "ไคม์เป็นกรดเข้าสู่ duodenum กระตุ้นฮอร์โมนใดให้ส่งเสริม bicarbonate จากตับอ่อน",
+        "answer_index": 3,
+        "explanation": "S cell ตอบสนองต่อกรด",
+        "scope": "SUPPORT",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-10-organs-with-secondary-endocrine-functions",
+        "locator": "Secretin response to acidic chyme",
+        "access": "RETRIEVED_INDEXED_PASSAGE_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "ADH",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "ADH regulates water balance."
+          },
+          {
+            "index": 1,
+            "text": "Insulin",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Insulin regulates glucose."
+          },
+          {
+            "index": 2,
+            "text": "LH",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "LH acts on gonads."
+          },
+          {
+            "index": 3,
+            "text": "Secretin",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Secretin promotes pancreatic bicarbonate."
+          },
+          {
+            "index": 4,
+            "text": "Melatonin",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Melatonin regulates circadian timing."
+          }
+        ],
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level item; false option exclusion uses mechanistic inference. Q059 assumes nonzero driving pressure.",
+        "recheck_source": "https://openstax.org/books/biology/pages/34-4-digestive-system-regulation",
+        "recheck_locator": "Intestinal phase: acid chyme and secretin-mediated bicarbonate release",
+        "recheck_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "run42_rendered_match": true
+      },
+      {
+        "id": "Q067",
+        "prompt": "คลื่นหดตัวที่ดัน bolus ไปตามหลอดอาหารเรียกว่าอะไร",
+        "answer_index": 3,
+        "explanation": "คลื่นหดตัวประสานกันส่งอาหารไปข้างหน้า",
+        "scope": "CORE",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-2-digestive-system-processes-and-regulation",
+        "locator": "Propulsion/peristalsis; printed book pp111–112",
+        "access": "RETRIEVED_INDEXED_PASSAGE_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "Filtration",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Filtration is not a muscular propulsion wave."
+          },
+          {
+            "index": 1,
+            "text": "Ovulation",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Ovulation is unrelated."
+          },
+          {
+            "index": 2,
+            "text": "Segmentation อย่างเดียว",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Segmentation alone mixes rather than defines esophageal propulsion."
+          },
+          {
+            "index": 3,
+            "text": "Peristalsis",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Peristalsis propels bolus."
+          },
+          {
+            "index": 4,
+            "text": "Opsonization",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Opsonization is immune tagging."
+          }
+        ],
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level item; false option exclusion uses mechanistic inference. Q059 assumes nonzero driving pressure.",
+        "recheck_source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-2-digestive-system-processes-and-regulation",
+        "recheck_locator": "Propulsion, peristaltic wave; book printed pp111–112",
+        "recheck_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "run42_rendered_match": true
+      },
+      {
+        "id": "Q068",
+        "prompt": "การเคี้ยวเพิ่มอัตราการย่อยโดยหลักการใด",
+        "answer_index": 1,
+        "explanation": "mechanical digestion ทำชิ้นอาหารเล็กลง",
+        "scope": "CORE",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-2-digestive-system-processes-and-regulation",
+        "locator": "Mechanical digestion; printed book pp106,110–111",
+        "access": "RETRIEVED_INDEXED_PASSAGE_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "เปลี่ยนโปรตีนทุกชนิดเป็นกรดอะมิโนทันที",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Chewing does not hydrolyze all protein."
+          },
+          {
+            "index": 1,
+            "text": "เพิ่มพื้นที่ผิวสัมผัสเอนไซม์",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Smaller fragments increase exposed area."
+          },
+          {
+            "index": 2,
+            "text": "ทำให้เอนไซม์ไม่ต้องมีสารตั้งต้น",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Enzymes still require substrates."
+          },
+          {
+            "index": 3,
+            "text": "ลดพื้นที่ผิว",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Fragmentation increases rather than reduces area."
+          },
+          {
+            "index": 4,
+            "text": "สร้างน้ำดีในปาก",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Bile is made in liver, not mouth."
+          }
+        ],
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level item; false option exclusion uses mechanistic inference. Q059 assumes nonzero driving pressure.",
+        "recheck_source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-2-digestive-system-processes-and-regulation",
+        "recheck_locator": "Mechanical digestion increases exposed surface; book printed pp106,110–111",
+        "recheck_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "run42_rendered_match": true
+      },
+      {
+        "id": "Q069",
+        "prompt": "โครงสร้างใดในไส้เดือนช่วยบดอาหาร",
+        "answer_index": 1,
+        "explanation": "gizzard มีกล้ามเนื้อบด ส่วน crop เก็บอาหาร",
+        "scope": "CORE",
+        "source": "https://openstax.org/books/biology-2e/pages/28-4-superphylum-lophotrochozoa-mollusks-and-annelids",
+        "locator": "Earthworm digestive tract; printed book p107 fig1–2",
+        "access": "RETRIEVED_INDEXED_PASSAGE_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "Nephridium",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Nephridium is excretory."
+          },
+          {
+            "index": 1,
+            "text": "Gizzard",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Muscular gizzard grinds food."
+          },
+          {
+            "index": 2,
+            "text": "Crop",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Crop stores food."
+          },
+          {
+            "index": 3,
+            "text": "Clitellum",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Clitellum reproductive."
+          },
+          {
+            "index": 4,
+            "text": "Aortic arch",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Aortic arch circulatory."
+          }
+        ],
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level item; false option exclusion uses mechanistic inference. Q059 assumes nonzero driving pressure.",
+        "recheck_source": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+        "recheck_locator": "Invertebrate systems lines 44–45; crop storage and gizzard grinding; book printed p107 fig1–2",
+        "recheck_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "run42_rendered_match": true
+      },
+      {
+        "id": "Q070",
+        "prompt": "ถ้าทางเดินอาหารมีช่องเปิดเดียว ผลเชิงโครงสร้างคืออะไร",
+        "answer_index": 3,
+        "explanation": "incomplete gut เช่น Hydra มีช่องเปิดเดียว",
+        "scope": "CORE",
+        "source": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+        "locator": "Gastrovascular cavity; printed book pp106–107",
+        "access": "RETRIEVED_INDEXED_PASSAGE_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "มีตับอ่อนเสมอ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Pancreas not required."
+          },
+          {
+            "index": 1,
+            "text": "ไม่มีเซลล์",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Organism has cells."
+          },
+          {
+            "index": 2,
+            "text": "มีปากและทวารแยกเสมอ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Separate mouth and anus inconsistent with single opening."
+          },
+          {
+            "index": 3,
+            "text": "รับอาหารและขับกากผ่านช่องเดียว",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Food and undigested residue share opening."
+          },
+          {
+            "index": 4,
+            "text": "ไม่มีการย่อยนอกเซลล์ทุกชนิด",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Extracellular digestion can occur in cavity."
+          }
+        ],
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level item; false option exclusion uses mechanistic inference. Q059 assumes nonzero driving pressure.",
+        "recheck_source": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+        "recheck_locator": "Invertebrate systems lines 41–47; single opening in Hydra; book printed pp106–107",
+        "recheck_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "run42_rendered_match": true
+      },
+      {
+        "id": "Q071",
+        "prompt": "ต่อมน้ำเหลืองต่างจากม้ามในสิ่งที่กรองอย่างไร",
+        "answer_index": 3,
+        "explanation": "lymph node กับ spleen เฝ้าระวังคนละของเหลว",
+        "scope": "CORE: immunity/lymph, IPST ch15–16 topic alignment",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+        "locator": "Lymph nodes and spleen: separate fluid filters",
+        "access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "ต่อมกรองเลือด ม้ามกรองน้ำเหลือง",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Reversed organs"
+          },
+          {
+            "index": 1,
+            "text": "ทั้งคู่กรองปัสสาวะ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Urinary organs not lymphoid filters"
+          },
+          {
+            "index": 2,
+            "text": "ทั้งคู่สร้างน้ำดี",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Bile made in liver"
+          },
+          {
+            "index": 3,
+            "text": "ต่อมน้ำเหลืองกรองน้ำเหลือง ม้ามกรองเลือด",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Nodes filter lymph, spleen blood"
+          },
+          {
+            "index": 4,
+            "text": "ม้ามไม่มีเซลล์ภูมิคุ้มกัน",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Spleen contains immune cells"
+          }
+        ],
+        "run42_rendered_match": true,
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level question; graph Q075 illustrative not quantitative clinical model."
+      },
+      {
+        "id": "Q072",
+        "prompt": "ข้อใดเป็นด่านป้องกันเชิงกายภาพขั้นแรก",
+        "answer_index": 3,
+        "explanation": "ผิวหนังเป็น barrier ก่อนเชื้อเข้าสู่เนื้อเยื่อ",
+        "scope": "CORE: immunity/lymph, IPST ch15–16 topic alignment",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response",
+        "locator": "Barrier defenses: intact skin",
+        "access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "Complement MAC",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Complement is soluble defense"
+          },
+          {
+            "index": 1,
+            "text": "Memory B cell",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Memory B adaptive"
+          },
+          {
+            "index": 2,
+            "text": "Antibody จาก plasma cell",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Antibody is molecular adaptive defense"
+          },
+          {
+            "index": 3,
+            "text": "ผิวหนังที่สมบูรณ์",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Skin physical barrier"
+          },
+          {
+            "index": 4,
+            "text": "Cytotoxic T cell",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Cytotoxic T adaptive"
+          }
+        ],
+        "run42_rendered_match": true,
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level question; graph Q075 illustrative not quantitative clinical model."
+      },
+      {
+        "id": "Q073",
+        "prompt": "เมื่อ macrophage กลืนแบคทีเรีย vesicle ที่มีเชื้อรวมกับอะไรเพื่อย่อย",
+        "answer_index": 4,
+        "explanation": "phagosome รวม lysosome เป็น phagolysosome",
+        "scope": "CORE: immunity/lymph, IPST ch15–16 topic alignment",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response",
+        "locator": "Phagocytosis: phagosome–lysosome fusion",
+        "access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "Ribosome",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Ribosome synthesizes proteins"
+          },
+          {
+            "index": 1,
+            "text": "Centrosome",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Centrosome organizes microtubules"
+          },
+          {
+            "index": 2,
+            "text": "Nucleus",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Nucleus not digestive vesicle"
+          },
+          {
+            "index": 3,
+            "text": "Golgi โดยตรงเท่านั้น",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Not direct Golgi-only fusion"
+          },
+          {
+            "index": 4,
+            "text": "Lysosome",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Lysosome supplies degradative enzymes"
+          }
+        ],
+        "run42_rendered_match": true,
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level question; graph Q075 illustrative not quantitative clinical model."
+      },
+      {
+        "id": "Q074",
+        "prompt": "เซลล์ใดหลั่ง antibody ปริมาณมากหลัง B cell ถูกกระตุ้น",
+        "answer_index": 3,
+        "explanation": "plasma cell เป็น effector B cell",
+        "scope": "CORE: immunity/lymph, IPST ch15–16 topic alignment",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies",
+        "locator": "B cell differentiation into plasma cells",
+        "access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "Neutrophil",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Neutrophil phagocyte"
+          },
+          {
+            "index": 1,
+            "text": "Erythrocyte",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Erythrocyte transports gases"
+          },
+          {
+            "index": 2,
+            "text": "NK cell",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "NK cytotoxic innate"
+          },
+          {
+            "index": 3,
+            "text": "Plasma cell",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Plasma cell secretes antibodies"
+          },
+          {
+            "index": 4,
+            "text": "Platelet",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Platelet clotting"
+          }
+        ],
+        "run42_rendered_match": true,
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level question; graph Q075 illustrative not quantitative clinical model."
+      },
+      {
+        "id": "Q075",
+        "prompt": "กราฟแสดงการตอบสนองต่อ antigen เดิมครั้งแรกและครั้งที่สอง เหตุใดช่วงครั้งที่สองจึงมักสร้าง antibody เร็วกว่า",
+        "answer_index": 2,
+        "explanation": "เซลล์ความจำตอบสนองได้รวดเร็วกว่า naive",
+        "scope": "CORE: immunity/lymph, IPST ch15–16 topic alignment",
+        "source": "https://openstax.org/books/biology-2e/pages/42-2-adaptive-immune-response",
+        "locator": "Memory and secondary response, figure 42.17; Run42 graph inspected, peaks ~day13 and ~day39 after antigen day0 and day30",
+        "access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "เม็ดเลือดแดงจำ antigen",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "RBC not memory lymphocyte"
+          },
+          {
+            "index": 1,
+            "text": "ไม่มี clonal expansion",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Clonal expansion may occur"
+          },
+          {
+            "index": 2,
+            "text": "มี memory cells ที่จำเพาะ",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Specific memory cells accelerate secondary response"
+          },
+          {
+            "index": 3,
+            "text": "ทุก antibody เดิมเปลี่ยนจำเพาะ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Specificity does not change in all antibodies"
+          },
+          {
+            "index": 4,
+            "text": "เชื้อไม่ต้องมี antigen",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Response depends on antigen"
+          }
+        ],
+        "run42_rendered_match": true,
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level question; graph Q075 illustrative not quantitative clinical model."
+      },
+      {
+        "id": "Q076",
+        "prompt": "เมื่อหลอดน้ำเหลืองอุดตันเฉพาะที่ ผลที่คาดคืออะไร",
+        "answer_index": 1,
+        "explanation": "การคืน interstitial fluid ลดลงทำให้บวม",
+        "scope": "CORE: immunity/lymph, IPST ch15–16 topic alignment",
+        "source": "https://www.cancer.gov/about-cancer/treatment/side-effects/lymphedema/lymphedema-hp-pdq",
+        "locator": "Disrupted lymphatic drainage causes interstitial fluid accumulation",
+        "access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "ความดันถุงลมเพิ่มโดยตรง",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Not direct alveolar pressure change"
+          },
+          {
+            "index": 1,
+            "text": "ของเหลวคั่งในเนื้อเยื่อ",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Fluid accumulates locally"
+          },
+          {
+            "index": 2,
+            "text": "ปัสสาวะหยุดทุกกรณี",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "No obligatory cessation of urine"
+          },
+          {
+            "index": 3,
+            "text": "กระดูกสลายทันที",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "No immediate bone dissolution"
+          },
+          {
+            "index": 4,
+            "text": "อินซูลินหาย",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "No obligatory loss of insulin"
+          }
+        ],
+        "run42_rendered_match": true,
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level question; graph Q075 illustrative not quantitative clinical model."
+      },
+      {
+        "id": "Q077",
+        "prompt": "น้ำเหลืองจากขาซ้ายกลับเข้าสู่เลือดผ่านท่อหลักใด",
+        "answer_index": 3,
+        "explanation": "thoracic duct ระบายร่างกายส่วนล่างทั้งสองข้าง",
+        "scope": "SUPPORT: lymph drainage anatomy",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+        "locator": "Larger lymphatic vessels, lines 57–60; lower limbs drain thoracic duct",
+        "access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "Ureter",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Ureter carries urine"
+          },
+          {
+            "index": 1,
+            "text": "Pancreatic duct",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Pancreatic duct carries pancreatic secretion"
+          },
+          {
+            "index": 2,
+            "text": "Right lymphatic duct",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Right duct drains upper right quadrant"
+          },
+          {
+            "index": 3,
+            "text": "Thoracic duct",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Thoracic duct drains left lower limb"
+          },
+          {
+            "index": 4,
+            "text": "Bile duct",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Bile duct carries bile"
+          }
+        ],
+        "run42_rendered_match": true,
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level question; graph Q075 illustrative not quantitative clinical model."
+      },
+      {
+        "id": "Q078",
+        "prompt": "NK cell แตกต่างจาก cytotoxic T cell ในข้อใด",
+        "answer_index": 2,
+        "explanation": "NK มีการรับรู้แบบ innate ไม่ใช้ TCR จำเพาะแบบ T cell",
+        "scope": "CORE: immunity/lymph, IPST ch15–16 topic alignment",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response",
+        "locator": "Innate immune NK vs adaptive cytotoxic T",
+        "access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "เป็น erythrocyte",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "NK lymphocyte not erythrocyte"
+          },
+          {
+            "index": 1,
+            "text": "จับกินเชื้อเป็นหลัก",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "NK kills target cells rather than principally phagocytosing"
+          },
+          {
+            "index": 2,
+            "text": "เป็นส่วนของ innate immunity",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "NK innate"
+          },
+          {
+            "index": 3,
+            "text": "สร้าง antibody เป็นหลัก",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Antibodies produced by plasma cells"
+          },
+          {
+            "index": 4,
+            "text": "ต้องสร้างที่ต่อมไทรอยด์",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "No thyroid origin"
+          }
+        ],
+        "run42_rendered_match": true,
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level question; graph Q075 illustrative not quantitative clinical model."
+      },
+      {
+        "id": "Q079",
+        "prompt": "T cell เจริญและผ่านการคัดเลือกหลักที่ใด",
+        "answer_index": 3,
+        "explanation": "precursor จากไขกระดูกไปพัฒนาใน thymus",
+        "scope": "CORE: immunity/lymph, IPST ch15–16 topic alignment",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+        "locator": "Primary lymphoid organs lines 101–116, T-cell maturation and selection",
+        "access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "Spleen เท่านั้น",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Spleen secondary organ"
+          },
+          {
+            "index": 1,
+            "text": "Thyroid",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Thyroid endocrine"
+          },
+          {
+            "index": 2,
+            "text": "Gallbladder",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Gallbladder stores bile"
+          },
+          {
+            "index": 3,
+            "text": "Thymus",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Thymus main maturation/selection"
+          },
+          {
+            "index": 4,
+            "text": "Pancreas",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Pancreas digestive/endocrine"
+          }
+        ],
+        "run42_rendered_match": true,
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level question; graph Q075 illustrative not quantitative clinical model."
+      },
+      {
+        "id": "Q080",
+        "prompt": "Lysozyme ในน้ำตาช่วยป้องกันเชื้อโดยกลไกใด",
+        "answer_index": 4,
+        "explanation": "lysozyme ทำลายพันธะใน peptidoglycan",
+        "scope": "CORE: immunity/lymph, IPST ch15–16 topic alignment",
+        "source": "https://openstax.org/books/microbiology/pages/17-2-chemical-defenses",
+        "locator": "Tear lysozyme cleaves NAG–NAM bond of peptidoglycan",
+        "access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "กรองเลือด",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Not blood filter"
+          },
+          {
+            "index": 1,
+            "text": "ย่อยแป้งในปากเป็นหลัก",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Not amylase"
+          },
+          {
+            "index": 2,
+            "text": "สร้าง antibody",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Not antibody synthesis"
+          },
+          {
+            "index": 3,
+            "text": "กระตุ้นตกไข่",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Not ovulation"
+          },
+          {
+            "index": 4,
+            "text": "ย่อยองค์ประกอบ peptidoglycan ของผนังแบคทีเรีย",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Bacterial cell-wall peptidoglycan hydrolysis"
+          }
+        ],
+        "run42_rendered_match": true,
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level question; graph Q075 illustrative not quantitative clinical model."
+      }
+    ],
+    "new_verified": 23,
+    "cumulative_verified": 111,
+    "remaining": 69
+  },
+  "visual": {
+    "rows": [
+      {
+        "id": "dg7_033",
+        "source": "gcell7",
+        "target": "gastrin",
+        "label": "หลั่งสู่เลือด",
+        "description": "G cell หลั่ง gastrin",
+        "view": "regdig7",
+        "path": "M125 491 L125 517",
+        "marker_end": "url(#arr)",
+        "semantic": "RELEASE",
+        "anchors": [
+          [
+            125,
+            468
+          ],
+          [
+            125,
+            542
+          ]
+        ],
+        "source_reference": "https://www.ncbi.nlm.nih.gov/sites/books/NBK534822/?report=classic",
+        "observation": "G-cell secretion; arrow follows G cell to gastrin tile",
+        "scope": "CORE concept; SUPPORT cell specificity",
+        "screenshot": "dg7_033.png",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION",
+        "limits": "Actual downloaded candidate Chromium screenshot and DOM; functional schematic only, not physical anatomical route."
+      },
+      {
+        "id": "dg7_034",
+        "source": "gastrin",
+        "target": "parietal7",
+        "label": "กระตุ้นกรด",
+        "description": "gastrin กระตุ้นกรดโดยตรงและผ่าน histamine จาก ECL cell",
+        "view": "regdig7",
+        "path": "M125 565 L125 591",
+        "marker_end": "url(#arr)",
+        "semantic": "CAUSAL",
+        "anchors": [
+          [
+            125,
+            542
+          ],
+          [
+            125,
+            616
+          ]
+        ],
+        "source_reference": "https://journals.physiology.org/doi/full/10.1152/physrev.00016.2019",
+        "observation": "Gastrin stimulates parietal acid directly and via ECL histamine; functional arrow to parietal tile",
+        "scope": "SUPPORT: ECL detail",
+        "screenshot": "dg7_034.png",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION",
+        "limits": "Actual downloaded candidate Chromium screenshot and DOM; functional schematic only, not physical anatomical route."
+      },
+      {
+        "id": "dg7_115",
+        "source": "venangle7",
+        "target": "blood5",
+        "label": "เข้าสู่ระบบเลือด",
+        "description": "น้ำเหลืองกลับเข้าสู่ venous blood",
+        "view": "lymphflow8",
+        "path": "M329.3650793650794 611 L299.6031746031746 626",
+        "marker_end": "url(#arr)",
+        "semantic": "FLOW",
+        "anchors": [
+          [
+            375,
+            588
+          ],
+          [
+            250,
+            651
+          ]
+        ],
+        "source_reference": "https://www.ncbi.nlm.nih.gov/sites/books/NBK513247/?report=printable",
+        "observation": "Left venous angle leads to systemic venous blood; schematic directional arrow",
+        "scope": "CORE lymph return; SUPPORT exact angle",
+        "screenshot": "dg7_115.png",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION",
+        "limits": "Actual downloaded candidate Chromium screenshot and DOM; functional schematic only, not physical anatomical route."
+      },
+      {
+        "id": "i8_013",
+        "source": "rightduct8",
+        "target": "rightangle8",
+        "label": "คืนสู่เลือด",
+        "description": "ท่อน้ำเหลืองขวาเปิดบริเวณมุมหลอดเลือดดำขวาโดยทั่วไป",
+        "view": "lymphflow8",
+        "path": "M125 548 L125 563",
+        "marker_end": "url(#arr)",
+        "semantic": "FLOW",
+        "anchors": [
+          [
+            125,
+            525
+          ],
+          [
+            125,
+            588
+          ]
+        ],
+        "source_reference": "https://www.ncbi.nlm.nih.gov/sites/books/NBK513247/?report=printable",
+        "observation": "Typical right lymphatic duct drains to right jugulosubclavian region; variants exist",
+        "scope": "SUPPORT: exact venous angle",
+        "screenshot": "i8_013.png",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION",
+        "limits": "Actual downloaded candidate Chromium screenshot and DOM; functional schematic only, not physical anatomical route."
+      },
+      {
+        "id": "i8_014",
+        "source": "rightangle8",
+        "target": "blood5",
+        "label": "คืนสู่เลือด",
+        "description": "น้ำเหลืองกลับสู่ระบบไหลเวียนเลือดดำ",
+        "view": "lymphflow8",
+        "path": "M170.63492063492063 611 L200.3968253968254 626",
+        "marker_end": "url(#arr)",
+        "semantic": "FLOW",
+        "anchors": [
+          [
+            125,
+            588
+          ],
+          [
+            250,
+            651
+          ]
+        ],
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+        "observation": "Right venous angle to venous blood tile; schematic, not exact vessel anatomy",
+        "scope": "CORE lymph return; SUPPORT exact angle",
+        "screenshot": "i8_014.png",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION",
+        "limits": "Actual downloaded candidate Chromium screenshot and DOM; functional schematic only, not physical anatomical route."
+      },
+      {
+        "id": "i8_054",
+        "source": "histamine8",
+        "target": "vasodil8",
+        "label": "ขยายหลอดเลือด",
+        "description": "histamine ช่วยเพิ่มการไหลเวียนเฉพาะที่",
+        "view": "inflam8",
+        "path": "M125 188 L125 220",
+        "marker_end": "url(#arr)",
+        "semantic": "CAUSAL",
+        "anchors": [
+          [
+            125,
+            165
+          ],
+          [
+            125,
+            245
+          ]
+        ],
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response",
+        "observation": "Inflammatory response lines 110–117; histamine promotes local vasodilation; arrow from histamine to effect",
+        "scope": "CORE innate inflammation",
+        "screenshot": "i8_054.png",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION",
+        "limits": "Actual downloaded candidate Chromium screenshot and DOM; functional schematic only, not physical anatomical route."
+      }
+    ],
+    "new_verified": 6,
+    "cumulative_verified": 46,
+    "remaining_final": 68
+  },
+  "queue": {
+    "rows": [
+      {
+        "id": "dg7_001",
+        "source": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+        "target": "extra7",
+        "label": "เปรียบเทียบ",
+        "description": "การย่อยในเซลล์ต่างจากนอกเซลล์; ไฮดรามีทั้งสองแบบ",
+        "assessment": "Hydra cavity extracellular digestion followed by intracellular digestion",
+        "book": {
+          "printed_page": 106,
+          "pdf_page": 120,
+          "access": "DIRECT_RENDER_INSPECTED"
+        },
+        "source_access": "RETRIEVED_PASSAGE_OR_BOOK_RENDER",
+        "scope": "CORE digestive tract comparison/sequence; finer details SUPPORT",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_002",
+        "source": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+        "target": "gizzard7",
+        "label": "พักแล้วบด",
+        "description": "ในไส้เดือนและนกหลายชนิด อาหารจากกระเพาะพักเคลื่อนไปส่วนบด (นกผ่านกระเพาะต่อมก่อน)",
+        "assessment": "Earthworm crop stores then gizzard grinds; bird proventriculus before gizzard",
+        "book": {
+          "printed_page": 107,
+          "pdf_page": 121,
+          "access": "DIRECT_RENDER_INSPECTED"
+        },
+        "source_access": "RETRIEVED_PASSAGE_OR_BOOK_RENDER",
+        "scope": "CORE digestive tract comparison/sequence; finer details SUPPORT",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_003",
+        "source": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+        "target": "reticulum7",
+        "label": "แลกเปลี่ยนอาหาร",
+        "description": "รูเมนและเรติคูลัมทำงานร่วมกัน",
+        "assessment": "Rumen-reticulum coupled fermentation",
+        "book": {
+          "printed_page": 109,
+          "pdf_page": 123,
+          "access": "DIRECT_RENDER_INSPECTED"
+        },
+        "source_access": "RETRIEVED_PASSAGE_OR_BOOK_RENDER",
+        "scope": "CORE digestive tract comparison/sequence; finer details SUPPORT",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_004",
+        "source": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+        "target": "rumen7",
+        "label": "แลกเปลี่ยนอาหาร",
+        "description": "อาหารเคลื่อนไปกลับใน reticulorumen",
+        "assessment": "Reticulorumen bidirectional mixing; figure and text",
+        "book": {
+          "printed_page": 109,
+          "pdf_page": 123,
+          "access": "DIRECT_RENDER_INSPECTED"
+        },
+        "source_access": "RETRIEVED_PASSAGE_OR_BOOK_RENDER",
+        "scope": "CORE digestive tract comparison/sequence; finer details SUPPORT",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_005",
+        "source": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+        "target": "omasum7",
+        "label": "อาหารผ่านต่อ",
+        "description": "อาหารที่ละเอียดพอผ่านสู่ omasum",
+        "assessment": "Passage from reticulum toward omasum supported; particle-size threshold not separately confirmed",
+        "book": {
+          "printed_page": 109,
+          "pdf_page": 123,
+          "access": "DIRECT_RENDER_INSPECTED"
+        },
+        "source_access": "RETRIEVED_PASSAGE_OR_BOOK_RENDER",
+        "scope": "CORE digestive tract comparison/sequence; finer details SUPPORT",
+        "keypoint_status": "PARTIAL_KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_006",
+        "source": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+        "target": "abomasum7",
+        "label": "อาหารผ่านต่อ",
+        "description": "อาหารจาก omasum ไปยังกระเพาะแท้",
+        "assessment": "Omasum to abomasum; figure 34.8",
+        "book": {
+          "printed_page": 109,
+          "pdf_page": 123,
+          "access": "DIRECT_RENDER_INSPECTED"
+        },
+        "source_access": "RETRIEVED_PASSAGE_OR_BOOK_RENDER",
+        "scope": "CORE digestive tract comparison/sequence; finer details SUPPORT",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_007",
+        "source": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+        "target": "phary6",
+        "label": "กลืน",
+        "description": "อาหารจากปากเข้าสู่คอหอย",
+        "assessment": "Bolus from oral cavity to pharynx",
+        "book": {
+          "printed_page": 111,
+          "pdf_page": 125,
+          "access": "DIRECT_RENDER_INSPECTED"
+        },
+        "source_access": "RETRIEVED_PASSAGE_OR_BOOK_RENDER",
+        "scope": "CORE digestive tract comparison/sequence; finer details SUPPORT",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_008",
+        "source": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+        "target": "esophagus7",
+        "label": "กลืนต่อ",
+        "description": "คอหอยส่งก้อนอาหารเข้าสู่หลอดอาหาร",
+        "assessment": "Pharynx to esophagus swallowing sequence",
+        "book": {
+          "printed_page": 112,
+          "pdf_page": 126,
+          "access": "DIRECT_RENDER_INSPECTED"
+        },
+        "source_access": "RETRIEVED_PASSAGE_OR_BOOK_RENDER",
+        "scope": "CORE digestive tract comparison/sequence; finer details SUPPORT",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_009",
+        "source": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+        "target": "les7",
+        "label": "peristalsis",
+        "description": "คลื่นกล้ามเนื้อพาก้อนอาหารไปยังหูรูดส่วนล่าง",
+        "assessment": "Peristaltic transport toward lower esophageal sphincter",
+        "book": {
+          "printed_page": 112,
+          "pdf_page": 126,
+          "access": "DIRECT_RENDER_INSPECTED"
+        },
+        "source_access": "RETRIEVED_PASSAGE_OR_BOOK_RENDER",
+        "scope": "CORE digestive tract comparison/sequence; finer details SUPPORT",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_010",
+        "source": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+        "target": "stomach7n",
+        "label": "อาหารเข้าสู่กระเพาะ",
+        "description": "หูรูดคลายช่วงกลืน",
+        "assessment": "Lower esophageal sphincter relaxes for bolus entry",
+        "book": {
+          "printed_page": 112,
+          "pdf_page": 126,
+          "access": "DIRECT_RENDER_INSPECTED"
+        },
+        "source_access": "RETRIEVED_PASSAGE_OR_BOOK_RENDER",
+        "scope": "CORE digestive tract comparison/sequence; finer details SUPPORT",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_011",
+        "source": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+        "target": "pylorus7",
+        "label": "ส่งไคม์",
+        "description": "ไคม์ผ่านส่วนปลายกระเพาะ",
+        "assessment": "Chyme moves to gastric outlet",
+        "book": {
+          "printed_page": 112,
+          "pdf_page": 126,
+          "access": "DIRECT_RENDER_INSPECTED"
+        },
+        "source_access": "RETRIEVED_PASSAGE_OR_BOOK_RENDER",
+        "scope": "CORE digestive tract comparison/sequence; finer details SUPPORT",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_012",
+        "source": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+        "target": "duod7",
+        "label": "ไคม์เข้าสู่ลำไส้",
+        "description": "หูรูดควบคุมการส่งไคม์",
+        "assessment": "Pyloric sphincter regulates delivery to duodenum",
+        "book": {
+          "printed_page": 114,
+          "pdf_page": 128,
+          "access": "DIRECT_RENDER_INSPECTED"
+        },
+        "source_access": "RETRIEVED_PASSAGE_OR_BOOK_RENDER",
+        "scope": "CORE digestive tract comparison/sequence; finer details SUPPORT",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_013",
+        "source": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+        "target": "jej7",
+        "label": "ไคม์ผ่านต่อ",
+        "description": "อาหารเคลื่อนผ่านลำไส้เล็กส่วนกลาง",
+        "assessment": "Duodenum then jejunum; intestinal sequence",
+        "book": {
+          "printed_page": 114,
+          "pdf_page": 128,
+          "access": "DIRECT_RENDER_INSPECTED"
+        },
+        "source_access": "RETRIEVED_PASSAGE_OR_BOOK_RENDER",
+        "scope": "CORE digestive tract comparison/sequence; finer details SUPPORT",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_014",
+        "source": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+        "target": "ileum7",
+        "label": "ไคม์ผ่านต่อ",
+        "description": "อาหารเคลื่อนสู่ลำไส้เล็กส่วนปลาย",
+        "assessment": "Jejunum then ileum",
+        "book": {
+          "printed_page": 114,
+          "pdf_page": 128,
+          "access": "DIRECT_RENDER_INSPECTED"
+        },
+        "source_access": "RETRIEVED_PASSAGE_OR_BOOK_RENDER",
+        "scope": "CORE digestive tract comparison/sequence; finer details SUPPORT",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_015",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+        "target": "cecum7",
+        "label": "ผ่าน ileocecal valve",
+        "description": "กากเข้าสู่ลำไส้ใหญ่",
+        "assessment": "Ileum into cecum through ileocecal valve",
+        "book": {
+          "printed_page": 116,
+          "pdf_page": 130,
+          "access": "DIRECT_RENDER_INSPECTED"
+        },
+        "source_access": "BOOK_FIGURE_DIRECT; external locator contextual only",
+        "scope": "CORE digestive tract comparison/sequence; finer details SUPPORT",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_016",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+        "target": "asc7",
+        "label": "เคลื่อนกาก",
+        "description": "กากผ่านโคลอนขาขึ้น",
+        "assessment": "Cecum to ascending colon",
+        "book": {
+          "printed_page": 116,
+          "pdf_page": 130,
+          "access": "DIRECT_RENDER_INSPECTED"
+        },
+        "source_access": "BOOK_FIGURE_DIRECT; external locator contextual only",
+        "scope": "CORE digestive tract comparison/sequence; finer details SUPPORT",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_017",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+        "target": "trans7",
+        "label": "เคลื่อนกาก",
+        "description": "กากผ่านโคลอนขวาง",
+        "assessment": "Ascending to transverse colon",
+        "book": {
+          "printed_page": 116,
+          "pdf_page": 130,
+          "access": "DIRECT_RENDER_INSPECTED"
+        },
+        "source_access": "BOOK_FIGURE_DIRECT; external locator contextual only",
+        "scope": "CORE digestive tract comparison/sequence; finer details SUPPORT",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_018",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+        "target": "desc7",
+        "label": "เคลื่อนกาก",
+        "description": "กากผ่านโคลอนขาลง",
+        "assessment": "Transverse to descending colon",
+        "book": {
+          "printed_page": 116,
+          "pdf_page": 130,
+          "access": "DIRECT_RENDER_INSPECTED"
+        },
+        "source_access": "BOOK_FIGURE_DIRECT; external locator contextual only",
+        "scope": "CORE digestive tract comparison/sequence; finer details SUPPORT",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_019",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+        "target": "sig7",
+        "label": "เคลื่อนกาก",
+        "description": "กากผ่าน sigmoid",
+        "assessment": "Descending to sigmoid colon",
+        "book": {
+          "printed_page": 116,
+          "pdf_page": 130,
+          "access": "DIRECT_RENDER_INSPECTED"
+        },
+        "source_access": "BOOK_FIGURE_DIRECT; external locator contextual only",
+        "scope": "CORE digestive tract comparison/sequence; finer details SUPPORT",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_020",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+        "target": "rectum7",
+        "label": "เก็บกาก",
+        "description": "อุจจาระเข้าสู่ rectum",
+        "assessment": "Sigmoid to rectum, fecal transport",
+        "book": {
+          "printed_page": 116,
+          "pdf_page": 130,
+          "access": "DIRECT_RENDER_INSPECTED"
+        },
+        "source_access": "BOOK_FIGURE_DIRECT; external locator contextual only",
+        "scope": "CORE digestive tract comparison/sequence; finer details SUPPORT",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      }
+    ],
+    "new_unique": 20,
+    "cumulative_unique": 84,
+    "remaining_without_keypoint_review": 282,
+    "final_pending": 366
+  },
+  "simulation": {
+    "prior_verified": 12,
+    "retained": 12,
+    "scope": "Educational scope only; original simulation code byte-identical in HTML comparison; Run42 closure and semantic checks pass"
+  },
+  "curriculum": {
+    "ipst": "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+    "mytcas": "https://mytcas.com/blueprint/a-level-66-bio/",
+    "locator": "IPST ch13–16, myTCAS section 3 animal and human systems; exact item guarantee not asserted",
+    "scope": "Editorial topic mapping, textbook p1–136 only"
+  },
+  "qa": {
+    "run": 49760101454,
+    "job": 153292611525,
+    "commit": "57be795281fb02f95b7044c6477eb37bcaeab129",
+    "status": "SUCCESS",
+    "static": "24/24",
+    "closure": "33/33",
+    "semantic": "133/133",
+    "browser": "2062/2062",
+    "learning": "53/53",
+    "native": "10/10",
+    "exam": "8/8",
+    "svg_detail": "114/114",
+    "local_chromium_screenshots": 6,
+    "local_page_errors": [],
+    "runtime_changes_this_checkpoint": 0
+  },
+  "package": {
+    "artifact": 16980461987,
+    "outer_sha256": "9525813096e2af74d82afc3328da7f4fd5fbfa8a6800fc9a698e9a3d79916126",
+    "web_sha256": "44773ccd66a8e3536ad4088ab00aa5f9241e06dc3d5776c9cbea41191092a7c7",
+    "source_sha256": "80a462fa255a04b27bf8500d98502ca71f8007fdf1170530c6eb4f349f420e26",
+    "outer_bytes": 4024024,
+    "outer_entries": 55,
+    "web_files": 5,
+    "source_files": 78,
+    "crc": "PASS_ALL_THREE",
+    "web_source_byte_match": "5/5",
+    "downloaded_html_git_blob_sha": "4bd84dd1ce5875c4455032ac21c932258c3ade39",
+    "question_delta": [
+      "Q059"
+    ],
+    "other_html_identical": true,
+    "simulation_code_unchanged": true,
+    "limits": "Downloaded tested artifact predates docs-only checkpoint."
+  },
+  "local_evidence": {
+    "filename": "RC32_Batch41_Visual_Evidence.zip",
+    "entries": 9,
+    "sha256": "2ef3b482f00ba49c74929be445e7ccee78a6f451d82a8825844c60df82cd0a1b",
+    "crc": "PASS",
+    "limits": "Separate local attachment, not stored in Git repository"
+  },
+  "followup": [
+    "68 final connections, 69 final exam questions, 282 initial queue items without independent keypoint review; all 366 queue final pending.",
+    "Full item-level curriculum and later textbook pages pending; physical device UAT pending.",
+    "No merge, deployment or release."
+  ]
+}

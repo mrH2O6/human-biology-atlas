@@ -623,5 +623,45 @@
   "followup": [
     "Run full CI; inspect logs and downloaded outer/nested ZIPs before promoting Q059 or other new exam evidence.",
     "74 final connections, 92 final exam items (13 now source-reviewed pending runtime confirmation), 302 initial queue key points, all 366 final pending; actual device UAT and full curriculum remain."
-  ]
+  ],
+  "post_download_closure": {
+    "status": "COMPLETE",
+    "evidence": "docs/RC32_BATCH41_EVIDENCE.json",
+    "run": 49760101454,
+    "artifact": 16980461987,
+    "verified_ids": [
+      "Q051",
+      "Q052",
+      "Q059",
+      "Q061",
+      "Q062",
+      "Q063",
+      "Q064",
+      "Q065",
+      "Q066",
+      "Q067",
+      "Q068",
+      "Q069",
+      "Q070"
+    ],
+    "package": {
+      "artifact": 16980461987,
+      "outer_sha256": "9525813096e2af74d82afc3328da7f4fd5fbfa8a6800fc9a698e9a3d79916126",
+      "web_sha256": "44773ccd66a8e3536ad4088ab00aa5f9241e06dc3d5776c9cbea41191092a7c7",
+      "source_sha256": "80a462fa255a04b27bf8500d98502ca71f8007fdf1170530c6eb4f349f420e26",
+      "outer_bytes": 4024024,
+      "outer_entries": 55,
+      "web_files": 5,
+      "source_files": 78,
+      "crc": "PASS_ALL_THREE",
+      "web_source_byte_match": "5/5",
+      "downloaded_html_git_blob_sha": "4bd84dd1ce5875c4455032ac21c932258c3ade39",
+      "question_delta": [
+        "Q059"
+      ],
+      "other_html_identical": true,
+      "simulation_code_unchanged": true,
+      "limits": "Downloaded tested artifact predates docs-only checkpoint."
+    }
+  }
 }
