@@ -1,0 +1,50 @@
+{
+  "parent": "3affe66a03727d784b06c4123ea4b924c3e55792",
+  "release": "HOLD",
+  "baseline": {
+    "run": 49572187124,
+    "artifact": 16896260925,
+    "outer_sha256": "198b3c94bc3dd1170eafbb7d415f64747c7a79b97c61bea12853a58b517a7815",
+    "web_sha256": "c40861d79cfaeed1a7e1b54fbea11d1351f64ff82675b4670921945ce35e108b",
+    "source_sha256": "40a60700ae4f4e68000d967b273e1ca8c06f7699b7d6571662b71cf070123b3c",
+    "crc": "PASS",
+    "web_source_byte_match": true
+  },
+  "prior_verified": {
+    "connections": 33,
+    "exam": 74,
+    "simulation": 12,
+    "queue_keypoints": 42
+  },
+  "changes": [
+    {
+      "id": "Q035",
+      "status": "PENDING_CI",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+      "patch": [
+        "เมื่อ ADH สูงขึ้นในคนที่ไตตอบสนองปกติและปัจจัยอื่นคงที่ ปัสสาวะมีแนวโน้มอย่างไร",
+        "เมื่อ ADH สูงขึ้นในคนที่ไตตอบสนองปกติและปัจจัยอื่นคงที่ ปริมาตรและความเข้มข้นของปัสสาวะมีแนวโน้มอย่างไร"
+      ]
+    },
+    {
+      "id": "RC32-019/s1",
+      "status": "PENDING_CI",
+      "source": "https://openstax.org/books/biology-2e/pages/36-5-vision",
+      "local": {
+        "path": "M90 320 H185",
+        "marker": "url(#arr)",
+        "semantic": "OPTICAL",
+        "pupil": [
+          153,
+          320
+        ],
+        "point": [
+          153,
+          320
+        ],
+        "errors": [],
+        "screenshot": "s1.png"
+      }
+    }
+  ]
+}

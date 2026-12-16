@@ -56,6 +56,10 @@
     [
       "<path class=\"shape\" d=\"M250 264 V568\" style=\"stroke:#eac18a;stroke-width:13\" fill=\"none\"/>",
       "<path class=\"shape\" d=\"M250 264 V568\" style=\"stroke:#eac18a;stroke-width:13\" fill=\"none\"/><path class=\"ais-highlight\" d=\"M250 264 V288\" stroke=\"#f3d35b\" stroke-width=\"10\" fill=\"none\"/><path class=\"leader\" d=\"M257 276 H326\"/><text class=\"ais-label\" x=\"330\" y=\"270\" font-size=\"12\" fill=\"#f3d35b\">Initial segment</text><text x=\"330\" y=\"284\" font-size=\"10\" fill=\"#eaf1f5\">เริ่ม AP เมื่อถึง threshold</text>"
+    ],
+    [
+      "function edgePath(e,a,b){const [x,y]=a,[u,v]=b;if(flowRoutes[e.id])",
+      "function edgePath(e,a,b){const [x,y]=a,[u,v]=b;if(state.view==='eye'&&e.id==='s1')return {d:'M90 320 H185',lx:94,ly:302};if(flowRoutes[e.id])"
     ]
   ],
   "scope": [
@@ -67,10 +71,11 @@
     "RC32-014: lung volume chart fixed color-key legend prevents overlapping labels at low volumes",
     "RC32-015: four quiet breathing states distinguish end expiration and end inspiration, no-flow endpoints and lung volume",
     "RC32-016 n9 causal label and cytosol clarification; RC32-017 late luteal FSH rebound; enzyme model limitation",
-    "RC32-018: explicitly mark the axon initial segment before first myelin sheath"
+    "RC32-018: explicitly mark the axon initial segment before first myelin sheath",
+    "RC32-019: axial illustrative cornea-to-lens optical route through pupil"
   ],
   "runtime_dataset_unchanged": false,
   "question_bank_unchanged": true,
   "release_gate": "HOLD",
-  "latest_parent": "bf601b2dc9e7245faea975c37b0804dddb96e6c5"
+  "latest_parent": "3affe66a03727d784b06c4123ea4b924c3e55792"
 }

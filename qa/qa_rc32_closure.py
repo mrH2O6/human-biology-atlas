@@ -97,9 +97,13 @@ with sync_playwright() as pw:
     ais=pg.evaluate("""()=>{let p=document.querySelector('[data-edge=n6] .edgevisible');return {label:document.querySelector('.ais-label')?.textContent,segment:document.querySelector('.ais-highlight')?.getAttribute('d'),path:p?.getAttribute('d'),marker:p?.getAttribute('marker-end'),semantic:document.querySelector('.rc32-semantic')?.dataset.semantic,detail:document.querySelector('.edgebox')?.innerText,anchors:[anchors.soma,anchors.axon]}}""")
     checks['n6 initial segment visible and causal']=ais['label']=='Initial segment' and ais['segment']=='M250 264 V288' and ais['path']=='M250 222 Q220 241.5 250 261' and ais['marker']=='url(#arr)' and ais['semantic']=='CAUSAL' and 'threshold' in ais['detail']
     pg.locator('#atlas').screenshot(path=str(R/'qa/preview_rc32_n6_initial_segment.png'))
+    pg.evaluate("()=>{changeView('eye');go({...state,id:'cornea'});if(!arrows)$('toggleEdges').click();showEdge('s1')}")
+    optical=pg.evaluate("""()=>{const p=document.querySelector('[data-edge=s1] .edgevisible');let a=p?.getPointAtLength(63);return {path:p?.getAttribute('d'),marker:p?.getAttribute('marker-end'),semantic:document.querySelector('.rc32-semantic')?.dataset.semantic,detail:document.querySelector('.edgebox')?.innerText,anchors:[anchors.cornea,anchors.pupil,anchors.lens],point:[a?.x,a?.y]}}""")
+    checks['s1 axial optical path through pupil']=optical['path']=='M90 320 H185' and optical['marker']=='url(#arr)' and optical['semantic']=='OPTICAL' and optical['point']==optical['anchors'][1] and 'รูม่านตา' in optical['detail']
+    pg.locator('#atlas').screenshot(path=str(R/'qa/preview_rc32_s1_optical.png'))
     checks['no page errors']=not errors
     b.close()
-result={'checks':checks,'ais':ais,'cycle_states':cycle_states,'enzyme_grid':enzyme_grid,'enzyme_ui':enzyme_ui,'n9':n9,'breath_states':breath_states,'oxygen_grid':oxygen_grid,'muscle_grid':muscle_grid,'lung_legend':lung_legend,'lung_grid':lung_grid,'cardiac_rounding':rounding,'simulations':sims,'errors':errors,'limits':'Chromium actual UI and sample/default/endpoints, not biological certification or exhaustive slider combinations.'}
+result={'checks':checks,'optical':optical,'ais':ais,'cycle_states':cycle_states,'enzyme_grid':enzyme_grid,'enzyme_ui':enzyme_ui,'n9':n9,'breath_states':breath_states,'oxygen_grid':oxygen_grid,'muscle_grid':muscle_grid,'lung_legend':lung_legend,'lung_grid':lung_grid,'cardiac_rounding':rounding,'simulations':sims,'errors':errors,'limits':'Chromium actual UI and sample/default/endpoints, not biological certification or exhaustive slider combinations.'}
 (R/'qa/RC32_CLOSURE_RESULTS.json').write_text(json.dumps(result,ensure_ascii=False,indent=2))
 print('CLOSURE QA',len(checks),'PASS',sum(checks.values()),'FAIL',[k for k,v in checks.items() if not v],flush=True)
 assert all(checks.values())
