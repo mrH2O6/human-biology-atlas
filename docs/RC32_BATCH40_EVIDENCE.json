@@ -1,0 +1,627 @@
+{
+  "parent": "197f5edd0823b297e83ea0efdd3237278bd71054",
+  "release": "HOLD",
+  "prior_verified": {
+    "connections": 40,
+    "exam": 88,
+    "simulation": 12,
+    "queue_keypoints": 64
+  },
+  "changes": [
+    {
+      "id": "Q059",
+      "field": "prompt",
+      "before": "ผนังแลกเปลี่ยนแก๊สหนาขึ้นแต่ gradient และพื้นที่คงที่ อัตราแพร่เปลี่ยนอย่างไร",
+      "after": "เมื่อผนังแลกเปลี่ยนแก๊สหนาขึ้น โดยผลต่างความดันย่อยของแก๊สระหว่างสองด้านของผนัง พื้นที่ผิว และสมบัติการแพร่ของแก๊สผ่านผนังคงที่ อัตราการแพร่ของแก๊สเปลี่ยนอย่างไร"
+    },
+    {
+      "id": "Q059",
+      "field": "explanation",
+      "before": "ระยะทางแพร่เพิ่มลดอัตราตามหลัก Fick",
+      "after": "ตามกฎของ Fick อัตราการแพร่แปรผกผันกับความหนาของผนัง เมื่อผลต่างความดันย่อย พื้นที่ และสัมประสิทธิ์การแพร่ผ่านผนังคงที่ ผนังหนาขึ้นจึงทำให้อัตราการแพร่ลดลง"
+    }
+  ],
+  "exam": {
+    "rows": [
+      {
+        "id": "Q051",
+        "prompt": "การไหลสวนทางในเหงือกปลามีประโยชน์หลักใด",
+        "answer_index": 3,
+        "explanation": "countercurrent ช่วยรักษาแรงขับการแพร่",
+        "scope": "CORE",
+        "source": "https://blended-learning.resources.wjec.co.uk/en/el20-21_20-2/1/4",
+        "locator": "Countercurrent and concurrent blood flow in fish gills",
+        "access": "RETRIEVED_INDEXED_PASSAGE_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "ให้เลือดกับน้ำผสมกัน",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Water and blood are separated by gill epithelium."
+          },
+          {
+            "index": 1,
+            "text": "ทำให้ O₂ เท่ากันตั้งแต่ต้น",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Counterflow avoids initial equilibration."
+          },
+          {
+            "index": 2,
+            "text": "หยุดการแพร่ CO₂",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Counterflow does not stop CO₂ diffusion."
+          },
+          {
+            "index": 3,
+            "text": "คง gradient O₂ ระหว่างน้ำกับเลือดตลอดแนว",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Maintains oxygen driving difference along lamella."
+          },
+          {
+            "index": 4,
+            "text": "สร้าง O₂ จากน้ำ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "O₂ diffuses from water; no O₂ synthesis."
+          }
+        ],
+        "final_status": "PENDING_RUNTIME_REGRESSION",
+        "limits": "Academic source-level review; distractor reasoning is mechanistic inference; actual candidate UI not yet tested."
+      },
+      {
+        "id": "Q052",
+        "prompt": "ถุงลมของนกมีหน้าที่หลักใด",
+        "answer_index": 1,
+        "explanation": "การแลกเปลี่ยนหลักอยู่ในปอด",
+        "scope": "CORE",
+        "source": "https://openstax.org/books/biology-2e/pages/29-5-birds",
+        "locator": "Avian respiratory system",
+        "access": "RETRIEVED_INDEXED_PASSAGE_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "สร้างเม็ดเลือด",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Air sacs are not blood-forming organs."
+          },
+          {
+            "index": 1,
+            "text": "ช่วยระบายอากาศผ่านปอด",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Air sacs assist airflow through lungs."
+          },
+          {
+            "index": 2,
+            "text": "ย่อยอาหาร",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Not digestive structures."
+          },
+          {
+            "index": 3,
+            "text": "สูบเลือด",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Not a blood pump."
+          },
+          {
+            "index": 4,
+            "text": "แลกเปลี่ยนแก๊สหลักแทน parabronchi",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Pulmonary air capillaries are the principal exchange site."
+          }
+        ],
+        "final_status": "PENDING_RUNTIME_REGRESSION",
+        "limits": "Academic source-level review; distractor reasoning is mechanistic inference; actual candidate UI not yet tested."
+      },
+      {
+        "id": "Q059",
+        "prompt": "เมื่อผนังแลกเปลี่ยนแก๊สหนาขึ้น โดยผลต่างความดันย่อยของแก๊สระหว่างสองด้านของผนัง พื้นที่ผิว และสมบัติการแพร่ของแก๊สผ่านผนังคงที่ อัตราการแพร่ของแก๊สเปลี่ยนอย่างไร",
+        "answer_index": 2,
+        "explanation": "ตามกฎของ Fick อัตราการแพร่แปรผกผันกับความหนาของผนัง เมื่อผลต่างความดันย่อย พื้นที่ และสัมประสิทธิ์การแพร่ผ่านผนังคงที่ ผนังหนาขึ้นจึงทำให้อัตราการแพร่ลดลง",
+        "scope": "SUPPORT",
+        "source": "https://www.ncbi.nlm.nih.gov/books/NBK54103/",
+        "locator": "Fick's Law of Diffusion; Eq. 4.1",
+        "access": "RETRIEVED_INDEXED_PASSAGE_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "เพิ่มขึ้น",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "At fixed nonzero driving difference increasing thickness cannot raise flux."
+          },
+          {
+            "index": 1,
+            "text": "กลับทิศเสมอ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Thickness does not change sign of pressure difference."
+          },
+          {
+            "index": 2,
+            "text": "ลดลง",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Rate decreases as 1/thickness."
+          },
+          {
+            "index": 3,
+            "text": "เป็นอนันต์",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Finite positive thickness cannot give infinite rate."
+          },
+          {
+            "index": 4,
+            "text": "คงเดิม",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Fixed pressure difference, not fixed spatial gradient, rules out unchanged rate."
+          }
+        ],
+        "final_status": "PENDING_RUNTIME_REGRESSION",
+        "limits": "Academic source-level review; distractor reasoning is mechanistic inference; actual candidate UI not yet tested."
+      },
+      {
+        "id": "Q061",
+        "prompt": "เมื่อ pH กระเพาะสูงขึ้นจากกรดจัดสู่ใกล้กลาง กิจกรรม pepsin โดยทั่วไปเป็นอย่างไร",
+        "answer_index": 0,
+        "explanation": "pepsin ทำงานเหมาะในกรด",
+        "scope": "CORE",
+        "source": "https://openstax.org/books/biology-ap-courses/pages/6-5-enzymes",
+        "locator": "pH effects: pepsin acidic optimum",
+        "access": "RETRIEVED_INDEXED_PASSAGE_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "ลดลง",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Approaching neutral pH reduces usual pepsin activity."
+          },
+          {
+            "index": 1,
+            "text": "เท่าเดิมทุก pH",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Activity is pH-dependent."
+          },
+          {
+            "index": 2,
+            "text": "กลายเป็น lipase",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "pH does not change enzyme substrate specificity into lipase."
+          },
+          {
+            "index": 3,
+            "text": "เพิ่มไม่จำกัด",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Activity cannot rise without limit as pH moves away from optimum."
+          },
+          {
+            "index": 4,
+            "text": "สร้าง HCl",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Pepsin hydrolyzes proteins; HCl is secreted by parietal cells."
+          }
+        ],
+        "final_status": "PENDING_RUNTIME_REGRESSION",
+        "limits": "Academic source-level review; distractor reasoning is mechanistic inference; actual candidate UI not yet tested."
+      },
+      {
+        "id": "Q062",
+        "prompt": "ห้องใดของกระเพาะสัตว์เคี้ยวเอื้องเป็นกระเพาะแท้ที่หลั่งกรดและเอนไซม์",
+        "answer_index": 2,
+        "explanation": "abomasum มีต่อมย่อยอาหาร",
+        "scope": "CORE",
+        "source": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+        "locator": "Ruminants: fourth chamber digestion; printed book p109 fig5",
+        "access": "RETRIEVED_INDEXED_PASSAGE_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "Omasum",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Omasum is not the true glandular stomach."
+          },
+          {
+            "index": 1,
+            "text": "Crop",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Crop is not a ruminant chamber."
+          },
+          {
+            "index": 2,
+            "text": "Abomasum",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Abomasum is the true stomach."
+          },
+          {
+            "index": 3,
+            "text": "Rumen",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Rumen mainly hosts fermentation."
+          },
+          {
+            "index": 4,
+            "text": "Reticulum",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Reticulum is not the true glandular stomach."
+          }
+        ],
+        "final_status": "PENDING_RUNTIME_REGRESSION",
+        "limits": "Academic source-level review; distractor reasoning is mechanistic inference; actual candidate UI not yet tested."
+      },
+      {
+        "id": "Q063",
+        "prompt": "ถ้าขาด lactase สารใดเหลือใน lumen มากขึ้นหลังดื่มนม",
+        "answer_index": 1,
+        "explanation": "lactase ย่อย lactose เป็น glucose กับ galactose",
+        "scope": "CORE",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+        "locator": "Carbohydrate digestion: lactase substrate/products",
+        "access": "RETRIEVED_INDEXED_PASSAGE_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "DNA",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "DNA not substrate."
+          },
+          {
+            "index": 1,
+            "text": "Lactose",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Undigested lactose increases."
+          },
+          {
+            "index": 2,
+            "text": "Starch",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Starch not substrate."
+          },
+          {
+            "index": 3,
+            "text": "Triglyceride เท่านั้น",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Triglyceride not lactase substrate."
+          },
+          {
+            "index": 4,
+            "text": "Glucose จากแป้งเท่านั้น",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Glucose from starch not the undigested substrate."
+          }
+        ],
+        "final_status": "PENDING_RUNTIME_REGRESSION",
+        "limits": "Academic source-level review; distractor reasoning is mechanistic inference; actual candidate UI not yet tested."
+      },
+      {
+        "id": "Q064",
+        "prompt": "อาหารแป้งเริ่มย่อยทางเคมีที่ปากโดยอะไร",
+        "answer_index": 4,
+        "explanation": "amylase เริ่ม hydrolysis พันธะในแป้ง",
+        "scope": "CORE",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+        "locator": "Salivary enzymes table; printed book p117/119",
+        "access": "RETRIEVED_INDEXED_PASSAGE_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "Bile",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Bile emulsifies lipids."
+          },
+          {
+            "index": 1,
+            "text": "Lactase",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Lactase hydrolyzes lactose."
+          },
+          {
+            "index": 2,
+            "text": "Trypsin",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Trypsin hydrolyzes protein."
+          },
+          {
+            "index": 3,
+            "text": "Pepsin",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Pepsin hydrolyzes protein."
+          },
+          {
+            "index": 4,
+            "text": "Salivary amylase",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Salivary amylase hydrolyzes starch in the mouth."
+          }
+        ],
+        "final_status": "PENDING_RUNTIME_REGRESSION",
+        "limits": "Academic source-level review; distractor reasoning is mechanistic inference; actual candidate UI not yet tested."
+      },
+      {
+        "id": "Q065",
+        "prompt": "สารใดจากกระเพาะทำให้สภาพเหมาะกับ pepsin แต่ไม่ใช่เอนไซม์",
+        "answer_index": 4,
+        "explanation": "HCl ทำให้ pH ต่ำและช่วย activation",
+        "scope": "CORE",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach",
+        "locator": "Gastric glands; printed book pp112–113",
+        "access": "RETRIEVED_INDEXED_PASSAGE_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "Pepsinogen",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Pepsinogen is an enzyme precursor, not the acid."
+          },
+          {
+            "index": 1,
+            "text": "Trypsin",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Trypsin is a protease."
+          },
+          {
+            "index": 2,
+            "text": "Lipase",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Lipase is an enzyme."
+          },
+          {
+            "index": 3,
+            "text": "Amylase",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Amylase is an enzyme."
+          },
+          {
+            "index": 4,
+            "text": "HCl",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "HCl acidifies gastric contents and promotes pepsin activation."
+          }
+        ],
+        "final_status": "PENDING_RUNTIME_REGRESSION",
+        "limits": "Academic source-level review; distractor reasoning is mechanistic inference; actual candidate UI not yet tested."
+      },
+      {
+        "id": "Q066",
+        "prompt": "ไคม์เป็นกรดเข้าสู่ duodenum กระตุ้นฮอร์โมนใดให้ส่งเสริม bicarbonate จากตับอ่อน",
+        "answer_index": 3,
+        "explanation": "S cell ตอบสนองต่อกรด",
+        "scope": "SUPPORT",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-10-organs-with-secondary-endocrine-functions",
+        "locator": "Secretin response to acidic chyme",
+        "access": "RETRIEVED_INDEXED_PASSAGE_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "ADH",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "ADH regulates water balance."
+          },
+          {
+            "index": 1,
+            "text": "Insulin",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Insulin regulates glucose."
+          },
+          {
+            "index": 2,
+            "text": "LH",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "LH acts on gonads."
+          },
+          {
+            "index": 3,
+            "text": "Secretin",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Secretin promotes pancreatic bicarbonate."
+          },
+          {
+            "index": 4,
+            "text": "Melatonin",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Melatonin regulates circadian timing."
+          }
+        ],
+        "final_status": "PENDING_RUNTIME_REGRESSION",
+        "limits": "Academic source-level review; distractor reasoning is mechanistic inference; actual candidate UI not yet tested."
+      },
+      {
+        "id": "Q067",
+        "prompt": "คลื่นหดตัวที่ดัน bolus ไปตามหลอดอาหารเรียกว่าอะไร",
+        "answer_index": 3,
+        "explanation": "คลื่นหดตัวประสานกันส่งอาหารไปข้างหน้า",
+        "scope": "CORE",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-2-digestive-system-processes-and-regulation",
+        "locator": "Propulsion/peristalsis; printed book pp111–112",
+        "access": "RETRIEVED_INDEXED_PASSAGE_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "Filtration",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Filtration is not a muscular propulsion wave."
+          },
+          {
+            "index": 1,
+            "text": "Ovulation",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Ovulation is unrelated."
+          },
+          {
+            "index": 2,
+            "text": "Segmentation อย่างเดียว",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Segmentation alone mixes rather than defines esophageal propulsion."
+          },
+          {
+            "index": 3,
+            "text": "Peristalsis",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Peristalsis propels bolus."
+          },
+          {
+            "index": 4,
+            "text": "Opsonization",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Opsonization is immune tagging."
+          }
+        ],
+        "final_status": "PENDING_RUNTIME_REGRESSION",
+        "limits": "Academic source-level review; distractor reasoning is mechanistic inference; actual candidate UI not yet tested."
+      },
+      {
+        "id": "Q068",
+        "prompt": "การเคี้ยวเพิ่มอัตราการย่อยโดยหลักการใด",
+        "answer_index": 1,
+        "explanation": "mechanical digestion ทำชิ้นอาหารเล็กลง",
+        "scope": "CORE",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-2-digestive-system-processes-and-regulation",
+        "locator": "Mechanical digestion; printed book pp106,110–111",
+        "access": "RETRIEVED_INDEXED_PASSAGE_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "เปลี่ยนโปรตีนทุกชนิดเป็นกรดอะมิโนทันที",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Chewing does not hydrolyze all protein."
+          },
+          {
+            "index": 1,
+            "text": "เพิ่มพื้นที่ผิวสัมผัสเอนไซม์",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Smaller fragments increase exposed area."
+          },
+          {
+            "index": 2,
+            "text": "ทำให้เอนไซม์ไม่ต้องมีสารตั้งต้น",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Enzymes still require substrates."
+          },
+          {
+            "index": 3,
+            "text": "ลดพื้นที่ผิว",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Fragmentation increases rather than reduces area."
+          },
+          {
+            "index": 4,
+            "text": "สร้างน้ำดีในปาก",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Bile is made in liver, not mouth."
+          }
+        ],
+        "final_status": "PENDING_RUNTIME_REGRESSION",
+        "limits": "Academic source-level review; distractor reasoning is mechanistic inference; actual candidate UI not yet tested."
+      },
+      {
+        "id": "Q069",
+        "prompt": "โครงสร้างใดในไส้เดือนช่วยบดอาหาร",
+        "answer_index": 1,
+        "explanation": "gizzard มีกล้ามเนื้อบด ส่วน crop เก็บอาหาร",
+        "scope": "CORE",
+        "source": "https://openstax.org/books/biology-2e/pages/28-4-superphylum-lophotrochozoa-mollusks-and-annelids",
+        "locator": "Earthworm digestive tract; printed book p107 fig1–2",
+        "access": "RETRIEVED_INDEXED_PASSAGE_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "Nephridium",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Nephridium is excretory."
+          },
+          {
+            "index": 1,
+            "text": "Gizzard",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Muscular gizzard grinds food."
+          },
+          {
+            "index": 2,
+            "text": "Crop",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Crop stores food."
+          },
+          {
+            "index": 3,
+            "text": "Clitellum",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Clitellum reproductive."
+          },
+          {
+            "index": 4,
+            "text": "Aortic arch",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Aortic arch circulatory."
+          }
+        ],
+        "final_status": "PENDING_RUNTIME_REGRESSION",
+        "limits": "Academic source-level review; distractor reasoning is mechanistic inference; actual candidate UI not yet tested."
+      },
+      {
+        "id": "Q070",
+        "prompt": "ถ้าทางเดินอาหารมีช่องเปิดเดียว ผลเชิงโครงสร้างคืออะไร",
+        "answer_index": 3,
+        "explanation": "incomplete gut เช่น Hydra มีช่องเปิดเดียว",
+        "scope": "CORE",
+        "source": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+        "locator": "Gastrovascular cavity; printed book pp106–107",
+        "access": "RETRIEVED_INDEXED_PASSAGE_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "มีตับอ่อนเสมอ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Pancreas not required."
+          },
+          {
+            "index": 1,
+            "text": "ไม่มีเซลล์",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Organism has cells."
+          },
+          {
+            "index": 2,
+            "text": "มีปากและทวารแยกเสมอ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Separate mouth and anus inconsistent with single opening."
+          },
+          {
+            "index": 3,
+            "text": "รับอาหารและขับกากผ่านช่องเดียว",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Food and undigested residue share opening."
+          },
+          {
+            "index": 4,
+            "text": "ไม่มีการย่อยนอกเซลล์ทุกชนิด",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Extracellular digestion can occur in cavity."
+          }
+        ],
+        "final_status": "PENDING_RUNTIME_REGRESSION",
+        "limits": "Academic source-level review; distractor reasoning is mechanistic inference; actual candidate UI not yet tested."
+      }
+    ]
+  },
+  "visual": {
+    "new_final": 0
+  },
+  "queue": {
+    "new_keypoints": 0
+  },
+  "simulation": {
+    "prior_verified": 12,
+    "scope": "Historical educational model validation retained; question bank and service worker changes only; new candidate regression pending"
+  },
+  "curriculum": {
+    "ipst": "https://scimath.org/ebook-biology/item/10301-4",
+    "mytcas": "https://www.mytcas.com/blueprint/a-level-66-bio/",
+    "scope": "Topic-level mapping for digestion and respiration, CORE/SUPPORT editorial not item guarantee",
+    "book": "Available 150-page PDF printed pp1–136; inspected pp106–119 and p56 where relevant; respiratory chapter unavailable in this copy"
+  },
+  "qa": {
+    "local": "In-memory exact single question delta validated; no other HTML outside question bank changed; prior patch history retained. Not browser or CI test.",
+    "ci": "PENDING"
+  },
+  "package": {
+    "status": "PENDING_DOWNLOAD_AND_INSPECTION"
+  },
+  "followup": [
+    "Run full CI; inspect logs and downloaded outer/nested ZIPs before promoting Q059 or other new exam evidence.",
+    "74 final connections, 92 final exam items (13 now source-reviewed pending runtime confirmation), 302 initial queue key points, all 366 final pending; actual device UAT and full curriculum remain."
+  ]
+}

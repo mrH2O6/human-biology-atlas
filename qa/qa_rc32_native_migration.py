@@ -65,8 +65,8 @@ with tempfile.TemporaryDirectory() as td:
             pg.wait_for_function("()=>!!navigator.serviceWorker.controller && navigator.serviceWorker.controller!==window.__rc3Controller && navigator.serviceWorker.controller.state==='activated'",timeout=30000)
             pg.wait_for_function("""async()=>{
                 const keys=await caches.keys();
-                if(!keys.includes('human-biology-atlas-v1.0-rc3.2-semantic11') || keys.includes('human-biology-atlas-v1.0-rc3.1')) return false;
-                const c=await caches.open('human-biology-atlas-v1.0-rc3.2-semantic11');
+                if(!keys.includes('human-biology-atlas-v1.0-rc3.2-semantic12') || keys.includes('human-biology-atlas-v1.0-rc3.1')) return false;
+                const c=await caches.open('human-biology-atlas-v1.0-rc3.2-semantic12');
                 const response=await c.match(new URL('index.html',location.href).href);
                 return !!response && (await response.text()).includes('<title>Human Biology Atlas • V1.0-RC3.2</title>');
             }""",timeout=30000)
@@ -75,7 +75,7 @@ with tempfile.TemporaryDirectory() as td:
             pg.locator('#startupNotice').wait_for(state='hidden',timeout=20000)
             check('RC3.2 delivered after service worker update',lambda:'RC3.2' in pg.title())
             check('Native progress and draft preserved after upgrade',lambda:pg.evaluate("Learning10.progress()")==before and pg.evaluate("(k)=>localStorage.getItem(k)",key)==raw)
-            check('RC3.2 cache active',lambda:pg.evaluate("async()=> (await caches.keys()).includes('human-biology-atlas-v1.0-rc3.2-semantic11')"))
+            check('RC3.2 cache active',lambda:pg.evaluate("async()=> (await caches.keys()).includes('human-biology-atlas-v1.0-rc3.2-semantic12')"))
             ctx.set_offline(True)
             pg.close()
             pg=ctx.new_page()
