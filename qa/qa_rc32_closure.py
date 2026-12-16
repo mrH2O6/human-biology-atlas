@@ -101,9 +101,16 @@ with sync_playwright() as pw:
     optical=pg.evaluate("""()=>{const p=document.querySelector('[data-edge=s1] .edgevisible');let a=p?.getPointAtLength(63);return {path:p?.getAttribute('d'),marker:p?.getAttribute('marker-end'),semantic:document.querySelector('.rc32-semantic')?.dataset.semantic,detail:document.querySelector('.edgebox')?.innerText,anchors:[anchors.cornea,anchors.pupil,anchors.lens],point:[a?.x,a?.y]}}""")
     checks['s1 axial optical path through pupil']=optical['path']=='M90 320 H185' and optical['marker']=='url(#arr)' and optical['semantic']=='OPTICAL' and optical['point']==optical['anchors'][1] and 'รูม่านตา' in optical['detail']
     pg.locator('#atlas').screenshot(path=str(R/'qa/preview_rc32_s1_optical.png'))
+    skin_routes={}
+    for eid,source,wanted in [('s35','merkel','M308 196 L285 225 V505 Q285 540 250 540 H150 V565'),('s36','ruffini','M340 369 L380 395 V510 Q380 548 345 548 H185 V565')]:
+        pg.evaluate("([id,source])=>{changeView('skin');go({...state,id:source});if(!arrows)$('toggleEdges').click();showEdge(id)}",[eid,source])
+        info=pg.evaluate("""([id,source])=>{const p=document.querySelector('[data-edge='+id+'] .edgevisible');if(!p)return null;const n=p.getTotalLength();let clearance=Infinity;for(let i=0;i<=400;i++){const q=p.getPointAtLength(n*i/400);clearance=Math.min(clearance,Math.hypot(Math.max(174-q.x,0,q.x-236),Math.max(407-q.y,0,q.y-515)));}const a=p.getPointAtLength(0),b=p.getPointAtLength(n),s=anchors[source],t=anchors.sensory;return {path:p.getAttribute('d'),marker:p.getAttribute('marker-end'),semantic:document.querySelector('.rc32-semantic')?.dataset.semantic,source:E[id].a,target:E[id].b,clearance,forward:Math.hypot(a.x-s[0],a.y-s[1])+Math.hypot(b.x-t[0],b.y-t[1]),reverse:Math.hypot(b.x-s[0],b.y-s[1])+Math.hypot(a.x-t[0],a.y-t[1])}}""",[eid,source])
+        skin_routes[eid]=info
+        checks[eid+' route avoids Pacinian and points to sensory']=bool(info and info['path']==wanted and info['marker']=='url(#arr)' and info['semantic']=='TRANSDUCTION' and info['source']==source and info['target']=='sensory' and info['clearance']>=10 and info['forward']<info['reverse'])
+        pg.locator('#atlas').screenshot(path=str(R/('qa/preview_rc32_'+eid+'_route.png')))
     checks['no page errors']=not errors
     b.close()
-result={'checks':checks,'optical':optical,'ais':ais,'cycle_states':cycle_states,'enzyme_grid':enzyme_grid,'enzyme_ui':enzyme_ui,'n9':n9,'breath_states':breath_states,'oxygen_grid':oxygen_grid,'muscle_grid':muscle_grid,'lung_legend':lung_legend,'lung_grid':lung_grid,'cardiac_rounding':rounding,'simulations':sims,'errors':errors,'limits':'Chromium actual UI and sample/default/endpoints, not biological certification or exhaustive slider combinations.'}
+result={'skin_routes':skin_routes,'checks':checks,'optical':optical,'ais':ais,'cycle_states':cycle_states,'enzyme_grid':enzyme_grid,'enzyme_ui':enzyme_ui,'n9':n9,'breath_states':breath_states,'oxygen_grid':oxygen_grid,'muscle_grid':muscle_grid,'lung_legend':lung_legend,'lung_grid':lung_grid,'cardiac_rounding':rounding,'simulations':sims,'errors':errors,'limits':'Chromium actual UI and sample/default/endpoints, not biological certification or exhaustive slider combinations.'}
 (R/'qa/RC32_CLOSURE_RESULTS.json').write_text(json.dumps(result,ensure_ascii=False,indent=2))
 print('CLOSURE QA',len(checks),'PASS',sum(checks.values()),'FAIL',[k for k,v in checks.items() if not v],flush=True)
 assert all(checks.values())

@@ -1,0 +1,54 @@
+{
+  "parent": "aaee4344e3c3e0203f55e363fc09f231cc77d91d",
+  "release": "HOLD",
+  "prior_verified": {
+    "connections": 54,
+    "exam": 131,
+    "simulation": 12,
+    "queue_keypoints": 115
+  },
+  "changes": [
+    {
+      "id": "RC32-020",
+      "affected": [
+        "s35",
+        "s36"
+      ],
+      "status": "CANDIDATE_PENDING_RUNTIME",
+      "before": "if(state.view==='eye'&&e.id==='s1')return {d:'M90 320 H185',lx:94,ly:302};if(flowRoutes[e.id])",
+      "after": "if(state.view==='eye'&&e.id==='s1')return {d:'M90 320 H185',lx:94,ly:302};if(state.view==='skin'&&e.id==='s35')return {d:'M308 196 L285 225 V505 Q285 540 250 540 H150 V565',lx:250,ly:395};if(state.view==='skin'&&e.id==='s36')return {d:'M340 369 L380 395 V510 Q380 548 345 548 H185 V565',lx:390,ly:435};if(flowRoutes[e.id])",
+      "limits": "Skin-only schematic path. Local navigation blocked by administrator (file and loopback); no local DOM/screenshot pass claimed."
+    }
+  ],
+  "queue": {
+    "new_verified": 0
+  },
+  "exam": {
+    "new_verified": 0
+  },
+  "visual": {
+    "new_verified": 0
+  },
+  "simulation": {
+    "prior_verified": 12,
+    "code_unchanged": true,
+    "regression_pending": true
+  },
+  "qa": {
+    "exact_html_delta_checked": true,
+    "controlled_tests_added": 2,
+    "local_browser": "BLOCKED_NAVIGATION",
+    "ci": "PENDING",
+    "package": "PENDING_NEW_ARTIFACT_DOWNLOAD",
+    "baseline_artifact": 16980461987,
+    "baseline_reopened_crc": "PASS",
+    "baseline_web_source_byte_match": "5/5"
+  },
+  "curriculum": {
+    "scope": "Inherited editorial topic alignment only; no new official curriculum closure"
+  },
+  "followup": [
+    "Inspect new CI and screenshots; verify downloaded package before final closure.",
+    "Remaining 60 connections, 49 exam, 251 queue without prior keypoint review; all 366 queue final pending."
+  ]
+}

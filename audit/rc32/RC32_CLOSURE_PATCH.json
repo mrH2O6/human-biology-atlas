@@ -60,6 +60,10 @@
     [
       "function edgePath(e,a,b){const [x,y]=a,[u,v]=b;if(flowRoutes[e.id])",
       "function edgePath(e,a,b){const [x,y]=a,[u,v]=b;if(state.view==='eye'&&e.id==='s1')return {d:'M90 320 H185',lx:94,ly:302};if(flowRoutes[e.id])"
+    ],
+    [
+      "if(state.view==='eye'&&e.id==='s1')return {d:'M90 320 H185',lx:94,ly:302};if(flowRoutes[e.id])",
+      "if(state.view==='eye'&&e.id==='s1')return {d:'M90 320 H185',lx:94,ly:302};if(state.view==='skin'&&e.id==='s35')return {d:'M308 196 L285 225 V505 Q285 540 250 540 H150 V565',lx:250,ly:395};if(state.view==='skin'&&e.id==='s36')return {d:'M340 369 L380 395 V510 Q380 548 345 548 H185 V565',lx:390,ly:435};if(flowRoutes[e.id])"
     ]
   ],
   "scope": [
@@ -72,10 +76,11 @@
     "RC32-015: four quiet breathing states distinguish end expiration and end inspiration, no-flow endpoints and lung volume",
     "RC32-016 n9 causal label and cytosol clarification; RC32-017 late luteal FSH rebound; enzyme model limitation",
     "RC32-018: explicitly mark the axon initial segment before first myelin sheath",
-    "RC32-019: axial illustrative cornea-to-lens optical route through pupil"
+    "RC32-019: axial illustrative cornea-to-lens optical route through pupil",
+    "RC32-020: skin-only Merkel/Ruffini routes bypass Pacinian symbol"
   ],
   "runtime_dataset_unchanged": false,
   "question_bank_unchanged": true,
   "release_gate": "HOLD",
-  "latest_parent": "3affe66a03727d784b06c4123ea4b924c3e55792"
+  "latest_parent": "aaee4344e3c3e0203f55e363fc09f231cc77d91d"
 }
