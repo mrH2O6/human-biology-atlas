@@ -1,0 +1,2268 @@
+{
+  "parent": "e5c09681b9c37f468b6ca894446c286cb2c070ec",
+  "release": "HOLD",
+  "prior_verified": {
+    "connections": 46,
+    "exam": 111,
+    "simulation": 12,
+    "queue_keypoints": 84
+  },
+  "exam": {
+    "rows": [
+      {
+        "id": "Q081",
+        "prompt": "อสุจิถูกสร้างหลักในโครงสร้างใด",
+        "answer_index": 2,
+        "explanation": "การสร้างอสุจิเกิดในหลอดสร้างอสุจิ",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
+        "locator": "Spermatogenesis and seminiferous tubules",
+        "access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "Epididymis",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Maturation/storage"
+          },
+          {
+            "index": 1,
+            "text": "Urethra",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Urine/semen conduit"
+          },
+          {
+            "index": 2,
+            "text": "Seminiferous tubule",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Site of spermatogenesis"
+          },
+          {
+            "index": 3,
+            "text": "Seminal vesicle",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Accessory gland"
+          },
+          {
+            "index": 4,
+            "text": "Prostate",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Accessory gland"
+          }
+        ],
+        "scope": "CORE topic",
+        "curriculum_locator": "IPST ch21 and myTCAS section 3 item 7",
+        "local_ui": {
+          "prompt_match": true,
+          "options_match": true,
+          "scoring_pass": true
+        },
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; distractor exclusion is mechanistic inference, not independent experimental evidence for every false option."
+      },
+      {
+        "id": "Q082",
+        "prompt": "โครงสร้างใดมีบทบาทในการเจริญและเก็บอสุจิก่อนเดินทางต่อ",
+        "answer_index": 0,
+        "explanation": "epididymis ช่วย maturation และ storage",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
+        "locator": "Epididymis: sperm transport, maturation and storage",
+        "access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "Epididymis",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Maturation and storage"
+          },
+          {
+            "index": 1,
+            "text": "Prostate",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Accessory secretion"
+          },
+          {
+            "index": 2,
+            "text": "Scrotum เพียงอย่างเดียว",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Thermoregulation rather than maturation"
+          },
+          {
+            "index": 3,
+            "text": "Ureter",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Urine from kidney to bladder"
+          },
+          {
+            "index": 4,
+            "text": "Bladder",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Urine storage"
+          }
+        ],
+        "scope": "CORE topic",
+        "curriculum_locator": "IPST ch21 and myTCAS section 3 item 7",
+        "local_ui": {
+          "prompt_match": true,
+          "options_match": true,
+          "scoring_pass": true
+        },
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; distractor exclusion is mechanistic inference, not independent experimental evidence for every false option."
+      },
+      {
+        "id": "Q083",
+        "prompt": "primary spermatocyte หลัง S phase มีจำนวนชุดโครโมโซมและ DNA อย่างไร",
+        "answer_index": 2,
+        "explanation": "จำลอง DNA เพิ่ม C แต่ยังไม่แบ่ง homologous chromosome",
+        "source_reference": "https://openstax.org/books/biology-2e/pages/11-chapter-summary",
+        "locator": "DNA replication precedes meiosis; 2n/4C derived from replicated homologs before separation; corroboration https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
+        "access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "2n 2C",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "2n 2C before S"
+          },
+          {
+            "index": 1,
+            "text": "n 1C",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "n 1C after meiosis II"
+          },
+          {
+            "index": 2,
+            "text": "2n 4C",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "2n 4C after S and before meiosis I"
+          },
+          {
+            "index": 3,
+            "text": "4n 4C",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Ploidy not doubled by replication"
+          },
+          {
+            "index": 4,
+            "text": "n 2C",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "n 2C after meiosis I"
+          }
+        ],
+        "scope": "SUPPORT detail within CORE topic",
+        "curriculum_locator": "IPST ch21 and myTCAS section 3 item 7",
+        "local_ui": {
+          "prompt_match": true,
+          "options_match": true,
+          "scoring_pass": true
+        },
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; distractor exclusion is mechanistic inference, not independent experimental evidence for every false option."
+      },
+      {
+        "id": "Q084",
+        "prompt": "เซลล์ที่ตกไข่ในมนุษย์โดยทั่วไปหยุดอยู่ระยะใด",
+        "answer_index": 1,
+        "explanation": "secondary oocyte หยุด metaphase II จนได้รับการกระตุ้นจากปฏิสนธิ",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-1-fertilization",
+        "locator": "Secondary oocyte arrested in metaphase II until fertilization",
+        "access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "Anaphase mitosis",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Mitosis not oocyte arrest"
+          },
+          {
+            "index": 1,
+            "text": "Metaphase II ของ meiosis",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Metaphase II"
+          },
+          {
+            "index": 2,
+            "text": "Telophase I เสมอ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Not telophase I"
+          },
+          {
+            "index": 3,
+            "text": "Prophase I ของ meiosis",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Primary oocyte arrest"
+          },
+          {
+            "index": 4,
+            "text": "G0 ก่อนจำลอง DNA",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Not pre-S quiescence"
+          }
+        ],
+        "scope": "CORE topic",
+        "curriculum_locator": "IPST ch21 and myTCAS section 3 item 7",
+        "local_ui": {
+          "prompt_match": true,
+          "options_match": true,
+          "scoring_pass": true
+        },
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; distractor exclusion is mechanistic inference, not independent experimental evidence for every false option."
+      },
+      {
+        "id": "Q085",
+        "prompt": "ตำแหน่งปฏิสนธิที่พบบ่อยในมนุษย์คือที่ใด",
+        "answer_index": 0,
+        "explanation": "อสุจิพบ oocyte ในท่อนำไข่ส่วน ampulla",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+        "locator": "Uterine tube ampulla usual site",
+        "access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "Ampulla ของ oviduct",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Typical site"
+          },
+          {
+            "index": 1,
+            "text": "Ovary cortex",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Ovarian tissue not usual site"
+          },
+          {
+            "index": 2,
+            "text": "Cervix",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Cervix not usual site"
+          },
+          {
+            "index": 3,
+            "text": "Vagina",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Vagina not usual site"
+          },
+          {
+            "index": 4,
+            "text": "Endometrium",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Implantation site"
+          }
+        ],
+        "scope": "SUPPORT detail within CORE topic",
+        "curriculum_locator": "IPST ch21 and myTCAS section 3 item 7",
+        "local_ui": {
+          "prompt_match": true,
+          "options_match": true,
+          "scoring_pass": true
+        },
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; distractor exclusion is mechanistic inference, not independent experimental evidence for every false option."
+      },
+      {
+        "id": "Q086",
+        "prompt": "เหตุการณ์ใดกระตุ้นการตกไข่โดยตรงตามรอบปกติ",
+        "answer_index": 0,
+        "explanation": "estrogen สูงต่อเนื่องทำให้เกิด LH surge",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+        "locator": "Ovarian cycle LH surge triggers ovulation",
+        "access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "LH surge",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Direct LH trigger"
+          },
+          {
+            "index": 1,
+            "text": "Cortisol หายไป",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "No cortisol disappearance required"
+          },
+          {
+            "index": 2,
+            "text": "Insulin ลดลง",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "No insulin fall required"
+          },
+          {
+            "index": 3,
+            "text": "ADH ลดลง",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "No ADH fall required"
+          },
+          {
+            "index": 4,
+            "text": "Prolactin surge",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Prolactin acts in lactation"
+          }
+        ],
+        "scope": "CORE topic",
+        "curriculum_locator": "IPST ch21 and myTCAS section 3 item 7",
+        "local_ui": {
+          "prompt_match": true,
+          "options_match": true,
+          "scoring_pass": true
+        },
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; distractor exclusion is mechanistic inference, not independent experimental evidence for every false option."
+      },
+      {
+        "id": "Q087",
+        "prompt": "ระยะใดเริ่มฝังตัวใน endometrium",
+        "answer_index": 3,
+        "explanation": "blastocyst มี trophoblast ช่วยฝังตัว",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development",
+        "locator": "Blastocyst implantation and trophoblast",
+        "access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "Morula ในรังไข่",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Morula not implanted in ovary normally"
+          },
+          {
+            "index": 1,
+            "text": "Primary oocyte",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Unfertilized gamete"
+          },
+          {
+            "index": 2,
+            "text": "Zygote ทันทีที่ปฏิสนธิ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Zygote divides before implantation"
+          },
+          {
+            "index": 3,
+            "text": "Blastocyst",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Blastocyst implants"
+          },
+          {
+            "index": 4,
+            "text": "Spermatid",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Male germ cell"
+          }
+        ],
+        "scope": "CORE topic",
+        "curriculum_locator": "IPST ch21 and myTCAS section 3 item 7",
+        "local_ui": {
+          "prompt_match": true,
+          "options_match": true,
+          "scoring_pass": true
+        },
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; distractor exclusion is mechanistic inference, not independent experimental evidence for every false option."
+      },
+      {
+        "id": "Q088",
+        "prompt": "หลอดเลือดใดนำเลือดที่มี O₂ สูงกว่าจากรกเข้าสู่ทารก",
+        "answer_index": 2,
+        "explanation": "เรียก artery/vein ตามทิศสัมพันธ์หัวใจ",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-6-development-of-blood-vessels-and-fetal-circulation",
+        "locator": "Fetal circulation umbilical vein supplies oxygen-rich blood; relative to umbilical arteries",
+        "access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "Maternal aorta โดยตรง",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Separate maternal circulation"
+          },
+          {
+            "index": 1,
+            "text": "Renal vein",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Not placental inflow vessel"
+          },
+          {
+            "index": 2,
+            "text": "Umbilical vein",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Umbilical vein toward fetal heart"
+          },
+          {
+            "index": 3,
+            "text": "Umbilical artery",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Umbilical artery toward placenta"
+          },
+          {
+            "index": 4,
+            "text": "Pulmonary artery ของแม่",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Maternal pulmonary circulation"
+          }
+        ],
+        "scope": "SUPPORT detail within CORE topic",
+        "curriculum_locator": "IPST ch21 and myTCAS section 3 item 7",
+        "local_ui": {
+          "prompt_match": true,
+          "options_match": true,
+          "scoring_pass": true
+        },
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; distractor exclusion is mechanistic inference, not independent experimental evidence for every false option."
+      },
+      {
+        "id": "Q089",
+        "prompt": "ระบบประสาทมีต้นกำเนิดหลักจาก germ layer ใด",
+        "answer_index": 2,
+        "explanation": "neural tissue พัฒนาจาก ectoderm",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development",
+        "locator": "Lines 78–82, ectoderm lineage gives rise to nervous system",
+        "access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "Endoderm",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "GI/respiratory epithelium"
+          },
+          {
+            "index": 1,
+            "text": "Amnion เท่านั้น",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Extraembryonic membrane not germ layer"
+          },
+          {
+            "index": 2,
+            "text": "Ectoderm",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Neural ectoderm"
+          },
+          {
+            "index": 3,
+            "text": "Trophoblast เท่านั้น",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Placental trophoblast not principal neural origin"
+          },
+          {
+            "index": 4,
+            "text": "Mesoderm",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Mesoderm primarily muscle/bone etc"
+          }
+        ],
+        "scope": "CORE topic",
+        "curriculum_locator": "IPST ch21 and myTCAS section 3 item 7",
+        "local_ui": {
+          "prompt_match": true,
+          "options_match": true,
+          "scoring_pass": true
+        },
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; distractor exclusion is mechanistic inference, not independent experimental evidence for every false option."
+      },
+      {
+        "id": "Q090",
+        "prompt": "ถ้าการหลั่ง oxytocin ลดลง แต่ prolactin ปกติ ผลโดยตรงคืออะไร",
+        "answer_index": 1,
+        "explanation": "oxytocin กระตุ้น myoepithelial cell",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-6-lactation",
+        "locator": "Milk ejection via oxytocin; corroborating chapter review https://openstax.org/books/anatomy-and-physiology-2e/pages/28-chapter-review",
+        "access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "IgA เปลี่ยนเป็น IgG ทั้งหมด",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "No such immunoglobulin conversion"
+          },
+          {
+            "index": 1,
+            "text": "การขับน้ำนมลดลงได้แม้ยังสร้างน้ำนม",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Reduced ejection possible with milk production retained"
+          },
+          {
+            "index": 2,
+            "text": "การสร้างน้ำนมหยุดทันทีเสมอ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "No obligatory immediate production stop"
+          },
+          {
+            "index": 3,
+            "text": "การขับน้ำนมเพิ่มขึ้น",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Reduced oxytocin not increased ejection"
+          },
+          {
+            "index": 4,
+            "text": "FSH สร้างน้ำนมแทน",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "FSH does not replace lactation hormones"
+          }
+        ],
+        "scope": "CORE topic",
+        "curriculum_locator": "IPST ch21 and myTCAS section 3 item 7",
+        "local_ui": {
+          "prompt_match": true,
+          "options_match": true,
+          "scoring_pass": true
+        },
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; distractor exclusion is mechanistic inference, not independent experimental evidence for every false option."
+      },
+      {
+        "id": "Q091",
+        "prompt": "โครงสร้างใดส่งแรงกล้ามเนื้อไปยังกระดูก",
+        "answer_index": 1,
+        "explanation": "tendon เชื่อมกล้ามเนื้อกับกระดูก",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+        "locator": "Lines 40–42, tendon attaches muscle to bone",
+        "access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "Ligament",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Ligament joins bones"
+          },
+          {
+            "index": 1,
+            "text": "Tendon",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Tendon transmits force"
+          },
+          {
+            "index": 2,
+            "text": "Bone marrow",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Marrow blood cell production"
+          },
+          {
+            "index": 3,
+            "text": "Synovial fluid",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Joint lubrication"
+          },
+          {
+            "index": 4,
+            "text": "Articular cartilage",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Joint surface friction reduction"
+          }
+        ],
+        "scope": "CORE topic",
+        "curriculum_locator": "IPST ch19 and myTCAS section 3 item 6",
+        "local_ui": {
+          "prompt_match": true,
+          "options_match": true,
+          "scoring_pass": true
+        },
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; distractor exclusion is mechanistic inference, not independent experimental evidence for every false option."
+      },
+      {
+        "id": "Q092",
+        "prompt": "โครงสร้างใดช่วยยึดกระดูกกับกระดูกที่ข้อต่อ",
+        "answer_index": 3,
+        "explanation": "ligament ช่วยความมั่นคงข้อ",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+        "locator": "Lines 33,40: ligament anchors bones at joint",
+        "access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "Tendon",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Tendon links muscle to bone"
+          },
+          {
+            "index": 1,
+            "text": "Alveolus",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Air exchange sac"
+          },
+          {
+            "index": 2,
+            "text": "Axon",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Neuronal projection"
+          },
+          {
+            "index": 3,
+            "text": "Ligament",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Ligament joins bone to bone"
+          },
+          {
+            "index": 4,
+            "text": "Myofibril",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Contractile component"
+          }
+        ],
+        "scope": "CORE topic",
+        "curriculum_locator": "IPST ch19 and myTCAS section 3 item 6",
+        "local_ui": {
+          "prompt_match": true,
+          "options_match": true,
+          "scoring_pass": true
+        },
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; distractor exclusion is mechanistic inference, not independent experimental evidence for every false option."
+      },
+      {
+        "id": "Q093",
+        "prompt": "เซลล์ใดสลายเนื้อกระดูก",
+        "answer_index": 4,
+        "explanation": "osteoclast resorb กระดูก",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure",
+        "locator": "Lines 91–108, osteoclast bone resorption",
+        "access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "Chief cell",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Gastric secretion"
+          },
+          {
+            "index": 1,
+            "text": "Chondrocyte เท่านั้น",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Cartilage cell not principal resorber"
+          },
+          {
+            "index": 2,
+            "text": "Osteoblast",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Bone formation"
+          },
+          {
+            "index": 3,
+            "text": "Sertoli cell",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Supports germ cells"
+          },
+          {
+            "index": 4,
+            "text": "Osteoclast",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Bone resorption"
+          }
+        ],
+        "scope": "SUPPORT detail within CORE topic",
+        "curriculum_locator": "IPST ch19 and myTCAS section 3 item 6",
+        "local_ui": {
+          "prompt_match": true,
+          "options_match": true,
+          "scoring_pass": true
+        },
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; distractor exclusion is mechanistic inference, not independent experimental evidence for every false option."
+      },
+      {
+        "id": "Q094",
+        "prompt": "เนื้อเยื่อใดมีลายและโดยทั่วไปมีหลายนิวเคลียสต่อเส้นใย",
+        "answer_index": 4,
+        "explanation": "skeletal fiber เกิดจากการรวมเซลล์ต้นกำเนิด",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle",
+        "locator": "Line 45 multinucleated myoblast fusion; muscle striation",
+        "access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "Cardiac muscle โดยทั่วไป",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Cardiac cells usually one or two nuclei"
+          },
+          {
+            "index": 1,
+            "text": "Epithelium",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Not striated multinucleated muscle"
+          },
+          {
+            "index": 2,
+            "text": "Smooth muscle",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Smooth muscle lacks striation"
+          },
+          {
+            "index": 3,
+            "text": "Adipose tissue",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Fat tissue not striated fibers"
+          },
+          {
+            "index": 4,
+            "text": "Skeletal muscle",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Skeletal fibers generally multinucleated and striated"
+          }
+        ],
+        "scope": "CORE topic",
+        "curriculum_locator": "IPST ch19 and myTCAS section 3 item 6",
+        "local_ui": {
+          "prompt_match": true,
+          "options_match": true,
+          "scoring_pass": true
+        },
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; distractor exclusion is mechanistic inference, not independent experimental evidence for every false option."
+      },
+      {
+        "id": "Q095",
+        "prompt": "ขณะ sarcomere หดตัวตาม sliding filament ความยาว A band เป็นอย่างไร",
+        "answer_index": 0,
+        "explanation": "A band เท่าความยาว thick filament ซึ่งไม่เปลี่ยน",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
+        "locator": "Figure 10.10, A band remains same width",
+        "access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "คงเดิม",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Thick filament length stays constant"
+          },
+          {
+            "index": 1,
+            "text": "เท่ากับ I band เสมอ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "I band changes"
+          },
+          {
+            "index": 2,
+            "text": "หายทั้งหมด",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "A band not lost"
+          },
+          {
+            "index": 3,
+            "text": "ลดลงครึ่งหนึ่ง",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "No halving of thick filament"
+          },
+          {
+            "index": 4,
+            "text": "เพิ่มขึ้นเสมอ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "No obligatory increase"
+          }
+        ],
+        "scope": "CORE topic",
+        "curriculum_locator": "IPST ch19 and myTCAS section 3 item 6",
+        "local_ui": {
+          "prompt_match": true,
+          "options_match": true,
+          "scoring_pass": true
+        },
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; distractor exclusion is mechanistic inference, not independent experimental evidence for every false option."
+      },
+      {
+        "id": "Q096",
+        "prompt": "ระหว่างการหดตัวตามช่วงปกติ H zone เปลี่ยนอย่างไร",
+        "answer_index": 4,
+        "explanation": "การซ้อน actin–myosin เพิ่มขึ้น",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
+        "locator": "Figure 10.10, increased overlap of thin/thick filaments during shortening; H zone thick-only region",
+        "access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "คงเดิมทุกระดับ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Not constant during normal shortening"
+          },
+          {
+            "index": 1,
+            "text": "กลายเป็น Z disc",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Not Z disc"
+          },
+          {
+            "index": 2,
+            "text": "เท่ากับทั้ง sarcomere",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Not entire sarcomere"
+          },
+          {
+            "index": 3,
+            "text": "กว้างขึ้น",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Overlap increases not decreases"
+          },
+          {
+            "index": 4,
+            "text": "แคบลง",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Thick-only zone narrows"
+          }
+        ],
+        "scope": "CORE topic",
+        "curriculum_locator": "IPST ch19 and myTCAS section 3 item 6",
+        "local_ui": {
+          "prompt_match": true,
+          "options_match": true,
+          "scoring_pass": true
+        },
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; distractor exclusion is mechanistic inference, not independent experimental evidence for every false option."
+      },
+      {
+        "id": "Q097",
+        "prompt": "Ca²⁺ ในกล้ามเนื้อโครงร่างจับโปรตีนใดเพื่อเริ่มเปิดตำแหน่งจับ myosin",
+        "answer_index": 2,
+        "explanation": "Ca²⁺ จับ troponin ทำให้ tropomyosin เคลื่อน",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
+        "locator": "Figure 10.11, Ca2+ binds troponin",
+        "access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "Insulin receptor",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Insulin signaling receptor"
+          },
+          {
+            "index": 1,
+            "text": "Hemoglobin",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Oxygen carrier"
+          },
+          {
+            "index": 2,
+            "text": "Troponin",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Troponin moves tropomyosin"
+          },
+          {
+            "index": 3,
+            "text": "Keratin",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Intermediate filament protein"
+          },
+          {
+            "index": 4,
+            "text": "Collagen",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Extracellular matrix protein"
+          }
+        ],
+        "scope": "CORE topic",
+        "curriculum_locator": "IPST ch19 and myTCAS section 3 item 6",
+        "local_ui": {
+          "prompt_match": true,
+          "options_match": true,
+          "scoring_pass": true
+        },
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; distractor exclusion is mechanistic inference, not independent experimental evidence for every false option."
+      },
+      {
+        "id": "Q098",
+        "prompt": "ATP มีบทบาทใดใน cross-bridge cycle",
+        "answer_index": 4,
+        "explanation": "ATP binding แยก cross-bridge และ hydrolysis เตรียมหัว myosin",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
+        "locator": "Figure 10.11, ATP binding releases myosin; hydrolysis recocks head",
+        "access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "ไม่จำเป็นต่อ cycle",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "ATP necessary"
+          },
+          {
+            "index": 1,
+            "text": "ATP ทำให้ actin หดสั้นเอง",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Actin filament length not shortened"
+          },
+          {
+            "index": 2,
+            "text": "ATP ทำลาย Z disc",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Does not destroy Z disc"
+          },
+          {
+            "index": 3,
+            "text": "ATP เป็นสารสื่อประสาทหลักที่ NMJ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "ACh is NMJ transmitter"
+          },
+          {
+            "index": 4,
+            "text": "การจับ ATP ทำให้ myosin หลุดจาก actin",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "ATP binding detaches myosin"
+          }
+        ],
+        "scope": "CORE topic",
+        "curriculum_locator": "IPST ch19 and myTCAS section 3 item 6",
+        "local_ui": {
+          "prompt_match": true,
+          "options_match": true,
+          "scoring_pass": true
+        },
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; distractor exclusion is mechanistic inference, not independent experimental evidence for every false option."
+      },
+      {
+        "id": "Q099",
+        "prompt": "สารสื่อประสาทหลักที่ NMJ ของกล้ามเนื้อโครงร่างคืออะไร",
+        "answer_index": 1,
+        "explanation": "ปลายแอกซอนของ motor neuron หลั่ง ACh เข้าสู่ synaptic cleft แล้ว ACh จับตัวรับบน motor end plate ของเส้นใยกล้ามเนื้อ",
+        "source_reference": "https://openstax.org/books/biology-2e/pages/38-4-muscle-contraction-and-locomotion",
+        "locator": "Figure 38.38, ACh release at motor end plate",
+        "access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "Insulin",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Endocrine hormone"
+          },
+          {
+            "index": 1,
+            "text": "Acetylcholine",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Acetylcholine"
+          },
+          {
+            "index": 2,
+            "text": "ADH",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Water balance hormone"
+          },
+          {
+            "index": 3,
+            "text": "Pepsin",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Gastric protease"
+          },
+          {
+            "index": 4,
+            "text": "Glucagon",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Glucose regulation hormone"
+          }
+        ],
+        "scope": "CORE topic",
+        "curriculum_locator": "IPST ch19 and myTCAS section 3 item 6",
+        "local_ui": {
+          "prompt_match": true,
+          "options_match": true,
+          "scoring_pass": true
+        },
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; distractor exclusion is mechanistic inference, not independent experimental evidence for every false option."
+      },
+      {
+        "id": "Q100",
+        "prompt": "เมื่อยกวัตถุโดยงอข้อศอกแบบง่าย กล้ามเนื้อคู่ใดทำงานตรงข้ามกัน",
+        "answer_index": 2,
+        "explanation": "biceps ช่วยงอ triceps ช่วยเหยียด",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-1-interactions-of-skeletal-muscles-their-fascicle-arrangement-and-their-lever-systems",
+        "locator": "Agonist and antagonist pairs table: biceps flexes, triceps extends",
+        "access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "Sartorius กับ masseter",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Unrelated muscles"
+          },
+          {
+            "index": 1,
+            "text": "Tendon กับ ligament",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Connective tissues not opposing muscles"
+          },
+          {
+            "index": 2,
+            "text": "Biceps กับ triceps",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Biceps and triceps"
+          },
+          {
+            "index": 3,
+            "text": "Diaphragm กับ myocardium",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Different organs"
+          },
+          {
+            "index": 4,
+            "text": "Smooth muscle กับ cilia",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Not an antagonist pair"
+          }
+        ],
+        "scope": "CORE topic",
+        "curriculum_locator": "IPST ch19 and myTCAS section 3 item 6",
+        "local_ui": {
+          "prompt_match": true,
+          "options_match": true,
+          "scoring_pass": true
+        },
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context; distractor exclusion is mechanistic inference, not independent experimental evidence for every false option."
+      }
+    ],
+    "new_verified": 20,
+    "cumulative_verified": 131,
+    "remaining": 49
+  },
+  "visual": {
+    "rows": [
+      {
+        "id": "s28",
+        "source_id": "olfneuron",
+        "target_id": "olfbulb",
+        "label": "ผ่าน cribriform plate",
+        "description": "แอกซอนของเซลล์รับกลิ่นผ่านแผ่นกระดูกและ synapse ใน bulb",
+        "view": "nose",
+        "path": "M167.56533096319902 541.2774116744956 Q233.48580444336116 380.3786509486856 240.79333629600123 206.65323540688053",
+        "marker_end": "url(#arr)",
+        "semantic": "NEURAL",
+        "anchors": [
+          [
+            165,
+            553
+          ],
+          [
+            244,
+            192
+          ]
+        ],
+        "forward_distance": 27.000002055153157,
+        "reverse_distance": 712.0859198781511,
+        "detail_endpoints": [
+          "olfneuron",
+          "olfbulb"
+        ],
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+        "observation": "Lines 88–93; selected arrow from enlarged receptor-neuron inset to bulb through plate; inset is not anatomical axon length",
+        "screenshot": "s28.png",
+        "scope": "CORE sensory concept",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION",
+        "limits": "Downloaded runtime with synthetic localStorage, Chromium screenshot plus actual DOM, functional diagram not full anatomical tract. Labels near CN VIII crowded; no claim of scale."
+      },
+      {
+        "id": "s29",
+        "source_id": "olfbulb",
+        "target_id": "olfcortex",
+        "label": "ส่งต่อกลิ่น",
+        "description": "เซลล์ส่งออกใน bulb ส่งสัญญาณไป primary olfactory cortex",
+        "view": "nose",
+        "path": "M247.13226850564945 203.58399300796216 Q272.6484839168884 412.8826721381283 356.0846643679382 606.5200087400473",
+        "marker_end": "url(#arr)",
+        "semantic": "NEURAL",
+        "anchors": [
+          [
+            244,
+            192
+          ],
+          [
+            360,
+            621
+          ]
+        ],
+        "forward_distance": 26.9999968362726,
+        "reverse_distance": 861.8126943422519,
+        "detail_endpoints": [
+          "olfbulb",
+          "olfcortex"
+        ],
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+        "observation": "Lines 88–89; bulb toward primary cortex tile; tile location is schematic",
+        "screenshot": "s29.png",
+        "scope": "CORE sensory concept",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION",
+        "limits": "Downloaded runtime with synthetic localStorage, Chromium screenshot plus actual DOM, functional diagram not full anatomical tract. Labels near CN VIII crowded; no claim of scale."
+      },
+      {
+        "id": "s30",
+        "source_id": "tastecell",
+        "target_id": "tastepath",
+        "label": "ส่งสัญญาณรส",
+        "description": "เซลล์รับรสสื่อสารกับใยประสาท CN VII, IX, X ตามตำแหน่ง",
+        "view": "tongue",
+        "path": "M242.8487678743628 486.0772706720892 Q268.8257273354817 561.9872608518959 340.18904015704646 598.6534116598885",
+        "marker_end": "url(#arr)",
+        "semantic": "NEURAL",
+        "anchors": [
+          [
+            235,
+            477
+          ],
+          [
+            350,
+            610
+          ]
+        ],
+        "forward_distance": 27.000033626835545,
+        "reverse_distance": 324.6475171964315,
+        "detail_endpoints": [
+          "tastecell",
+          "tastepath"
+        ],
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+        "observation": "Lines 79–80; enlarged taste bud to VII/IX/X pathway tile",
+        "screenshot": "s30.png",
+        "scope": "CORE sensory concept",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION",
+        "limits": "Downloaded runtime with synthetic localStorage, Chromium screenshot plus actual DOM, functional diagram not full anatomical tract. Labels near CN VIII crowded; no claim of scale."
+      },
+      {
+        "id": "s32",
+        "source_id": "freeending",
+        "target_id": "sensory",
+        "label": "รับสิ่งเร้าที่ปลายประสาท",
+        "description": "ปลายประสาทอิสระเป็นส่วนของ sensory neuron; เมื่อรับสิ่งเร้าที่เหมาะสม เช่น อุณหภูมิหรือสิ่งเร้าที่ก่อความเจ็บปวด จะเปลี่ยนสัญญาณในเซลล์นั้น",
+        "view": "skin",
+        "path": "M123.22101513565417 211.99796450694083 Q96.47746184069118 389.05279227576784 129.7237310804323 565.002544366324",
+        "marker_end": null,
+        "semantic": "STRUCTURE",
+        "anchors": [
+          [
+            123,
+            200
+          ],
+          [
+            130,
+            580
+          ]
+        ],
+        "forward_distance": 26.999987104401733,
+        "reverse_distance": 733.128949326782,
+        "detail_endpoints": [
+          "freeending",
+          "sensory"
+        ],
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+        "observation": "Free nerve ending is part of afferent neuron; dotted selected relation to sensory tile with no arrow marker; separate withdrawal arrow is another relation",
+        "screenshot": "s32.png",
+        "scope": "CORE sensory concept",
+        "final_status": "VERIFIED_STRUCTURAL_SCHEMATIC_CONNECTION",
+        "limits": "Downloaded runtime with synthetic localStorage, Chromium screenshot plus actual DOM, functional diagram not full anatomical tract. Labels near CN VIII crowded; no claim of scale."
+      },
+      {
+        "id": "s33",
+        "source_id": "meissner",
+        "target_id": "sensory",
+        "label": "สัมผัสเบา",
+        "description": "ตัวรับส่งข้อมูลผ่าน afferent neuron",
+        "view": "skin",
+        "path": "M205.56873275156858 214.75112503408525 Q139.92609582084086 383.95294124966074 133.0390840605393 565.3110937073934",
+        "marker_end": "url(#arr)",
+        "semantic": "TRANSDUCTION",
+        "anchors": [
+          [
+            208,
+            203
+          ],
+          [
+            130,
+            580
+          ]
+        ],
+        "forward_distance": 27.0000017734693,
+        "reverse_distance": 742.9688287644975,
+        "detail_endpoints": [
+          "meissner",
+          "sensory"
+        ],
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+        "observation": "Table 14.1; shallow Meissner corpuscle sends light-touch information toward sensory tile",
+        "screenshot": "s33.png",
+        "scope": "CORE sensory concept",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION",
+        "limits": "Downloaded runtime with synthetic localStorage, Chromium screenshot plus actual DOM, functional diagram not full anatomical tract. Labels near CN VIII crowded; no claim of scale."
+      },
+      {
+        "id": "s34",
+        "source_id": "pacinian",
+        "target_id": "sensory",
+        "label": "สั่น / แรงกดเปลี่ยน",
+        "description": "ตัวรับส่งข้อมูลผ่าน afferent neuron",
+        "view": "skin",
+        "path": "M198.86219368278782 464.3115146129165 Q142.48843925736034 500.3665448803549 137.67225789651525 567.1106067338544",
+        "marker_end": "url(#arr)",
+        "semantic": "TRANSDUCTION",
+        "anchors": [
+          [
+            205,
+            454
+          ],
+          [
+            130,
+            580
+          ]
+        ],
+        "forward_distance": 27.00001418700568,
+        "reverse_distance": 266.26437164939756,
+        "detail_endpoints": [
+          "pacinian",
+          "sensory"
+        ],
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+        "observation": "Table 14.1; deep Pacinian corpuscle vibration/dynamic pressure; visible arrow to sensory tile",
+        "screenshot": "s34.png",
+        "scope": "CORE sensory concept",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION",
+        "limits": "Downloaded runtime with synthetic localStorage, Chromium screenshot plus actual DOM, functional diagram not full anatomical tract. Labels near CN VIII crowded; no claim of scale."
+      },
+      {
+        "id": "s35",
+        "source_id": "merkel",
+        "target_id": "sensory",
+        "label": "แรงกดคงที่",
+        "description": "ข้อมูลจาก Merkel complex ไป afferent neuron",
+        "view": "skin",
+        "path": "M303.0802212639519 194.9451257273879 Q192.25215802353623 368.33241244395623 136.14972342006013 566.3185928407651",
+        "marker_end": "url(#arr)",
+        "semantic": "TRANSDUCTION",
+        "anchors": [
+          [
+            308,
+            184
+          ],
+          [
+            130,
+            580
+          ]
+        ],
+        "forward_distance": 26.99998801996648,
+        "reverse_distance": 841.3317458237343,
+        "detail_endpoints": [
+          "merkel",
+          "sensory"
+        ],
+        "source_reference": "https://www.ncbi.nlm.nih.gov/books/NBK547731/",
+        "observation": "Merkel sustained pressure supported; selected route grazes Pacinian symbol, risk of misreading intermediate target; geometry pending",
+        "screenshot": "s35.png",
+        "scope": "SUPPORT pathway/receptor detail within CORE sensory topic",
+        "final_status": "PENDING_VISUAL_ROUTE",
+        "limits": "Downloaded runtime with synthetic localStorage, Chromium screenshot plus actual DOM, functional diagram not full anatomical tract. Labels near CN VIII crowded; no claim of scale."
+      },
+      {
+        "id": "s36",
+        "source_id": "ruffini",
+        "target_id": "sensory",
+        "label": "การยืด",
+        "description": "ตัวรับส่งข้อมูลการยืดผิว",
+        "view": "skin",
+        "path": "M331.81218099567985 363.77266321891443 Q214.09181932825393 445.9338695868354 140.23477375540017 569.034170976357",
+        "marker_end": "url(#arr)",
+        "semantic": "TRANSDUCTION",
+        "anchors": [
+          [
+            340,
+            355
+          ],
+          [
+            130,
+            580
+          ]
+        ],
+        "forward_distance": 26.99999110460231,
+        "reverse_distance": 588.548544755908,
+        "detail_endpoints": [
+          "ruffini",
+          "sensory"
+        ],
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+        "observation": "Table 14.1 Ruffini stretch supported; selected curve crosses Pacinian symbol, geometry pending",
+        "screenshot": "s36.png",
+        "scope": "SUPPORT pathway/receptor detail within CORE sensory topic",
+        "final_status": "PENDING_VISUAL_ROUTE",
+        "limits": "Downloaded runtime with synthetic localStorage, Chromium screenshot plus actual DOM, functional diagram not full anatomical tract. Labels near CN VIII crowded; no claim of scale."
+      },
+      {
+        "id": "s22",
+        "source_id": "auditory",
+        "target_id": "temporal",
+        "label": "แปลผลเสียง",
+        "description": "ส่วน cochlear ผ่านหลายสถานีใน brainstem และ thalamus ก่อนถึง auditory cortex",
+        "view": "ear",
+        "path": "M439.23008855946046 311.19076634540954 Q269.61932306654353 428.551375605475 140.9623893006744 589.7615420682381",
+        "marker_end": "url(#arr)",
+        "semantic": "NEURAL",
+        "anchors": [
+          [
+            448,
+            303
+          ],
+          [
+            130,
+            600
+          ]
+        ],
+        "forward_distance": 26.999991890270667,
+        "reverse_distance": 843.2482485561022,
+        "detail_endpoints": [
+          "auditory",
+          "temporal"
+        ],
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+        "observation": "Auditory pathway through brainstem and thalamus to temporal auditory cortex; screenshot CN VIII to separate auditory cortex tile; not physical route",
+        "screenshot": "s22.png",
+        "scope": "SUPPORT pathway/receptor detail within CORE sensory topic",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION",
+        "limits": "Downloaded runtime with synthetic localStorage, Chromium screenshot plus actual DOM, functional diagram not full anatomical tract. Labels near CN VIII crowded; no claim of scale."
+      },
+      {
+        "id": "s26",
+        "source_id": "auditory",
+        "target_id": "cerebellum",
+        "label": "ประสานสมดุล",
+        "description": "ส่วน vestibular เชื่อม vestibular nuclei และ cerebellum",
+        "view": "ear",
+        "path": "M444.9518514938337 314.6064116196332 Q380.3649895141878 442.42882728213016 373.8101856327079 585.4919854754585",
+        "marker_end": "url(#arr)",
+        "semantic": "NEURAL",
+        "anchors": [
+          [
+            448,
+            303
+          ],
+          [
+            370,
+            600
+          ]
+        ],
+        "forward_distance": 26.999985601560624,
+        "reverse_distance": 587.143320150446,
+        "detail_endpoints": [
+          "auditory",
+          "cerebellum"
+        ],
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+        "observation": "Vestibular fibers connect to brainstem and cerebellum; distinct cerebellum tile, not an exclusive or single anatomical tract",
+        "screenshot": "s26.png",
+        "scope": "SUPPORT pathway/receptor detail within CORE sensory topic",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION",
+        "limits": "Downloaded runtime with synthetic localStorage, Chromium screenshot plus actual DOM, functional diagram not full anatomical tract. Labels near CN VIII crowded; no claim of scale."
+      }
+    ],
+    "new_verified": 8,
+    "cumulative_verified": 54,
+    "remaining_final": 60,
+    "reviewed": 10
+  },
+  "queue": {
+    "rows": [
+      {
+        "id": "dg7_022",
+        "source_id": "teeth7",
+        "target_id": "bolus7",
+        "label": "บดอาหาร",
+        "description": "ฟันบดร่วมกับลิ้นและน้ำลาย",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+        "assessment": "Mastication by teeth, tongue positioning and saliva help form bolus",
+        "source_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "book_locator": {
+          "printed_page": 111,
+          "pdf_page": 125,
+          "access": "CONTEXT_RENDER_AVAILABLE; NOT A FRESH FULL TEXTBOOK REVIEW"
+        },
+        "scope": "CORE digestive process",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_023",
+        "source_id": "salivary7",
+        "target_id": "saliva7",
+        "label": "หลั่ง",
+        "description": "ต่อมน้ำลายหลั่งน้ำลายเข้าช่องปาก",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+        "assessment": "Salivary glands secrete saliva to oral cavity",
+        "source_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "book_locator": {
+          "printed_page": 111,
+          "pdf_page": 125,
+          "access": "CONTEXT_RENDER_AVAILABLE; NOT A FRESH FULL TEXTBOOK REVIEW"
+        },
+        "scope": "CORE digestive process",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_024",
+        "source_id": "saliva7",
+        "target_id": "bolus7",
+        "label": "หล่อลื่น",
+        "description": "น้ำลายช่วยรวมก้อนอาหาร",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+        "assessment": "Saliva lubricates food and helps form bolus",
+        "source_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "book_locator": {
+          "printed_page": 111,
+          "pdf_page": 125,
+          "access": "CONTEXT_RENDER_AVAILABLE; NOT A FRESH FULL TEXTBOOK REVIEW"
+        },
+        "scope": "CORE digestive process",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_025",
+        "source_id": "tongue",
+        "target_id": "bolus7",
+        "label": "จัดก้อนอาหาร",
+        "description": "ลิ้นช่วยจัดอาหารและกลืน",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+        "assessment": "Tongue positions food for chewing and swallowing",
+        "source_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "book_locator": {
+          "printed_page": 111,
+          "pdf_page": 125,
+          "access": "CONTEXT_RENDER_AVAILABLE; NOT A FRESH FULL TEXTBOOK REVIEW"
+        },
+        "scope": "CORE digestive process",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_028",
+        "source_id": "swallow7",
+        "target_id": "esophagus7",
+        "label": "ส่ง bolus",
+        "description": "ก้อนอาหารผ่านคอหอยเข้าหลอดอาหาร",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+        "assessment": "Swallowing phase propels bolus from pharynx to esophagus",
+        "source_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "book_locator": {
+          "printed_page": 112,
+          "pdf_page": 126,
+          "access": "CONTEXT_RENDER_AVAILABLE; NOT A FRESH FULL TEXTBOOK REVIEW"
+        },
+        "scope": "CORE digestive process",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_029",
+        "source_id": "peristalsis7",
+        "target_id": "esophagus7",
+        "label": "ลำเลียงอาหาร",
+        "description": "คลื่นหดและคลายดันอาหาร",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-2-digestive-system-processes-and-regulation",
+        "assessment": "Peristaltic contraction/relaxation propels bolus",
+        "source_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "book_locator": {
+          "printed_page": 112,
+          "pdf_page": 126,
+          "access": "CONTEXT_RENDER_AVAILABLE; NOT A FRESH FULL TEXTBOOK REVIEW"
+        },
+        "scope": "CORE digestive process",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_030",
+        "source_id": "chief7",
+        "target_id": "pepsinogen7",
+        "label": "หลั่ง",
+        "description": "chief cell หลั่งไซโมเจน",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach",
+        "assessment": "Chief cells secrete inactive pepsinogen",
+        "source_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "book_locator": {
+          "printed_page": 113,
+          "pdf_page": 127,
+          "access": "CONTEXT_RENDER_AVAILABLE; NOT A FRESH FULL TEXTBOOK REVIEW"
+        },
+        "scope": "CORE digestive process",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_031",
+        "source_id": "parietal7",
+        "target_id": "hcl7",
+        "label": "หลั่งกรด",
+        "description": "parietal cell หลั่ง HCl สู่ลูเมน",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach",
+        "assessment": "Parietal cells secrete hydrochloric acid",
+        "source_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "book_locator": {
+          "printed_page": 112,
+          "pdf_page": 126,
+          "access": "CONTEXT_RENDER_AVAILABLE; NOT A FRESH FULL TEXTBOOK REVIEW"
+        },
+        "scope": "CORE digestive process",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_036",
+        "source_id": "hcl7",
+        "target_id": "pepsinogen7",
+        "label": "กระตุ้นไซโมเจน",
+        "description": "pH ต่ำช่วยเปลี่ยน pepsinogen เป็น pepsin",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach",
+        "assessment": "Acid environment supports activation of pepsinogen",
+        "source_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "book_locator": {
+          "printed_page": 112,
+          "pdf_page": 126,
+          "access": "CONTEXT_RENDER_AVAILABLE; NOT A FRESH FULL TEXTBOOK REVIEW"
+        },
+        "scope": "CORE digestive process",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_037",
+        "source_id": "pepsinogen7",
+        "target_id": "pepsin7",
+        "label": "activation",
+        "description": "pepsinogen ถูกตัดเป็น pepsin ที่ออกฤทธิ์",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach",
+        "assessment": "Inactive pepsinogen becomes active pepsin",
+        "source_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "book_locator": {
+          "printed_page": 112,
+          "pdf_page": 126,
+          "access": "CONTEXT_RENDER_AVAILABLE; NOT A FRESH FULL TEXTBOOK REVIEW"
+        },
+        "scope": "CORE digestive process",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_039",
+        "source_id": "stomach7n",
+        "target_id": "chyme7",
+        "label": "คลุกและย่อย",
+        "description": "อาหารผสมสารคัดหลั่งเป็นไคม์",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach",
+        "assessment": "Gastric mixing combines food and gastric juice into chyme",
+        "source_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "book_locator": {
+          "printed_page": 114,
+          "pdf_page": 128,
+          "access": "CONTEXT_RENDER_AVAILABLE; NOT A FRESH FULL TEXTBOOK REVIEW"
+        },
+        "scope": "CORE digestive process",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_044",
+        "source_id": "gall7",
+        "target_id": "cystic7",
+        "label": "ปล่อยน้ำดี",
+        "description": "ถุงน้ำดีหดตัวส่งน้ำดีผ่าน cystic duct",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+        "assessment": "Gallbladder contraction releases bile via cystic duct",
+        "source_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "book_locator": {
+          "printed_page": 115,
+          "pdf_page": 129,
+          "access": "CONTEXT_RENDER_AVAILABLE; NOT A FRESH FULL TEXTBOOK REVIEW"
+        },
+        "scope": "SUPPORT cell/duct detail",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_045",
+        "source_id": "cystic7",
+        "target_id": "bileduct7",
+        "label": "น้ำดีไหลต่อ",
+        "description": "น้ำดีจากถุงไหลสู่ common bile duct",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+        "assessment": "Cystic duct connects to common bile duct in drainage",
+        "source_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "book_locator": {
+          "printed_page": 115,
+          "pdf_page": 129,
+          "access": "CONTEXT_RENDER_AVAILABLE; NOT A FRESH FULL TEXTBOOK REVIEW"
+        },
+        "scope": "SUPPORT cell/duct detail",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_046",
+        "source_id": "bileduct7",
+        "target_id": "duod7",
+        "label": "ปล่อยน้ำดี",
+        "description": "น้ำดีเข้าสู่ลำไส้เล็กส่วนต้น",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+        "assessment": "Common bile duct delivers bile to duodenum",
+        "source_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "book_locator": {
+          "printed_page": 115,
+          "pdf_page": 129,
+          "access": "CONTEXT_RENDER_AVAILABLE; NOT A FRESH FULL TEXTBOOK REVIEW"
+        },
+        "scope": "CORE digestive process",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_048",
+        "source_id": "acinar7",
+        "target_id": "panjuice7",
+        "label": "หลั่งเอนไซม์",
+        "description": "สร้างเอนไซม์และไซโมเจน",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+        "assessment": "Pancreatic acinar cells secrete digestive enzymes and proenzymes",
+        "source_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "book_locator": {
+          "printed_page": 114,
+          "pdf_page": 128,
+          "access": "CONTEXT_RENDER_AVAILABLE; NOT A FRESH FULL TEXTBOOK REVIEW"
+        },
+        "scope": "SUPPORT cell/duct detail",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_049",
+        "source_id": "ductcell7",
+        "target_id": "panjuice7",
+        "label": "หลั่ง bicarbonate",
+        "description": "เซลล์ท่อเพิ่ม bicarbonate ในน้ำย่อย",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+        "assessment": "Pancreatic duct cells contribute bicarbonate-rich fluid",
+        "source_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "book_locator": {
+          "printed_page": 114,
+          "pdf_page": 128,
+          "access": "CONTEXT_RENDER_AVAILABLE; NOT A FRESH FULL TEXTBOOK REVIEW"
+        },
+        "scope": "SUPPORT cell/duct detail",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_050",
+        "source_id": "panjuice7",
+        "target_id": "panduct7",
+        "label": "ลำเลียง",
+        "description": "น้ำย่อยไหลตามท่อตับอ่อน",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+        "assessment": "Pancreatic juice drains through pancreatic ducts",
+        "source_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "book_locator": {
+          "printed_page": 115,
+          "pdf_page": 129,
+          "access": "CONTEXT_RENDER_AVAILABLE; NOT A FRESH FULL TEXTBOOK REVIEW"
+        },
+        "scope": "CORE digestive process",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_051",
+        "source_id": "panduct7",
+        "target_id": "duod7",
+        "label": "ปล่อยน้ำย่อย",
+        "description": "สารคัดหลั่งเข้าสู่ duodenum",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+        "assessment": "Pancreatic secretions enter duodenum",
+        "source_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "book_locator": {
+          "printed_page": 115,
+          "pdf_page": 129,
+          "access": "CONTEXT_RENDER_AVAILABLE; NOT A FRESH FULL TEXTBOOK REVIEW"
+        },
+        "scope": "CORE digestive process",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_052",
+        "source_id": "panjuice7",
+        "target_id": "neutral7",
+        "label": "ลดกรด",
+        "description": "bicarbonate ทำปฏิกิริยากับกรดในไคม์",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+        "assessment": "Bicarbonate buffers acidic chyme",
+        "source_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "book_locator": {
+          "printed_page": 114,
+          "pdf_page": 128,
+          "access": "CONTEXT_RENDER_AVAILABLE; NOT A FRESH FULL TEXTBOOK REVIEW"
+        },
+        "scope": "CORE digestive process",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_054",
+        "source_id": "salivary7",
+        "target_id": "samy7",
+        "label": "สร้างเอนไซม์",
+        "description": "ต่อมน้ำลายหลั่ง amylase",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+        "assessment": "Salivary amylase secreted into mouth",
+        "source_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "book_locator": {
+          "printed_page": 117,
+          "pdf_page": 131,
+          "access": "CONTEXT_RENDER_AVAILABLE; NOT A FRESH FULL TEXTBOOK REVIEW"
+        },
+        "scope": "CORE digestive process",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_055",
+        "source_id": "acinar7",
+        "target_id": "pamy7",
+        "label": "สร้างเอนไซม์",
+        "description": "ตับอ่อนหลั่ง amylase",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+        "assessment": "Pancreatic amylase from exocrine pancreas",
+        "source_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "book_locator": {
+          "printed_page": 117,
+          "pdf_page": 131,
+          "access": "CONTEXT_RENDER_AVAILABLE; NOT A FRESH FULL TEXTBOOK REVIEW"
+        },
+        "scope": "CORE digestive process",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_056",
+        "source_id": "acinar7",
+        "target_id": "trypsinogen7",
+        "label": "สร้างไซโมเจน",
+        "description": "ตับอ่อนหลั่ง trypsinogen",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+        "assessment": "Trypsinogen from pancreas is inactive precursor",
+        "source_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "book_locator": {
+          "printed_page": 117,
+          "pdf_page": 131,
+          "access": "CONTEXT_RENDER_AVAILABLE; NOT A FRESH FULL TEXTBOOK REVIEW"
+        },
+        "scope": "CORE digestive process",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_058",
+        "source_id": "acinar7",
+        "target_id": "nuclease7",
+        "label": "สร้างเอนไซม์",
+        "description": "ตับอ่อนหลั่ง nucleases",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+        "assessment": "Pancreatic nucleases participate in nucleic acid digestion",
+        "source_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "book_locator": null,
+        "scope": "SUPPORT cell/duct detail",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_059",
+        "source_id": "starch7",
+        "target_id": "maltose7",
+        "label": "amylase",
+        "description": "amylase ย่อยแป้งให้ maltose และ oligosaccharides",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+        "assessment": "Amylase cleaves starch to maltose and shorter oligosaccharides",
+        "source_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "book_locator": {
+          "printed_page": 117,
+          "pdf_page": 131,
+          "access": "CONTEXT_RENDER_AVAILABLE; NOT A FRESH FULL TEXTBOOK REVIEW"
+        },
+        "scope": "CORE digestive process",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_060",
+        "source_id": "samy7",
+        "target_id": "starch7",
+        "label": "สารตั้งต้น",
+        "description": "salivary amylase ออกฤทธิ์ที่ปาก",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+        "assessment": "Salivary amylase begins starch digestion in mouth",
+        "source_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "book_locator": {
+          "printed_page": 117,
+          "pdf_page": 131,
+          "access": "CONTEXT_RENDER_AVAILABLE; NOT A FRESH FULL TEXTBOOK REVIEW"
+        },
+        "scope": "CORE digestive process",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_061",
+        "source_id": "pamy7",
+        "target_id": "starch7",
+        "label": "สารตั้งต้น",
+        "description": "pancreatic amylase ออกฤทธิ์ที่ลำไส้เล็ก",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+        "assessment": "Pancreatic amylase acts in small intestine",
+        "source_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "book_locator": {
+          "printed_page": 117,
+          "pdf_page": 131,
+          "access": "CONTEXT_RENDER_AVAILABLE; NOT A FRESH FULL TEXTBOOK REVIEW"
+        },
+        "scope": "CORE digestive process",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_062",
+        "source_id": "maltose7",
+        "target_id": "mono7",
+        "label": "maltase",
+        "description": "maltase ย่อยมอลโทสเป็นกลูโคส",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+        "assessment": "Maltase hydrolyzes maltose to glucose",
+        "source_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "book_locator": {
+          "printed_page": 119,
+          "pdf_page": 133,
+          "access": "CONTEXT_RENDER_AVAILABLE; NOT A FRESH FULL TEXTBOOK REVIEW"
+        },
+        "scope": "CORE digestive process",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_063",
+        "source_id": "maltase7",
+        "target_id": "maltose7",
+        "label": "สารตั้งต้น",
+        "description": "maltase ย่อยมอลโทสที่ brush border",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+        "assessment": "Brush-border maltase acts on maltose",
+        "source_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "book_locator": {
+          "printed_page": 119,
+          "pdf_page": 133,
+          "access": "CONTEXT_RENDER_AVAILABLE; NOT A FRESH FULL TEXTBOOK REVIEW"
+        },
+        "scope": "CORE digestive process",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_064",
+        "source_id": "sucrase7",
+        "target_id": "mono7",
+        "label": "glucose + fructose",
+        "description": "sucrase ย่อย sucrose เป็นน้ำตาลโมเลกุลเดี่ยว",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+        "assessment": "Sucrase hydrolyzes sucrose to glucose and fructose",
+        "source_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "book_locator": {
+          "printed_page": 119,
+          "pdf_page": 133,
+          "access": "CONTEXT_RENDER_AVAILABLE; NOT A FRESH FULL TEXTBOOK REVIEW"
+        },
+        "scope": "CORE digestive process",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_065",
+        "source_id": "lactase7",
+        "target_id": "mono7",
+        "label": "glucose + galactose",
+        "description": "lactase ย่อย lactose เป็นน้ำตาลโมเลกุลเดี่ยว",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+        "assessment": "Lactase hydrolyzes lactose to glucose and galactose",
+        "source_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "book_locator": {
+          "printed_page": 119,
+          "pdf_page": 133,
+          "access": "CONTEXT_RENDER_AVAILABLE; NOT A FRESH FULL TEXTBOOK REVIEW"
+        },
+        "scope": "CORE digestive process",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_067",
+        "source_id": "pepsin7",
+        "target_id": "protein7",
+        "label": "สารตั้งต้น",
+        "description": "pepsin ย่อยโปรตีนในสภาพกรด",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach",
+        "assessment": "Pepsin hydrolyzes proteins in acid environment",
+        "source_access": "PASSAGE_OR_INDEXED_EXCERPT_READ_2026-12-16",
+        "book_locator": {
+          "printed_page": 112,
+          "pdf_page": 126,
+          "access": "CONTEXT_RENDER_AVAILABLE; NOT A FRESH FULL TEXTBOOK REVIEW"
+        },
+        "scope": "CORE digestive process",
+        "keypoint_status": "KEYPOINT_SUPPORTED",
+        "final_status": "PENDING"
+      }
+    ],
+    "new_unique": 31,
+    "cumulative_unique": 115,
+    "remaining_without_keypoint_review": 251,
+    "final_pending": 366,
+    "followup": {
+      "id": "dg7_005",
+      "source_id": "reticulum7",
+      "target_id": "omasum7",
+      "label": "อาหารผ่านต่อ",
+      "description": "อาหารที่ละเอียดพอผ่านสู่ omasum",
+      "prior_status": "PARTIAL_KEYPOINT_SUPPORTED",
+      "keypoint_status": "KEYPOINT_SUPPORTED_WITH_QUALIFICATION",
+      "source_reference": "https://www.journalofdairyscience.org/article/S0022-0302%2818%2930302-3/fulltext",
+      "additional_source": "https://www.sciencedirect.com/science/article/pii/S0022030286807238",
+      "locator": "Review excerpt: chewing improves eligibility, size alone not rate limiting; contractions move eligible digesta through reticulum and omasal orifice. Older review: most particles small, larger particles may pass.",
+      "assessment": "Smaller particles tend to pass more readily; density, location, motility also matter; no universal cutoff. Existing wording treated as qualitative, not exclusive mechanism.",
+      "final_status": "PENDING",
+      "count_as_new": false
+    }
+  },
+  "prior_evidence_schema_reconciliation": [
+    {
+      "id": "dg7_001",
+      "source_id": "intra7",
+      "target_id": "extra7",
+      "label": "เปรียบเทียบ",
+      "description": "การย่อยในเซลล์ต่างจากนอกเซลล์; ไฮดรามีทั้งสองแบบ",
+      "legacy_source_field": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+      "source_reference": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+      "prior_status": "KEYPOINT_SUPPORTED",
+      "final_status": "PENDING",
+      "reason": "Batch41 source property held citation URL; restore endpoint in explicit source_id field without rewriting original evidence."
+    },
+    {
+      "id": "dg7_002",
+      "source_id": "crop7",
+      "target_id": "gizzard7",
+      "label": "พักแล้วบด",
+      "description": "ในไส้เดือนและนกหลายชนิด อาหารจากกระเพาะพักเคลื่อนไปส่วนบด (นกผ่านกระเพาะต่อมก่อน)",
+      "legacy_source_field": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+      "source_reference": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+      "prior_status": "KEYPOINT_SUPPORTED",
+      "final_status": "PENDING",
+      "reason": "Batch41 source property held citation URL; restore endpoint in explicit source_id field without rewriting original evidence."
+    },
+    {
+      "id": "dg7_003",
+      "source_id": "rumen7",
+      "target_id": "reticulum7",
+      "label": "แลกเปลี่ยนอาหาร",
+      "description": "รูเมนและเรติคูลัมทำงานร่วมกัน",
+      "legacy_source_field": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+      "source_reference": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+      "prior_status": "KEYPOINT_SUPPORTED",
+      "final_status": "PENDING",
+      "reason": "Batch41 source property held citation URL; restore endpoint in explicit source_id field without rewriting original evidence."
+    },
+    {
+      "id": "dg7_004",
+      "source_id": "reticulum7",
+      "target_id": "rumen7",
+      "label": "แลกเปลี่ยนอาหาร",
+      "description": "อาหารเคลื่อนไปกลับใน reticulorumen",
+      "legacy_source_field": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+      "source_reference": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+      "prior_status": "KEYPOINT_SUPPORTED",
+      "final_status": "PENDING",
+      "reason": "Batch41 source property held citation URL; restore endpoint in explicit source_id field without rewriting original evidence."
+    },
+    {
+      "id": "dg7_005",
+      "source_id": "reticulum7",
+      "target_id": "omasum7",
+      "label": "อาหารผ่านต่อ",
+      "description": "อาหารที่ละเอียดพอผ่านสู่ omasum",
+      "legacy_source_field": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+      "source_reference": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+      "prior_status": "PARTIAL_KEYPOINT_SUPPORTED",
+      "final_status": "PENDING",
+      "reason": "Batch41 source property held citation URL; restore endpoint in explicit source_id field without rewriting original evidence."
+    },
+    {
+      "id": "dg7_006",
+      "source_id": "omasum7",
+      "target_id": "abomasum7",
+      "label": "อาหารผ่านต่อ",
+      "description": "อาหารจาก omasum ไปยังกระเพาะแท้",
+      "legacy_source_field": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+      "source_reference": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+      "prior_status": "KEYPOINT_SUPPORTED",
+      "final_status": "PENDING",
+      "reason": "Batch41 source property held citation URL; restore endpoint in explicit source_id field without rewriting original evidence."
+    },
+    {
+      "id": "dg7_007",
+      "source_id": "oral7",
+      "target_id": "phary6",
+      "label": "กลืน",
+      "description": "อาหารจากปากเข้าสู่คอหอย",
+      "legacy_source_field": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+      "source_reference": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+      "prior_status": "KEYPOINT_SUPPORTED",
+      "final_status": "PENDING",
+      "reason": "Batch41 source property held citation URL; restore endpoint in explicit source_id field without rewriting original evidence."
+    },
+    {
+      "id": "dg7_008",
+      "source_id": "phary6",
+      "target_id": "esophagus7",
+      "label": "กลืนต่อ",
+      "description": "คอหอยส่งก้อนอาหารเข้าสู่หลอดอาหาร",
+      "legacy_source_field": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+      "source_reference": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+      "prior_status": "KEYPOINT_SUPPORTED",
+      "final_status": "PENDING",
+      "reason": "Batch41 source property held citation URL; restore endpoint in explicit source_id field without rewriting original evidence."
+    },
+    {
+      "id": "dg7_009",
+      "source_id": "esophagus7",
+      "target_id": "les7",
+      "label": "peristalsis",
+      "description": "คลื่นกล้ามเนื้อพาก้อนอาหารไปยังหูรูดส่วนล่าง",
+      "legacy_source_field": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+      "source_reference": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+      "prior_status": "KEYPOINT_SUPPORTED",
+      "final_status": "PENDING",
+      "reason": "Batch41 source property held citation URL; restore endpoint in explicit source_id field without rewriting original evidence."
+    },
+    {
+      "id": "dg7_010",
+      "source_id": "les7",
+      "target_id": "stomach7n",
+      "label": "อาหารเข้าสู่กระเพาะ",
+      "description": "หูรูดคลายช่วงกลืน",
+      "legacy_source_field": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+      "source_reference": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+      "prior_status": "KEYPOINT_SUPPORTED",
+      "final_status": "PENDING",
+      "reason": "Batch41 source property held citation URL; restore endpoint in explicit source_id field without rewriting original evidence."
+    },
+    {
+      "id": "dg7_011",
+      "source_id": "stomach7n",
+      "target_id": "pylorus7",
+      "label": "ส่งไคม์",
+      "description": "ไคม์ผ่านส่วนปลายกระเพาะ",
+      "legacy_source_field": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+      "source_reference": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+      "prior_status": "KEYPOINT_SUPPORTED",
+      "final_status": "PENDING",
+      "reason": "Batch41 source property held citation URL; restore endpoint in explicit source_id field without rewriting original evidence."
+    },
+    {
+      "id": "dg7_012",
+      "source_id": "pylorus7",
+      "target_id": "duod7",
+      "label": "ไคม์เข้าสู่ลำไส้",
+      "description": "หูรูดควบคุมการส่งไคม์",
+      "legacy_source_field": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+      "source_reference": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+      "prior_status": "KEYPOINT_SUPPORTED",
+      "final_status": "PENDING",
+      "reason": "Batch41 source property held citation URL; restore endpoint in explicit source_id field without rewriting original evidence."
+    },
+    {
+      "id": "dg7_013",
+      "source_id": "duod7",
+      "target_id": "jej7",
+      "label": "ไคม์ผ่านต่อ",
+      "description": "อาหารเคลื่อนผ่านลำไส้เล็กส่วนกลาง",
+      "legacy_source_field": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+      "source_reference": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+      "prior_status": "KEYPOINT_SUPPORTED",
+      "final_status": "PENDING",
+      "reason": "Batch41 source property held citation URL; restore endpoint in explicit source_id field without rewriting original evidence."
+    },
+    {
+      "id": "dg7_014",
+      "source_id": "jej7",
+      "target_id": "ileum7",
+      "label": "ไคม์ผ่านต่อ",
+      "description": "อาหารเคลื่อนสู่ลำไส้เล็กส่วนปลาย",
+      "legacy_source_field": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+      "source_reference": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+      "prior_status": "KEYPOINT_SUPPORTED",
+      "final_status": "PENDING",
+      "reason": "Batch41 source property held citation URL; restore endpoint in explicit source_id field without rewriting original evidence."
+    },
+    {
+      "id": "dg7_015",
+      "source_id": "ileum7",
+      "target_id": "cecum7",
+      "label": "ผ่าน ileocecal valve",
+      "description": "กากเข้าสู่ลำไส้ใหญ่",
+      "legacy_source_field": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+      "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+      "prior_status": "KEYPOINT_SUPPORTED",
+      "final_status": "PENDING",
+      "reason": "Batch41 source property held citation URL; restore endpoint in explicit source_id field without rewriting original evidence."
+    },
+    {
+      "id": "dg7_016",
+      "source_id": "cecum7",
+      "target_id": "asc7",
+      "label": "เคลื่อนกาก",
+      "description": "กากผ่านโคลอนขาขึ้น",
+      "legacy_source_field": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+      "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+      "prior_status": "KEYPOINT_SUPPORTED",
+      "final_status": "PENDING",
+      "reason": "Batch41 source property held citation URL; restore endpoint in explicit source_id field without rewriting original evidence."
+    },
+    {
+      "id": "dg7_017",
+      "source_id": "asc7",
+      "target_id": "trans7",
+      "label": "เคลื่อนกาก",
+      "description": "กากผ่านโคลอนขวาง",
+      "legacy_source_field": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+      "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+      "prior_status": "KEYPOINT_SUPPORTED",
+      "final_status": "PENDING",
+      "reason": "Batch41 source property held citation URL; restore endpoint in explicit source_id field without rewriting original evidence."
+    },
+    {
+      "id": "dg7_018",
+      "source_id": "trans7",
+      "target_id": "desc7",
+      "label": "เคลื่อนกาก",
+      "description": "กากผ่านโคลอนขาลง",
+      "legacy_source_field": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+      "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+      "prior_status": "KEYPOINT_SUPPORTED",
+      "final_status": "PENDING",
+      "reason": "Batch41 source property held citation URL; restore endpoint in explicit source_id field without rewriting original evidence."
+    },
+    {
+      "id": "dg7_019",
+      "source_id": "desc7",
+      "target_id": "sig7",
+      "label": "เคลื่อนกาก",
+      "description": "กากผ่าน sigmoid",
+      "legacy_source_field": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+      "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+      "prior_status": "KEYPOINT_SUPPORTED",
+      "final_status": "PENDING",
+      "reason": "Batch41 source property held citation URL; restore endpoint in explicit source_id field without rewriting original evidence."
+    },
+    {
+      "id": "dg7_020",
+      "source_id": "sig7",
+      "target_id": "rectum7",
+      "label": "เก็บกาก",
+      "description": "อุจจาระเข้าสู่ rectum",
+      "legacy_source_field": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+      "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+      "prior_status": "KEYPOINT_SUPPORTED",
+      "final_status": "PENDING",
+      "reason": "Batch41 source property held citation URL; restore endpoint in explicit source_id field without rewriting original evidence."
+    }
+  ],
+  "simulation": {
+    "prior_verified": 12,
+    "retained": 12,
+    "scope": "Prior scoped educational validation; no simulation runtime edits or rerun this checkpoint"
+  },
+  "curriculum": {
+    "ipst": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+    "mytcas": "https://www.mytcas.com/blueprint/a-level-66-bio/",
+    "ipst_locator": "Lines 46–77: ch18 senses, ch19 movement, ch21 reproduction/development",
+    "mytcas_locator": "Section 3 lines 40–59: digestive, neural/movement, reproduction/development; 12–14 questions total across systems",
+    "scope": "Editorial CORE/SUPPORT mapping only; not a TCAS70 individual question guarantee.",
+    "book_limit": "Available 150-page copy ends printed p136; later chapters not independently reopened."
+  },
+  "qa": {
+    "prior_run42": {
+      "run": 49760101454,
+      "job": 153292611525,
+      "commit": "57be795281fb02f95b7044c6477eb37bcaeab129",
+      "status": "SUCCESS",
+      "static": "24/24",
+      "closure": "33/33",
+      "semantic": "133/133",
+      "browser": "2062/2062",
+      "learning": "53/53",
+      "native": "10/10",
+      "exam": "8/8",
+      "svg_detail": "114/114",
+      "local_chromium_screenshots": 6,
+      "local_page_errors": [],
+      "runtime_changes_this_checkpoint": 0
+    },
+    "local": {
+      "runtime": "Downloaded Run42 HTML with synthetic localStorage fixture",
+      "exam_render_and_score": "20/20",
+      "svg_path_and_endpoint": "10/10",
+      "page_errors": [],
+      "screenshots_inspected": 10,
+      "environment": "Linux Chromium, not actual device UAT"
+    },
+    "runtime_changes": 0,
+    "regression": "Prior Run42 retained; local targeted test passed; no new CI run"
+  },
+  "package": {
+    "artifact": 16980461987,
+    "outer_sha256": "9525813096e2af74d82afc3328da7f4fd5fbfa8a6800fc9a698e9a3d79916126",
+    "web_sha256": "44773ccd66a8e3536ad4088ab00aa5f9241e06dc3d5776c9cbea41191092a7c7",
+    "source_sha256": "80a462fa255a04b27bf8500d98502ca71f8007fdf1170530c6eb4f349f420e26",
+    "outer_bytes": 4024024,
+    "outer_entries": 55,
+    "web_files": 5,
+    "source_files": 78,
+    "crc": "PASS_ALL_THREE",
+    "web_source_byte_match": "5/5",
+    "downloaded_html_git_blob_sha": "4bd84dd1ce5875c4455032ac21c932258c3ade39",
+    "question_delta": [
+      "Q059"
+    ],
+    "other_html_identical": true,
+    "simulation_code_unchanged": true,
+    "limits": "Reopened previously downloaded Run42 artifact; no new download or new CI needed for documentation-only checkpoint.",
+    "reopened_local_download": true,
+    "actual_check": "Outer 55 entries CRC pass; nested ZIP 5 and 78 files CRC pass; SHA256 all three match previous recorded hashes; 5/5 byte identity; HTML git blob confirmed",
+    "runtime_commit": "57be795281fb02f95b7044c6477eb37bcaeab129"
+  },
+  "local_evidence": {
+    "filename": "RC32_Batch42_Visual_Evidence.zip",
+    "sha256": "ed4639a72a2af16f48cf05aff24e77413136c65dfdc932709c2311ffbae0e742",
+    "entries": 15,
+    "crc": "PASS",
+    "bytes": 1287974,
+    "limits": "Separate conversation attachment; not committed. Contains actual screenshot and DOM/test output and test script."
+  },
+  "bug_log": [
+    {
+      "id": "RC32-020",
+      "status": "OPEN_VISUAL_REFINEMENT",
+      "affected": [
+        "s35",
+        "s36"
+      ],
+      "finding": "Generic curves graze/cross Pacinian receptor symbol; source/target, marker and semantic verified; do not count as final. No data or scoring error observed. Controlled route fix and new CI needed before closing.",
+      "decision": "No untested runtime changes in this checkpoint; retain Run42 verified baseline."
+    },
+    {
+      "id": "RC32-EVIDENCE-SCHEMA-01",
+      "status": "CORRECTED_IN_OVERLAY",
+      "finding": "Batch41 queue source property is URL not source endpoint; source_id/target_id restored for all 20 rows in overlay, old evidence retained."
+    }
+  ],
+  "followup": [
+    "60 final connections, 49 exam questions, 251 queue IDs without independent key-point review. All 366 initial queue final pending.",
+    "Review/fix s35/s36 explicit visual routes then run full regression and independently download package if runtime changes.",
+    "Actual-device UAT, full textbook and item-level curriculum final review pending. No merge or deployment."
+  ]
+}
