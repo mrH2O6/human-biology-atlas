@@ -14,41 +14,942 @@
         "s35",
         "s36"
       ],
-      "status": "CANDIDATE_PENDING_RUNTIME",
+      "status": "FIXED_RUN43_SCHEMATIC_VERIFIED",
       "before": "if(state.view==='eye'&&e.id==='s1')return {d:'M90 320 H185',lx:94,ly:302};if(flowRoutes[e.id])",
       "after": "if(state.view==='eye'&&e.id==='s1')return {d:'M90 320 H185',lx:94,ly:302};if(state.view==='skin'&&e.id==='s35')return {d:'M308 196 L285 225 V505 Q285 540 250 540 H150 V565',lx:250,ly:395};if(state.view==='skin'&&e.id==='s36')return {d:'M340 369 L380 395 V510 Q380 548 345 548 H185 V565',lx:390,ly:435};if(flowRoutes[e.id])",
       "limits": "Skin-only schematic path. Local navigation blocked by administrator (file and loopback); no local DOM/screenshot pass claimed."
     }
   ],
   "queue": {
-    "new_verified": 0
+    "rows": [
+      {
+        "id": "dg7_077",
+        "source_id": "na7",
+        "target_id": "nt7",
+        "label": "nucleases",
+        "description": "DNase/RNase ย่อยกรดนิวคลีอิก",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+        "locator": "Nucleic Acid Digestion line 85",
+        "assessment": "Pancreatic DNase/RNase digest nucleic acids to nucleotide products.",
+        "source_access": "OPENED_PASSAGE_OR_RETRIEVED_INDEXED_EXCERPT_2026-12-16",
+        "scope": "CORE digestion/absorption; specific transporter details SUPPORT",
+        "keypoint_status": "KEYPOINT_SUPPORTED_WITH_QUALIFICATION",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_078",
+        "source_id": "nuclease7",
+        "target_id": "na7",
+        "label": "สารตั้งต้น",
+        "description": "nucleases ออกฤทธิ์ที่ลำไส้เล็ก",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+        "locator": "Nucleic Acid Digestion line 85",
+        "assessment": "Pancreatic nuclease acts on nucleic acids in the intestine; relationship is enzyme/substrate, not physical transfer.",
+        "source_access": "OPENED_PASSAGE_OR_RETRIEVED_INDEXED_EXCERPT_2026-12-16",
+        "scope": "CORE digestion/absorption; specific transporter details SUPPORT",
+        "keypoint_status": "KEYPOINT_SUPPORTED_WITH_QUALIFICATION",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_079",
+        "source_id": "nt7",
+        "target_id": "nucleotidase7",
+        "label": "ย่อยต่อ",
+        "description": "เอนไซม์ brush border ย่อย nucleotide ต่อ",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+        "locator": "Nucleic Acid Digestion line 85; additional specific CD73 evidence https://pmc.ncbi.nlm.nih.gov/articles/PMC13607318/",
+        "assessment": "Brush-border enzymes continue nucleotide digestion; ecto-5'-nucleotidase catalyzes dephosphorylation, not sole digestive enzyme. Graph relation is substrate-to-enzyme.",
+        "source_access": "OPENED_PASSAGE_OR_RETRIEVED_INDEXED_EXCERPT_2026-12-16",
+        "scope": "SUPPORT brush-border enzyme detail",
+        "keypoint_status": "KEYPOINT_SUPPORTED_WITH_QUALIFICATION",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_084",
+        "source_id": "mono7",
+        "target_id": "enterocyte7",
+        "label": "ดูดซึม",
+        "description": "น้ำตาลโมเลกุลเดี่ยวผ่านตัวขนส่ง",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+        "locator": "Carbohydrate Absorption lines 122–123",
+        "assessment": "Monosaccharides enter absorptive epithelial cells using transport proteins.",
+        "source_access": "OPENED_PASSAGE_OR_RETRIEVED_INDEXED_EXCERPT_2026-12-16",
+        "scope": "CORE digestion/absorption; specific transporter details SUPPORT",
+        "keypoint_status": "KEYPOINT_SUPPORTED_WITH_QUALIFICATION",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_085",
+        "source_id": "aa7",
+        "target_id": "enterocyte7",
+        "label": "ดูดซึม",
+        "description": "กรดอะมิโนผ่านตัวขนส่งเยื่อบุ",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+        "locator": "Protein Absorption lines 124–126",
+        "assessment": "Amino acids use epithelial transporters; some small peptides also absorbed then hydrolyzed.",
+        "source_access": "OPENED_PASSAGE_OR_RETRIEVED_INDEXED_EXCERPT_2026-12-16",
+        "scope": "CORE digestion/absorption; specific transporter details SUPPORT",
+        "keypoint_status": "KEYPOINT_SUPPORTED_WITH_QUALIFICATION",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_086",
+        "source_id": "enterocyte7",
+        "target_id": "gutcap5",
+        "label": "น้ำตาลและกรดอะมิโน",
+        "description": "สารที่ละลายน้ำจำนวนมากเข้าสู่หลอดเลือดฝอย",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+        "locator": "Carbohydrate/Protein Absorption lines 123,126",
+        "assessment": "Simple sugars and amino acids leave absorptive cells into capillary blood; not all absorbed substances follow same route.",
+        "source_access": "OPENED_PASSAGE_OR_RETRIEVED_INDEXED_EXCERPT_2026-12-16",
+        "scope": "CORE digestion/absorption; specific transporter details SUPPORT",
+        "keypoint_status": "KEYPOINT_SUPPORTED_WITH_QUALIFICATION",
+        "final_status": "PENDING"
+      },
+      {
+        "id": "dg7_088",
+        "source_id": "ileum7",
+        "target_id": "bilecycle7",
+        "label": "ดูดกลับเกลือน้ำดี",
+        "description": "เกลือน้ำดีส่วนใหญ่ถูกดูดกลับ",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+        "locator": "Bile salts and enterohepatic circulation; corroboration section 23.7 terminal ileum",
+        "assessment": "Bile salts are reclaimed predominantly in terminal ileum, returned via portal blood.",
+        "source_access": "OPENED_PASSAGE_OR_RETRIEVED_INDEXED_EXCERPT_2026-12-16",
+        "scope": "CORE digestion/absorption; specific transporter details SUPPORT",
+        "keypoint_status": "KEYPOINT_SUPPORTED_WITH_QUALIFICATION",
+        "final_status": "PENDING"
+      }
+    ],
+    "new_unique": 7,
+    "cumulative_unique": 122,
+    "remaining_without_keypoint_review": 244,
+    "final_pending": 366,
+    "prior_count_reconciliation": "61 unique IDs in earlier explicit batch JSON rows + e115/e116/e117 recorded in DEVELOPMENT_STATUS initial five-key-point review (historical source evidence retained, not revalidated) + 20 Batch41 +31 Batch42 =115. New IDs in original queue and not present in prior ID lists."
   },
   "exam": {
-    "new_verified": 0
+    "rows": [
+      {
+        "id": "Q101",
+        "prompt": "เมื่ออุณหภูมิแกนกายสูงขึ้น การตอบสนองปกติใดช่วยระบายความร้อน",
+        "answer_index": 1,
+        "explanation": "การระเหยและการไหลเลือดผิวช่วยสูญเสียความร้อน",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-6-energy-and-heat-balance",
+        "locator": "Thermoregulation: skin blood flow and sweat evaporation",
+        "access": "RETRIEVED_INDEXED_PASSAGE_OR_OPENED_TEXT_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "ไข้จากการเพิ่ม set point เสมอ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Fever set point is not obligatory"
+          },
+          {
+            "index": 1,
+            "text": "เหงื่อและหลอดเลือดผิวหนังขยาย",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Sweat and skin vasodilation promote heat loss"
+          },
+          {
+            "index": 2,
+            "text": "สั่นและหลอดเลือดหด",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Shivering and vasoconstriction conserve/generate heat"
+          },
+          {
+            "index": 3,
+            "text": "หยุดเหงื่อและสร้างความร้อน",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Opposes heat loss"
+          },
+          {
+            "index": 4,
+            "text": "กล้ามเนื้อหยุดใช้ออกซิเจน",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Muscle respiration need not stop"
+          }
+        ],
+        "scope": "CORE concept",
+        "curriculum_locator": "Homeostasis/metabolism, IPST M5 book4 topic-level",
+        "runtime": "Run43 full exam checks all 180 prompts/options/keys passed; not separate local per-item interaction",
+        "graph_inspected": null,
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context, source-backed key and mechanistic distractor exclusion; not proof of item-level exam scope."
+      },
+      {
+        "id": "Q102",
+        "prompt": "เหตุใดเหงื่อจึงระบายความร้อนได้ดีเมื่ออากาศแห้งและมีการระเหย",
+        "answer_index": 1,
+        "explanation": "latent heat ถูกใช้เมื่อของเหลวเป็นไอ",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-6-energy-and-heat-balance",
+        "locator": "Evaporation takes energy from skin",
+        "access": "RETRIEVED_INDEXED_PASSAGE_OR_OPENED_TEXT_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "เหงื่อสร้าง ATP ที่ผิว",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Not ATP production"
+          },
+          {
+            "index": 1,
+            "text": "การระเหยใช้พลังงานความร้อนจากผิว",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Latent heat of vaporization removes heat"
+          },
+          {
+            "index": 2,
+            "text": "หลอดเลือดแดงสร้างน้ำเย็น",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Arteries do not create cold water"
+          },
+          {
+            "index": 3,
+            "text": "น้ำเพิ่ม set point",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Drinking water does not imply raised set point"
+          },
+          {
+            "index": 4,
+            "text": "เหงื่อไม่ต้องระเหยจึงเย็นที่สุด",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Evaporation is the cooling mechanism"
+          }
+        ],
+        "scope": "CORE concept",
+        "curriculum_locator": "Homeostasis/metabolism, IPST M5 book4 topic-level",
+        "runtime": "Run43 full exam checks all 180 prompts/options/keys passed; not separate local per-item interaction",
+        "graph_inspected": null,
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context, source-backed key and mechanistic distractor exclusion; not proof of item-level exam scope."
+      },
+      {
+        "id": "Q103",
+        "prompt": "ดื่มน้ำมากในช่วงสั้นโดยปัจจัยอื่นคงที่ ADH มีแนวโน้มอย่างไร",
+        "answer_index": 1,
+        "explanation": "plasma osmolality ลดกระตุ้น ADH น้อยลง",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-2-water-balance",
+        "locator": "Lower plasma concentration decreases ADH",
+        "access": "RETRIEVED_INDEXED_PASSAGE_OR_OPENED_TEXT_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "เปลี่ยนเป็น aldosterone",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Distinct hormones"
+          },
+          {
+            "index": 1,
+            "text": "ลดลง",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Water loading tends to lower osmolality and ADH"
+          },
+          {
+            "index": 2,
+            "text": "เท่าเดิมเสมอ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Not invariably unchanged"
+          },
+          {
+            "index": 3,
+            "text": "เพิ่มขึ้น",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Opposite expected direction"
+          },
+          {
+            "index": 4,
+            "text": "สร้างจาก collecting duct",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "ADH synthesized in hypothalamus"
+          }
+        ],
+        "scope": "CORE concept",
+        "curriculum_locator": "Homeostasis/metabolism, IPST M5 book4 topic-level",
+        "runtime": "Run43 full exam checks all 180 prompts/options/keys passed; not separate local per-item interaction",
+        "graph_inspected": null,
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context, source-backed key and mechanistic distractor exclusion; not proof of item-level exam scope."
+      },
+      {
+        "id": "Q104",
+        "prompt": "หายใจระบาย CO₂ มากเกินการสร้าง CO₂ โดยไม่มีการชดเชยทันที pH เลือดเปลี่ยนอย่างไร",
+        "answer_index": 4,
+        "explanation": "CO₂ ลดทำให้สมดุล bicarbonate ลด H⁺",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-4-acid-base-balance",
+        "locator": "Respiratory buffering; hyperventilation reduces carbonic acid",
+        "access": "RETRIEVED_INDEXED_PASSAGE_OR_OPENED_TEXT_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "ขึ้นกับ glucose เท่านั้น",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Not glucose alone"
+          },
+          {
+            "index": 1,
+            "text": "ต่ำลง",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "CO2 loss tends to raise pH"
+          },
+          {
+            "index": 2,
+            "text": "คงเดิมเสมอ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Not invariant"
+          },
+          {
+            "index": 3,
+            "text": "เท่ากับศูนย์",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Not zero"
+          },
+          {
+            "index": 4,
+            "text": "สูงขึ้น",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "pH rises before renal compensation"
+          }
+        ],
+        "scope": "SUPPORT detail within CORE system",
+        "curriculum_locator": "Homeostasis/metabolism, IPST M5 book4 topic-level",
+        "runtime": "Run43 full exam checks all 180 prompts/options/keys passed; not separate local per-item interaction",
+        "graph_inspected": null,
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context, source-backed key and mechanistic distractor exclusion; not proof of item-level exam scope."
+      },
+      {
+        "id": "Q105",
+        "prompt": "ขณะออกกำลังกายแบบ aerobic กล้ามเนื้อเพิ่ม ATP production โดยใช้สารใดร่วมกัน",
+        "answer_index": 1,
+        "explanation": "cellular respiration ใช้สารอาหารและ O₂",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
+        "locator": "Aerobic respiration uses substrate and oxygen to produce ATP",
+        "access": "RETRIEVED_INDEXED_PASSAGE_OR_OPENED_TEXT_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "NaCl เท่านั้น",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "NaCl not energy substrate"
+          },
+          {
+            "index": 1,
+            "text": "สารอาหารและ O₂",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Nutrient oxidation with oxygen produces ATP"
+          },
+          {
+            "index": 2,
+            "text": "ADH กับน้ำดี",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Hormone and bile not fuel pair"
+          },
+          {
+            "index": 3,
+            "text": "IgG กับ collagen",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Antibody and matrix not fuel pair"
+          },
+          {
+            "index": 4,
+            "text": "DNA กับ urea เท่านั้น",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "DNA and urea not normal aerobic substrate pair"
+          }
+        ],
+        "scope": "CORE concept",
+        "curriculum_locator": "Homeostasis/metabolism, IPST M5 book4 topic-level",
+        "runtime": "Run43 full exam checks all 180 prompts/options/keys passed; not separate local per-item interaction",
+        "graph_inspected": null,
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context, source-backed key and mechanistic distractor exclusion; not proof of item-level exam scope."
+      },
+      {
+        "id": "Q106",
+        "prompt": "Calcitriol ช่วยเพิ่ม Ca²⁺ ในเลือดโดยผลใดที่ลำไส้",
+        "answer_index": 0,
+        "explanation": "active vitamin D ส่งเสริม intestinal Ca²⁺ absorption",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-9-regulation-of-fluid-volume-and-composition",
+        "locator": "Calcitriol stimulates intestinal calcium absorption",
+        "access": "RETRIEVED_INDEXED_PASSAGE_OR_OPENED_TEXT_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "เพิ่มการดูดซึมแคลเซียม",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Increases absorption"
+          },
+          {
+            "index": 1,
+            "text": "ลดการดูดซึมแคลเซียม",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Opposite direction"
+          },
+          {
+            "index": 2,
+            "text": "หยุดดูดซึมสารอาหาร",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "No general nutrient absorption stop"
+          },
+          {
+            "index": 3,
+            "text": "สร้าง Ca²⁺ จากไนโตรเจน",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Element calcium not synthesized from nitrogen"
+          },
+          {
+            "index": 4,
+            "text": "ขับแคลเซียมลงอุจจาระทั้งหมด",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Not total fecal loss"
+          }
+        ],
+        "scope": "SUPPORT detail within CORE system",
+        "curriculum_locator": "Homeostasis/metabolism, IPST M5 book4 topic-level",
+        "runtime": "Run43 full exam checks all 180 prompts/options/keys passed; not separate local per-item interaction",
+        "graph_inspected": null,
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context, source-backed key and mechanistic distractor exclusion; not proof of item-level exam scope."
+      },
+      {
+        "id": "Q107",
+        "prompt": "แมลงเคลื่อนตรงเข้าหาแสง เป็นพฤติกรรมแบบใด",
+        "answer_index": 4,
+        "explanation": "taxis เป็นการเคลื่อนที่มีทิศสัมพันธ์สิ่งเร้า",
+        "source_reference": "https://openstax.org/books/biology-2e/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior",
+        "locator": "Taxis directed towards stimulus",
+        "access": "RETRIEVED_INDEXED_PASSAGE_OR_OPENED_TEXT_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "Kinesis",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Kinesis nondirectional"
+          },
+          {
+            "index": 1,
+            "text": "Operant conditioning",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "No consequence specified"
+          },
+          {
+            "index": 2,
+            "text": "Habituation",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "No repeated harmless exposure specified"
+          },
+          {
+            "index": 3,
+            "text": "Imprinting",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "No sensitive-period learning specified"
+          },
+          {
+            "index": 4,
+            "text": "Positive taxis",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Movement toward light is positive phototaxis"
+          }
+        ],
+        "scope": "CORE concept",
+        "curriculum_locator": "IPST M6 book5 ch22",
+        "runtime": "Run43 full exam checks all 180 prompts/options/keys passed; not separate local per-item interaction",
+        "graph_inspected": null,
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context, source-backed key and mechanistic distractor exclusion; not proof of item-level exam scope."
+      },
+      {
+        "id": "Q108",
+        "prompt": "สัตว์เคลื่อนที่เร็วขึ้นในบริเวณแห้งโดยไม่มุ่งทิศเฉพาะ เป็นพฤติกรรมใด",
+        "answer_index": 3,
+        "explanation": "kinesis เปลี่ยนอัตราหรือรูปแบบการเคลื่อนไหวไม่กำหนดทิศ",
+        "source_reference": "https://openstax.org/books/biology-2e/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior",
+        "locator": "Kinesis nondirectional stimulus-dependent locomotion",
+        "access": "RETRIEVED_INDEXED_PASSAGE_OR_OPENED_TEXT_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "Negative taxis",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "No direction away"
+          },
+          {
+            "index": 1,
+            "text": "Classical conditioning",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "No stimulus pairing specified"
+          },
+          {
+            "index": 2,
+            "text": "Positive taxis",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "No direction toward"
+          },
+          {
+            "index": 3,
+            "text": "Kinesis",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Speed change without oriented direction"
+          },
+          {
+            "index": 4,
+            "text": "Imprinting",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "No imprinting"
+          }
+        ],
+        "scope": "CORE concept",
+        "curriculum_locator": "IPST M6 book5 ch22",
+        "runtime": "Run43 full exam checks all 180 prompts/options/keys passed; not separate local per-item interaction",
+        "graph_inspected": null,
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context, source-backed key and mechanistic distractor exclusion; not proof of item-level exam scope."
+      },
+      {
+        "id": "Q109",
+        "prompt": "สัตว์ตอบสนองลดลงต่อเสียงซ้ำที่ไม่ก่อผลอันตราย โดยไม่ใช่ความล้า เรียกว่าอะไร",
+        "answer_index": 1,
+        "explanation": "habituation เป็นการเรียนรู้แบบลดการตอบสนองต่อสิ่งเร้าซ้ำ",
+        "source_reference": "https://openstax.org/books/biology/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior",
+        "locator": "Habituation after repeated exposure",
+        "access": "RETRIEVED_INDEXED_PASSAGE_OR_OPENED_TEXT_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "Fixed action pattern",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Not stereotyped fixed sequence"
+          },
+          {
+            "index": 1,
+            "text": "Habituation",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Response wanes after harmless repetition and no fatigue"
+          },
+          {
+            "index": 2,
+            "text": "Imprinting",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "No imprinting"
+          },
+          {
+            "index": 3,
+            "text": "Operant conditioning",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "No consequence-dependent learning specified"
+          },
+          {
+            "index": 4,
+            "text": "Taxis",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Not directed movement"
+          }
+        ],
+        "scope": "CORE concept",
+        "curriculum_locator": "IPST M6 book5 ch22",
+        "runtime": "Run43 full exam checks all 180 prompts/options/keys passed; not separate local per-item interaction",
+        "graph_inspected": null,
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context, source-backed key and mechanistic distractor exclusion; not proof of item-level exam scope."
+      },
+      {
+        "id": "Q110",
+        "prompt": "หนูเพิ่มการกดคันโยกหลังได้รับอาหารเป็นผลตามการกระทำ เป็นการเรียนรู้ชนิดใด",
+        "answer_index": 2,
+        "explanation": "พฤติกรรมเปลี่ยนตามผลที่ตามมา",
+        "source_reference": "https://openstax.org/books/biology-2e/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior",
+        "locator": "Operant behavior changes with consequences",
+        "access": "RETRIEVED_INDEXED_PASSAGE_OR_OPENED_TEXT_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "Imprinting",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Not sensitive-period learning"
+          },
+          {
+            "index": 1,
+            "text": "Fixed action pattern",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Not fixed action pattern"
+          },
+          {
+            "index": 2,
+            "text": "Operant conditioning",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Food consequence increases action"
+          },
+          {
+            "index": 3,
+            "text": "Kinesis",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Not nondirectional locomotion"
+          },
+          {
+            "index": 4,
+            "text": "Classical conditioning เท่านั้น",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Not merely stimulus association"
+          }
+        ],
+        "scope": "CORE concept",
+        "curriculum_locator": "IPST M6 book5 ch22",
+        "runtime": "Run43 full exam checks all 180 prompts/options/keys passed; not separate local per-item interaction",
+        "graph_inspected": null,
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context, source-backed key and mechanistic distractor exclusion; not proof of item-level exam scope."
+      },
+      {
+        "id": "Q111",
+        "prompt": "กราฟสมมติแสดงศักย์งานสองครั้งจากแอกซอนเดิม สมมติสิ่งเร้าทั้งสองครั้งเกิน threshold และพ้น refractory period แล้ว หากสภาพไอออนคงเดิม ยอดของ spike ควรมีลักษณะอย่างไร",
+        "answer_index": 2,
+        "explanation": "all-or-none ใช้กับ spike เดี่ยว",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+        "locator": "All-or-none action potential; downloaded Run43 graph has two equal-height peaks at t≈2 and 9",
+        "access": "RETRIEVED_INDEXED_PASSAGE_OR_OPENED_TEXT_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "กราฟแรงมากเริ่มที่ 0 mV เสมอ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Resting potential not zero by necessity"
+          },
+          {
+            "index": 1,
+            "text": "ยอดแปรตามแรงสิ่งเร้าโดยตรง",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Spike height not directly proportional to suprathreshold stimulus"
+          },
+          {
+            "index": 2,
+            "text": "ยอดใกล้เคียงกัน",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Same axon and ionic conditions yield comparable spikes"
+          },
+          {
+            "index": 3,
+            "text": "ยอดเพิ่มเป็นสองเท่าเสมอ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "No doubling required"
+          },
+          {
+            "index": 4,
+            "text": "กราฟไม่มี repolarization เมื่อแรงมาก",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Repolarization remains"
+          }
+        ],
+        "scope": "CORE concept",
+        "curriculum_locator": "IPST M6 book5 ch18; CO2 regulation also ch14",
+        "runtime": "Run43 full exam checks all 180 prompts/options/keys passed; not separate local per-item interaction",
+        "graph_inspected": "Actual downloaded preview_exam_Q111.png, equal peaks, repolarization and refractory recovery; illustrative",
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context, source-backed key and mechanistic distractor exclusion; not proof of item-level exam scope."
+      },
+      {
+        "id": "Q112",
+        "prompt": "ระหว่าง absolute refractory period กระตุ้น axon ด้วยแรงมากขึ้น ผลคืออะไร",
+        "answer_index": 0,
+        "explanation": "Na⁺ channel จำนวนมากอยู่ในสภาพ inactivated",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+        "locator": "Absolute refractory phase prevents another spike",
+        "access": "RETRIEVED_INDEXED_PASSAGE_OR_OPENED_TEXT_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "ยังไม่สามารถสร้าง spike ใหม่ในบริเวณนั้นได้",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "New local spike impossible in absolute phase"
+          },
+          {
+            "index": 1,
+            "text": "เกิด graded potential ที่รับประกัน spike",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "No guaranteed spike"
+          },
+          {
+            "index": 2,
+            "text": "การนำย้อนกลับเกิดเสมอ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "No necessary reverse propagation"
+          },
+          {
+            "index": 3,
+            "text": "เกิด spike สูงกว่าเดิมสองเท่า",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "No doubled spike"
+          },
+          {
+            "index": 4,
+            "text": "เกิด spike เมื่อแรงสูงพอทุกครั้ง",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Stronger input works only in relative phase"
+          }
+        ],
+        "scope": "SUPPORT detail within CORE system",
+        "curriculum_locator": "IPST M6 book5 ch18; CO2 regulation also ch14",
+        "runtime": "Run43 full exam checks all 180 prompts/options/keys passed; not separate local per-item interaction",
+        "graph_inspected": null,
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context, source-backed key and mechanistic distractor exclusion; not proof of item-level exam scope."
+      },
+      {
+        "id": "Q113",
+        "prompt": "ตัด ventral root แต่ dorsal root และตัวรับยังสมบูรณ์ การตอบสนองของกล้ามเนื้อที่รากนั้นควรเป็นอย่างไร",
+        "answer_index": 2,
+        "explanation": "ventral root เป็นทางออก efferent",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+        "locator": "Dorsal sensory afferents and ventral motor efferents",
+        "access": "RETRIEVED_INDEXED_PASSAGE_OR_OPENED_TEXT_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "ทั้งสองทางเพิ่ม",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "No basis for both increasing"
+          },
+          {
+            "index": 1,
+            "text": "sensory input หายแต่มอเตอร์ปกติ",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Dorsal sensory path intact"
+          },
+          {
+            "index": 2,
+            "text": "motor output ลดลงหรือหายแม้ afferent ยังเข้าได้",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Ventral efferent disrupted"
+          },
+          {
+            "index": 3,
+            "text": "afferent เปลี่ยนไปออก ventral root",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Afferent does not reroute via ventral root"
+          },
+          {
+            "index": 4,
+            "text": "การตอบสนองเหมือนเดิมทุกกรณี",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Motor response not necessarily preserved"
+          }
+        ],
+        "scope": "CORE concept",
+        "curriculum_locator": "IPST M6 book5 ch18; CO2 regulation also ch14",
+        "runtime": "Run43 full exam checks all 180 prompts/options/keys passed; not separate local per-item interaction",
+        "graph_inspected": null,
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context, source-backed key and mechanistic distractor exclusion; not proof of item-level exam scope."
+      },
+      {
+        "id": "Q114",
+        "prompt": "การเปลี่ยนแปลง CO₂ กระตุ้นระบบควบคุมการหายใจโดยอัตโนมัติ ศูนย์ใดมีบทบาทสำคัญ",
+        "answer_index": 1,
+        "explanation": "brainstem มีวงจรสร้างและปรับจังหวะหายใจ",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+        "locator": "Medullary and pontine respiratory centers respond to CO2/pH",
+        "access": "RETRIEVED_INDEXED_PASSAGE_OR_OPENED_TEXT_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "Cerebellar cortex",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Cerebellar cortex not principal automatic respiratory center"
+          },
+          {
+            "index": 1,
+            "text": "Medulla oblongata",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Medulla contributes critically"
+          },
+          {
+            "index": 2,
+            "text": "Retina",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Retina visual"
+          },
+          {
+            "index": 3,
+            "text": "Occipital cortex",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Occipital visual cortex"
+          },
+          {
+            "index": 4,
+            "text": "Anterior pituitary",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Pituitary not principal respiratory center"
+          }
+        ],
+        "scope": "SUPPORT detail within CORE system",
+        "curriculum_locator": "IPST M6 book5 ch18; CO2 regulation also ch14",
+        "runtime": "Run43 full exam checks all 180 prompts/options/keys passed; not separate local per-item interaction",
+        "graph_inspected": null,
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context, source-backed key and mechanistic distractor exclusion; not proof of item-level exam scope."
+      },
+      {
+        "id": "Q115",
+        "prompt": "หาก cone ที่ fovea เสียหาย แต่ rods ส่วนรอบยังทำงาน ผลใดเป็นไปได้มากที่สุด",
+        "answer_index": 1,
+        "explanation": "fovea มี cone หนาแน่นและบทบาทด้านรายละเอียด",
+        "source_reference": "https://openstax.org/books/biology-2e/pages/36-5-vision",
+        "locator": "Cone-rich fovea supports detail/color; peripheral rods support dim-light vision",
+        "access": "RETRIEVED_INDEXED_PASSAGE_OR_OPENED_TEXT_2026-12-16",
+        "options": [
+          {
+            "index": 0,
+            "text": "การรับเสียงลดลง",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Not auditory function"
+          },
+          {
+            "index": 1,
+            "text": "ความคมชัดและการแยกสีที่จุดมองตรงลดลง",
+            "verdict": "KEY_SUPPORTED",
+            "rationale": "Central acuity and color affected"
+          },
+          {
+            "index": 2,
+            "text": "รูม่านตาหยุดตอบสนองทุกกรณี",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Pupillary reflex not necessarily abolished"
+          },
+          {
+            "index": 3,
+            "text": "การหักเหกระจกตาเพิ่มโดยตรง",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "No direct corneal refraction change"
+          },
+          {
+            "index": 4,
+            "text": "การมองในที่มืดหายทั้งหมดแน่นอน",
+            "verdict": "DISTRACTOR_REJECTED_IN_CONTEXT",
+            "rationale": "Peripheral rods may retain dim-light function"
+          }
+        ],
+        "scope": "CORE concept",
+        "curriculum_locator": "IPST M6 book5 ch18; CO2 regulation also ch14",
+        "runtime": "Run43 full exam checks all 180 prompts/options/keys passed; not separate local per-item interaction",
+        "graph_inspected": null,
+        "final_status": "VERIFIED_ITEM",
+        "limits": "School-level context, source-backed key and mechanistic distractor exclusion; not proof of item-level exam scope."
+      }
+    ],
+    "new_verified": 15,
+    "cumulative_verified": 146,
+    "remaining": 34
   },
   "visual": {
-    "new_verified": 0
+    "rows": [
+      {
+        "id": "s35",
+        "source_id": "merkel",
+        "target_id": "sensory",
+        "label": "แรงกดคงที่",
+        "description": "ข้อมูลจาก Merkel complex ไป afferent neuron",
+        "view": "skin",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+        "source_locator": "Somatosensation; Merkel and Ruffini corpuscles",
+        "semantic": "TRANSDUCTION",
+        "marker_end": "url(#arr)",
+        "path": "M308 196 L285 225 V505 Q285 540 250 540 H150 V565",
+        "clearance_svg_units": 25,
+        "forward_distance": 37,
+        "reverse_distance": 835.7114549713992,
+        "observation": "Merkel complex transduces sustained pressure; route goes right of Pacinian and below hypodermis; actual image shows clear arrival at sensory tile.",
+        "screenshot": "preview_rc32_s35_route.png",
+        "screenshot_access": "ACTUAL_CI_IMAGE_FROM_DOWNLOADED_ARTIFACT_VISUALLY_INSPECTED",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION",
+        "limits": "Functional diagram only, clearance from specified Pacinian box incl. short nerve stem; sampled centerline, not full anatomical trajectory."
+      },
+      {
+        "id": "s36",
+        "source_id": "ruffini",
+        "target_id": "sensory",
+        "label": "การยืด",
+        "description": "ตัวรับส่งข้อมูลการยืดผิว",
+        "view": "skin",
+        "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+        "source_locator": "Somatosensation; Merkel and Ruffini corpuscles",
+        "semantic": "TRANSDUCTION",
+        "marker_end": "url(#arr)",
+        "path": "M340 369 L380 395 V510 Q380 548 345 548 H185 V565",
+        "clearance_svg_units": 33,
+        "forward_distance": 71.00877125495688,
+        "reverse_distance": 558.7004573953927,
+        "observation": "Ruffini stretch response; route passes right of Pacinian then below hypodermis; actual image shows clear sensory target.",
+        "screenshot": "preview_rc32_s36_route.png",
+        "screenshot_access": "ACTUAL_CI_IMAGE_FROM_DOWNLOADED_ARTIFACT_VISUALLY_INSPECTED",
+        "final_status": "VERIFIED_SCHEMATIC_CONNECTION",
+        "limits": "Functional diagram only, clearance from specified Pacinian box incl. short nerve stem; sampled centerline, not full anatomical trajectory."
+      }
+    ],
+    "new_verified": 2,
+    "cumulative_verified": 56,
+    "remaining_final": 58
   },
   "simulation": {
     "prior_verified": 12,
+    "retained": 12,
     "code_unchanged": true,
-    "regression_pending": true
+    "controlled_regression": "35/35 suite including prior simulation checks",
+    "scope": "Educational only"
   },
   "qa": {
-    "exact_html_delta_checked": true,
-    "controlled_tests_added": 2,
+    "run": 49804734657,
+    "job": 153445736545,
+    "commit": "394c10a7ff47e57727b7794632c745a4fa5b29b3",
+    "status": "SUCCESS",
+    "static": "24/24",
+    "closure": "35/35",
+    "semantic": "133/133",
+    "browser": "2062/2062",
+    "learning": "53/53",
+    "native": "10/10",
+    "full_exam": "8/8",
+    "svg_details": "114/114",
     "local_browser": "BLOCKED_NAVIGATION",
-    "ci": "PENDING",
-    "package": "PENDING_NEW_ARTIFACT_DOWNLOAD",
-    "baseline_artifact": 16980461987,
-    "baseline_reopened_crc": "PASS",
-    "baseline_web_source_byte_match": "5/5"
+    "actual_ci_screenshots_inspected": [
+      "preview_rc32_s35_route.png",
+      "preview_rc32_s36_route.png",
+      "preview_exam_Q111.png"
+    ],
+    "runtime_delta": "Exact skin-only path replacement; downloaded HTML byte-identical to local patch; no simulation/dataset/question change."
   },
   "curriculum": {
-    "scope": "Inherited editorial topic alignment only; no new official curriculum closure"
+    "ipst": "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+    "mytcas": "https://assets-r2.mytcas.com/blueprint/a-level-66-bio/index.html",
+    "access": "IPST chapter 22 listing and animal behavior topic search excerpts retrieved; myTCAS indexed section retrieved but direct open failed",
+    "scope": "Editorial CORE/SUPPORT topic-level only; not individual TCAS70 guarantee; full textbook not reopened"
   },
   "followup": [
-    "Inspect new CI and screenshots; verify downloaded package before final closure.",
-    "Remaining 60 connections, 49 exam, 251 queue without prior keypoint review; all 366 queue final pending."
+    "58 final connections, 34 exam, 244 initial queue without keypoint review; all 366 queue final pending.",
+    "Full curriculum/textbook and real device UAT pending. No main merge or deployment."
+  ],
+  "package": {
+    "artifact": 17004347874,
+    "outer_bytes": 4280588,
+    "outer_entries": 57,
+    "outer_sha256": "c8c8b19ced983aedecf1a1e4b0a874890f8b500c914630bd43bd65501a14c708",
+    "web_sha256": "43df09f61263a1627ab64fa2b17c088728ceb47eb6608f9c836ceb576c269037",
+    "source_sha256": "3e85b869668780cc2956bb17f8b2e41cd2fcf6684f9eec483841f6f911c4f8b0",
+    "web_files": 5,
+    "source_files": 81,
+    "crc": "PASS_ALL_THREE",
+    "web_source_byte_match": "5/5",
+    "html_git_blob_sha": "66f2c528cc1a411503ee700aaa09b075ad1eff7c",
+    "html_local_candidate_match": true,
+    "limits": "Actual downloaded Run43 artifact, before docs-only closure checkpoint."
+  },
+  "bug_log": [
+    {
+      "id": "RC32-020",
+      "status": "FIXED_VERIFIED_SCHEMATIC",
+      "affected": [
+        "s35",
+        "s36"
+      ],
+      "evidence": "Run43 actual downloaded DOM data plus screenshots; clearance 25 and 33 SVG units; all CI steps success."
+    }
   ]
 }
