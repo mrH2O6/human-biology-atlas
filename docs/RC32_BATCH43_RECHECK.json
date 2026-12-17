@@ -1,0 +1,4216 @@
+{
+ "parent": "ee49df016362902937b7d809c3a08a427c6dad25",
+ "run": 49959252509,
+ "artifact": 17072859641,
+ "qa": {
+  "outer_sha256": "e42efc5ef2606f2c34c01cd3fc13b5b4e27b1c1136ba4cea10412ef094a8df3a",
+  "web_sha256": "9759238bf403bbe13b805495309d28871d5ddaa0759d9d03284b442eb7915023",
+  "source_sha256": "172652d33f2ea4b9e6c0b7e8ed119e37a729241e77d2f7d2ec76d8eba662cf0a",
+  "source_files": 81,
+  "web_match": 5,
+  "commit": "e78f28b63c54619fdb00de6756aeaa786fa0a1dd",
+  "crc": "all layers PASS",
+  "checks": {
+   "RC32_STATIC": 24,
+   "RC32_CLOSURE": 39,
+   "RC32_SEMANTIC_PATCH": 133,
+   "NATIVE": 10,
+   "LEARNING_TEST": 53,
+   "RC32_FULL_EXAM": 8,
+   "RC32_EVIDENCE_SVG": 7,
+   "browser": 2062
+  }
+ },
+ "skin": {
+  "s35": {
+   "path": "M308 196 L285 225 V505 Q285 540 250 540 H150 V565",
+   "marker": "url(#arr)",
+   "semantic": "TRANSDUCTION",
+   "source": "merkel",
+   "target": "sensory",
+   "clearance": 25,
+   "forward": 37,
+   "reverse": 835.7114549713992,
+   "geometry": {
+    "parts": 4,
+    "gap": 25.00060198522901,
+    "enters": true
+   }
+  },
+  "s36": {
+   "path": "M340 369 L380 395 V510 Q380 548 345 548 H185 V565",
+   "marker": "url(#arr)",
+   "semantic": "TRANSDUCTION",
+   "source": "ruffini",
+   "target": "sensory",
+   "clearance": 33,
+   "forward": 71.00877125495688,
+   "reverse": 558.7004573953927,
+   "geometry": {
+    "parts": 4,
+    "gap": 33.0000095113562,
+    "enters": true
+   }
+  }
+ },
+ "release": "HOLD",
+ "simulation": "12/12 retained educational only",
+ "exam": [
+  {
+   "id": "Q101",
+   "status": "RETAINED_VERIFIED_ITEM",
+   "record": "RC32_BATCH43_EVIDENCE.json",
+   "answer0": 1,
+   "refs": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-6-energy-and-heat-balance"
+   ],
+   "reason": "Primary review retained. Reconciled text, choices and stored key."
+  },
+  {
+   "id": "Q102",
+   "status": "RETAINED_VERIFIED_ITEM",
+   "record": "RC32_BATCH43_EVIDENCE.json",
+   "answer0": 1,
+   "refs": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-6-energy-and-heat-balance"
+   ],
+   "reason": "Primary review retained. Reconciled text, choices and stored key."
+  },
+  {
+   "id": "Q103",
+   "status": "RETAINED_VERIFIED_ITEM",
+   "record": "RC32_BATCH43_EVIDENCE.json",
+   "answer0": 1,
+   "refs": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-2-water-balance"
+   ],
+   "reason": "Primary review retained. Reconciled text, choices and stored key."
+  },
+  {
+   "id": "Q104",
+   "status": "RETAINED_VERIFIED_ITEM",
+   "record": "RC32_BATCH43_EVIDENCE.json",
+   "answer0": 4,
+   "refs": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-4-acid-base-balance"
+   ],
+   "reason": "Primary review retained. Reconciled text, choices and stored key."
+  },
+  {
+   "id": "Q105",
+   "status": "RETAINED_VERIFIED_ITEM",
+   "record": "RC32_BATCH43_EVIDENCE.json",
+   "answer0": 1,
+   "refs": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation"
+   ],
+   "reason": "Primary review retained. Reconciled text, choices and stored key."
+  },
+  {
+   "id": "Q106",
+   "status": "RETAINED_VERIFIED_ITEM",
+   "record": "RC32_BATCH43_EVIDENCE.json",
+   "answer0": 0,
+   "refs": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-9-regulation-of-fluid-volume-and-composition"
+   ],
+   "reason": "Primary review retained. Reconciled text, choices and stored key."
+  },
+  {
+   "id": "Q107",
+   "status": "RETAINED_VERIFIED_ITEM",
+   "record": "RC32_BATCH43_EVIDENCE.json",
+   "answer0": 4,
+   "refs": [
+    "https://openstax.org/books/biology-2e/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior"
+   ],
+   "reason": "Primary review retained. Reconciled text, choices and stored key."
+  },
+  {
+   "id": "Q108",
+   "status": "RETAINED_VERIFIED_ITEM",
+   "record": "RC32_BATCH43_EVIDENCE.json",
+   "answer0": 3,
+   "refs": [
+    "https://openstax.org/books/biology-2e/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior"
+   ],
+   "reason": "Primary review retained. Reconciled text, choices and stored key."
+  },
+  {
+   "id": "Q109",
+   "status": "RETAINED_VERIFIED_ITEM",
+   "record": "RC32_BATCH43_EVIDENCE.json",
+   "answer0": 1,
+   "refs": [
+    "https://openstax.org/books/biology/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior"
+   ],
+   "reason": "Primary review retained. Reconciled text, choices and stored key."
+  },
+  {
+   "id": "Q110",
+   "status": "RETAINED_VERIFIED_ITEM",
+   "record": "RC32_BATCH43_EVIDENCE.json",
+   "answer0": 2,
+   "refs": [
+    "https://openstax.org/books/biology-2e/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior"
+   ],
+   "reason": "Primary review retained. Reconciled text, choices and stored key."
+  },
+  {
+   "id": "Q111",
+   "status": "RETAINED_VERIFIED_ITEM",
+   "record": "RC32_BATCH43_EVIDENCE.json",
+   "answer0": 2,
+   "refs": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential"
+   ],
+   "reason": "Primary review retained. Reconciled text, choices and stored key."
+  },
+  {
+   "id": "Q112",
+   "status": "RETAINED_VERIFIED_ITEM",
+   "record": "RC32_BATCH43_EVIDENCE.json",
+   "answer0": 0,
+   "refs": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential"
+   ],
+   "reason": "Primary review retained. Reconciled text, choices and stored key."
+  },
+  {
+   "id": "Q113",
+   "status": "RETAINED_VERIFIED_ITEM",
+   "record": "RC32_BATCH43_EVIDENCE.json",
+   "answer0": 2,
+   "refs": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system"
+   ],
+   "reason": "Primary review retained. Reconciled text, choices and stored key."
+  },
+  {
+   "id": "Q114",
+   "status": "RETAINED_VERIFIED_ITEM",
+   "record": "RC32_BATCH43_EVIDENCE.json",
+   "answer0": 1,
+   "refs": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing"
+   ],
+   "reason": "Primary review retained. Reconciled text, choices and stored key."
+  },
+  {
+   "id": "Q115",
+   "status": "RETAINED_VERIFIED_ITEM",
+   "record": "RC32_BATCH43_EVIDENCE.json",
+   "answer0": 1,
+   "refs": [
+    "https://openstax.org/books/biology-2e/pages/36-5-vision"
+   ],
+   "reason": "Primary review retained. Reconciled text, choices and stored key."
+  },
+  {
+   "id": "Q116",
+   "status": "VERIFIED_ITEM",
+   "answer0": 4,
+   "refs": [
+    "https://www.palmbeachstate.edu/slc/Documents/AandPch15LecturePearson.pdf#page=94"
+   ],
+   "reason": "Distance focus relaxes ciliary muscle and increases zonular tension, flattening the lens. Increased convexity belongs to near focus. Contraction, unchanged shape and reversed pairs fail.",
+   "scope": "CORE concept"
+  },
+  {
+   "id": "Q117",
+   "status": "VERIFIED_ITEM",
+   "answer0": 4,
+   "refs": [
+    "https://www.ncbi.nlm.nih.gov/sites/books/NBK507839/"
+   ],
+   "reason": "Resistance lowers stimulated uptake. It implies neither zero renal water recovery nor compulsory beta-cell failure. Hormone interconversion and obligatory uptake increase are false.",
+   "scope": "CORE concept"
+  },
+  {
+   "id": "Q118",
+   "status": "VERIFIED_ITEM",
+   "answer0": 4,
+   "refs": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK613062/?report=printable"
+   ],
+   "reason": "TSH supplies positive drive to thyroid output. Neither an inhibitory role nor independence, obligatory constancy or an increase follows when drive falls.",
+   "scope": "CORE concept"
+  },
+  {
+   "id": "Q119",
+   "status": "VERIFIED_ITEM",
+   "answer0": 2,
+   "refs": [
+    "https://itp.education.uiowa.edu/ieoc/ReleasedItems/bio/Biology%20Released%20Items.pdf#page=8",
+    "https://pubmed.ncbi.nlm.nih.gov/233264/"
+   ],
+   "reason": "An impermeant peptide binds a cell-surface receptor. DNA, nuclear ribosomes, exclusive lysosomal binding and receptor-free signalling do not initiate this pathway.",
+   "scope": "CORE concept"
+  },
+  {
+   "id": "Q120",
+   "status": "VERIFIED_ITEM",
+   "answer0": 0,
+   "refs": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK554580/"
+   ],
+   "reason": "Lower PTH removes a calcium-raising influence. Reduced reabsorption cannot explain a rise. Calcium does not convert into phosphate. Constancy ignores regulation.",
+   "scope": "CORE concept"
+  },
+  {
+   "id": "Q121",
+   "status": "VERIFIED_ITEM",
+   "answer0": 0,
+   "refs": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK279011/?report=classic"
+   ],
+   "reason": "Renal AVP resistance prevents normal concentration despite high hormone. Increased water recovery and concentrated low output reverse the effect. Zero sodium or urea does not follow.",
+   "scope": "CORE concept"
+  },
+  {
+   "id": "Q122",
+   "status": "VERIFIED_ITEM",
+   "answer0": 3,
+   "refs": [
+    "https://histology.oit.duke.edu/MBS/Videos/Phys/Phys%209.1%20Urinary%20General/Phys%209.1%20and%209.2%20Urinary%20General%20and%20Filt%20GFR%20NOTES.pdf#page=3"
+   ],
+   "reason": "Compare mass of X per time. E=F-R with 0<R<F, hence 0<E<F. GFR is volume/time. Negative, greater and equal excretion fail.",
+   "scope": "SUPPORT detail"
+  },
+  {
+   "id": "Q123",
+   "status": "VERIFIED_ITEM",
+   "answer0": 3,
+   "refs": [
+    "https://edassets.westernu.edu/glomvidmod/index.html"
+   ],
+   "reason": "Higher protein permeability may overwhelm recovery. Neither anuria, immediate red cell increase, absent glucose nor obligatory ADH reduction follows.",
+   "scope": "CORE concept"
+  },
+  {
+   "id": "Q124",
+   "status": "VERIFIED_ITEM",
+   "answer0": 0,
+   "refs": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3360582/"
+   ],
+   "reason": "Vasa recta preserve the gradient by exchange, distinct from loop multiplication. Bladder storage, total direct salt pumping, gastric digestion and ADH synthesis are unrelated.",
+   "scope": "SUPPORT detail"
+  },
+  {
+   "id": "Q125",
+   "status": "VERIFIED_ITEM",
+   "answer0": 1,
+   "refs": [
+    "https://www.columbia.edu/itc/hs/medical/pathophys/cardiology/2006/Card01-CardiacCycleNotes.pdf#page=4"
+   ],
+   "reason": "RV pressure above RA closes the normal tricuspid valve against reflux. Opening, pressure independence and atrial-systole-only closure all contradict that gradient.",
+   "scope": "CORE concept"
+  },
+  {
+   "id": "Q126",
+   "status": "VERIFIED_ITEM",
+   "answer0": 0,
+   "refs": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7932118/"
+   ],
+   "reason": "LA below LV closes mitral. LV below aorta keeps aortic shut. Neither single opening, dual opening nor alternation occurs during this interval.",
+   "scope": "CORE concept"
+  },
+  {
+   "id": "Q127",
+   "status": "VERIFIED_ITEM",
+   "answer0": 1,
+   "refs": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK547686/"
+   ],
+   "reason": "CO ratio 1.20 × 0.80 = 0.96. Relative change −4%. Opposite sign, zero and both 40% choices miss the product.",
+   "scope": "CORE concept"
+  },
+  {
+   "id": "Q128",
+   "status": "VERIFIED_ITEM",
+   "answer0": 3,
+   "refs": [
+    "https://www.ncbi.nlm.nih.gov/sites/books/NBK538336/?report=reader",
+    "https://www.ncbi.nlm.nih.gov/books/NBK54103/"
+   ],
+   "reason": "With equal functional Hb amounts compare bound oxygen, not total dissolved oxygen. Ratio 75/95 = 0.789. Equality, increase, doubling and indeterminacy fail under that premise.",
+   "scope": "CORE concept"
+  },
+  {
+   "id": "Q129",
+   "status": "VERIFIED_ITEM",
+   "answer0": 4,
+   "refs": [
+    "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/64958/tsisson-diffusionofgases-07.pdf?isAllowed=y&sequence=10#page=11",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7121399/"
+   ],
+   "reason": "Fick ratio at constant diffusivity and gradient = 0.5/2 = 0.25. Half ignores thickness, other choices ignore or reverse both changes.",
+   "scope": "SUPPORT detail"
+  },
+  {
+   "id": "Q130",
+   "status": "VERIFIED_ITEM",
+   "answer0": 3,
+   "refs": [
+    "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/4776e64b-d47f-4621-9bb7-d43b1a13ee76/content#page=90"
+   ],
+   "reason": "At fixed midrange PO₂ the pink B curve lies below A. Negative and above 100% are invalid. Higher and equal contradict preview_exam_Q130.png.",
+   "scope": "CORE concept"
+  },
+  {
+   "id": "Q131",
+   "status": "VERIFIED_ITEM",
+   "answer0": 4,
+   "refs": [
+    "https://www.ncbi.nlm.nih.gov/sites/books/NBK541099/"
+   ],
+   "reason": "VC=IRV+TV+ERV. Fixed reserves give ΔVC=+0.2 L. RV is excluded. Doubling, zero or reversal is inconsistent.",
+   "scope": "CORE concept"
+  },
+  {
+   "id": "Q133",
+   "status": "VERIFIED_ITEM",
+   "answer0": 1,
+   "refs": [
+    "https://www.ncbi.nlm.nih.gov/mesh?Cmd=DetailsSearch&Db=mesh&Term=%22Lactase%22%5BMeSH+Terms%5D"
+   ],
+   "reason": "Lactase cleaves lactose into glucose and galactose. Fructose-containing choices, amino acids and maltose imply other substrates.",
+   "scope": "CORE concept"
+  },
+  {
+   "id": "Q134",
+   "status": "VERIFIED_ITEM",
+   "answer0": 0,
+   "refs": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8810860/"
+   ],
+   "reason": "Reduced bicarbonate weakens neutralization, lowering pH relative to normal. Increased neutralization or alkalinization invert this. Lipase remains necessary and gastric pepsin is not a pancreatic secretion.",
+   "scope": "CORE concept"
+  },
+  {
+   "id": "Q135",
+   "status": "VERIFIED_ITEM",
+   "answer0": 1,
+   "refs": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11130871/pdf/#page=4",
+    "https://pubmed.ncbi.nlm.nih.gov/12633859/"
+   ],
+   "reason": "Pepsin acts in acid and is inactive near neutral pH. B cannot outperform A or synthesize pepsin. Equality and starch digestion fail.",
+   "scope": "CORE concept"
+  },
+  {
+   "id": "Q136",
+   "status": "VERIFIED_ITEM",
+   "answer0": 3,
+   "refs": [
+    "https://lpi.oregonstate.edu/mic/other-nutrients/essential-fatty-acids"
+   ],
+   "reason": "Without bile salts emulsification and micellar delivery decline. Pepsin cannot replace bile. No improvement or total halt of protein digestion or glucose transport follows.",
+   "scope": "CORE concept"
+  },
+  {
+   "id": "Q137",
+   "status": "VERIFIED_ITEM",
+   "answer0": 3,
+   "refs": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK26921/"
+   ],
+   "reason": "With no cross-reactivity there is no matching recall to B. Prior A does not ensure cross-binding, abolish B clones or remove antigen recognition.",
+   "scope": "CORE concept"
+  },
+  {
+   "id": "Q138",
+   "status": "VERIFIED_ITEM",
+   "answer0": 2,
+   "refs": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK613063/?report=reader"
+   ],
+   "reason": "Passive antibody protection starts without recipient clonal expansion and wanes. No obligatory target memory, active immunization or lifelong effect.",
+   "scope": "CORE concept"
+  },
+  {
+   "id": "Q139",
+   "status": "VERIFIED_ITEM",
+   "answer0": 0,
+   "refs": [
+    "https://cwoer.ccbcmd.edu/science/microbiology/lecture/unit6/intro/gensteps/spleen.html"
+   ],
+   "reason": "Splenic red pulp clears aged red cells and white pulp monitors blood antigens. Bile production and storage, urinary filtration and alveolar exchange occur elsewhere.",
+   "scope": "CORE concept"
+  },
+  {
+   "id": "Q140",
+   "status": "VERIFIED_ITEM",
+   "answer0": 3,
+   "refs": [
+    "https://pubmed.ncbi.nlm.nih.gov/15894272/"
+   ],
+   "reason": "Impaired lysosomal enzymes affect post-engulfment digestion. BCR recognition, erythropoiesis, lymph filtration and gastric secretion are distinct.",
+   "scope": "SUPPORT detail"
+  },
+  {
+   "id": "Q141",
+   "status": "VERIFIED_ITEM",
+   "answer0": 0,
+   "refs": [
+    "https://info.montgomerycollege.edu/_documents/faculty/slester/biol150/lester13-meiosis.pdf#page=23"
+   ],
+   "reason": "After meiosis I homologues separate and sisters remain paired. One set with two chromatids each gives n 2C. Diploid, tetraploid and n 4C alternatives fail.",
+   "scope": "SUPPORT detail"
+  },
+  {
+   "id": "Q142",
+   "status": "VERIFIED_ITEM",
+   "answer0": 3,
+   "refs": [
+    "https://sms.tsmu.edu/ssms/cme/img/williams.pdf#page=102",
+    "https://www.ncbi.nlm.nih.gov/books/NBK615326/"
+   ],
+   "reason": "Corpus luteum regression withdraws ovarian steroids. The plotted late decline supports functional shedding. No placental hCG, persistent rise, limitless growth or unchanged lining in this model.",
+   "scope": "CORE concept"
+  },
+  {
+   "id": "Q143",
+   "status": "VERIFIED_ITEM",
+   "answer0": 4,
+   "refs": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK53254/"
+   ],
+   "reason": "Fetal umbilical arteries travel toward placenta. Umbilical vein returns, maternal veins are separate and pulmonary veins do not lead to placenta.",
+   "scope": "CORE concept"
+  },
+  {
+   "id": "Q144",
+   "status": "VERIFIED_ITEM",
+   "answer0": 3,
+   "refs": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7375473/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/pmid/31476530/"
+   ],
+   "reason": "Mesoderm contributes muscle, bone and blood. Trophoblast is extraembryonic. Neural and epidermal tissues, lens and retina implicate ectoderm. Gut epithelium is largely endodermal.",
+   "scope": "CORE concept"
+  },
+  {
+   "id": "Q145",
+   "status": "VERIFIED_ITEM",
+   "answer0": 4,
+   "refs": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK9961/",
+    "https://www.ncbi.nlm.nih.gov/books/NBK26888/"
+   ],
+   "reason": "Shortening within the normal sliding range increases overlap. Z discs persist, thick filament and A-band length remain stable, neither filament shortens.",
+   "scope": "CORE concept"
+  },
+  {
+   "id": "Q146",
+   "status": "VERIFIED_ITEM",
+   "answer0": 2,
+   "refs": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation"
+   ],
+   "reason": "Reduced calcium release limits troponin activation. Low calcium cannot enhance contraction. Neither A-band elongation, actin destruction nor ATP independence follows.",
+   "scope": "CORE concept"
+  },
+  {
+   "id": "Q147",
+   "status": "VERIFIED_ITEM",
+   "answer0": 4,
+   "refs": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK26888/"
+   ],
+   "reason": "ATP-dependent SERCA returns calcium to SR. Continued release and more troponin binding oppose relaxation. ATP cessation and actin cutting are incorrect.",
+   "scope": "SUPPORT detail"
+  },
+  {
+   "id": "Q148",
+   "status": "VERIFIED_ITEM",
+   "answer0": 0,
+   "refs": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK536996/",
+    "https://pubmed.ncbi.nlm.nih.gov/27061680/"
+   ],
+   "reason": "Triceps is the elbow extensor. Flexion is antagonistic. Hip rotation, diaphragm elevation and guaranteed absence of movement do not match a free elbow.",
+   "scope": "CORE concept"
+  },
+  {
+   "id": "Q149",
+   "status": "VERIFIED_ITEM",
+   "answer0": 1,
+   "refs": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8744717/",
+    "https://pubmed.ncbi.nlm.nih.gov/17929604/"
+   ],
+   "reason": "Skin vasoconstriction reduces heat loss and shivering increases production. Sweating, dilation and global reductions in contraction or metabolism oppose one or both goals.",
+   "scope": "CORE concept"
+  },
+  {
+   "id": "Q150",
+   "status": "VERIFIED_ITEM",
+   "answer0": 0,
+   "refs": [
+    "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/a7d978ec1b58fd1b1f52a442d807c40b_MIT9_00SCF11_lec09_learning.pdf#page=8",
+    "https://www.ncbi.nlm.nih.gov/books/NBK20011/",
+    "https://media.pluto.psy.uconn.edu/Innate%20Behavior%20Patterns%2C%20Habituation%2C%20and%20Basic%20Classical%20Conditioning%20Terms.html"
+   ],
+   "reason": "Repeated predictive pairing elicits conditioned salivation. No consequence selects an action, no habituation decrement occurs and neither undirected movement nor an innate fixed sequence describes acquisition.",
+   "scope": "CORE concept"
+  }
+ ],
+ "connections": [
+  {
+   "id": "s35",
+   "a": "merkel",
+   "b": "sensory",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+   ],
+   "final": "RETAINED_VERIFIED",
+   "diagnostic": "RENDERED_DIAGNOSTIC_ONLY",
+   "review": "PRIOR_RECHECK",
+   "specific_pending": false,
+   "views": [
+    {
+     "view": "skin",
+     "path": "M308 196 L285 225 V505 Q285 540 250 540 H150 V565",
+     "label": "แรงกดคงที่",
+     "semantic": "TRANSDUCTION",
+     "styleMatch": true,
+     "labelMatch": true,
+     "forward": 37,
+     "reverse": 835.7114549713992
+    }
+   ]
+  },
+  {
+   "id": "s36",
+   "a": "ruffini",
+   "b": "sensory",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+   ],
+   "final": "RETAINED_VERIFIED",
+   "diagnostic": "RENDERED_DIAGNOSTIC_ONLY",
+   "review": "PRIOR_RECHECK",
+   "specific_pending": false,
+   "views": [
+    {
+     "view": "skin",
+     "path": "M340 369 L380 395 V510 Q380 548 345 548 H185 V565",
+     "label": "การยืด",
+     "semantic": "TRANSDUCTION",
+     "styleMatch": true,
+     "labelMatch": true,
+     "forward": 71.00877125495688,
+     "reverse": 558.7004573953927
+    }
+   ]
+  },
+  {
+   "id": "l12",
+   "a": "medulla",
+   "b": "spinal",
+   "sources": [
+    "https://nba.uth.tmc.edu/NEUROANATOMY/L6/Lab06p20_index.html",
+    "https://www.ncbi.nlm.nih.gov/books/NBK551589/"
+   ],
+   "final": "VERIFIED_SCHEMATIC_CONNECTION",
+   "diagnostic": "RENDERED_DIAGNOSTIC_ONLY",
+   "review": "KEYPOINT_SCREEN",
+   "note": "Brain view. Descending medullary motor projection into cord. Tip lies over cord, not a single tract map.",
+   "specific_pending": false,
+   "views": [
+    {
+     "view": "brain",
+     "path": "M288 388 Q258 424.5 288 461",
+     "label": "สัญญาณประสาทลงสู่ไขสันหลัง",
+     "semantic": "NEURAL",
+     "styleMatch": true,
+     "labelMatch": true,
+     "forward": 27,
+     "reverse": 173,
+     "capture": "preview_b43_l12_brain.png"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "a": "optic",
+   "b": "thalamus",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK538493/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "NO_SHARED_ANCHOR_IN_SWEEP",
+   "review": "KEYPOINT_SCREEN",
+   "specific_pending": false
+  },
+  {
+   "id": "s11",
+   "a": "thalamus",
+   "b": "occipital",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK538493/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "NO_SHARED_ANCHOR_IN_SWEEP",
+   "review": "KEYPOINT_SCREEN",
+   "specific_pending": false
+  },
+  {
+   "id": "s12",
+   "a": "optic",
+   "b": "midbrain",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK553169/?report=classic"
+   ],
+   "final": "PENDING",
+   "diagnostic": "NO_SHARED_ANCHOR_IN_SWEEP",
+   "review": "PARTIAL",
+   "specific_pending": true
+  },
+  {
+   "id": "s19",
+   "a": "cochlea",
+   "b": "basilar",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK538335/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "NO_SHARED_ANCHOR_IN_SWEEP",
+   "review": "KEYPOINT_SCREEN",
+   "specific_pending": false
+  },
+  {
+   "id": "s31",
+   "a": "tastepath",
+   "b": "thalamus",
+   "sources": [
+    "https://www.utoledo.edu/med/depts/aec/pdf/netter_-_atlas_of_neuroanatomy_and_neurophysiology111.pdf#page=95"
+   ],
+   "final": "PENDING",
+   "diagnostic": "NO_SHARED_ANCHOR_IN_SWEEP",
+   "review": "PARTIAL",
+   "note": "Check human versus nonhuman pontine relay before closing.",
+   "specific_pending": false
+  },
+  {
+   "id": "s37",
+   "a": "sensory",
+   "b": "spinal",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK11008/",
+    "https://www.ncbi.nlm.nih.gov/books/NBK10853/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "RENDERED_DIAGNOSTIC_ONLY",
+   "review": "KEYPOINT_SCREEN",
+   "note": "Dorsal root entry for limbs/trunk, face distinct. Overview arrow and label crowded by s41.",
+   "specific_pending": false,
+   "views": [
+    {
+     "view": "overview",
+     "path": "M304 295 Q249.5 265 195 295",
+     "label": "เข้าสู่ CNS",
+     "semantic": "NEURAL",
+     "styleMatch": true,
+     "labelMatch": true,
+     "forward": 27,
+     "reverse": 245,
+     "capture": "preview_b43_s37_overview.png"
+    }
+   ]
+  },
+  {
+   "id": "s38",
+   "a": "spinal",
+   "b": "parietal",
+   "sources": [
+    "https://ncbi.nlm.nih.gov/mesh/68013003",
+    "https://nba.uth.tmc.edu/NEUROANATOMY/L2/Lab02p14_index.html"
+   ],
+   "final": "PENDING",
+   "diagnostic": "NO_SHARED_ANCHOR_IN_SWEEP",
+   "review": "KEYPOINT_SCREEN",
+   "specific_pending": false
+  },
+  {
+   "id": "s40",
+   "a": "transduction",
+   "b": "sensory",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9744258/",
+    "https://web.as.uky.edu/Biology/faculty/cooper/Bio350-Spring%202021/Bio350%20Lecture%205-sensory-Feb%2016-2021.pdf#page=9",
+    "https://www.ncbi.nlm.nih.gov/books/NBK555915/?report=classic"
+   ],
+   "final": "VERIFIED_SCHEMATIC_CONNECTION",
+   "diagnostic": "RENDERED_DIAGNOSTIC_ONLY",
+   "review": "KEYPOINT_SCREEN",
+   "note": "Senses view. Downward information flow into afferent neuron. Separate receptor synapse is optional.",
+   "specific_pending": false,
+   "views": [
+    {
+     "view": "senses",
+     "path": "M250 475 V500",
+     "label": "ส่งข้อมูลสู่ CNS",
+     "semantic": "TRANSDUCTION",
+     "styleMatch": true,
+     "labelMatch": true,
+     "forward": 60,
+     "reverse": 110,
+     "capture": "preview_b43_s40_senses.png"
+    }
+   ]
+  },
+  {
+   "id": "s41",
+   "a": "sensory",
+   "b": "brain",
+   "sources": [
+    "https://nba.uth.tmc.edu/NEUROANATOMY/L2/Lab02p14_index.html"
+   ],
+   "final": "PENDING",
+   "diagnostic": "RENDERED_DIAGNOSTIC_ONLY",
+   "review": "KEYPOINT_SCREEN",
+   "note": "Multiple CNS relays implicit. Overview passes over spinal tile. Senses view reads correctly.",
+   "specific_pending": false,
+   "views": [
+    {
+     "view": "overview",
+     "path": "M304 295 Q189.5 265 75 295",
+     "label": "การรับรู้",
+     "semantic": "NEURAL",
+     "styleMatch": true,
+     "labelMatch": true,
+     "forward": 27,
+     "reverse": 485,
+     "capture": "preview_b43_s41_overview.png"
+    },
+    {
+     "view": "senses",
+     "path": "M250 560 V586",
+     "label": "การรับรู้",
+     "semantic": "NEURAL",
+     "styleMatch": true,
+     "labelMatch": true,
+     "forward": 60,
+     "reverse": 112,
+     "capture": "preview_b43_s41_senses.png"
+    }
+   ]
+  },
+  {
+   "id": "e01",
+   "a": "hypo",
+   "b": "trh",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11920336/pdf/#page=3"
+   ],
+   "final": "PENDING",
+   "diagnostic": "COLOCATED_NOT_RENDERED",
+   "review": "KEYPOINT_SCREEN",
+   "specific_pending": false
+  },
+  {
+   "id": "e02",
+   "a": "hypo",
+   "b": "crh",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11920336/pdf/#page=3"
+   ],
+   "final": "PENDING",
+   "diagnostic": "COLOCATED_NOT_RENDERED",
+   "review": "PARTIAL",
+   "specific_pending": true
+  },
+  {
+   "id": "e03",
+   "a": "hypo",
+   "b": "gnrh",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11920336/pdf/#page=3"
+   ],
+   "final": "PENDING",
+   "diagnostic": "COLOCATED_NOT_RENDERED",
+   "review": "PARTIAL",
+   "specific_pending": true
+  },
+  {
+   "id": "e04",
+   "a": "hypo",
+   "b": "ghrh",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11920336/pdf/#page=3"
+   ],
+   "final": "PENDING",
+   "diagnostic": "COLOCATED_NOT_RENDERED",
+   "review": "KEYPOINT_SCREEN",
+   "specific_pending": false
+  },
+  {
+   "id": "e05",
+   "a": "hypo",
+   "b": "somatoh",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11920336/pdf/#page=3"
+   ],
+   "final": "PENDING",
+   "diagnostic": "COLOCATED_NOT_RENDERED",
+   "review": "KEYPOINT_SCREEN",
+   "specific_pending": false
+  },
+  {
+   "id": "e06",
+   "a": "hypo",
+   "b": "dopah",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11920336/pdf/#page=3"
+   ],
+   "final": "PENDING",
+   "diagnostic": "COLOCATED_NOT_RENDERED",
+   "review": "KEYPOINT_SCREEN",
+   "specific_pending": false
+  },
+  {
+   "id": "e24",
+   "a": "leydig",
+   "b": "testosterone",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3583156/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "COLOCATED_NOT_RENDERED",
+   "review": "KEYPOINT_SCREEN",
+   "specific_pending": false
+  },
+  {
+   "id": "e25",
+   "a": "follicle",
+   "b": "estrogen",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK537132/?report=reader"
+   ],
+   "final": "PENDING",
+   "diagnostic": "COLOCATED_NOT_RENDERED",
+   "review": "PARTIAL",
+   "specific_pending": true
+  },
+  {
+   "id": "e26",
+   "a": "luteum",
+   "b": "progesterone",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK615326/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "COLOCATED_NOT_RENDERED",
+   "review": "KEYPOINT_SCREEN",
+   "specific_pending": false
+  },
+  {
+   "id": "e27",
+   "a": "sertoli",
+   "b": "inhibin",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/mesh/68007265"
+   ],
+   "final": "PENDING",
+   "diagnostic": "COLOCATED_NOT_RENDERED",
+   "review": "KEYPOINT_SCREEN",
+   "specific_pending": false
+  },
+  {
+   "id": "e28",
+   "a": "follicle",
+   "b": "inhibin",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/mesh/68007265"
+   ],
+   "final": "PENDING",
+   "diagnostic": "COLOCATED_NOT_RENDERED",
+   "review": "PARTIAL",
+   "note": "Granulosa source supported. Luteal source requires separate clause.",
+   "specific_pending": true
+  },
+  {
+   "id": "e30",
+   "a": "pineal",
+   "b": "melatonin",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/42115453/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "COLOCATED_NOT_RENDERED",
+   "review": "KEYPOINT_SCREEN",
+   "specific_pending": false
+  },
+  {
+   "id": "e31",
+   "a": "thymus",
+   "b": "thymosin",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/6389155/",
+    "https://pubmed.ncbi.nlm.nih.gov/308333/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "COLOCATED_NOT_RENDERED",
+   "review": "PARTIAL",
+   "note": "Thymic peptide terminology and tissue specificity need full-text review.",
+   "specific_pending": false
+  },
+  {
+   "id": "e34",
+   "a": "hearttarget",
+   "b": "anp",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK562257/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "COLOCATED_NOT_RENDERED",
+   "review": "KEYPOINT_SCREEN",
+   "specific_pending": false
+  },
+  {
+   "id": "e35",
+   "a": "gut",
+   "b": "gastrin",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/mesh/68019863"
+   ],
+   "final": "PENDING",
+   "diagnostic": "COLOCATED_NOT_RENDERED",
+   "review": "KEYPOINT_SCREEN",
+   "specific_pending": false
+  },
+  {
+   "id": "e36",
+   "a": "gut",
+   "b": "secretin",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK65791/table/CDR0000062893__1/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "COLOCATED_NOT_RENDERED",
+   "review": "PARTIAL",
+   "specific_pending": true
+  },
+  {
+   "id": "e37",
+   "a": "gut",
+   "b": "cck",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/34036343/",
+    "https://www.siumed.edu/sites/default/files/2023-07/SURGICAL%20RECALL%20-%206th%20Edition.pdf#page=214"
+   ],
+   "final": "PENDING",
+   "diagnostic": "COLOCATED_NOT_RENDERED",
+   "review": "PARTIAL",
+   "specific_pending": true
+  },
+  {
+   "id": "e38",
+   "a": "adipose",
+   "b": "leptin",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK574539/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "COLOCATED_NOT_RENDERED",
+   "review": "KEYPOINT_SCREEN",
+   "specific_pending": false
+  },
+  {
+   "id": "e53",
+   "a": "gh",
+   "b": "growth",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK45504/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "COLOCATED_NOT_RENDERED",
+   "review": "KEYPOINT_SCREEN",
+   "specific_pending": false
+  },
+  {
+   "id": "e54",
+   "a": "igf",
+   "b": "growth",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK45504/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "COLOCATED_NOT_RENDERED",
+   "review": "KEYPOINT_SCREEN",
+   "specific_pending": false
+  },
+  {
+   "id": "e60",
+   "a": "fsh",
+   "b": "follicle",
+   "sources": [
+    "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/94090/pparams_1.pdf#page=21",
+    "https://www.ncbi.nlm.nih.gov/books/NBK537132/?report=reader"
+   ],
+   "final": "PENDING",
+   "diagnostic": "COLOCATED_NOT_RENDERED",
+   "review": "KEYPOINT_SCREEN",
+   "specific_pending": false
+  },
+  {
+   "id": "e61",
+   "a": "fsh",
+   "b": "sertoli",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3583156/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "COLOCATED_NOT_RENDERED",
+   "review": "KEYPOINT_SCREEN",
+   "specific_pending": false
+  },
+  {
+   "id": "e62",
+   "a": "lh",
+   "b": "leydig",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3583156/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "COLOCATED_NOT_RENDERED",
+   "review": "KEYPOINT_SCREEN",
+   "specific_pending": false
+  },
+  {
+   "id": "e63",
+   "a": "lh",
+   "b": "luteum",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/9580942/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "COLOCATED_NOT_RENDERED",
+   "review": "PARTIAL",
+   "specific_pending": true
+  },
+  {
+   "id": "e67",
+   "a": "estrogen",
+   "b": "uterus",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK587449/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "NO_SHARED_ANCHOR_IN_SWEEP",
+   "review": "KEYPOINT_SCREEN",
+   "specific_pending": false
+  },
+  {
+   "id": "e68",
+   "a": "progesterone",
+   "b": "uterus",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK587449/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "NO_SHARED_ANCHOR_IN_SWEEP",
+   "review": "KEYPOINT_SCREEN",
+   "specific_pending": false
+  },
+  {
+   "id": "e91",
+   "a": "epi",
+   "b": "hearttarget",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/sites/books/NBK482160/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "NO_SHARED_ANCHOR_IN_SWEEP",
+   "review": "KEYPOINT_SCREEN",
+   "specific_pending": false
+  },
+  {
+   "id": "e93",
+   "a": "norepi",
+   "b": "hearttarget",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/mesh?Cmd=DetailsSearch&Db=mesh&Term=%22Receptors%2C+Adrenergic%2C+beta-1%22%5BMeSH+Terms%5D"
+   ],
+   "final": "PENDING",
+   "diagnostic": "NO_SHARED_ANCHOR_IN_SWEEP",
+   "review": "PARTIAL",
+   "note": "Beta receptor action alone cannot fix net rate when baroreflex is active.",
+   "specific_pending": true
+  },
+  {
+   "id": "e110",
+   "a": "epo",
+   "b": "marrow",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/2253723/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "NO_SHARED_ANCHOR_IN_SWEEP",
+   "review": "KEYPOINT_SCREEN",
+   "specific_pending": false
+  },
+  {
+   "id": "e114",
+   "a": "leptin",
+   "b": "hypo",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/15968576/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "NO_SHARED_ANCHOR_IN_SWEEP",
+   "review": "PARTIAL",
+   "specific_pending": true
+  },
+  {
+   "id": "e134",
+   "a": "gastrin",
+   "b": "gut",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/sites/books/NBK534822/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "COLOCATED_NOT_RENDERED",
+   "review": "PARTIAL",
+   "specific_pending": true
+  },
+  {
+   "id": "r4_005",
+   "a": "renalart",
+   "b": "afferent",
+   "sources": [
+    "https://laulima.hawaii.edu/access/content/user/abeale/PHYL_142Lab/LabManual_142/25_UrinarySystem.pdf#page=13"
+   ],
+   "final": "PENDING",
+   "diagnostic": "NO_SHARED_ANCHOR_IN_SWEEP",
+   "review": "KEYPOINT_SCREEN",
+   "specific_pending": false
+  },
+  {
+   "id": "r4_006",
+   "a": "renalvein",
+   "b": "hearttarget",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK554474/?report=printable"
+   ],
+   "final": "PENDING",
+   "diagnostic": "NO_SHARED_ANCHOR_IN_SWEEP",
+   "review": "KEYPOINT_SCREEN",
+   "specific_pending": false
+  },
+  {
+   "id": "r4_013",
+   "a": "efferent",
+   "b": "pericap",
+   "sources": [
+    "https://laulima.hawaii.edu/access/content/user/abeale/PHYL_142Lab/LabManual_142/25_UrinarySystem.pdf#page=13"
+   ],
+   "final": "PENDING",
+   "diagnostic": "COLOCATED_NOT_RENDERED",
+   "review": "KEYPOINT_SCREEN",
+   "specific_pending": false
+  },
+  {
+   "id": "r4_014",
+   "a": "efferent",
+   "b": "vasarecta",
+   "sources": [
+    "https://laulima.hawaii.edu/access/content/user/abeale/PHYL_142Lab/LabManual_142/25_UrinarySystem.pdf#page=13",
+    "https://pubmed.ncbi.nlm.nih.gov/8941918/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "COLOCATED_NOT_RENDERED",
+   "review": "KEYPOINT_SCREEN",
+   "specific_pending": false
+  },
+  {
+   "id": "r4_025",
+   "a": "pericap",
+   "b": "renalvein",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK554474/?report=printable"
+   ],
+   "final": "PENDING",
+   "diagnostic": "NO_SHARED_ANCHOR_IN_SWEEP",
+   "review": "KEYPOINT_SCREEN",
+   "specific_pending": false
+  },
+  {
+   "id": "r4_026",
+   "a": "vasarecta",
+   "b": "renalvein",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7271189/pdf/#page=8",
+    "https://laulima.hawaii.edu/access/content/user/abeale/PHYL_142Lab/LabManual_142/25_UrinarySystem.pdf#page=13"
+   ],
+   "final": "PENDING",
+   "diagnostic": "NO_SHARED_ANCHOR_IN_SWEEP",
+   "review": "KEYPOINT_SCREEN",
+   "note": "Venous network implied, not a single direct vessel.",
+   "specific_pending": false
+  },
+  {
+   "id": "dg7_026",
+   "a": "medulla",
+   "b": "swallow7",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/6384335/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "COLOCATED_NOT_RENDERED",
+   "review": "KEYPOINT_SCREEN",
+   "specific_pending": false
+  },
+  {
+   "id": "dg7_089",
+   "a": "bilecycle7",
+   "b": "portal5",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK548626/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "NO_SHARED_ANCHOR_IN_SWEEP",
+   "review": "PARTIAL",
+   "specific_pending": true
+  },
+  {
+   "id": "dg7_091",
+   "a": "calcitriol",
+   "b": "smallint7",
+   "sources": [
+    "https://ncbi.nlm.nih.gov/sites/books/NBK56061/?report=classic"
+   ],
+   "final": "PENDING",
+   "diagnostic": "NO_SHARED_ANCHOR_IN_SWEEP",
+   "review": "KEYPOINT_SCREEN",
+   "specific_pending": false
+  },
+  {
+   "id": "dg7_095",
+   "a": "rectum7",
+   "b": "defec7",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK539732/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "COLOCATED_NOT_RENDERED",
+   "review": "KEYPOINT_SCREEN",
+   "specific_pending": false
+  },
+  {
+   "id": "dg7_097",
+   "a": "para",
+   "b": "defec7",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK539732/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "NO_SHARED_ANCHOR_IN_SWEEP",
+   "review": "KEYPOINT_SCREEN",
+   "specific_pending": false
+  },
+  {
+   "id": "dg7_100",
+   "a": "sym",
+   "b": "ens7",
+   "sources": [
+    "https://sdmiramar.edu/sites/default/files/2025-03/Physiol%20Text%20Ch%2020%20Digestion%20Nutrition.pdf#page=7"
+   ],
+   "final": "PENDING",
+   "diagnostic": "NO_SHARED_ANCHOR_IN_SWEEP",
+   "review": "KEYPOINT_SCREEN",
+   "specific_pending": false
+  },
+  {
+   "id": "dg7_101",
+   "a": "ens7",
+   "b": "peristalsis7",
+   "sources": [
+    "https://vivo.colostate.edu/hbooks/pathphys/digestion/basics/peristalsis.html",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7880310/"
+   ],
+   "final": "VERIFIED_SCHEMATIC_CONNECTION",
+   "diagnostic": "RENDERED_DIAGNOSTIC_ONLY",
+   "review": "KEYPOINT_SCREEN",
+   "note": "Regdig7. ENS right-hand route bends down and left into peristalsis. Local coordination, not a gut lumen path.",
+   "specific_pending": false,
+   "views": [
+    {
+     "view": "regdig7",
+     "path": "M490 468 H496 V616 H490",
+     "label": "ควบคุมการเคลื่อนไหว",
+     "semantic": "NEURAL",
+     "styleMatch": true,
+     "labelMatch": true,
+     "forward": 230,
+     "reverse": 374.8546384933765,
+     "capture": "preview_b43_dg7_101_regdig7.png"
+    }
+   ]
+  },
+  {
+   "id": "dg7_102",
+   "a": "ens7",
+   "b": "segmentation7",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/sites/books/NBK556137/?report=printable"
+   ],
+   "final": "PENDING",
+   "diagnostic": "NO_SHARED_ANCHOR_IN_SWEEP",
+   "review": "PARTIAL",
+   "note": "ENS modulation only. Pacemaker/ICC clause remains open.",
+   "specific_pending": true
+  },
+  {
+   "id": "dg7_112",
+   "a": "cck",
+   "b": "stomach7n",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1891533/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "NO_SHARED_ANCHOR_IN_SWEEP",
+   "review": "PARTIAL",
+   "specific_pending": true
+  },
+  {
+   "id": "i8_025",
+   "a": "blood5",
+   "b": "spleen8",
+   "sources": [
+    "https://cwoer.ccbcmd.edu/science/microbiology/lecture/unit6/intro/gensteps/spleen.html"
+   ],
+   "final": "PENDING",
+   "diagnostic": "NO_SHARED_ANCHOR_IN_SWEEP",
+   "review": "KEYPOINT_SCREEN",
+   "specific_pending": false
+  },
+  {
+   "id": "i8_027",
+   "a": "spleen8",
+   "b": "redpulp8",
+   "sources": [
+    "https://cwoer.ccbcmd.edu/science/microbiology/lecture/unit6/intro/gensteps/spleen.html"
+   ],
+   "final": "PENDING",
+   "diagnostic": "COLOCATED_NOT_RENDERED",
+   "review": "PARTIAL",
+   "note": "Part-whole and filtering role. Legacy blood style cannot be used as evidence of inter-organ flow.",
+   "specific_pending": false
+  }
+ ],
+ "initial_queue": [
+  {
+   "id": "dg7_077",
+   "a": "na7",
+   "b": "nt7",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology/pages/23-7-chemical-digestion-and-absorption-a-closer-look?query=synchondrosis",
+    "https://www.sbs.utexas.edu/zhao/bio311d/PDF-Documents/Microsoft%20PowerPoint%20-%20Chapter41.pdf#page=10"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PRIOR_RECHECK",
+   "note": "Nucleic acid to nucleotides, hydrolysis by nucleases."
+  },
+  {
+   "id": "dg7_078",
+   "a": "nuclease7",
+   "b": "na7",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology/pages/23-7-chemical-digestion-and-absorption-a-closer-look?query=synchondrosis"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PRIOR_RECHECK",
+   "note": "Enzyme acting on substrate, not a material-flow arrow."
+  },
+  {
+   "id": "dg7_079",
+   "a": "nt7",
+   "b": "nucleotidase7",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12384320/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PRIOR_RECHECK",
+   "note": "Substrate to enzyme is a next-step association, not conversion of nucleotide into enzyme."
+  },
+  {
+   "id": "dg7_084",
+   "a": "mono7",
+   "b": "enterocyte7",
+   "sources": [
+    "https://histology.oit.duke.edu/MBS/Videos/Phys/Phys%208.3%20GI%20Digestion/Phys%208.3%20GI%20Digestion.pdf#page=4"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PRIOR_RECHECK",
+   "note": "Printed p117. Glucose/galactose and fructose do not share the same apical mechanism."
+  },
+  {
+   "id": "dg7_085",
+   "a": "aa7",
+   "b": "enterocyte7",
+   "sources": [
+    "https://histology.oit.duke.edu/MBS/Videos/Phys/Phys%208.3%20GI%20Digestion/Phys%208.3%20GI%20Digestion.pdf#page=4",
+    "https://www.ncbi.nlm.nih.gov/sites/books/NBK597379/?report=classic"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PRIOR_RECHECK",
+   "note": "Printed p117. Free amino acid uptake, peptide transport distinct."
+  },
+  {
+   "id": "dg7_086",
+   "a": "enterocyte7",
+   "b": "gutcap5",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK53097/?report=classic",
+    "https://histology.oit.duke.edu/MBS/Videos/Phys/Phys%208.3%20GI%20Digestion/Phys%208.3%20GI%20Digestion.pdf#page=4"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PRIOR_RECHECK",
+   "note": "Printed pp117–118. Sugars and amino acids to villus blood, distinct from chylomicrons."
+  },
+  {
+   "id": "dg7_088",
+   "a": "ileum7",
+   "b": "bilecycle7",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3408080/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PRIOR_RECHECK",
+   "note": "Most bile salts recovered in distal ileum."
+  },
+  {
+   "id": "c5_001",
+   "a": "circ",
+   "b": "nocirc",
+   "sources": [
+    "https://openlab.citytech.cuny.edu/gotesman-bio1201-spring2019/files/2018/08/Week9-Circulation-1175-1199.pdf#page=2"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "c5_002",
+   "a": "circ",
+   "b": "opencl",
+   "sources": [
+    "https://openlab.citytech.cuny.edu/gotesman-bio1201-spring2019/files/2018/08/Week9-Circulation-1175-1199.pdf#page=2"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "c5_003",
+   "a": "circ",
+   "b": "closedcl",
+   "sources": [
+    "https://openlab.citytech.cuny.edu/gotesman-bio1201-spring2019/files/2018/08/Week9-Circulation-1175-1199.pdf#page=2"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "c5_005",
+   "a": "closedcl",
+   "b": "doublecl",
+   "sources": [
+    "https://my.uopeople.edu/pluginfile.php/57436/mod_book/chapter/39155/BIOL1301-biology-9.85-ch39-47.pdf#page=37"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "c5_007",
+   "a": "doublecl",
+   "b": "amphcirc",
+   "sources": [
+    "https://my.uopeople.edu/pluginfile.php/57436/mod_book/chapter/39155/BIOL1301-biology-9.85-ch39-47.pdf#page=37"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "c5_008",
+   "a": "doublecl",
+   "b": "reptcirc",
+   "sources": [
+    "https://deepblue.lib.umich.edu/bitstream/2027.42/143442/1/HarrisE.pdf#page=153",
+    "https://my.uopeople.edu/pluginfile.php/57436/mod_book/chapter/39155/BIOL1301-biology-9.85-ch39-47.pdf#page=37"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "c5_009",
+   "a": "doublecl",
+   "b": "mammcirc",
+   "sources": [
+    "https://my.uopeople.edu/pluginfile.php/57436/mod_book/chapter/39155/BIOL1301-biology-9.85-ch39-47.pdf#page=37"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "c5_046",
+   "a": "hearttarget",
+   "b": "heart5",
+   "sources": [
+    "https://sdmiramar.edu/sites/default/files/2025-03/Physiol%20Text%20Ch%2015%20Heart.pdf#page=16"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "c5_059",
+   "a": "epi",
+   "b": "heart5",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/sites/books/NBK482160/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "c5_078",
+   "a": "arteriole5",
+   "b": "resist5",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8576366/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "c5_079",
+   "a": "cap5",
+   "b": "velocity5",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5073467/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "c5_080",
+   "a": "vasodilation",
+   "b": "arteriole5",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/30454590/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "c5_081",
+   "a": "vasoconstriction",
+   "b": "arteriole5",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8744717/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "c5_084",
+   "a": "marrow",
+   "b": "erypo5",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK608248/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "c5_087",
+   "a": "lung5",
+   "b": "hb5",
+   "sources": [
+    "https://histology.oit.duke.edu/MBS/Videos/Phys/Phys%205.5%20Resp%20O2%20Transport/Phys%205.5%20Resp%20O2%20Transport.pdf#page=7"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "c5_088",
+   "a": "hb5",
+   "b": "tissues5",
+   "sources": [
+    "https://histology.oit.duke.edu/MBS/Videos/Phys/Phys%205.5%20Resp%20O2%20Transport/Phys%205.5%20Resp%20O2%20Transport.pdf#page=7"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "c5_089",
+   "a": "anemia5",
+   "b": "hb5",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7178863/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "c5_091",
+   "a": "thal5",
+   "b": "hb5",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/sites/books/NBK531481/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PARTIAL"
+  },
+  {
+   "id": "c5_092",
+   "a": "typea5",
+   "b": "aggl5",
+   "sources": [
+    "https://www.rosalindfranklin.edu/research/clinical-immunology-lab/diagnostic-tests/lab-detail/abo-group-type/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "c5_093",
+   "a": "typeb5",
+   "b": "aggl5",
+   "sources": [
+    "https://www.rosalindfranklin.edu/research/clinical-immunology-lab/diagnostic-tests/lab-detail/abo-group-type/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "c5_094",
+   "a": "typeab5",
+   "b": "aggl5",
+   "sources": [
+    "https://www.rosalindfranklin.edu/research/clinical-immunology-lab/diagnostic-tests/lab-detail/abo-group-type/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "c5_098",
+   "a": "platelet5",
+   "b": "plug5",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/sites/books/NBK545263/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "c5_114",
+   "a": "sa5",
+   "b": "hr5",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK459238/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "c5_122",
+   "a": "lowperf",
+   "b": "raas",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK470410/?report=reader"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "c5_124",
+   "a": "ra5",
+   "b": "anp",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK562257/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "c5_128",
+   "a": "athero5",
+   "b": "corart5",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/1182980/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PARTIAL"
+  },
+  {
+   "id": "c5_129",
+   "a": "athero5",
+   "b": "mi5",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/1182980/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_001",
+   "a": "animal6",
+   "b": "diffskin6",
+   "sources": [
+    "https://s3.lite.msu.edu/res/msu/botonl/b_online/library/onlinebio/BioBookRESPSYS.html"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PARTIAL"
+  },
+  {
+   "id": "r6_002",
+   "a": "animal6",
+   "b": "worm6",
+   "sources": [
+    "https://s3.lite.msu.edu/res/msu/botonl/b_online/library/onlinebio/BioBookRESPSYS.html"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_003",
+   "a": "animal6",
+   "b": "gill6",
+   "sources": [
+    "https://employees.csbsju.edu/mreagan/bio221%20lectures/respiration.htm"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_004",
+   "a": "animal6",
+   "b": "insect6",
+   "sources": [
+    "https://employees.csbsju.edu/mreagan/bio221%20lectures/respiration.htm"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_005",
+   "a": "animal6",
+   "b": "frog6",
+   "sources": [
+    "https://web.as.uky.edu/biology/faculty/cooper/Bio350-Spring2026/Bio350-respiration2026.pdf#page=40"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_007",
+   "a": "animal6",
+   "b": "mamm6",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/1144942/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_008",
+   "a": "animal6",
+   "b": "book6",
+   "sources": [
+    "https://repository.si.edu/server/api/core/bitstreams/e630ecef-bbc8-4a92-a3f6-9edae086ce2f/content#page=1"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_009",
+   "a": "gill6",
+   "b": "counterg6",
+   "sources": [
+    "https://employees.csbsju.edu/mreagan/bio221%20lectures/respiration.htm"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_010",
+   "a": "insect6",
+   "b": "spiracle6",
+   "sources": [
+    "https://employees.csbsju.edu/mreagan/bio221%20lectures/respiration.htm"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_011",
+   "a": "spiracle6",
+   "b": "tracheole6",
+   "sources": [
+    "https://employees.csbsju.edu/mreagan/bio221%20lectures/respiration.htm"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PARTIAL"
+  },
+  {
+   "id": "r6_014",
+   "a": "nasal6",
+   "b": "phary6",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5334318/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_015",
+   "a": "phary6",
+   "b": "lary6",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5334318/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_016",
+   "a": "lary6",
+   "b": "trach6",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5334318/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_017",
+   "a": "trach6",
+   "b": "bronch6",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5334318/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_018",
+   "a": "bronch6",
+   "b": "bronchio6",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5334318/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_019",
+   "a": "bronchio6",
+   "b": "alve6",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5334318/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_020",
+   "a": "nose",
+   "b": "nasal6",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7151940/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PARTIAL"
+  },
+  {
+   "id": "r6_022",
+   "a": "trach6",
+   "b": "cilia6",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/mid/NIHMS699872/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_023",
+   "a": "lung6",
+   "b": "pleura6",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK441866/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PARTIAL"
+  },
+  {
+   "id": "r6_024",
+   "a": "lung6",
+   "b": "alve6",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK557542/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_025",
+   "a": "typeone6",
+   "b": "mem6",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7152382/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_026",
+   "a": "typetwo6",
+   "b": "surf6",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/sites/books/NBK557542/?report=reader"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_027",
+   "a": "surf6",
+   "b": "alve6",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/10445627/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_028",
+   "a": "alve6",
+   "b": "mem6",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7121399/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_029",
+   "a": "mem6",
+   "b": "lung5",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7152382/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_030",
+   "a": "macro6",
+   "b": "alve6",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK218161/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_035",
+   "a": "intic6",
+   "b": "forced6",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3297359/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_037",
+   "a": "inhale6",
+   "b": "ppl6",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11635213/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_047",
+   "a": "tv6",
+   "b": "minute6",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK482502/?report=printable"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_048",
+   "a": "rate6",
+   "b": "minute6",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK482502/?report=printable"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_054",
+   "a": "partial6",
+   "b": "external6",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7121399/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_055",
+   "a": "partial6",
+   "b": "internal6",
+   "sources": [
+    "https://case.web.baylor.edu/sites/g/files/ecbvkj1551/files/2025-01/BIO%203322%20Week%2011%20Resource.pdf#page=5"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_074",
+   "a": "carotid6",
+   "b": "periph6",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11955874/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_075",
+   "a": "aorticbody6",
+   "b": "periph6",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11955874/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_076",
+   "a": "pons",
+   "b": "medulla",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/mesh/68012125"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_079",
+   "a": "dia6",
+   "b": "vent6",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/8519384/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_081",
+   "a": "hypervent6",
+   "b": "alkalosis",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/1925234/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_082",
+   "a": "hypovent6",
+   "b": "acidosis",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/1925234/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_083",
+   "a": "co26",
+   "b": "buffer",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK482456/?report=printable"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_085",
+   "a": "asthma6",
+   "b": "bronchio6",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK542183/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_086",
+   "a": "emphy6",
+   "b": "alve6",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7123599/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_087",
+   "a": "co6gas",
+   "b": "hb5",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK153687/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_088",
+   "a": "alt6",
+   "b": "hypox6",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9325098/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_089",
+   "a": "hypox6",
+   "b": "epo",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/2253723/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PARTIAL"
+  },
+  {
+   "id": "r6_090",
+   "a": "exercise6",
+   "b": "vent6",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1192697/?page=0"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_091",
+   "a": "exercise6",
+   "b": "co5",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/6639238/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_092",
+   "a": "pneumo6",
+   "b": "ppl6",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK538183/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "r6_093",
+   "a": "epi",
+   "b": "bronchio6",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/sites/books/NBK482160/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "dg7_090",
+   "a": "ileum7",
+   "b": "b12abs7",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK546655/?report=printable"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "dg7_093",
+   "a": "smallint7",
+   "b": "waterabs7",
+   "sources": [
+    "https://vivo.colostate.edu/hbooks/pathphys/digestion/smallgut/absorb_water.html",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7152060/pdf/#page=14"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "dg7_113",
+   "a": "lacteal7",
+   "b": "thoracic7",
+   "sources": [
+    "https://ufdcimages.uflib.ufl.edu/UF/E0/05/75/24/00001/Carvajal_J.pdf#page=14",
+    "https://mubert.marshall.edu/bert/syllabi/126920240116926314059225.pdf#page=33"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "dg7_114",
+   "a": "thoracic7",
+   "b": "venangle7",
+   "sources": [
+    "https://mubert.marshall.edu/bert/syllabi/126920240116926314059225.pdf#page=33"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "dg7_118",
+   "a": "mono7",
+   "b": "cellresp7",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK507807/?report=classic"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "dg7_119",
+   "a": "internal6",
+   "b": "cellresp7",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK507807/?report=classic",
+    "https://histology.oit.duke.edu/MBS/Videos/Phys/Phys%205.5%20Resp%20O2%20Transport/Phys%205.5%20Resp%20O2%20Transport.pdf#page=7"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PARTIAL"
+  },
+  {
+   "id": "dg7_120",
+   "a": "aa7",
+   "b": "aaN7",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK556047/?report=reader"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PARTIAL"
+  },
+  {
+   "id": "dg7_121",
+   "a": "aaN7",
+   "b": "ureacycle",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK556047/?report=reader"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "dg7_122",
+   "a": "lactase7",
+   "b": "lactint7",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/mesh/D007787"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "dg7_123",
+   "a": "les7",
+   "b": "gerd7",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK260641/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "dg7_124",
+   "a": "stomach7n",
+   "b": "ulcer7",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/38767885/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "dg7_125",
+   "a": "stone7",
+   "b": "bileduct7",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK424898/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "dg7_126",
+   "a": "diarrhea7",
+   "b": "water",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7811793/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "dg7_127",
+   "a": "constip7",
+   "b": "defec7",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK594994/?report=printable"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_001",
+   "a": "cap5",
+   "b": "interfluid8",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK607448/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PARTIAL"
+  },
+  {
+   "id": "i8_002",
+   "a": "interfluid8",
+   "b": "lymphcap8",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11072415/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_003",
+   "a": "lymphcap8",
+   "b": "lymphfluid8",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK607448/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PARTIAL"
+  },
+  {
+   "id": "i8_004",
+   "a": "lymphcap8",
+   "b": "lymphv8",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11072415/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_005",
+   "a": "lymphvalve8",
+   "b": "lymphv8",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11072415/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_007",
+   "a": "lymphv8",
+   "b": "afferently8",
+   "sources": [
+    "https://ncbi.nlm.nih.gov/books/NBK557717/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_008",
+   "a": "afferently8",
+   "b": "lymphnode8",
+   "sources": [
+    "https://ncbi.nlm.nih.gov/books/NBK557717/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_009",
+   "a": "lymphnode8",
+   "b": "efferently8",
+   "sources": [
+    "https://ncbi.nlm.nih.gov/books/NBK557717/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_010",
+   "a": "efferently8",
+   "b": "thoracic7",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK513227/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_011",
+   "a": "efferently8",
+   "b": "rightduct8",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK513227/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_015",
+   "a": "lacteal7",
+   "b": "chyle8",
+   "sources": [
+    "https://ufdcimages.uflib.ufl.edu/UF/E0/05/75/24/00001/Carvajal_J.pdf#page=14"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_016",
+   "a": "chyle8",
+   "b": "thoracic7",
+   "sources": [
+    "https://ufdcimages.uflib.ufl.edu/UF/E0/05/75/24/00001/Carvajal_J.pdf#page=14"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_017",
+   "a": "lymphedema8",
+   "b": "edema5",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK557833/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_018",
+   "a": "marrow",
+   "b": "bcell8",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/sites/books/NBK27123/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_019",
+   "a": "marrow",
+   "b": "thymus",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/sites/books/NBK27123/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PARTIAL"
+  },
+  {
+   "id": "i8_020",
+   "a": "thymus",
+   "b": "tcell8",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK27123/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_021",
+   "a": "lymphnode8",
+   "b": "lymphcortex8",
+   "sources": [
+    "https://opentextbooks.library.arizona.edu/app/uploads/sites/272/2023/10/Lymph-Node-Cytology-slides.pdf#page=3"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_022",
+   "a": "lymphcortex8",
+   "b": "bcell8",
+   "sources": [
+    "https://opentextbooks.library.arizona.edu/app/uploads/sites/272/2023/10/Lymph-Node-Cytology-slides.pdf#page=3"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_023",
+   "a": "paracortex8",
+   "b": "tcell8",
+   "sources": [
+    "https://opentextbooks.library.arizona.edu/app/uploads/sites/272/2023/10/Lymph-Node-Cytology-slides.pdf#page=3"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_024",
+   "a": "lymphmed8",
+   "b": "plasmacell8",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1783683/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_026",
+   "a": "spleen8",
+   "b": "whitepulp8",
+   "sources": [
+    "https://cwoer.ccbcmd.edu/science/microbiology/lecture/unit6/intro/gensteps/spleen.html"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_029",
+   "a": "malt8",
+   "b": "peyer8",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3595421/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_030",
+   "a": "ileum7",
+   "b": "peyer8",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1433385/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_032",
+   "a": "mucosa8",
+   "b": "firstline8",
+   "sources": [
+    "https://www.cfsph.iastate.edu/Assets/SamplePIslides.pdf#page=7"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_033",
+   "a": "saliva7",
+   "b": "lysozyme8",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2832725/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_034",
+   "a": "lysozyme8",
+   "b": "firstline8",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3344215/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PARTIAL"
+  },
+  {
+   "id": "i8_035",
+   "a": "hcl7",
+   "b": "firstline8",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2832725/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_036",
+   "a": "cilia6",
+   "b": "firstline8",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/mid/NIHMS699872/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_037",
+   "a": "microbiota7",
+   "b": "firstline8",
+   "sources": [
+    "https://lpi.oregonstate.edu/mic/health-disease/gut-health"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_038",
+   "a": "pathogen8",
+   "b": "pamp8",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/27888386/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_039",
+   "a": "pamp8",
+   "b": "prr8",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/27888386/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_040",
+   "a": "prr8",
+   "b": "innateroot8",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/27888386/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_042",
+   "a": "mono5",
+   "b": "macrophage8",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3425885/pdf/#page=5"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_046",
+   "a": "phagosome8",
+   "b": "phagolysosome8",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/15894272/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_047",
+   "a": "lysosome8",
+   "b": "phagolysosome8",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/15894272/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_048",
+   "a": "nk8",
+   "b": "perforin8",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/12752668/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8054151/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_049",
+   "a": "nk8",
+   "b": "granzyme8",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/12752668/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8054151/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_052",
+   "a": "mast8",
+   "b": "histamine8",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/2581384/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_053",
+   "a": "baso5",
+   "b": "histamine8",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/2581384/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_055",
+   "a": "histamine8",
+   "b": "permeab8",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/pmid/26158531/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_056",
+   "a": "permeab8",
+   "b": "interfluid8",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/pmid/26158531/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PARTIAL"
+  },
+  {
+   "id": "i8_057",
+   "a": "macrophage8",
+   "b": "cytokine8",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13482560/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_058",
+   "a": "cytokine8",
+   "b": "inflamroot8",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13482560/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PARTIAL"
+  },
+  {
+   "id": "i8_059",
+   "a": "chemokine8",
+   "b": "chemotaxis8",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8732951/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_060",
+   "a": "extravas8",
+   "b": "chemotaxis8",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8732951/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PARTIAL",
+   "note": "Order after extravasation requires additional passage."
+  },
+  {
+   "id": "i8_061",
+   "a": "chemotaxis8",
+   "b": "neut5",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8732951/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PARTIAL"
+  },
+  {
+   "id": "i8_062",
+   "a": "infected8",
+   "b": "interferon8",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13740692/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_066",
+   "a": "c3b8",
+   "b": "opsonin8",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK544229/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_068",
+   "a": "c5a8",
+   "b": "chemotaxis8",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK544229/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_081",
+   "a": "tcell8",
+   "b": "helper8",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/sites/books/NBK559279/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_082",
+   "a": "tcell8",
+   "b": "cytotoxic8",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/sites/books/NBK559279/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_083",
+   "a": "tcell8",
+   "b": "memoryt8",
+   "sources": [
+    "https://www.chop.edu/centers-programs/vaccine-education-center/human-immune-system/parts-immune-system"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_087",
+   "a": "treg8",
+   "b": "helper8",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/20807589/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PARTIAL"
+  },
+  {
+   "id": "i8_088",
+   "a": "antigen8",
+   "b": "bcr8",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_089",
+   "a": "bcr8",
+   "b": "clonal8",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_090",
+   "a": "bcell8",
+   "b": "clonal8",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_091",
+   "a": "clonal8",
+   "b": "expand8",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_092",
+   "a": "expand8",
+   "b": "plasmacell8",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PARTIAL"
+  },
+  {
+   "id": "i8_093",
+   "a": "expand8",
+   "b": "memoryb8",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PARTIAL"
+  },
+  {
+   "id": "i8_098",
+   "a": "igg8",
+   "b": "opsonin8",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/sites/books/NBK27171/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_101",
+   "a": "iga8",
+   "b": "mucosa8",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/42357604",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3595421/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PARTIAL"
+  },
+  {
+   "id": "i8_102",
+   "a": "igd8",
+   "b": "bcr8",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/1915550/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_103",
+   "a": "primaryresp8",
+   "b": "memoryb8",
+   "sources": [
+    "https://www.chop.edu/centers-programs/vaccine-education-center/human-immune-system/parts-immune-system"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_104",
+   "a": "primaryresp8",
+   "b": "memoryt8",
+   "sources": [
+    "https://www.chop.edu/centers-programs/vaccine-education-center/human-immune-system/parts-immune-system"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_105",
+   "a": "memoryb8",
+   "b": "secondaryresp8",
+   "sources": [
+    "https://www.chop.edu/centers-programs/vaccine-education-center/human-immune-system/parts-immune-system"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_106",
+   "a": "memoryt8",
+   "b": "secondaryresp8",
+   "sources": [
+    "https://www.chop.edu/centers-programs/vaccine-education-center/human-immune-system/parts-immune-system"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_107",
+   "a": "igg8",
+   "b": "maternal8",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/42357604"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_108",
+   "a": "iga8",
+   "b": "maternal8",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7676686/pdf/#page=4",
+    "https://pubmed.ncbi.nlm.nih.gov/42357604"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_110",
+   "a": "active8",
+   "b": "memoryroot8",
+   "sources": [
+    "https://www.chop.edu/centers-programs/vaccine-education-center/human-immune-system/parts-immune-system"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_111",
+   "a": "maternal8",
+   "b": "passive8",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/42357604"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_112",
+   "a": "immunoglob8",
+   "b": "passive8",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK613063/?report=reader"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_113",
+   "a": "boost8",
+   "b": "secondaryresp8",
+   "sources": [
+    "https://www.chop.edu/centers-programs/vaccine-education-center/human-immune-system/parts-immune-system"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_114",
+   "a": "allergen8",
+   "b": "allergy8",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/pmid/36219943/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_115",
+   "a": "ige8",
+   "b": "mast8",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/pmid/36219943/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_116",
+   "a": "allergen8",
+   "b": "mast8",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/pmid/36219943/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_117",
+   "a": "histamine8",
+   "b": "allergy8",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK27112/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_118",
+   "a": "autoimmune8",
+   "b": "sle8",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/32640150/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_120",
+   "a": "hiv8",
+   "b": "helper8",
+   "sources": [
+    "https://www.hiv.uw.edu/pdf/basic-primary-care/staging-initial-evaluation-monitoring/core-concept/all#page=17"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_121",
+   "a": "hiv8",
+   "b": "aids8",
+   "sources": [
+    "https://www.hiv.uw.edu/pdf/basic-primary-care/staging-initial-evaluation-monitoring/core-concept/all#page=17"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_122",
+   "a": "aids8",
+   "b": "immunodef8",
+   "sources": [
+    "https://www.hiv.uw.edu/pdf/basic-primary-care/staging-initial-evaluation-monitoring/core-concept/all#page=17"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_123",
+   "a": "immunodef8",
+   "b": "opportun8",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK534860/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_124",
+   "a": "innateroot8",
+   "b": "adaptive8",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/10758402/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_125",
+   "a": "adaptive8",
+   "b": "humoralroot8",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7150302/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_126",
+   "a": "adaptive8",
+   "b": "cellmedroot8",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7150302/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_128",
+   "a": "peyer8",
+   "b": "iga8",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3595421/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PARTIAL"
+  },
+  {
+   "id": "i8_131",
+   "a": "pge8",
+   "b": "hypo",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK562334/?report=reader"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_132",
+   "a": "hypo",
+   "b": "fever",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK562334/?report=reader"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_133",
+   "a": "inflamroot8",
+   "b": "resolution8",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/sites/books/NBK556083/?report=reader"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_134",
+   "a": "cortisol",
+   "b": "inflamroot8",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK278995/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_135",
+   "a": "lymphocyte5",
+   "b": "bcell8",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7150302/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_136",
+   "a": "lymphocyte5",
+   "b": "tcell8",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7150302/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_137",
+   "a": "lymphocyte5",
+   "b": "nk8",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/20077390/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_138",
+   "a": "eosin5",
+   "b": "allergy8",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/11677095/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "i8_139",
+   "a": "pathogen8",
+   "b": "active8",
+   "sources": [
+    "https://www.chop.edu/centers-programs/vaccine-education-center/human-immune-system/parts-immune-system"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PARTIAL"
+  },
+  {
+   "id": "v9_13",
+   "a": "fimbria9",
+   "b": "oviduct9",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology/pages/27-2-anatomy-and-physiology-of-the-female-reproductive-system"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_14",
+   "a": "oviduct9",
+   "b": "ampulla9",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology/pages/27-2-anatomy-and-physiology-of-the-female-reproductive-system"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_15",
+   "a": "ampulla9",
+   "b": "fert9",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology/pages/27-2-anatomy-and-physiology-of-the-female-reproductive-system"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_16",
+   "a": "uterus",
+   "b": "endo9",
+   "sources": [
+    "https://ncbi.nlm.nih.gov/books/NBK554562/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_17",
+   "a": "uterus",
+   "b": "myomet9",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/mesh/68009215"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_18",
+   "a": "uterus",
+   "b": "cervix9",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/mesh?Db=mesh&Term=%22Uterus%22%5BMESH%5D"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_19",
+   "a": "cervix9",
+   "b": "vagina9",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/mesh?Db=mesh&Term=%22Uterus%22%5BMESH%5D"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_30",
+   "a": "gnrh",
+   "b": "hpg9",
+   "sources": [
+    "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/94090/pparams_1.pdf#page=21"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_36",
+   "a": "fsh",
+   "b": "follicle",
+   "sources": [
+    "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/94090/pparams_1.pdf#page=21"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_37",
+   "a": "follicle",
+   "b": "estrogen",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK537132/?report=reader"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_45",
+   "a": "folphase9",
+   "b": "ovulation9",
+   "sources": [
+    "https://assets.openstax.org/oscms-prodcms/media/documents/Instructors_Guide_to_Concepts_of_Biology_Chapters_12-21_9pZklM7.pdf#page=200"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_46",
+   "a": "ovulation9",
+   "b": "lutphase9",
+   "sources": [
+    "https://assets.openstax.org/oscms-prodcms/media/documents/Instructors_Guide_to_Concepts_of_Biology_Chapters_12-21_9pZklM7.pdf#page=200"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_47",
+   "a": "sperm9",
+   "b": "fert9",
+   "sources": [
+    "https://ncbi.nlm.nih.gov/books/NBK554562/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_49",
+   "a": "fert9",
+   "b": "zygote9",
+   "sources": [
+    "https://ncbi.nlm.nih.gov/books/NBK554562/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_50",
+   "a": "zygote9",
+   "b": "cleave9",
+   "sources": [
+    "https://www.ohsu.edu/sites/default/files/2019-02/10b.%20Stem%20Cells%20-%20PowerPoint.pdf#page=4"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_51",
+   "a": "cleave9",
+   "b": "morula9",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/mesh?term=Cleavage+Stage%2C+Ovum"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_52",
+   "a": "morula9",
+   "b": "blast9",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC516273/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_53",
+   "a": "blast9",
+   "b": "implant9",
+   "sources": [
+    "https://ncbi.nlm.nih.gov/books/NBK554562/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_54",
+   "a": "implant9",
+   "b": "endo9",
+   "sources": [
+    "https://ncbi.nlm.nih.gov/books/NBK554562/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_55",
+   "a": "blast9",
+   "b": "icm9",
+   "sources": [
+    "https://sms.tsmu.edu/ssms/cme/img/williams.pdf#page=108"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_56",
+   "a": "blast9",
+   "b": "troph9",
+   "sources": [
+    "https://sms.tsmu.edu/ssms/cme/img/williams.pdf#page=108"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_57",
+   "a": "icm9",
+   "b": "gastrula9",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK10052/",
+    "https://pubmed.ncbi.nlm.nih.gov/38509251/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_58",
+   "a": "gastrula9",
+   "b": "ectod9",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK10993/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_59",
+   "a": "gastrula9",
+   "b": "mesod9",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK10993/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_60",
+   "a": "gastrula9",
+   "b": "endod9",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK10993/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_61",
+   "a": "ectod9",
+   "b": "neurul9",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK557414/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_62",
+   "a": "ectod9",
+   "b": "brain",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK557414/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_64",
+   "a": "troph9",
+   "b": "placenta",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/sites/books/NBK538332/?report=classic"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PARTIAL"
+  },
+  {
+   "id": "v9_75",
+   "a": "suckle9",
+   "b": "hypo",
+   "sources": [
+    "https://nba.uth.tmc.edu/neuroscience/m/s4/chapter02.html"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_78",
+   "a": "colost9",
+   "b": "iga8",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/22777159/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_79",
+   "a": "skeleton9",
+   "b": "marrow",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK608248/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_80",
+   "a": "skull9",
+   "b": "brain",
+   "sources": [
+    "https://openstax.org/books/biology/pages/38-1-types-of-skeletal-systems"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_81",
+   "a": "vertebra9",
+   "b": "spinal",
+   "sources": [
+    "https://openstax.org/books/biology/pages/38-1-types-of-skeletal-systems"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_82",
+   "a": "rib9",
+   "b": "lung6",
+   "sources": [
+    "https://openstax.org/books/biology/pages/38-1-types-of-skeletal-systems"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_84",
+   "a": "osteo9",
+   "b": "compact9",
+   "sources": [
+    "https://ncbi.nlm.nih.gov/mesh/68010006"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_85",
+   "a": "tendon9",
+   "b": "skeleton9",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK525770/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PARTIAL"
+  },
+  {
+   "id": "v9_86",
+   "a": "ligament9",
+   "b": "synjoint9",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK525790/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PARTIAL"
+  },
+  {
+   "id": "v9_88",
+   "a": "cardm9",
+   "b": "heart5",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/sites/books/NBK572070/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PARTIAL"
+  },
+  {
+   "id": "v9_89",
+   "a": "smoothm9",
+   "b": "myomet9",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/mesh/68009215"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PARTIAL"
+  },
+  {
+   "id": "v9_90",
+   "a": "skelem9",
+   "b": "fascicle9",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK537139/?report=printable"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_93",
+   "a": "myofibril9",
+   "b": "sarcomere9",
+   "sources": [
+    "https://accesscms.asc.edu/AventaCourses/access_courses/anatomy_ua_v17/09_unit/09-02/09-02_learn.htm"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_94",
+   "a": "sarcomere9",
+   "b": "actin9",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK537139/?report=printable"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_95",
+   "a": "sarcomere9",
+   "b": "myosin9",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK537139/?report=printable"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_108",
+   "a": "biceps9",
+   "b": "flexion9",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/sites/books/NBK519538/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_109",
+   "a": "triceps9",
+   "b": "extension9",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK536996/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_110",
+   "a": "energy9",
+   "b": "atp9",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK507807/?report=classic"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PARTIAL",
+   "note": "ATP resynthesis systems beyond oxidative metabolism require separate review."
+  },
+  {
+   "id": "v9_111",
+   "a": "cellresp7",
+   "b": "energy9",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK507807/?report=classic"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_112",
+   "a": "exercise9",
+   "b": "heart5",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/6639238/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_113",
+   "a": "exercise9",
+   "b": "lung6",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1192697/?page=0"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_114",
+   "a": "exercise9",
+   "b": "thermo",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK232852/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PARTIAL"
+  },
+  {
+   "id": "v9_115",
+   "a": "igg8",
+   "b": "maternal9",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/42357604"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_116",
+   "a": "iga8",
+   "b": "maternal9",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7676686/pdf/#page=4",
+    "https://pubmed.ncbi.nlm.nih.gov/42357604"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_118",
+   "a": "calcitriol",
+   "b": "calcbone9",
+   "sources": [
+    "https://ncbi.nlm.nih.gov/sites/books/NBK56061/?report=classic"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PARTIAL"
+  },
+  {
+   "id": "v9_123",
+   "a": "behav9",
+   "b": "innbeh9",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/40169295/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PARTIAL"
+  },
+  {
+   "id": "v9_124",
+   "a": "behav9",
+   "b": "learn9",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/40169295/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PARTIAL"
+  },
+  {
+   "id": "v9_125",
+   "a": "innbeh9",
+   "b": "taxis9",
+   "sources": [
+    "https://sites.highlands.edu/faculty-jchristi/wp-content/uploads/sites/68/2017/11/AnimalBehavior.pdf#page=3"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_126",
+   "a": "innbeh9",
+   "b": "kinesis9",
+   "sources": [
+    "https://media.pluto.psy.uconn.edu/Innate%20Behavior%20Patterns%2C%20Habituation%2C%20and%20Basic%20Classical%20Conditioning%20Terms.html"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_127",
+   "a": "learn9",
+   "b": "habituation9",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK20011/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_128",
+   "a": "learn9",
+   "b": "classical9",
+   "sources": [
+    "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/a7d978ec1b58fd1b1f52a442d807c40b_MIT9_00SCF11_lec09_learning.pdf#page=8"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "KEYPOINT_SCREEN"
+  },
+  {
+   "id": "v9_130",
+   "a": "cleave9",
+   "b": "blastula9",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK9992/"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PARTIAL"
+  },
+  {
+   "id": "v9_131",
+   "a": "gastrula9",
+   "b": "organogen9",
+   "sources": [
+    "https://ncbi.nlm.nih.gov/books/NBK554394/?report=printable"
+   ],
+   "final": "PENDING",
+   "diagnostic": "DETAIL_ENDPOINTS_ONLY",
+   "review": "PARTIAL"
+  }
+ ],
+ "method": "2026-12-17 ICT. Overlay to Batch43. URLs identify indexed excerpts or abstracts reviewed, not a full text audit. Use link ID to locate exact assertion in the tested dataset. Source mapping concerns key points, not every clause. KEYPOINT_SCREEN records topic-level support only. PARTIAL retains unresolved subclaims. Queue final status always pending. Technical detail checks are not arrow or academic certification. Exam justification covers the five choices as a set, zero-based keys. Scope is editorial. No full curriculum or real-device certification.",
+ "curriculum": [
+  "https://proj14.ipst.ac.th/m4-6-biology/m5-bio-book4/",
+  "https://proj14.ipst.ac.th/m4-6-biology/m6-bio-book5/",
+  "https://assets-r2.mytcas.com/blueprint/a-level-66-bio/index.html"
+ ],
+ "bug_log": {
+  "RC32-020": "Fixed and checked",
+  "RC32-021": "Open. Overview s37/s41. Proposed local diff only, no CI or runtime change."
+ },
+ "totals": {
+  "exam_verified_scoped": 180,
+  "simulation_retained": 12,
+  "connections_verified_scoped": 59,
+  "connections_pending": 55,
+  "queue_prior": 122,
+  "queue_new_screen": 209,
+  "queue_new_partial": 35,
+  "queue_final_pending": 366
+ },
+ "limitations": [
+  "Local Chromium executable missing. CI Linux Chromium only.",
+  "PDF sampled printed pp117–119 only for digestive cross-check. IPST 13–22 and myTCAS section 3 topic mapping, no TCAS70 question guarantees.",
+  "Overview s37/s41 local candidate excluded. No change to app or production."
+ ]
+}
