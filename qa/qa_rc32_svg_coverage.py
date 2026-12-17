@@ -42,7 +42,35 @@ with sync_playwright() as pw:
       }
       return Object.values(rows).map(r=>({...r,disposition:r.seen.length?'RENDERED_DIAGNOSTIC_ONLY':r.bothAnchors.length?'COLOCATED_NOT_RENDERED':'NO_SHARED_ANCHOR_IN_SWEEP',academic:'PENDING'}));
     }""",ids)
+    # Collect actual selectable routes only. Never inject an SVG path.
+    for row in rows:
+        if row['id'] not in ('l12','s37','s40','s41','dg7_101'):continue
+        for x in row['seen']:
+            eid=row['id']
+            found=page.evaluate("""([id,v,d])=>{
+                changeView(v);
+                for(const node of [E[id].a,E[id].b]){
+                    select(node,v);
+                    const p=document.querySelector('#edges [data-edge="'+id+'"] .edgevisible');
+                    if(p && p.getAttribute('d')===d)return true;
+                }
+                return false;
+            }""",[eid,x['view'],x['path']])
+            if found:
+                x['capture']='preview_b43_'+eid+'_'+x['view']+'.png'
+                page.locator('#atlas').screenshot(path=str(R/'qa'/x['capture']))
+    import csv
+    with (R/'audit/rc32/PENDING_CONNECTION_QUEUE.csv').open(encoding='utf-8-sig') as f:
+        queue=[[r['connection_id'],r['source_id'],r['target_id']] for r in csv.DictReader(f)]
+    details=page.evaluate("""queue=>queue.map(([id,a,b])=>{
+        showEdge(id);
+        const el=document.querySelector('.edgebox');
+        const displayed=[...el.querySelectorAll('[data-organ]')].map(x=>x.dataset.organ);
+        return {id,a,b,ok:el.querySelector('h3')?.textContent===E[id].label && E[id].a===a && E[id].b===b && displayed.join('|')===a+'|'+b};
+    })""",queue)
+    (R/'qa/RC32_QUEUE_RESULTS.json').write_text(json.dumps(details,indent=2))
     browser.close()
+    assert len(details)==len({r['id'] for r in details})==366 and all(r['ok'] for r in details)
 counts={k:sum(r['disposition']==k for r in rows) for k in ['RENDERED_DIAGNOSTIC_ONLY','COLOCATED_NOT_RENDERED','NO_SHARED_ANCHOR_IN_SWEEP']}
 bad=[r['id'] for r in rows if any(not x['styleMatch'] or not x['labelMatch'] for x in r['seen'])]
 reverse=[r['id'] for r in rows if any(x['forward']>x['reverse'] for x in r['seen'])]
