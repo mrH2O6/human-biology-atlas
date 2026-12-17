@@ -119,7 +119,7 @@ def verify(root,html,shim):
                         for n,d in enumerate(key):
                             click(f'[data-select44="{n}"][data-yes44="{int(d)^(n<flips)}"]')
                         if j==0:
-                            click('[data-lab44=exit]');click('[data-lab44=resume]')
+                            click('.head44 [data-lab44=exit]');click('[data-lab44=resume]')
                             ck(f'resume {k}',p.locator('#lab44 [aria-pressed=true]').count()==3)
                         data['tests'].append(dict(shape,width=width,expected=qid,flips=flips))
                     click('[data-lab44=submit]')
@@ -130,7 +130,7 @@ def verify(root,html,shim):
                         click(f'.run44 [data-step44="{j}"]')
                         rec=data['tests'][-5+j]
                         rec['feedback']=p.locator('.ok44').count()==3-rec['flips'] and p.locator('.no44').count()==rec['flips'] and p.locator('[data-select44]:disabled').count()==6
-                    click('[data-lab44=exit]')
+                    click('.head44 [data-lab44=exit]')
                 ck('unchanged learning state',initial==p.evaluate('JSON.stringify(Learning10.progress())'))
                 p.close()
                 dump()
