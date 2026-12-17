@@ -101,7 +101,14 @@ def check_routes(browser, html, out):
                 const r=rects[i];
                 const distinct=rects.every((b,k)=>i===k||r.x+r.width<b.x||b.x+b.width<r.x||
                     r.y+r.height<b.y||b.y+b.height<r.y);
-                return {id:ids[i],x:end.x,y:end.y,distinct,ok:
+                const pacinian=document.querySelector('[data-hit="pacinian"] text').getBBox();
+                let labelGap=Infinity;
+                for(let j=0;j<=Math.ceil(p.getTotalLength());j++){
+                    const q=p.getPointAtLength(j), b=pacinian;
+                    labelGap=Math.min(labelGap,Math.hypot(Math.max(b.x-q.x,0,q.x-b.x-b.width),
+                        Math.max(b.y-q.y,0,q.y-b.y-b.height)));
+                }
+                return {id:ids[i],x:end.x,y:end.y,distinct,labelGap,ok:labelGap>=4 &&
                     p.hasAttribute('marker-end')===(i!==0) && distinct &&
                     Math.abs(end.x-[48,84,118,150,185][i])<0.1 && Math.abs(end.y-565)<0.1 &&
                     (i<3 || p.getAttribute('d')===specs[i-3][4])};
