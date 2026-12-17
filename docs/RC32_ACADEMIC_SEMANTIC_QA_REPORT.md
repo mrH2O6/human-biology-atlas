@@ -254,3 +254,7 @@ Run 49968230967 passed all steps. Two test viewports used Linux Chromium, mouse 
 ## Batch 44 · 2026-12-17 ICT
 
 The independent review in RC32_BATCH44_REPORT.md is additive. Decisions reference RC32_BATCH44_EVIDENCE.json. The expanded practice bank remains separate. No inferred mastery or general certification from rendering or a prior verified status.
+
+## Batch 45 · 2026-12-17 ICT
+
+Read RC32_BATCH45_REPORT.md with the source, outcome, connection, node and queue ledgers. The prior 77 scoped results stand. New work supports 37 diagram-level relationships only. An organ shortcut, diagram or source key is not grounds for a full-node pass. Source links are provided for passage review and may require internet access.

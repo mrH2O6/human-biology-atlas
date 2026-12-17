@@ -17,3 +17,9 @@ Initial gate: verified main SHA and exact 114 unique Priority 2 rows; developmen
 1. Keep the 61 earlier scoped results, 16 new schematic-only decisions, 180 legacy items and 12 simulation baselines. Retain 37 open tracker rows and 366 final pending initial rows. Continue with the 14 preserved specific flags in the remaining 37, particularly endocrine sources and target specificity.
 2. Prioritize human learning outcomes M5.7, M6.7–8, M6.15–16. Verify lung data, special senses, embryo development and hormone lists against passages before closing them. Address animal comparison gaps M5.2, M5.9, M6.1 and M6.18 in a separate module.
 3. Deep-review remaining queue groups. Cross-check item difficulty on unseen applications. Finish the complete anatomical and Thai terminology reviews. Retest on physical devices before any release decision. No publication authorized.
+
+## Batch 45 handoff · 2026-12-17 ICT
+
+1. Continue from tested runtime 1d16b34 and its documentation overlay. All previous ledgers remain immutable. Use RC32_BATCH45_CONTENT_CHECKLIST.csv plus the prior paper map.
+2. Target independent observation evidence for L01, L02, L03, L04, L06, L10 and L11. Check teaching depth against unfamiliar questions. Review anatomy separately from the supplementary panel diagrams.
+3. The queue index has 74 topic groups. Check each ID against a specific passage, visual context, Thai term, tier and dependent question before final academic promotion. Preserve 14 older context flags. Recheck on physical iPadOS Safari and Windows Chrome/Edge before release. Continue on the development branch only.

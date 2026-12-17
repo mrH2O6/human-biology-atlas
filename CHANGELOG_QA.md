@@ -96,3 +96,10 @@
 - New detail-only diagrams, hormone and applied-study notes, independent complex practice. New QA module called from full exam. Checks and limits in docs/RC32_BATCH44_REPORT.md.
 - RC32-023 FIXED in test. Run 50005980556 selected both a numbered step and Next. Commit 6f56a6e isolates numbered controls. Run 50006755931 then exposed two exit controls after feedback. Commit 0bb5717 targets the header action. Run 50007162947 passed all checks with the same five web members. Both earlier failed runs excluded from delivery.
 - RC32-024 OPEN. The 40-row curriculum screen found four gaps and eleven partial teaching tasks. Uncalibrated practice and incomplete academic review remain explicit. RC32-020 through RC32-022 retained. No change to release hold.
+
+## RC3.2 Batch 45 · 2026-12-17 ICT
+
+- Added 15 guided data activities, endocrine lookup, source notes for 37 connections, additive review ledgers and offline browser tests. Existing question and node data remain byte-identical.
+- RC32-024 PARTIAL. New material is present for all 15 rows previously marked gap or partial. Seven simulated observations still need real-specimen or real-measurement checks. No automatic upgrade to complete.
+- RC32-025 FIXED. First run 50056208304 revealed a JavaScript type error entering from the organ panel and a non-unique test selector for the final menu. Pass the actual button and scope the menu test to the header. Added score summary, refined planarian schematic and replaced indirect references including e93, e63 and e27. Run 50056861163 passed. Exclude the first archive.
+- RC32-026 OPEN. Deep per-claim review remains for 366 initial rows. Topic indexing is complete. Retain original status fields and previously verified scopes.
