@@ -46,7 +46,7 @@ def verify(root,html,shim):
                 hit('#organlist [data-organ=spi6]')
                 hit('#detail [data-focus45=L02]')
                 check('from node',p.locator('#topic45').count()==1 and 'VC' in p.locator('#topic45').text_content())
-                hit('[data-lesson45=menu]')
+                hit('#unit45 .head44 [data-lesson45=menu]')
                 check('menu',p.locator('.lanes45 button').count()==15)
                 if w==1440:shot('menu')
                 for pos,key in enumerate(KEYS):
@@ -100,20 +100,20 @@ def verify(root,html,shim):
                     for j,b in enumerate(key):
                         hit(f'[data-answer45="{j}"][data-bit45="{int(b)^(j<flips)}"]')
                         if j==0 and pos==0:
-                            hit('[data-lesson45=menu]');hit('.lanes45 [data-lesson45=L01]')
+                            hit('#unit45 .head44 [data-lesson45=menu]');hit('.lanes45 [data-lesson45=L01]')
                             check('resume',p.locator('#unit45 .cho44[aria-pressed=true]').count()==1)
                     hit('#grade45')
                     score=['3.2','1.6','0','0'][flips]
                     shape['feedback']=p.locator('#unit45 .ok44').count()==3-flips and p.locator('#unit45 .no44').count()==flips and p.locator('#unit45 .cho44:disabled').count()==6 and score+' / 3.2' in p.locator('#result45').text_content()
                     log['lessons'].append(shape)
                     if pos==0:shot('feedback')
-                    hit('[data-lesson45=menu]')
+                    hit('#unit45 .head44 [data-lesson45=menu]')
                     dump()
                 check('completed',p.locator('.graded45').count()==15)
                 hit('.lanes45 [data-lesson45=L01]')
                 hit('[data-lesson45=retry]')
                 check('reset',p.locator('#grade45').is_disabled() and p.locator('.cho44[aria-pressed=true]').count()==0)
-                hit('[data-lesson45=menu]');hit('[data-lesson45=exit]')
+                hit('#unit45 .head44 [data-lesson45=menu]');hit('[data-lesson45=exit]')
                 check('draft unchanged',p.locator('[data-action10=resumeExam]').count()==1 and initial==p.evaluate('JSON.stringify(Learning10.progress())'))
                 p.close()
         finally:
