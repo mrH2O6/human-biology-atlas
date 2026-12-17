@@ -9,7 +9,7 @@ def check_routes(browser, html, out):
         ('s37', 'overview', 'sensory', 'spinal', 'M280 322 V340 Q280 350 270 350 H190 Q180 350 180 340 V323'),
         ('s41', 'overview', 'sensory', 'brain', 'M304 322 V355 Q304 369 290 369 H248 Q230 369 230 387 V406 Q230 422 214 422 H76 Q60 422 60 406 V323'),
     ]
-    errors, rows = [], []
+    errors, rows, groups = [], [], []
     for width, height, touch in [(1440, 900, False), (1024, 768, True)]:
         page = browser.new_page(viewport={'width': width, 'height': height}, has_touch=touch)
         page.on('pageerror', lambda e: errors.append(str(e)))
@@ -92,6 +92,25 @@ def check_routes(browser, html, out):
             rows.append(info)
         page.evaluate("()=>{changeView('skin');select('sensory','skin')}")
         page.locator('#atlas').screenshot(path=str(out/f'preview_b43_skin_group_{width}.png'))
+        group=page.evaluate("""specs=>{
+            const ids=['s32','s33','s34','s35','s36'];
+            const edges=ids.map(id=>document.querySelector('#edges [data-edge="'+id+'"]'));
+            const rects=edges.map(g=>g.querySelector('text').getBBox());
+            const records=edges.map((g,i)=>{
+                const p=g.querySelector('.edgevisible'), end=p.getPointAtLength(p.getTotalLength());
+                const r=rects[i];
+                const distinct=rects.every((b,k)=>i===k||r.x+r.width<b.x||b.x+b.width<r.x||
+                    r.y+r.height<b.y||b.y+b.height<r.y);
+                return {id:ids[i],x:end.x,y:end.y,distinct,ok:
+                    p.hasAttribute('marker-end')===(i!==0) && distinct &&
+                    Math.abs(end.x-[48,84,118,150,185][i])<0.1 && Math.abs(end.y-565)<0.1 &&
+                    (i<3 || p.getAttribute('d')===specs[i-3][4])};
+            });
+            return records;
+        }""",specs)
+        groups.append(dict(width=width,records=group))
+        if not all(x['ok'] for x in group):
+            errors.append('Grouped skin label or terminal collision at '+str(width))
         isolated=page.evaluate("""specs=>{
             changeView('senses');
             const other=document.querySelector('#edges [data-edge="s41"] .edgevisible');
@@ -101,7 +120,7 @@ def check_routes(browser, html, out):
         if not isolated:
             errors.append('View leak at '+str(width))
         page.close()
-    (out/'RC32_ROUTE_RESULTS.json').write_text(json.dumps(dict(rows=rows,errors=errors),indent=2))
+    (out/'RC32_ROUTE_RESULTS.json').write_text(json.dumps(dict(rows=rows,groups=groups,errors=errors),indent=2))
     failures=[(r['id'],r['width'],k) for r in rows for k,v in r['checks'].items() if not v]
     print('ROUTES',len(rows),'FAIL',failures,errors,flush=True)
     assert not failures and not errors and len(rows)==8

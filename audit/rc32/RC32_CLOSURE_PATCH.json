@@ -84,6 +84,10 @@
     [
       "<text x=\\\"250\\\" y=\\\"521\\\" font-size=\\\"12\\\" fill=\\\"#b7cad5\\\" text-anchor=\\\"middle\\\" pointer-events=\\\"none\\\">Hypodermis",
       "<text x=\\\"333\\\" y=\\\"521\\\" font-size=\\\"12\\\" fill=\\\"#b7cad5\\\" text-anchor=\\\"middle\\\" pointer-events=\\\"none\\\">Hypodermis"
+    ],
+    [
+      "function edgePath(e,a,b){const [x,y]=a,[u,v]=b;",
+      "function edgePath(e,a,b){\n  // In the combined skin view keep all five terminal positions and labels distinct.\n  if(state.view==='skin' && state.id==='sensory'){\n    if(e.id==='s32')return {d:'M105 169 L85 207 V325 Q85 346 64 346 H60 Q48 346 48 358 V565',lx:61,ly:379};\n    if(e.id==='s33')return {d:'M208 231 L230 257 V373 Q230 396 207 396 H107 Q84 396 84 419 V565',lx:160,ly:362};\n    if(e.id==='s34')return {d:'M181 486 Q118 487 118 516 V565',lx:126,ly:530};\n  }\n  const [x,y]=a,[u,v]=b;"
     ]
   ],
   "scope": [
@@ -99,10 +103,11 @@
     "RC32-019: axial illustrative cornea-to-lens optical route through pupil",
     "RC32-020: skin-only Merkel/Ruffini routes bypass Pacinian symbol",
     "RC32-021: separate the two afferent arrows below Sensory in Overview only",
-    "RC32-020/021 visual follow-up: move two skin labels and separate s41 from the motor branch"
+    "RC32-020/021 visual follow-up: move two skin labels and separate s41 from the motor branch",
+    "RC32-022: space labels and end points of s32–s34 only when Sensory is selected in the skin view"
   ],
   "runtime_dataset_unchanged": false,
   "question_bank_unchanged": true,
   "release_gate": "HOLD",
-  "latest_parent": "0ef0217b2799b02a34f1a9c03f882f2fb3552199"
+  "latest_parent": "a2736ffdfddcaa074422095550e266eaed58af01"
 }
