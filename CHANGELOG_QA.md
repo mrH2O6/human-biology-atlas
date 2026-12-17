@@ -90,3 +90,9 @@
 - RC32-021 closed. Draw s37 and s41 below the Overview tiles and separate s41 from the Motor branch. Clarify the distinction between gray grouping lines and signal arrows. Preserve the Senses route.
 - RC32-022 closed. In grouped skin selection, separate labels and terminal positions of s32–s34 from each other and s35/s36. Keep s32 dotted without an arrow. Check label clearance for all five.
 - Independent post-download checks recorded for baseline 49959252509 and candidate runs 49966448491, 49967062970, 49967733742 and 49968230967. Final artifact 17077487108. See docs/RC32_BATCH43_FOLLOWUP.json for checksums, measurements, limits and per-ID assessments. No release.
+
+## RC3.2 Batch 44 · 2026-12-17 ICT
+
+- New detail-only diagrams, hormone and applied-study notes, independent complex practice. New QA module called from full exam. Checks and limits in docs/RC32_BATCH44_REPORT.md.
+- RC32-023 FIXED in test. Run 50005980556 selected both a numbered step and Next. Commit 6f56a6e isolates numbered controls. Run 50006755931 then exposed two exit controls after feedback. Commit 0bb5717 targets the header action. Run 50007162947 passed all checks with the same five web members. Both earlier failed runs excluded from delivery.
+- RC32-024 OPEN. The 40-row curriculum screen found four gaps and eleven partial teaching tasks. Uncalibrated practice and incomplete academic review remain explicit. RC32-020 through RC32-022 retained. No change to release hold.

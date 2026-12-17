@@ -250,3 +250,7 @@ The [myTCAS Biology blueprint](https://www.mytcas.com/blueprint/a-level-66-bio/)
 ### Technical QA and remaining limits
 
 Run 49968230967 passed all steps. Two test viewports used Linux Chromium, mouse input at 1440 × 900 and emulated touch at 1024 × 768. Measured centerline gaps to the Pacinian symbol were approximately 25 and 33 SVG units. The hit-path half-width was 11 units. The overview branch separation and group label geometry were checked separately. Single-receptor s32–s34 paths were compared to the baseline and retained. Seeded answer drafts crossed the normal resume and submit path in a test storage shim. Native migration and cold offline tests ran separately. Physical iPadOS Safari and Windows Chrome/Edge remain untested. The device, completeness and independent academic gates remain open. HOLD.
+
+## Batch 44 · 2026-12-17 ICT
+
+The independent review in RC32_BATCH44_REPORT.md is additive. Decisions reference RC32_BATCH44_EVIDENCE.json. The expanded practice bank remains separate. No inferred mastery or general certification from rendering or a prior verified status.

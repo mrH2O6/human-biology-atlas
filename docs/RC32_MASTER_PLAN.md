@@ -11,3 +11,9 @@ Initial gate: verified main SHA and exact 114 unique Priority 2 rows; developmen
 1. Use the tested runtime 8d37a6ce3f3d32467a126a0f9f7ab6158acfb9e2 with the later documentation overlay. Preserve all scoped verifications and the 12 educational simulations.
 2. For the remaining 53 connections, distinguish intentional detail-only cases from missing routes. Review 30 co-located entries and 23 cross-view entries separately. Avoid artificial anatomical arrows. Retain the phase sequence treatment of n16–18.
 3. Review unresolved clauses and source locators before any final queue promotion. Keep all 366 pending. Independently review node text, exact anatomy and curriculum coverage, followed by actual iPadOS Safari and Windows browser tests. Release remains on hold.
+
+## Batch 44 handoff · 2026-12-17 ICT
+
+1. Keep the 61 earlier scoped results, 16 new schematic-only decisions, 180 legacy items and 12 simulation baselines. Retain 37 open tracker rows and 366 final pending initial rows. Continue with the 14 preserved specific flags in the remaining 37, particularly endocrine sources and target specificity.
+2. Prioritize human learning outcomes M5.7, M6.7–8, M6.15–16. Verify lung data, special senses, embryo development and hormone lists against passages before closing them. Address animal comparison gaps M5.2, M5.9, M6.1 and M6.18 in a separate module.
+3. Deep-review remaining queue groups. Cross-check item difficulty on unseen applications. Finish the complete anatomical and Thai terminology reviews. Retest on physical devices before any release decision. No publication authorized.
