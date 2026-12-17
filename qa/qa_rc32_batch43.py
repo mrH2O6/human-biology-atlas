@@ -7,7 +7,7 @@ def check_routes(browser, html, out):
         ('s35', 'skin', 'merkel', 'sensory', 'M308 196 L285 225 V505 Q285 540 250 540 H150 V565'),
         ('s36', 'skin', 'ruffini', 'sensory', 'M340 369 L380 395 V510 Q380 548 345 548 H185 V565'),
         ('s37', 'overview', 'sensory', 'spinal', 'M280 322 V340 Q280 350 270 350 H190 Q180 350 180 340 V323'),
-        ('s41', 'overview', 'sensory', 'brain', 'M316 322 V355 Q316 369 302 369 H248 Q230 369 230 387 V406 Q230 422 214 422 H76 Q60 422 60 406 V323'),
+        ('s41', 'overview', 'sensory', 'brain', 'M304 322 V355 Q304 369 290 369 H248 Q230 369 230 387 V406 Q230 422 214 422 H76 Q60 422 60 406 V323'),
     ]
     errors, rows = [], []
     for width, height, touch in [(1440, 900, False), (1024, 768, True)]:
@@ -40,13 +40,19 @@ def check_routes(browser, html, out):
                     ? [...atlas.querySelectorAll('[data-hit="pacinian"] ellipse,[data-hit="pacinian"] path:not(.leader)')]
                     : [...atlas.querySelectorAll('[data-hit] text')];
                 const boxes=obstacles.map(box), label=box(g.querySelector('text'));
-                let gap=Infinity;
+                const textBoxes=[label];
+                if(skin) textBoxes.push(box([...atlas.querySelectorAll('#drawing text')].find(x=>x.textContent==='Hypodermis')));
+                const distance=(q,r)=>Math.hypot(Math.max(r.left-q.x,0,q.x-r.right),Math.max(r.top-q.y,0,q.y-r.bottom));
+                const motor=skin?null:shape('somatic');
+                let gap=Infinity, textGap=Infinity, motorGap=Infinity;
                 // Half-unit steps. The half-stroke correction covers the transparent hit area.
                 const steps=Math.ceil(2*length);
                 for(let i=0;i<=steps;i++){
                     const q=at(i*length/steps);
-                    for(const r of boxes)gap=Math.min(gap,Math.hypot(
-                        Math.max(r.left-q.x,0,q.x-r.right), Math.max(r.top-q.y,0,q.y-r.bottom)));
+                    for(const r of boxes)gap=Math.min(gap,distance(q,r));
+                    for(const r of textBoxes)textGap=Math.min(textGap,distance(q,r));
+                    if(motor)motorGap=Math.min(motorGap,distance(q,{left:(motor.left+motor.right)/2,
+                        right:motor.right,top:350,bottom:motor.top}));
                 }
                 const click=screen(at(length*.5));
                 const checks={
@@ -62,13 +68,15 @@ def check_routes(browser, html, out):
                     avoids:skin ? boxes.length>=4 && gap-Number(hit.getAttribute('stroke-width'))/2>10 :
                          boxes.length>=10 && gap>10,
                     clearLabel:boxes.every(r=>r.right<label.left||r.left>label.right||r.bottom<label.top||r.top>label.bottom),
+                    skinLabelClear:!skin||textGap>=4, motorGap:motorGap>=10,
                     semantic:g.dataset.semantic===(skin?'TRANSDUCTION':'NEURAL'),
                     midpoint:document.elementFromPoint(click.x,click.y)?.closest('[data-edge]')===g
                 };
-                return {id,view,checks,gap,terminal,click:[click.x,click.y]};
+                return {id,view,checks,gap,textGap,motorGap:skin?null:motorGap,terminal,click:[click.x,click.y]};
             }""", [eid, view, source, target, expected])
             info.update(width=width,height=height,touch=touch)
             if touch:
+                page.locator('#atlas').screenshot(path=str(out/f'preview_b43_{eid}_before_tap.png'))
                 page.touchscreen.tap(*info['click'])
             else:
                 page.mouse.click(*info['click'])
@@ -82,6 +90,8 @@ def check_routes(browser, html, out):
                 return off&&find()?.getAttribute('d')===want;
             }""",[eid,expected])
             rows.append(info)
+        page.evaluate("()=>{changeView('skin');select('sensory','skin')}")
+        page.locator('#atlas').screenshot(path=str(out/f'preview_b43_skin_group_{width}.png'))
         isolated=page.evaluate("""specs=>{
             changeView('senses');
             const other=document.querySelector('#edges [data-edge="s41"] .edgevisible');

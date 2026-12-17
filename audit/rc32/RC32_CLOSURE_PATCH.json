@@ -72,6 +72,18 @@
     [
       "note('เส้นแบ่งหมวดหมู่ ไม่ใช่ทิศทางกระแสประสาท',640)",
       "note('เส้นสีเทาแบ่งหมวดหมู่ · ลูกศรสรุปทิศทางสัญญาณ',640)"
+    ],
+    [
+      "M316 322 V355 Q316 369 302 369 H248",
+      "M304 322 V355 Q304 369 290 369 H248"
+    ],
+    [
+      "540 H150 V565',lx:250,ly:395",
+      "540 H150 V565',lx:294,ly:439"
+    ],
+    [
+      "<text x=\\\"250\\\" y=\\\"521\\\" font-size=\\\"12\\\" fill=\\\"#b7cad5\\\" text-anchor=\\\"middle\\\" pointer-events=\\\"none\\\">Hypodermis",
+      "<text x=\\\"333\\\" y=\\\"521\\\" font-size=\\\"12\\\" fill=\\\"#b7cad5\\\" text-anchor=\\\"middle\\\" pointer-events=\\\"none\\\">Hypodermis"
     ]
   ],
   "scope": [
@@ -86,10 +98,11 @@
     "RC32-018: explicitly mark the axon initial segment before first myelin sheath",
     "RC32-019: axial illustrative cornea-to-lens optical route through pupil",
     "RC32-020: skin-only Merkel/Ruffini routes bypass Pacinian symbol",
-    "RC32-021: separate the two afferent arrows below Sensory in Overview only"
+    "RC32-021: separate the two afferent arrows below Sensory in Overview only",
+    "RC32-020/021 visual follow-up: move two skin labels and separate s41 from the motor branch"
   ],
   "runtime_dataset_unchanged": false,
   "question_bank_unchanged": true,
   "release_gate": "HOLD",
-  "latest_parent": "cb1306fa2d37195da9f4843fa425c4bc56e8e441"
+  "latest_parent": "0ef0217b2799b02a34f1a9c03f882f2fb3552199"
 }
