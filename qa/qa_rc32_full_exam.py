@@ -61,3 +61,6 @@ result={'checks':checks,'rows':rows,'graphs':graphs,'errors':errors,'limits':'Te
 (R/'qa/RC32_FULL_EXAM_RESULTS.json').write_text(json.dumps(result,ensure_ascii=False,indent=2))
 print('FULL EXAM QA',json.dumps({'questions':len(rows),'options':len(rows)*5,'graphs':graphs,'checks':checks}),flush=True)
 assert all(checks.values())
+
+from qa_rc32_batch44 import verify as verify_batch44
+verify_batch44(R,h,shim)

@@ -52,14 +52,18 @@ for old_text,new_text in closure['patches']:
 for old_text,new_text in exam_patch['patches']:
     assert expected.count(old_text)==1
     expected=expected.replace(old_text,new_text,1)
+batch44=json.loads((R/'audit/rc32/RC32_BATCH44_PATCH.json').read_text())
+for old_text,new_text in batch44['patches']:
+    assert expected.count(old_text)==1
+    expected=expected.replace(old_text,new_text,1)
 ck('Exact approved-scope presentation and controlled follow-up deltas',h==expected)
 ck('Prior runtime shell unchanged except version',runtime_shell(pre)==runtime_shell(b))
 ck('114 unique semantic classification IDs',len([i for group in patch['groups'].values() for i in group])==114 and {i for group in patch['groups'].values() for i in group}==ids)
 ck('Original recovery files byte-identical',not subprocess.check_output(['git','diff','--name-only',BASE,'HEAD','--','audit/recovery'],cwd=R).strip())
 ck('Priority 2 exact set in both overlays',len(ids)==len(t)==len(o)==114 and {x['connection_id'] for x in t}=={x['connection_id'] for x in o}==ids)
 ck('All original final status pending',all(x['final_status']=='PENDING' for x in t))
-ck('RC3.2 cache and title','human-biology-atlas-v1.0-rc3.2-semantic17' in (R/'sw.js').read_text() and '<title>Human Biology Atlas • V1.0-RC3.2</title>' in h)
-ck('Old service worker identical except cache version',(R/'sw.js').read_text().replace('v1.0-rc3.2-semantic17','v1.0-rc3.1')==old('sw.js'))
+ck('RC3.2 cache and title','human-biology-atlas-v1.0-rc3.2-semantic18' in (R/'sw.js').read_text() and '<title>Human Biology Atlas • V1.0-RC3.2</title>' in h)
+ck('Old service worker identical except cache version',(R/'sw.js').read_text().replace('v1.0-rc3.2-semantic18','v1.0-rc3.1')==old('sw.js'))
 ck('Original PWA identity and assets unchanged',not subprocess.check_output(['git','diff','--name-only',BASE,'HEAD','--','manifest.webmanifest','icon-192.png','icon-512.png'],cwd=R).strip())
 # Independent runtime-register validation (historical columns are never rewritten)
 full=read('audit/rc32/CONNECTION_RUNTIME_REGISTER.csv')
