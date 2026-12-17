@@ -64,3 +64,6 @@ assert all(checks.values())
 
 from qa_rc32_batch44 import verify as verify_batch44
 verify_batch44(R,h,shim)
+
+from qa_rc32_batch45 import verify as verify_batch45
+verify_batch45(R,h,shim)
