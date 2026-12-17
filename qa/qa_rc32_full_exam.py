@@ -54,6 +54,8 @@ with sync_playwright() as pw:
     checks['all prompt option and visual presence matches']=all(all(r[k] for k in ('prompt_match','options_match','visual_match')) for r in rows)
     checks['all four rendered graph invariants']=len(graphs)==4 and all(g['pass'] for g in graphs.values())
     checks['no page errors']=not errors
+    from qa_rc32_batch43 import check_distractors
+    check_distractors(b,h,Q,fixture,R/'qa')
     b.close()
 result={'checks':checks,'rows':rows,'graphs':graphs,'errors':errors,'limits':'Technical rendering and scoring plus selected graph shape invariants, not scientific distractor or manual visual certification.'}
 (R/'qa/RC32_FULL_EXAM_RESULTS.json').write_text(json.dumps(result,ensure_ascii=False,indent=2))

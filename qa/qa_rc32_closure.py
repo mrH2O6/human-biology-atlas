@@ -127,6 +127,8 @@ with sync_playwright() as pw:
         checks[eid+' route avoids Pacinian and points to sensory']=bool(info and info['path']==wanted and info['marker']=='url(#arr)' and info['semantic']=='TRANSDUCTION' and info['source']==source and info['target']=='sensory' and info['clearance']>=10 and info['forward']<info['reverse'])
         pg.locator('#atlas').screenshot(path=str(R/('qa/preview_rc32_'+eid+'_route.png')))
     checks['no page errors']=not errors
+    from qa_rc32_batch43 import check_routes
+    check_routes(b,h,R/'qa')
     b.close()
 result={'skin_routes':skin_routes,'checks':checks,'optical':optical,'ais':ais,'cycle_states':cycle_states,'enzyme_grid':enzyme_grid,'enzyme_ui':enzyme_ui,'n9':n9,'breath_states':breath_states,'oxygen_grid':oxygen_grid,'muscle_grid':muscle_grid,'lung_legend':lung_legend,'lung_grid':lung_grid,'cardiac_rounding':rounding,'simulations':sims,'errors':errors,'limits':'Chromium actual UI and sample/default/endpoints, not biological certification or exhaustive slider combinations.'}
 (R/'qa/RC32_CLOSURE_RESULTS.json').write_text(json.dumps(result,ensure_ascii=False,indent=2))

@@ -64,6 +64,14 @@
     [
       "if(state.view==='eye'&&e.id==='s1')return {d:'M90 320 H185',lx:94,ly:302};if(flowRoutes[e.id])",
       "if(state.view==='eye'&&e.id==='s1')return {d:'M90 320 H185',lx:94,ly:302};if(state.view==='skin'&&e.id==='s35')return {d:'M308 196 L285 225 V505 Q285 540 250 540 H150 V565',lx:250,ly:395};if(state.view==='skin'&&e.id==='s36')return {d:'M340 369 L380 395 V510 Q380 548 345 548 H185 V565',lx:390,ly:435};if(flowRoutes[e.id])"
+    ],
+    [
+      "function overview(){let a=heading('NERVOUS SYSTEM'",
+      "function overview(){\n  route('s37','M280 322 V340 Q280 350 270 350 H190 Q180 350 180 340 V323',202,343);\n  route('s41','M316 322 V355 Q316 369 302 369 H248 Q230 369 230 387 V406 Q230 422 214 422 H76 Q60 422 60 406 V323',116,412);\n  let a=heading('NERVOUS SYSTEM'"
+    ],
+    [
+      "note('เส้นแบ่งหมวดหมู่ ไม่ใช่ทิศทางกระแสประสาท',640)",
+      "note('เส้นสีเทาแบ่งหมวดหมู่ · ลูกศรสรุปทิศทางสัญญาณ',640)"
     ]
   ],
   "scope": [
@@ -77,10 +85,11 @@
     "RC32-016 n9 causal label and cytosol clarification; RC32-017 late luteal FSH rebound; enzyme model limitation",
     "RC32-018: explicitly mark the axon initial segment before first myelin sheath",
     "RC32-019: axial illustrative cornea-to-lens optical route through pupil",
-    "RC32-020: skin-only Merkel/Ruffini routes bypass Pacinian symbol"
+    "RC32-020: skin-only Merkel/Ruffini routes bypass Pacinian symbol",
+    "RC32-021: separate the two afferent arrows below Sensory in Overview only"
   ],
   "runtime_dataset_unchanged": false,
   "question_bank_unchanged": true,
   "release_gate": "HOLD",
-  "latest_parent": "aaee4344e3c3e0203f55e363fc09f231cc77d91d"
+  "latest_parent": "cb1306fa2d37195da9f4843fa425c4bc56e8e441"
 }

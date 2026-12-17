@@ -69,7 +69,38 @@ with sync_playwright() as pw:
         return {id,a,b,ok:el.querySelector('h3')?.textContent===E[id].label && E[id].a===a && E[id].b===b && displayed.join('|')===a+'|'+b};
     })""",queue)
     (R/'qa/RC32_QUEUE_RESULTS.json').write_text(json.dumps(details,indent=2))
+    # Match production detail text and reference targets. No scientific status change.
+    panels=page.evaluate("""()=>{
+        const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+        const nodes=DATA.nodes.map(n=>{
+            select(n.id,'overview');
+            const d=$('detail');
+            return {id:n.id,ok:d.querySelector('h2')?.textContent===n.th &&
+                d.querySelector('.english')?.textContent===n.en &&
+                d.querySelector('.summary')?.textContent===n.summary &&
+                same([...d.querySelectorAll('ul:first-of-type > li')].map(el=>el.textContent),n.points) &&
+                d.querySelector('.pill')?.textContent.startsWith(n.tier)};
+        });
+        const links=DATA.links.map(e=>{
+            showEdge(e.id);
+            const d=document.querySelector('.edgebox'), sem=rc32Semantic(e);
+            const refs=[...new Set(e.refs)].map(k=>DATA.refs[k][1]).filter(Boolean);
+            const rel=sem?.arrow===false?' · ':' → ';
+            const desc=[...d.querySelectorAll(':scope > p')].map(el=>el.textContent);
+            return {id:e.id,ok:d.querySelector('h3')?.textContent===e.label &&
+                desc.includes(e.desc) && desc.includes(name(e.a)+rel+name(e.b)) &&
+                same([...d.querySelectorAll('[data-organ]')].map(el=>el.dataset.organ),[e.a,e.b]) &&
+                same([...d.querySelectorAll('.sources a')].map(el=>el.getAttribute('href')),refs) &&
+                (!sem||d.querySelector('.rc32-semantic')?.dataset.semantic===sem.key)};
+        });
+        return {nodes,links};
+    }""")
+    (R/'qa/RC32_PANEL_RESULTS.json').write_text(json.dumps(panels,indent=2))
     browser.close()
+    for key,count in [('nodes',982),('links',929)]:
+        failures=[r['id'] for r in panels[key] if not r.get('ok')]
+        print('PANEL',key,len(panels[key]),'bad',failures[:20],flush=True)
+        assert len(panels[key])==len({r['id'] for r in panels[key]})==count and not failures
     assert len(details)==len({r['id'] for r in details})==366 and all(r['ok'] for r in details)
 counts={k:sum(r['disposition']==k for r in rows) for k in ['RENDERED_DIAGNOSTIC_ONLY','COLOCATED_NOT_RENDERED','NO_SHARED_ANCHOR_IN_SWEEP']}
 bad=[r['id'] for r in rows if any(not x['styleMatch'] or not x['labelMatch'] for x in r['seen'])]
