@@ -89,7 +89,7 @@ def verify(root,html,shim):
                     ck(f'block early {k}',p.locator('[data-lab44=submit]').is_disabled())
                     for j in range(5):
                         ix=5*k+j
-                        if j:click(f'[data-step44="{j}"]')
+                        if j:click(f'.run44 [data-step44="{j}"]')
                         key=KEYS[ix]
                         qid='C%02d'%(ix+1)
                         if width==1440 or ix in [1,3,5,11]:
@@ -127,7 +127,7 @@ def verify(root,html,shim):
                     ck(f'score {k}',expected+' / 16' in p.locator('.score44').text_content())
                     if k==0:shot('score','#learning')
                     for j in range(5):
-                        click(f'[data-step44="{j}"]')
+                        click(f'.run44 [data-step44="{j}"]')
                         rec=data['tests'][-5+j]
                         rec['feedback']=p.locator('.ok44').count()==3-rec['flips'] and p.locator('.no44').count()==rec['flips'] and p.locator('[data-select44]:disabled').count()==6
                     click('[data-lab44=exit]')
