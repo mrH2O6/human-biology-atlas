@@ -5,3 +5,9 @@ Scope: source/target, graph order vs causal direction, direct/indirect steps, su
 Sources: uploaded 581-page Biology ปลาหมึก; record PDF and printed page only when actually inspected. OpenStax and other accessible academic sources, record section/excerpt and remaining gaps; do not count a section title as exact claim verification.
 QA: compare RC3.1 dataset, IDs and order, question bank, learning storage, run Chromium regression/learning/native same-origin migration and offline, verify affected connection UI, package candidate plus logs, never merge unless technical gate passes and owner approves. Actual-device checks and final academic verification tracked separately.
 Initial gate: verified main SHA and exact 114 unique Priority 2 rows; development branch created. Academic and runtime testing not yet complete.
+
+## Batch 43 · Next checkpoints · 2026-12-17 ICT
+
+1. Use the tested runtime 8d37a6ce3f3d32467a126a0f9f7ab6158acfb9e2 with the later documentation overlay. Preserve all scoped verifications and the 12 educational simulations.
+2. For the remaining 53 connections, distinguish intentional detail-only cases from missing routes. Review 30 co-located entries and 23 cross-view entries separately. Avoid artificial anatomical arrows. Retain the phase sequence treatment of n16–18.
+3. Review unresolved clauses and source locators before any final queue promotion. Keep all 366 pending. Independently review node text, exact anatomy and curriculum coverage, followed by actual iPadOS Safari and Windows browser tests. Release remains on hold.
