@@ -105,6 +105,24 @@ with sync_playwright() as pw:
     for eid,source,wanted in [('s35','merkel','M308 196 L285 225 V505 Q285 540 250 540 H150 V565'),('s36','ruffini','M340 369 L380 395 V510 Q380 548 345 548 H185 V565')]:
         pg.evaluate("([id,source])=>{changeView('skin');go({...state,id:source});if(!arrows)$('toggleEdges').click();showEdge(id)}",[eid,source])
         info=pg.evaluate("""([id,source])=>{const p=document.querySelector('[data-edge='+id+'] .edgevisible');if(!p)return null;const n=p.getTotalLength();let clearance=Infinity;for(let i=0;i<=400;i++){const q=p.getPointAtLength(n*i/400);clearance=Math.min(clearance,Math.hypot(Math.max(174-q.x,0,q.x-236),Math.max(407-q.y,0,q.y-515)));}const a=p.getPointAtLength(0),b=p.getPointAtLength(n),s=anchors[source],t=anchors.sensory;return {path:p.getAttribute('d'),marker:p.getAttribute('marker-end'),semantic:document.querySelector('.rc32-semantic')?.dataset.semantic,source:E[id].a,target:E[id].b,clearance,forward:Math.hypot(a.x-s[0],a.y-s[1])+Math.hypot(b.x-t[0],b.y-t[1]),reverse:Math.hypot(b.x-s[0],b.y-s[1])+Math.hypot(a.x-t[0],a.y-t[1])}}""",[eid,source])
+        # Use actual rendered geometry as well as the frozen reference box.
+        geometry=pg.evaluate("""id=>{
+            const p=document.querySelector('[data-edge='+id+'] .edgevisible');
+            const parts=[...document.querySelectorAll('[data-hit="pacinian"] ellipse, [data-hit="pacinian"] path:not(.leader)')];
+            const boxes=parts.map(el=>el.getBBox());
+            const n=p.getTotalLength(), tip=p.getPointAtLength(n), prev=p.getPointAtLength(n-5);
+            const target=document.querySelector('[data-hit="sensory"] rect').getBBox();
+            let gap=1e6;
+            for(let i=0;i<=Math.ceil(n);i++){
+                const q=p.getPointAtLength(i);
+                for(const b of boxes)gap=Math.min(gap,Math.hypot(Math.max(b.x-q.x,0,q.x-b.x-b.width),Math.max(b.y-q.y,0,q.y-b.y-b.height)));
+            }
+            return {parts:parts.length,gap,enters:tip.y>prev.y && Math.abs(tip.x-prev.x)<0.1 &&
+                tip.x>target.x && tip.x<target.x+target.width && tip.y>=target.y && tip.y<target.y+target.height};
+        }""",eid)
+        checks[eid+' live Pacinian clearance']=geometry['parts']>=4 and geometry['gap']>=10
+        checks[eid+' terminal direction into sensory tile']=geometry['enters']
+        info['geometry']=geometry
         skin_routes[eid]=info
         checks[eid+' route avoids Pacinian and points to sensory']=bool(info and info['path']==wanted and info['marker']=='url(#arr)' and info['semantic']=='TRANSDUCTION' and info['source']==source and info['target']=='sensory' and info['clearance']>=10 and info['forward']<info['reverse'])
         pg.locator('#atlas').screenshot(path=str(R/('qa/preview_rc32_'+eid+'_route.png')))
