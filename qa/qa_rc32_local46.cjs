@@ -1,5 +1,5 @@
 // Offline unit/regression runner. A small in-memory element adapter, not a browser.
-// node qa/qa_rc32_local46.cjs [output directory] [index.html] [Batch46 index.html]
+// node qa/qa_rc32_local46.cjs [output directory] [index.html] [Batch47 index.html]
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
 const out=process.argv[2]||path.join(__dirname,'output46'), app=process.argv[3]||path.join(__dirname,'../index.html');
 fs.mkdirSync(out,{recursive:true});
@@ -166,6 +166,38 @@ for(const [j,k] of [0,1,2,0,1,2,1,0,2,0].entries()){
 }
 check('complete endocrine set',content().includes('ถูก 10 จาก 10 ข้อ'));button('again');button('exit');
 check('new exercises independent',original===progress()&&labBefore===progress()&&writes()===0);
+// Renal exercises and numerical invariants, using the actual event handlers.
+mode('exam');
+const rx=k=>push('learnContent','data-r48',k);
+rx('launch');check('renal entry',content().includes('id="rc48"'));
+for(let i=0;i<7;i++){rx('step'+i);check('route '+i,content().includes('data-note48="'+['022','009','010','002','003','004','004'][i]+'"'))}
+rx('product');check('outcome',content().includes('data-note48="021"'));
+rx('arrange');rx('ord3');check('order wrong keeps first slot',content().includes('0 / 7')&&content().includes('เริ่มจากท่อ'));
+rx('ord0');rx('undo');check('order undo',content().includes('0 / 7'));
+for(let i=0;i<7;i++)rx('ord'+i);
+check('route complete',content().includes('เรียงถูกครบ 7'));rx('stop');
+rx('tab1');
+for(const seq of [['015','023','024','011','012'],['016','017','018','019','020'],['089','039','051','038']]){
+ for(const id of seq){rx('via'+id);check('renal detail '+id,content().includes('data-note48="'+id+'"'))}
+}
+rx('hcomp');check('link renal to paired study',content().includes('id="rc47"')&&content().includes('Aldosterone')&&content().includes('ADH'));button('exit');check('renal resume',content().includes('data-note48="038"'));
+rx('tab2');for(let [i,e]of [35,80,110,44,0].entries()){rx('case'+i);check('case '+i,content().includes('id="answer48">'+e+'<'))}
+function rate(i,n){const f=get('rate48-'+i);f.value=String(n);get('learnContent').emit('input',f)}
+let tried=0;
+for(let f of [0,1,50,96,100,200])for(let s of [0,1,9,80,100])for(let r of [0,1,5,61,90,180,225,300]){
+ rate(1,0);rate(0,f);rate(2,s);rate(1,Math.min(r,f+s));
+ const k=get('rateResult48').innerHTML;assert(k.includes('id="answer48">'+Math.max(0,f+s-r)+'<'));assert(!/NaN|Infinity/.test(k));tried++
+}
+check('balanced 240 mass transfers',tried===240);
+rate(0,0);rate(2,0);check('lowered input clamps reabsorption',+get('rate48-1').value===0&&get('rateResult48').innerHTML.includes('ปรับค่าดูดกลับ'));
+rx('tab3');
+for(let [i,k]of [0,1,2,0,2,1,0,1,2,1].entries()){
+ rx('q'+i);rx('ans'+(k+1)%3);assert(content().includes('เฉลย '));assert(!rx('ans'+k));rx('retry');rx('ans'+k);
+ check('urinary question '+i,content().includes('<strong>ถูกต้อง</strong>'));
+ rx('review');assert(!content().includes('id="why48"'));rx('tab3');assert(content().includes('id="why48"'));
+}
+check('complete 10 renal questions',content().includes('10 / 10 · ถูก 10 ข้อ'));
+rx('again');rx('exit');check('renal independent',progress()===original&&writes()===0);
 for(const v of ['recall','connection','simulation','exam','dashboard','explore']){mode(v);check('mode '+v,c.Learning10.mode()===v)}
 const viewids=test('Object.keys(VIEWS)');get('search').value='__none__';
 for(const id of viewids){test('changeView("'+id+'")');assert(get('drawing').innerHTML.includes('data-hit='),id);report.views.push(id)}
@@ -196,5 +228,5 @@ for(const shift of [0,1,2,3,4]){
 }
 const sims=w=>w.Learning10.simulations.map(s=>[s.title,...[2,5,3].map(j=>s.calc(Object.fromEntries(s.controls.map(t=>[t[0],t[j]]))))]);
 report.sim=sims(c);
-if(process.argv[4])check('12 simulation baselines match Batch46',report.sim.length===12&&JSON.stringify(report.sim)===JSON.stringify(sims(run(fs.readFileSync(process.argv[4],'utf8')).c)));
+if(process.argv[4])check('12 simulation baselines match previous build',report.sim.length===12&&JSON.stringify(report.sim)===JSON.stringify(sims(run(fs.readFileSync(process.argv[4],'utf8')).c)));
 write('NODE_RESULTS.json',JSON.stringify(report,null,1));console.log(Object.fromEntries(Object.entries(report).map(([k,v])=>[k,v.length])));

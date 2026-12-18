@@ -27,7 +27,9 @@ with sync_playwright() as pw:
     endocrine47={**dict.fromkeys(['e104','e105'],'INHIBITION'),**dict.fromkeys(['e21','e22','e23'],'RELEASE'),'e118':'SIGNAL',
        **dict.fromkeys(['e115','e116','e117','e120','e121','e122','e124','e125','e126','e128','e129','e130','e131','e132','e133','e135'],'RECEPTOR')}
     assert len(endocrine47)==22 and not (endocrine47.keys()&(classes.keys()|added.keys()))
-    ck('114 priority plus six sensory and 22 defined endocrine links only',pg.evaluate("()=>Object.fromEntries(DATA.links.filter(e=>rc32Semantic(e)).map(e=>[e.id,rc32Semantic(e).key]))")=={**classes,**added,**endocrine47})
+    renal48={'r4_%03d'%i:k for k,nums in {'URINE':[2,3,4,9,10,22],'PRODUCT':[21],'BLOOD':[11,12],'FILTER':[15],'FILTRATE':[16,17,18,19,20],'REABSORB':[23],'SECRETE':[24],'SIGNAL':[38],'CAUSAL':[39,51,89]}.items() for i in nums}
+    assert len(renal48)==21 and not (renal48.keys()&(classes.keys()|added.keys()|endocrine47.keys()))
+    ck('114 priority plus six sensory, 22 endocrine and 21 renal links only',pg.evaluate("()=>Object.fromEntries(DATA.links.filter(e=>rc32Semantic(e)).map(e=>[e.id,rc32Semantic(e).key]))")=={**classes,**added,**endocrine47,**renal48})
     # Check actual SVG DOM on every rendered edge in default and endpoint views.
     style=pg.evaluate("""()=>{const seen=new Set(),bad=[];function capture(){for(const g of document.querySelectorAll('#edges [data-edge]')){const e=E[g.dataset.edge],sem=rc32Semantic(e);if(!sem)continue;const p=g.querySelector('.edgevisible');seen.add(e.id);if(!p||g.dataset.semantic!==sem.key||p.hasAttribute('marker-end')!==sem.arrow||(sem.dash&&p.getAttribute('stroke-dasharray')!==sem.dash))bad.push(e.id+'@'+state.view)}}if(!arrows)$('toggleEdges').click();for(const v of Object.keys(VIEWS)){changeView(v);capture();const ends=[...new Set(DATA.links.filter(e=>rc32Semantic(e)&&anchors[e.a]&&anchors[e.b]).flatMap(e=>[e.a,e.b]))];for(const id of ends){select(id,v);capture()}}return {seen:[...seen],bad}}""")
     ck('Rendered semantic styles match overlay',bool(style['seen']) and not style['bad'])
