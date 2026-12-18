@@ -257,3 +257,11 @@ Tested runtime 2fa625c9c56217e6b76b2b912a22ed6fc232aee3 passed [Actions 50211018
 Exam, L08 and the linked Atlas details now open the endocrine comparison module. It has 14 receptor examples, five presets, local islet signaling and 10 practice questions. Preserves original dataset, bank, history and draft format. No deployment. Production baseline remains at 168cf9c479beb6c8943d1e7d1697b5b58f8f8099.
 
 Chromium Linux passed 2,062 regression cases, 53 learning checks, 11 migration and offline checks, 117 Batch 46 assertions and 99 Batch 47 assertions. Desktop and emulated touch only. Academic review covers named claims and terminology in 23 nodes, 22 relationships and nine legacy keys. See the accompanying source and coverage tables for limits. All final decisions remain pending.
+
+
+## Batch 48 • 18 December 2026 • Development only • HOLD
+
+Tested runtime cf82f99e76ecf2f5f2a278ee3a1f1b988411b203 passed [Actions 50280081044](https://github.com/mrH2O6/human-biology-atlas/actions/runs/50280081044). Verified the downloaded artifact and both embedded ZIPs including 131 source files and five web files. Later documentation changes are separate from the tested runtime. See docs/RC32_BATCH48_REPORT.md and docs/RC32_BATCH48_CI.json.
+Exam and renal details now open a seven-position ordering task, an interactive transport schematic, a conserved-solute balance model and ten original practice items. Linked the ADH and aldosterone comparison in Batch 47. Preserved existing data, legacy exam and learning storage.
+
+Linux Chromium passed 243 new assertions, 2,062 regression cases, 53 learning checks and 11 migration and offline checks. The three viewport sizes include two touch emulations. Windows and iPadOS devices remain pending. Reviewed named teaching claims and terms on 30 nodes, 21 relationships and 16 legacy items. No new final academic approvals or deployment.

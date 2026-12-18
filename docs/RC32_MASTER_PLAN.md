@@ -46,3 +46,12 @@ Tested runtime 2fa625c9c56217e6b76b2b912a22ed6fc232aee3 passed [Actions 50211018
 2. Consult RC32_BATCH47_CONTENT_CHECKLIST.csv for the 40 outcomes. M6/16 and the M5/20 cross-reference remain partial. L01, L02, L03, L06, L10 and L11 still need independent observation support. M6/8 awaits device and observation evidence.
 3. Preserve all historical records. The 17 initial connections in G03 to G09 plus three in G01 and G02 have additional scoped evidence. All 366 initial entries still await final review. Keep the separate 77 scoped and 37 open Priority 2 decisions and 14 historical flags. Recheck source passages, anatomical drawings and full text before any promotion.
 4. Test physical iPadOS Safari and Windows Chrome and Edge, persistence and touch targets. No production changes are included in this batch.
+
+
+## Batch 48 • 18 December 2026 • Development only • HOLD
+
+Tested runtime cf82f99e76ecf2f5f2a278ee3a1f1b988411b203 passed [Actions 50280081044](https://github.com/mrH2O6/human-biology-atlas/actions/runs/50280081044). Verified the downloaded artifact and both embedded ZIPs including 131 source files and five web files. Later documentation changes are separate from the tested runtime. See docs/RC32_BATCH48_REPORT.md and docs/RC32_BATCH48_CI.json.
+1. Maintain the 40-outcome checklist with scoped evidence for M5/19 and M5/20. An independent drawn explanation, full anatomy and real-device tests remain pending. Keep the six open observation activities and all twelve original simulation baselines.
+2. G10 has seven additional scoped reviews. The cumulative scoped evidence now covers 27 of 366 initial entries across Batches 46 through 48. Keep all 366 pending for final review. Preserve the separate Priority 2 baseline of 77 scoped, 37 open and 14 historical flags.
+3. Continue with G11 and G12, distinguishing the bicarbonate buffer, respiratory response and renal compensation. Check which change is primary, the direction of changes in CO₂ and bicarbonate, and the limits of the simplified model. Keep this as physiology education.
+4. Continue academic passage verification, bilingual and visual review, and physical iPadOS Safari and Windows Chrome/Edge testing before any deployment decision. No production work authorized.

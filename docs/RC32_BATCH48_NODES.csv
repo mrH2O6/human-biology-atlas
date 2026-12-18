@@ -1,0 +1,31 @@
+﻿id,th,en,tier,links,entry,sources,scope,final_status
+duct,ท่อรวม,Collecting duct,CORE,r4_022 r4_021 r4_020,022,P K T C,Related term and named teaching claim only,PENDING
+papillaren,ยอดพีระมิดไต,Renal papilla,CORE,r4_022 r4_009,009,P K,Related term and named teaching claim only,PENDING
+calyx,ถ้วยไต,Renal calyces,CORE,r4_009 r4_010,010,P K U,Related term and named teaching claim only,PENDING
+pelvis,กรวยไต,Renal pelvis,CORE,r4_010 r4_002,002,P K U,Related term and named teaching claim only,PENDING
+ureter,ท่อไต,Ureter,CORE,r4_002 r4_003,003,U K,Related term and named teaching claim only,PENDING
+bladder,กระเพาะปัสสาวะ,Urinary bladder,CORE,r4_003 r4_004,004,U,Related term and named teaching claim only,PENDING
+urethra,ท่อปัสสาวะ,Urethra,CORE,r4_004,out,U,Related term and named teaching claim only,PENDING
+urine,ปัสสาวะ,Urine,CORE,r4_021,021,K T P,Related term and named teaching claim only,PENDING
+afferent,หลอดเลือดนำเข้า,Afferent arteriole,CORE,r4_011,011,N,Related term and named teaching claim only,PENDING
+glomerulus,โกลเมอรูลัส,Glomerulus,CORE,r4_011 r4_012 r4_015,015,N F P T,Related term and named teaching claim only,PENDING
+efferent,หลอดเลือดนำออก,Efferent arteriole,CORE,r4_012,012,N F P,Related term and named teaching claim only,PENDING
+bowman,โบว์แมนส์แคปซูล,Bowman’s capsule,CORE,r4_015 r4_016,015,N F T,Related term and named teaching claim only,PENDING
+pct,ท่อขดส่วนต้น,Proximal convoluted tubule (PCT),CORE,r4_016 r4_017 r4_023 r4_024,016,N T P X,Related term and named teaching claim only,PENDING
+descending,แขนลง,Descending limb,CORE,r4_017 r4_018,017,P T,Related term and named teaching claim only,PENDING
+ascending,แขนขึ้น,Ascending limb,CORE,r4_018 r4_019,019,P T C,Related term and named teaching claim only,PENDING
+dct,ท่อขดส่วนปลาย,Distal convoluted tubule (DCT),CORE,r4_019 r4_020,020,P T C,Related term and named teaching claim only,PENDING
+pericap,หลอดเลือดฝอยรอบท่อ,Peritubular capillaries,CORE,r4_023 r4_024,023,T X,Related term and named teaching claim only,PENDING
+adh,ฮอร์โมน ADH,Antidiuretic hormone,CORE,r4_038,038,V T,Related term and named teaching claim only,PENDING
+aqp2,ช่องน้ำอะควาพอริน 2,Aquaporin-2,SUPPORT,r4_038 r4_089 r4_039,039,V T,Related term and named teaching claim only,PENDING
+adhhigh,การหลั่ง ADH เพิ่ม,Increased ADH,CORE,r4_089,089,V T,Related term and named teaching claim only,PENDING
+urineconc,ปัสสาวะเข้มข้น,Concentrated urine,CORE,r4_039,039,T V,Related term and named teaching claim only,PENDING
+aldo,แอลโดสเตอโรน,Aldosterone,CORE,r4_051,051,T A C,Related term and named teaching claim only,PENDING
+naret,การคงโซเดียม,Sodium retention,CORE,r4_051,051,T A C,Related term and named teaching claim only,PENDING
+kidney,ไต,Kidney,CORE,-,022,K P,Related term and named teaching claim only,PENDING
+urinary,ระบบขับถ่ายปัสสาวะ,Urinary system,CORE,-,022,K U,Related term and named teaching claim only,PENDING
+nephron,หน่วยไต,Nephron,CORE,-,015,N T P,Related term and named teaching claim only,PENDING
+filtration,การกรอง,Glomerular filtration,CORE,-,015,F N,Related term and named teaching claim only,PENDING
+filterbar,เยื่อกรอง,Filtration barrier,SUPPORT,-,015,F N,Related term and named teaching claim only,PENDING
+reabsorption,การดูดกลับ,Tubular reabsorption,CORE,-,023,X T,Related term and named teaching claim only,PENDING
+secretion,การหลั่ง,Tubular secretion,CORE,-,024,X T,Related term and named teaching claim only,PENDING

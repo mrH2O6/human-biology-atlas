@@ -1,0 +1,80 @@
+{
+ "IPST": {
+  "title": "สสวท. ม.5/19 และ ม.5/20",
+  "url": "https://www.ipst.ac.th/wp-content/uploads/2022/05/SciCurriculum_2560.pdf#page=164",
+  "locator": "สาระชีววิทยา 4 ม.5 หน้าเล่ม 157 หน้า PDF 164 ข้อ 19–20 และสาระเรื่องไต",
+  "access": "PASSAGE_IN_DOCUMENT"
+ },
+ "TCAS": {
+  "title": "myTCAS A-Level 66 Biology",
+  "url": "https://www.mytcas.com/blueprint/a-level-66-bio/",
+  "locator": "ส่วนที่ 3 ข้อ 4 ระบบขับถ่าย เป็นกรอบระดับหัวข้อ",
+  "access": "PASSAGE_IN_DOCUMENT"
+ },
+ "U": {
+  "title": "OpenStax · ทางเดินปัสสาวะ",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport",
+  "locator": "25.2 Ureters, Urinary Bladder, Micturition and Urethra. Urine flow, smooth muscle and sphincters.",
+  "access": "PASSAGE_IN_DOCUMENT"
+ },
+ "K": {
+  "title": "OpenStax · ภาพตัดไต",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
+  "locator": "25.3 Position of the kidneys, Fig. 25.8 and Renal Hilum. Right kidney, papillae, collecting system and pelvis.",
+  "access": "PASSAGE_IN_DOCUMENT"
+ },
+ "P": {
+  "title": "StatPearls · พีระมิดไตและถ้วยไต",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK482385/",
+  "locator": "Anatomy, Abdomen and Pelvis: Kidneys. Renal collecting system, minor and major calyces, tubular segments and papillary ducts.",
+  "access": "PASSAGE_IN_DOCUMENT"
+ },
+ "N": {
+  "title": "OpenStax · หน่วยไตและหลอดเลือด",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney",
+  "locator": "25.4 Renal Corpuscle, Bowman’s capsule, capillary bed, efferent outflow and first tubule segment.",
+  "access": "PASSAGE_IN_DOCUMENT"
+ },
+ "F": {
+  "title": "OpenStax · การกรอง",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
+  "locator": "25.5 Filtration membrane and glomerular pressures. Restriction of albumin and blood cells.",
+  "access": "PASSAGE_IN_DOCUMENT"
+ },
+ "T": {
+  "title": "OpenStax · การดูดกลับและการหลั่ง",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+  "locator": "25.6 Table 25.5, PCT, loop of Henle and collecting duct. Glucose, water, salts and secretion.",
+  "access": "PASSAGE_IN_DOCUMENT"
+ },
+ "C": {
+  "title": "CJASN · ท่อขดส่วนปลายและท่อเชื่อม",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4255408/",
+  "locator": "Distal Convoluted Tubule. Human nephron in Figure 1, DCT and CNT. Distal potassium secretion.",
+  "access": "PASSAGE_IN_DOCUMENT"
+ },
+ "X": {
+  "title": "University of Maryland · สมดุลของสาร",
+  "url": "https://terpconnect.umd.edu/~jpfisher/index_files/lecture7.pdf#page=19",
+  "locator": "Renal lecture. Urinary excretion equation and four fluxes in the numbered renal handling diagram. Locate the slide by its excretion-rate equation. Rates are mass per time for a conserved solute.",
+  "access": "PASSAGE_IN_DOCUMENT"
+ },
+ "V": {
+  "title": "Endotext · ADH และ AQP2",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK279157/",
+  "locator": "The Neurohypophysis, V2 receptor comparison and Vasopressin and Renal Water Handling. Luminal AQP2 and osmotic gradient.",
+  "access": "PASSAGE_IN_DOCUMENT"
+ },
+ "A": {
+  "title": "Endotext · แอลโดสเตอโรน",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK279079/",
+  "locator": "Aldosterone Deficiency and Resistance. Mineralocorticoid action, sodium and potassium transport in the distal nephron.",
+  "access": "PASSAGE_IN_DOCUMENT",
+  "verified_at": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279079/"
+ },
+ "B": {
+  "title": "ปลาหมึก Biology_.pdf",
+  "access": "PROJECT_PDF",
+  "locator": "บทที่ 9 หน้าไฟล์ 114–119 ตรงกับหน้าเล่ม 100–105 และบทที่ 15 หน้าไฟล์ 213 ตรงกับหน้าเล่ม 199 ใช้เป็นบริบทตามตารางแต่ละแถว"
+ }
+}

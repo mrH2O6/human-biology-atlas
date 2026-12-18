@@ -126,3 +126,12 @@ Tested runtime 2fa625c9c56217e6b76b2b912a22ed6fc232aee3 passed [Actions 50211018
 - Added receptor comparison, an independent switch per example, links to L08 and Explore, a local paracrine model, practice and explanations. Updated cache to semantic21. No data schema change.
 - RC32-029 FIXED. Visual inspection after run 50210741987 found the Alpha leader nearest a beta cell. Corrected the cell layout and added a test that pairs each of the three leader starts with the nearest caption and its endpoint with the nearest cell boundary. Passed at 1440, 1024 and 820 px. Checked the corrected screenshots.
 - Verified all 22 detail panels across three widths. Tested five islet and three receptor diagram paths with pointer input, including the two terminal inhibition bars. Fourteen other relationships use the new comparison and detail panels. Physical device QA and exhaustive scientific sign-off remain open.
+
+
+## Batch 48 • 18 December 2026 • Development only • HOLD
+
+Tested runtime cf82f99e76ecf2f5f2a278ee3a1f1b988411b203 passed [Actions 50280081044](https://github.com/mrH2O6/human-biology-atlas/actions/runs/50280081044). Verified the downloaded artifact and both embedded ZIPs including 131 source files and five web files. Later documentation changes are separate from the tested runtime. See docs/RC32_BATCH48_REPORT.md and docs/RC32_BATCH48_CI.json.
+- RC32-030 corrected the renal collecting system schematic, added the sampled urinary route, and adjusted relative kidney heights in the frontal view. Distinct markers and descriptions for filtration, reabsorption, secretion and flow.
+- RC32-031 fixed the Ascending caption hidden by the collecting duct. Confirmed the revised label lies between the vasa recta and the collecting duct at all three widths.
+- RC32-032 corrected checks after run 50214924295. Measure two separate kidney outlines and check the six directional gaps apart from the button content. Preserved all legacy checks and added numerical balance and retry coverage.
+- Verified 21 details and 20 clickable paths representing 19 distinct relationships per viewport. The urine product and direct ADH mechanism use detail panels. Updated cache to semantic22 without changing the persisted schema.
