@@ -265,3 +265,11 @@ Tested runtime cf82f99e76ecf2f5f2a278ee3a1f1b988411b203 passed [Actions 50280081
 Exam and renal details now open a seven-position ordering task, an interactive transport schematic, a conserved-solute balance model and ten original practice items. Linked the ADH and aldosterone comparison in Batch 47. Preserved existing data, legacy exam and learning storage.
 
 Linux Chromium passed 243 new assertions, 2,062 regression cases, 53 learning checks and 11 migration and offline checks. The three viewport sizes include two touch emulations. Windows and iPadOS devices remain pending. Reviewed named teaching claims and terms on 30 nodes, 21 relationships and 16 legacy items. No new final academic approvals or deployment.
+
+
+## Batch 49 • 18 December 2026 • Development only • HOLD
+
+Tested runtime 1c50c48f3805b4a0cd8384dd8ee817fd6f6eb07f passed [Actions 50288378969](https://github.com/mrH2O6/human-biology-atlas/actions/runs/50288378969). Rechecked the outer artifact digest and CRC and both embedded ZIPs. Compared 142 source files and five web files against the tested version. The subsequent report commit contains documentation only. See docs/RC32_BATCH49_REPORT.md and docs/RC32_BATCH49_CI.json.
+Exam and related Atlas panels open a qualitative acid-base study. It includes two linked erythrocyte diagrams, a mechanism browser, four prediction scenarios and ten practice questions. Learner data, exam bank and baseline simulations are unchanged.
+
+Linux Chromium passed 252 new assertions, 2,062 regression cases, 53 learning checks and 11 migration and offline checks. Desktop mouse and two emulated touch sizes only. The scope includes teaching claims and terms in 23 nodes, 26 relationships and 10 existing answer explanations. Physical device testing and final academic acceptance remain pending. No deployment.

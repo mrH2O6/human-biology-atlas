@@ -55,3 +55,12 @@ Tested runtime cf82f99e76ecf2f5f2a278ee3a1f1b988411b203 passed [Actions 50280081
 2. G10 has seven additional scoped reviews. The cumulative scoped evidence now covers 27 of 366 initial entries across Batches 46 through 48. Keep all 366 pending for final review. Preserve the separate Priority 2 baseline of 77 scoped, 37 open and 14 historical flags.
 3. Continue with G11 and G12, distinguishing the bicarbonate buffer, respiratory response and renal compensation. Check which change is primary, the direction of changes in CO₂ and bicarbonate, and the limits of the simplified model. Keep this as physiology education.
 4. Continue academic passage verification, bilingual and visual review, and physical iPadOS Safari and Windows Chrome/Edge testing before any deployment decision. No production work authorized.
+
+
+## Batch 49 • 18 December 2026 • Development only • HOLD
+
+Tested runtime 1c50c48f3805b4a0cd8384dd8ee817fd6f6eb07f passed [Actions 50288378969](https://github.com/mrH2O6/human-biology-atlas/actions/runs/50288378969). Rechecked the outer artifact digest and CRC and both embedded ZIPs. Compared 142 source files and five web files against the tested version. The subsequent report commit contains documentation only. See docs/RC32_BATCH49_REPORT.md and docs/RC32_BATCH49_CI.json.
+1. Keep the 40 biology outcomes and separately track the core M4/3 blood pH indicator. Do not combine it with the denominator for the 40 outcomes. M5/6, M5/7, M5/20 and M5/21 retain partial links. Independent observation and assessment remain open.
+2. G11 and G12 account for seven of the 13 original queue rows with new scoped evidence. Preserve the historical ledgers. Cumulative scoped additions B46–B49 now cover 40 of the 366 initial rows. All 366 remain pending for final academic acceptance. Keep the separate Priority 2 baseline of 77 scoped entries and 37 open entries including 14 flags.
+3. Continue with G13 and temperature regulation. Distinguish altered hypothalamic set point from heat gain and loss. Connect the role of skin, circulation, sweat glands and skeletal muscles, and check M4/4 separately.
+4. Continue anatomical and source-level verification and device checks on iPadOS Safari and Windows Chrome and Edge before a release decision. Production remains on hold.

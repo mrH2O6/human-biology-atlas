@@ -135,3 +135,11 @@ Tested runtime cf82f99e76ecf2f5f2a278ee3a1f1b988411b203 passed [Actions 50280081
 - RC32-031 fixed the Ascending caption hidden by the collecting duct. Confirmed the revised label lies between the vasa recta and the collecting duct at all three widths.
 - RC32-032 corrected checks after run 50214924295. Measure two separate kidney outlines and check the six directional gaps apart from the button content. Preserved all legacy checks and added numerical balance and retry coverage.
 - Verified 21 details and 20 clickable paths representing 19 distinct relationships per viewport. The urine product and direct ADH mechanism use detail panels. Updated cache to semantic22 without changing the persisted schema.
+
+
+## Batch 49 • 18 December 2026 • Development only • HOLD
+
+Tested runtime 1c50c48f3805b4a0cd8384dd8ee817fd6f6eb07f passed [Actions 50288378969](https://github.com/mrH2O6/human-biology-atlas/actions/runs/50288378969). Rechecked the outer artifact digest and CRC and both embedded ZIPs. Compared 142 source files and five web files against the tested version. The subsequent report commit contains documentation only. See docs/RC32_BATCH49_REPORT.md and docs/RC32_BATCH49_CI.json.
+- RC32-033 fixed the reversed Pons to Medulla arrow. The old gap between nodes was shorter than the endpoint offsets. Set a positive gap and an explicit left-facing route, checked in three viewports.
+- RC32-034 added four previously omitted compensation links to the acid-base view. Each card opens its own relationship even when the source node is shared. Reworked the carbon transport view with clickable routes and a distinct pulmonary return path.
+- Verified 26 details and 20 clickable SVG paths per viewport, including eight respiratory control paths. Independently checked chloride movement, two CO2 directions, four response combinations and ten answer keys. Updated cache to semantic23.

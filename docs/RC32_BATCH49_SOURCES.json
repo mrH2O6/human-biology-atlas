@@ -1,0 +1,79 @@
+{
+ "IP": {
+  "title": "สสวท. · ดุลยภาพของเลือด",
+  "url": "https://www.ipst.ac.th/wp-content/uploads/2022/05/SciCurriculum_2560.pdf#page=36",
+  "locator": "หลักสูตรแกนกลางฉบับปรับปรุง พ.ศ. 2560 วิทยาศาสตร์ชีวภาพ ม.4/3 หน้าเล่ม 29 หน้าไฟล์ 36",
+  "access": "PASSAGE_IN_DOCUMENT"
+ },
+ "IB": {
+  "title": "สสวท. · สาระชีววิทยา 4",
+  "url": "https://www.ipst.ac.th/wp-content/uploads/2022/05/SciCurriculum_2560.pdf#page=161",
+  "locator": "ม.5/6–7 หน้าเล่ม 154 และ ม.5/20–21 หน้าเล่ม 157–158 หน้าไฟล์ 161 และ 164–165 ตามลำดับ",
+  "access": "PASSAGE_IN_DOCUMENT"
+ },
+ "TC": {
+  "title": "myTCAS · A-Level 66 Biology",
+  "url": "https://www.mytcas.com/blueprint/a-level-66-bio/",
+  "locator": "ส่วนที่ 3 หัวข้อ 4 และ 5 ระบบขับถ่ายและระบบหายใจ",
+  "access": "PASSAGE_IN_DOCUMENT"
+ },
+ "B": {
+  "title": "OpenStax · บัฟเฟอร์และการรักษา pH",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-4-acid-base-balance",
+  "locator": "26.4 Acid-Base Balance. Buffer systems and regulation by lungs and kidneys, relative time scales and hemoglobin.",
+  "access": "PASSAGE_IN_DOCUMENT"
+ },
+ "G": {
+  "title": "OpenStax · การลำเลียงแก๊ส",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+  "locator": "22.5 Transport of Gases. Carbonic anhydrase, bicarbonate and chloride shift at tissues and lungs. Bohr effect in the oxygen section.",
+  "access": "PASSAGE_IN_DOCUMENT"
+ },
+ "C": {
+  "title": "OpenStax · ศูนย์ควบคุมการหายใจ",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+  "locator": "22.3 The Process of Breathing. Neural mechanisms, respiratory centers and chemoreceptors. Table 22.1.",
+  "access": "PASSAGE_IN_DOCUMENT"
+ },
+ "H": {
+  "title": "CJASN · สมดุลกรด–เบส",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4670772/",
+  "locator": "Hamm, Nakhoul and Hering-Smith. Acid-Base Homeostasis. Alveolar ventilation and renal control of plasma bicarbonate, net acid excretion, adaptive responses to acid and alkali loads.",
+  "access": "PASSAGE_IN_DOCUMENT"
+ },
+ "M": {
+  "title": "Merck Manual · การเปลี่ยนหลักและการชดเชย",
+  "url": "https://www.merckmanuals.com/professional/endocrine-and-metabolic-disorders/acid-base-regulation-and-disorders/acid-base-disorders",
+  "locator": "Acid-Base Disorders. Definitions and table of primary changes and compensations in simple disturbances. Direction only.",
+  "access": "PASSAGE_IN_DOCUMENT"
+ },
+ "D": {
+  "title": "โรคไตเรื้อรังและการขับกรด",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5757582/",
+  "locator": "Acid-Base and Electrolyte Disorders in Patients with and without Chronic Kidney Disease. Acidosis in CKD, reduced acid excretion.",
+  "access": "PASSAGE_IN_DOCUMENT"
+ },
+ "P": {
+  "title": "กลไกประสาทควบคุมกะบังลม",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5899234/",
+  "locator": "Breathing: Motor Control of Diaphragm Muscle. Respiratory pattern and premotor inputs from the medulla to phrenic motor neurons.",
+  "access": "PASSAGE_IN_DOCUMENT"
+ },
+ "N": {
+  "title": "เส้นประสาทเฟรนิกและกะบังลม",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK557793/",
+  "locator": "StatPearls, Diaphragmatic Pacing. Anatomy and Physiology only. Phrenic innervation of diaphragm, C3–C5.",
+  "access": "PASSAGE_IN_DOCUMENT"
+ },
+ "V": {
+  "title": "การระบายอากาศถุงลม",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK482501/",
+  "locator": "StatPearls, Physiology, Lung Dead Space. Relationship between tidal volume, physiological dead space, frequency and alveolar ventilation.",
+  "access": "PASSAGE_IN_DOCUMENT"
+ },
+ "BOOK": {
+  "title": "ปลาหมึก Biology_.pdf",
+  "access": "PROJECT_PDF",
+  "locator": "บทที่ 9 หน้าไฟล์ 117 หน้าเล่ม 103 และบทที่ 13 หน้าไฟล์ 168–170 หน้าเล่ม 154–156 รูปที่ 12–14 ใช้เฉพาะจุดตามตาราง"
+ }
+}

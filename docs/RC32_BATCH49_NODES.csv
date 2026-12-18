@@ -1,0 +1,24 @@
+﻿id,th,en,tier,links,entry,sources,scope,final_status
+buffer,บัฟเฟอร์ไบคาร์บอเนต,Bicarbonate buffer,CORE,r4_057 r4_058 r4_059 r6_083,r4_057,B H C G,Related teaching claim and Thai-English term only,PENDING
+acidbase,ดุลยภาพกรดเบส,Acid–base homeostasis,CORE,r4_057 r4_086,r4_057,B H D,Related teaching claim and Thai-English term only,PENDING
+lungph,ปอดกับ pH,Respiratory pH regulation,CORE,r4_058 r4_060 r4_062,r4_058,B H C M,Related teaching claim and Thai-English term only,PENDING
+renalph,ไตกับ pH,Renal pH regulation,CORE,r4_059 r4_061 r4_063 r4_064,r4_059,H B M IP,Related teaching claim and Thai-English term only,PENDING
+acidosis,ภาวะเป็นกรด,Acidosis,CORE,r4_060 r4_061 r6_082,r4_060,M H,Related teaching claim and Thai-English term only,PENDING
+alkalosis,ภาวะเป็นด่าง,Alkalosis,CORE,r4_062 r4_063 r6_081,r4_062,M H,Related teaching claim and Thai-English term only,PENDING
+kidney,ไต,Kidney,CORE,r4_064 r6_084,r4_064,H B IP,Related teaching claim and Thai-English term only,PENDING
+failure,ไตทำงานบกพร่อง,Kidney failure,CORE,r4_086,r4_086,D H,Related teaching claim and Thai-English term only,PENDING
+co26,คาร์บอนไดออกไซด์,Carbon dioxide (CO₂),CORE,r6_064 r6_070 r6_071 r6_080 r6_083,r6_064,G B H C V,Related teaching claim and Thai-English term only,PENDING
+bicar6,ไบคาร์บอเนต,Bicarbonate (HCO₃⁻),CORE,r6_064 r6_065 r6_066 r6_067 r6_070 r6_084,r6_064,G B H,Related teaching claim and Thai-English term only,PENDING
+ca6,คาร์บอนิกแอนไฮเดรส,Carbonic anhydrase,CORE,r6_065,r6_065,G,Related teaching claim and Thai-English term only,PENDING
+plasma5,พลาสมา,Plasma,CORE,r6_066,r6_066,G,Related teaching claim and Thai-English term only,PENDING
+chlor6,การแลกเปลี่ยนคลอไรด์,Chloride shift,SUPPORT,r6_067,r6_067,G,Related teaching claim and Thai-English term only,PENDING
+central6,ตัวรับเคมีส่วนกลาง,Central chemoreceptors,CORE,r6_071 r6_072,r6_071,H C,Related teaching claim and Thai-English term only,PENDING
+medulla,เมดัลลาออบลองกาตา,Medulla oblongata,CORE,r6_072 r6_073 r6_076 r6_077,r6_072,C H IB P,Related teaching claim and Thai-English term only,PENDING
+vent6,การระบายอากาศ,Pulmonary ventilation,CORE,r6_080 r6_079,r6_080,H C V IB,Related teaching claim and Thai-English term only,PENDING
+hypervent6,การระบายอากาศมากเกิน,Hyperventilation,CORE,r6_081,r6_081,H M,Related teaching claim and Thai-English term only,PENDING
+hypovent6,การระบายอากาศไม่เพียงพอ,Hypoventilation,CORE,r6_082,r6_082,H M,Related teaching claim and Thai-English term only,PENDING
+periph6,ตัวรับเคมีส่วนปลาย,Peripheral chemoreceptors,CORE,r6_073,r6_073,C H,Related teaching claim and Thai-English term only,PENDING
+pons,พอนส์,Pons,CORE,r6_076,r6_076,C IB,Related teaching claim and Thai-English term only,PENDING
+phrenic6,เส้นประสาทเฟรนิก,Phrenic nerve,SUPPORT,r6_077 r6_078,r6_077,P C N,Related teaching claim and Thai-English term only,PENDING
+dia6,กะบังลม,Diaphragm,CORE,r6_078 r6_079,r6_078,P N C V IB,Related teaching claim and Thai-English term only,PENDING
+hbuffer6,การบัฟเฟอร์ไฮโดรเจนไอออน,Hemoglobin buffering,SUPPORT,-,r6_064,G B,Related teaching claim and Thai-English term only,PENDING
