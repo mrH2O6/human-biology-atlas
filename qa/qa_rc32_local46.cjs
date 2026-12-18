@@ -1,0 +1,178 @@
+// Offline unit/regression runner. A small in-memory element adapter, not a browser.
+// node qa/qa_rc32_local46.cjs [output directory] [index.html] [Batch45 index.html]
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
+const out=process.argv[2]||path.join(__dirname,'output46'), app=process.argv[3]||path.join(__dirname,'../index.html');
+fs.mkdirSync(out,{recursive:true});
+const html=fs.readFileSync(app,'utf8');
+const report={scope:'Node VM with event and element doubles. No browser layout, touch hardware, service worker network or psychophysics.',checks:[],nodes:[],edges:[],views:[],quiz:[],routes:[],sim:[]};
+function check(k,x){assert(x,k);report.checks.push(k)}
+const read=(h,id)=>h.split('<script id="'+id+'" type="application/json">')[1].split('</script>')[0];
+const bank=JSON.parse(read(html,'questionBank10'));
+const fixture=(shift=0)=>({schema:1,bookmarks:['lens','optic'],events:[{id:'old',kind:'recall',at:Date.now()-50000,node:'lens',rating:2,ok:true}],draft:{id:'sample',started:Date.now()-10000,deadline:Date.now()+1200000,index:0,ids:bank.map(q=>q.id),answers:Object.fromEntries(bank.map(q=>[q.id,(q.answer+shift)%5]))}});
+function run(h,shift=0){
+ const data=new Map(),timers=[];
+ const get=k=>{if(!data.has(k))data.set(k,new Elem(k));return data.get(k)};
+ class Elem{
+  constructor(id,attrs=''){this.id=id;this.attributes={};this.listeners={};this.style={};this.dataset={};this.textContent='';this._html='';this.classList={toggle(){},add(){},remove(){}};this.value='';this.isConnected=true;
+   for(const m of attrs.matchAll(/([\w-]+)="([^"]*)"/g))this.setAttribute(m[1],m[2]);
+   this.disabled=/\sdisabled(?:\s|>|$)/.test(attrs);
+  }
+  set value(v){this._v=this.id==='dist46'?String(Math.min(476,Math.max(30,+v))):v}
+  get value(){return this._v}
+  set innerHTML(s){this._html=s;
+   if(this.id==='learnContent'){
+    if(data.has('rings46'))data.get('rings46').isConnected=false;
+    for(const key of ['obs46','rings46','probe46','dist46','lens46','value46'])data.delete(key);
+    for(const m of s.matchAll(/<[^>]*\sid="([\w-]+)"[^>]*>/g))data.set(m[1],new Elem(m[1],m[0]));
+   }
+  }
+  get innerHTML(){return this._html}
+  setAttribute(k,v){this.attributes[k]=String(v);if(k==='value')this.value=v;if(k.startsWith('data-'))this.dataset[k.slice(5).replace(/-([a-z])/g,(_,a)=>a.toUpperCase())]=String(v)}
+  getAttribute(k){return this.attributes[k]??null}
+  hasAttribute(k){return k in this.attributes}
+  addEventListener(k,f){(this.listeners[k]??=[]).push(f)}
+  emit(k,t=this){for(const f of this.listeners[k]||[])f({target:t,preventDefault(){}})}
+  querySelectorAll(){return []}
+  querySelector(s){if(this.id==='learnContent'&&s.includes('data-s46'))return new Elem('temp');return null}
+  matches(s){return s.split(',').some(x=>x==='button'||x==='svg'||this.hasAttribute(x.replace(/[\[\]]/g,'')))}
+  closest(s){return this.matches(s)?this:null}
+  focus(){}scrollIntoView(){}
+ }
+ let history=JSON.stringify(fixture(shift)),writes=0;
+ const doc=get('document');doc.getElementById=k=>k==='obs46'&&!data.has(k)?null:get(k);
+ doc.querySelector=s=>s==='.workspace'?get('workspace'):s.includes('#edges')&&get('edges').innerHTML.includes(s.split(' ').pop().slice(1,-1))?{}:null;
+ for(const key of ['dataset','questionBank10'])get(key).textContent=read(h,key);
+ get('tierFilter').value='ALL';
+ const c=vm.createContext({console,URL,Blob,document:doc,location:{protocol:'file:'},navigator:{},localStorage:{getItem:()=>history,setItem:(k,v)=>{history=v;writes++}},MutationObserver:class{observe(){}},addEventListener(){},setInterval(){},clearInterval(){},setTimeout:(fn,ms)=>timers.push([fn,ms]),confirm:()=>true,alert(){}});
+ c.window=c;
+ const test=js=>vm.runInContext(js,c);
+ for(const m of h.matchAll(/<script>([\s\S]*?)<\/script>/g))test(m[1]);
+ const content=()=>get('learnContent').innerHTML;
+ function push(id,attr,val){
+  const spec=attr+'="'+val+'"';
+  const body=get(id).innerHTML;
+  const match=[...body.matchAll(/<button\b[^>]*>/g)].find(m=>m[0].includes(spec));
+  if(!match&&id!=='learnNav')throw new Error('Unrendered button '+spec+' in '+body.slice(0,110));
+  const b=new Elem('button',match?match[0]:spec);b.parentElement=new Elem('parent');
+  if(!b.disabled)get(id).emit('click',b);return !b.disabled;
+ }
+ const tap=k=>push('learnContent','data-s46',k),mode=k=>push('learnNav','data-mode10',k),action=k=>push('learnContent','data-action10',k);
+ return {c,get,test,timers,content,push,tap,mode,action,writes:()=>writes};
+}
+const {c,get,test,timers,content,push,tap,mode,action,writes}=run(html);
+const progress=()=>JSON.stringify(c.Learning10.progress());
+const original=progress();
+check('loaded original exam draft and history',JSON.parse(original).draft?.ids.length===180&&JSON.parse(original).events.length===1);
+check('file indicator',get('offlineStatus').textContent.includes('LOCAL'));
+check('startup completed',get('startupNotice').hidden&&get('drawing').innerHTML.includes('data-hit="brain"'));
+mode('exam');tap('launch');
+const probe=()=>+get('probe46').getAttribute('cx');
+check('right orientation',probe()===160);
+tap('plus');check('right increment',probe()===162);
+tap('dot0');get('dist46').value='476';get('learnContent').emit('input',get('dist46'));tap('plus');
+check('right limit',probe()===524);
+tap('dot1');tap('eye1');check('independent left position',probe()===400);
+get('dist46').value='30';get('learnContent').emit('input',get('dist46'));tap('minus');
+check('left limit',probe()===482);
+tap('dot2');check('three reports',(content().match(/<li>/g)||[]).length===3);tap('undo');tap('eye0');
+check('restored right',probe()===524&&content().includes('<strong>2</strong>')&&content().includes('<strong>1</strong>'));
+tap('new');check('clear all',probe()===160&&!content().includes('<li>'));
+const write=(f,v)=>fs.writeFileSync(path.join(out,f),v);
+const snap=k=>write(k+'.html',content());
+for(const [i,ans]of [0,1,1,0,0].entries()){
+ tap('tab'+i);tap('quiz'+(1-ans));check('explain wrong '+i,content().includes('ลองทวนอีกครั้ง'));
+ tap('quiz'+ans);check('explain right '+i,content().includes('<b>ถูกต้อง</b>'));
+ check('sources '+i,(content().match(/href="https:/g)||[]).length>=3);
+ snap('tab'+i);
+}
+tap('tab1');tap('rings');tap('tab2');timers.shift()[0]();
+check('no timer leak after changing tab',content().includes('data-s46="begin"')&&!content().includes('rings46'));
+tap('tab1');
+function show(){
+ tap('rings');const pre=timers.shift();assert.equal(pre[1],850);pre[0]();
+ const stim=get('rings46').innerHTML;
+ const key=[...stim.matchAll(/rotate\((\d+)\)/g)].map(m=>+m[1]/90);
+ assert.equal(key.length,2);const post=timers.shift();assert.equal(post[1],190);post[0]();return {key,stim};
+}
+for(let i=0;i<16;i++){
+ const {key,stim}=show();assert(!tap('answer'));
+ if(!i){write('stim.svg','<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 158"><rect width="560" height="158" fill="#091923"/>'+stim+'</svg>');snap('dirs')}
+ tap('dir0'+key[0]);assert(!tap('answer'));tap('dir1'+(key[1]+1)%4);tap('answer');
+}
+check('16 random orientation pairs',content().includes('16 / 16')&&content().includes('0 / 16'));
+show();tap('skip');check('skip unchanged',content().includes('16 / 16'));
+tap('new');check('vision reset',content().includes('0 / 0'));
+tap('tab2');
+for(const mm of [3,5,8]){
+ tap('mm'+mm);tap('begin');
+ const step=()=>content().match(/id="instruction46">([^<]+)/)[1];
+ const old=step();tap('touch2');tap('unstep');assert.equal(old,step());
+ const counts={};
+ for(let i=0;i<12;i++){
+  const k=step();counts[k]=(counts[k]||0)+1;
+  if(i===6)snap('progress'+mm);
+  if(k.includes('2 จุด'))assert(k.includes('ห่าง '+mm+' มม.'));
+  tap(k.includes('1 จุด')?'touch1':'touch2');
+ }
+ check('balanced & scored '+mm,Object.keys(counts).length===4&&Object.values(counts).every(n=>n===3)&&(content().match(/3\/3/g)||[]).length===4);
+ tap('unstep');tap(step().includes('1 จุด')?'touch2':'touch1');
+ check('correct last observation '+mm,content().includes('2/3'));
+ tap('new');
+}
+tap('tab3');tap('near0');check('distant',get('lens46').getAttribute('rx')==='24'&&content().includes('เพิ่มขึ้น'));snap('far');
+tap('near1');check('near',get('lens46').getAttribute('rx')==='40'&&content().includes('ลดลง'));snap('near');
+tap('tab4');tap('path1');snap('reflex');
+for(const id of ['s10','s11','s12','s13','s3','s4']){
+ tap(['s3','s4'].includes(id)?'tab3':'tab4');
+ if(!['s3','s4'].includes(id))tap(['s10','s11'].includes(id)?'path0':'path1');
+ tap('edge'+id);
+ check('jump '+id,c.Learning10.mode()==='explore'&&test('state.edge==="'+id+'"&&state.id===E[state.edge].a')&&get('detail').innerHTML.includes(test('E[state.edge].desc')));
+ push('detail','data-obs46',id==='s3'||id==='s4'?'3':'4');
+ check('return via link '+id,content().includes('id="obs46"'));tap('exit');
+ mode('exam');tap('launch');
+}
+tap('back');push('learnContent','data-answer45','0');push('learnContent','data-s46','from45');tap('exit');
+check('L04 return restores response',content().includes('ตอบแล้ว 1 / 3'));
+test("select('blindspot')");mode('explore');push('detail','data-obs46','0');tap('exit');
+check('return Atlas',c.Learning10.mode()==='explore'&&test('state.id==="blindspot"'));
+check('zero progress writes',writes()===0&&original===progress());
+get('search').value='fovea';get('search').emit('input');
+check('English search',get('organlist').innerHTML.includes('data-organ="fovea"'));
+get('search').value='จุดบอด';get('search').emit('input');
+check('Thai search',get('organlist').innerHTML.includes('data-organ="blindspot"'));
+test("select('zonule');select('lens');nav(-1)");check('prior organ',test("state.id==='zonule'"));
+test("nav(1)");check('forward',test("state.id==='lens'"));
+get('toggleEdges').onclick();check('hide arrows',!get('edges').innerHTML);
+get('toggleEdges').onclick();check('show arrows',get('edges').innerHTML.includes('data-edge="s2"'));
+for(const v of ['recall','connection','simulation','exam','dashboard','explore']){mode(v);check('mode '+v,c.Learning10.mode()===v)}
+const viewids=test('Object.keys(VIEWS)');get('search').value='__none__';
+for(const id of viewids){test('changeView("'+id+'")');assert(get('drawing').innerHTML.includes('data-hit='),id);report.views.push(id)}
+const d=JSON.parse(read(html,'dataset'));
+for(const n of d.nodes){
+ test('select("'+n.id+'")');const s=get('detail').innerHTML;
+ assert(s.includes('<h2>'+test('esc(N[state.id].th)')+'</h2>')&&s.includes(test('esc(N[state.id].summary)')),n.id);
+ report.nodes.push(n.id);
+}
+for(const e of d.links){
+ test('showEdge("'+e.id+'")');const s=get('detail').innerHTML;
+ assert(s.includes(test('esc(E[state.edge].desc)'))&&s.includes('data-organ="'+e.a+'"')&&s.includes('data-organ="'+e.b+'"'),e.id);
+ report.edges.push(e.id);
+}
+const defs=html.match(/<svg id="atlas"[^>]*>.*?(<defs>[\s\S]*?<\/defs>)/)[1];
+for(const id of ['s2','s3','s4','s5','s27','s28']){
+ const e=d.links.find(e=>e.id===id);
+ test('select("'+e.a+'")');const links=get('edges').innerHTML;
+ const g=links.split('data-edge="'+id+'"')[1]?.split('</g>')[0];
+ assert(g&&g.includes('marker-end')===(id!=='s27')&&g.includes(e.label),id);
+ report.routes.push([id,e.a,e.b,g.match(/<path d="([^"]+)"/)[1]]);
+ write(id+'.svg','<svg xmlns="http://www.w3.org/2000/svg" width="500" height="700" viewBox="0 0 500 700"><style>text{font-family:Noto Sans Thai,sans-serif}.shape{stroke:#102632;stroke-width:1.7}.hit.selected .shape{stroke:#fff;stroke-width:2.8}.label{font-size:14px;fill:#dceaf3;paint-order:stroke;stroke:#142330;stroke-width:3px;stroke-linejoin:round}.leader{stroke:#7894a7;stroke-width:1.2;fill:none}.edge text{fill:#dff6ff;font-size:12px;paint-order:stroke;stroke:#13232d;stroke-width:4px}</style>'+defs+'<rect width="500" height="700" fill="#0e1e29"/>'+get('drawing').innerHTML+links+'</svg>');
+}
+for(const shift of [0,1,2,3,4]){
+ const env=run(html,shift);env.mode('exam');env.action('resumeExam');env.action('finishExam');
+ const ev=env.c.Learning10.progress().events.filter(e=>e.kind==='exam');
+ assert.equal(ev.length,180);for(const e of ev){assert.equal(e.ok,shift===0);report.quiz.push([e.qid,e.choice,e.ok])}
+}
+const sims=w=>w.Learning10.simulations.map(s=>[s.title,...[2,5,3].map(j=>s.calc(Object.fromEntries(s.controls.map(t=>[t[0],t[j]]))))]);
+report.sim=sims(c);
+if(process.argv[4])check('12 simulation baselines match Batch45',report.sim.length===12&&JSON.stringify(report.sim)===JSON.stringify(sims(run(fs.readFileSync(process.argv[4],'utf8')).c)));
+write('NODE_RESULTS.json',JSON.stringify(report,null,1));console.log(Object.fromEntries(Object.entries(report).map(([k,v])=>[k,v.length])));

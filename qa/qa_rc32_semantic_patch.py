@@ -22,7 +22,9 @@ with sync_playwright() as pw:
     pg.evaluate("()=>{$('search').value='__qa_no_match__';renderList()}")
     for id,k in classes.items():
         ck('Semantic detail '+id,pg.evaluate("""({id,k})=>{showEdge(id);const el=document.querySelector('.edgebox .rc32-semantic');return el?.dataset.semantic===k&&document.querySelector('.edgebox h3').textContent===E[id].label&&[...document.querySelectorAll('.edgebox [data-organ]')].map(x=>x.dataset.organ).join('|')===E[id].a+'|'+E[id].b}""",dict(id=id,k=k)))
-    ck('No semantic metadata assigned to other 815 edges',pg.evaluate("()=>DATA.links.filter(e=>rc32Semantic(e)).length===114"))
+    added={'s2':'OPTICAL','s3':'CAUSAL','s4':'CAUSAL','s5':'CAUSAL','s13':'NEURAL','s27':'STRUCTURE'}
+    assert len(classes)==114 and set(added).isdisjoint(classes)
+    ck('Original 114 and six specified B46 mappings only',pg.evaluate("()=>Object.fromEntries(DATA.links.filter(e=>rc32Semantic(e)).map(e=>[e.id,rc32Semantic(e).key]))")=={**classes,**added})
     # Check actual SVG DOM on every rendered edge in default and endpoint views.
     style=pg.evaluate("""()=>{const seen=new Set(),bad=[];function capture(){for(const g of document.querySelectorAll('#edges [data-edge]')){const e=E[g.dataset.edge],sem=rc32Semantic(e);if(!sem)continue;const p=g.querySelector('.edgevisible');seen.add(e.id);if(!p||g.dataset.semantic!==sem.key||p.hasAttribute('marker-end')!==sem.arrow||(sem.dash&&p.getAttribute('stroke-dasharray')!==sem.dash))bad.push(e.id+'@'+state.view)}}if(!arrows)$('toggleEdges').click();for(const v of Object.keys(VIEWS)){changeView(v);capture();const ends=[...new Set(DATA.links.filter(e=>rc32Semantic(e)&&anchors[e.a]&&anchors[e.b]).flatMap(e=>[e.a,e.b]))];for(const id of ends){select(id,v);capture()}}return {seen:[...seen],bad}}""")
     ck('Rendered semantic styles match overlay',bool(style['seen']) and not style['bad'])
