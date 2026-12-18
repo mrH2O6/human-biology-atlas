@@ -1,5 +1,5 @@
 // Offline unit/regression runner. A small in-memory element adapter, not a browser.
-// node qa/qa_rc32_local46.cjs [output directory] [index.html] [Batch45 index.html]
+// node qa/qa_rc32_local46.cjs [output directory] [index.html] [Batch46 index.html]
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
 const out=process.argv[2]||path.join(__dirname,'output46'), app=process.argv[3]||path.join(__dirname,'../index.html');
 fs.mkdirSync(out,{recursive:true});
@@ -144,6 +144,28 @@ test("select('zonule');select('lens');nav(-1)");check('prior organ',test("state.
 test("nav(1)");check('forward',test("state.id==='lens'"));
 get('toggleEdges').onclick();check('hide arrows',!get('edges').innerHTML);
 get('toggleEdges').onclick();check('show arrows',get('edges').innerHTML.includes('data-edge="s2"'));
+// Exercise Batch 47 via the same production JS harness. Keep original Batch 46 cases active.
+const button=k=>push('learnContent','data-lab47',k);
+const labBefore=progress();
+mode('exam');button('launch');
+check('receptor launch',content().includes('id="rc47"')&&content().includes('RTK')&&content().includes('cAMP'));
+for(let i=0;i<14;i++){
+ const field=get('h47-0');field.value=String(i);get('learnContent').emit('change',field);
+ const first=content().split('id="pair47-1"')[0];
+ const kind=i<7?'membrane':i===7?'transporter':'inside';
+ check('select '+i,first.includes('data-mode47="'+kind+'"')&&first.includes('data-off47="0"'));
+ button('off0');check('block '+i,content().includes('data-off47="1"')&&content().includes('data-off47="0"'));button('on0');
+}
+button('tab1');button('sitee105');check('local inhibition',content().includes('เซลล์บีตา หลั่งอินซูลินลดลง'));
+button('edge-e105');check('islet return',test("state.edge==='e105'&&state.view==='isletview'")&&get('edges').innerHTML.includes('url(#stop47)'));
+push('detail','data-go47','e105');button('tab2');
+for(const [j,k] of [0,1,2,0,1,2,1,0,2,0].entries()){
+ button('q'+j);button('ans'+((k+1)%3));assert(content().includes('คำตอบที่ถูกคือ'));
+ assert(!button('ans'+k));button('repeat');button('ans'+k);
+ check('hormone question '+j,content().includes('<strong>ถูกต้อง</strong>'));
+}
+check('complete endocrine set',content().includes('ถูก 10 จาก 10 ข้อ'));button('again');button('exit');
+check('new exercises independent',original===progress()&&labBefore===progress()&&writes()===0);
 for(const v of ['recall','connection','simulation','exam','dashboard','explore']){mode(v);check('mode '+v,c.Learning10.mode()===v)}
 const viewids=test('Object.keys(VIEWS)');get('search').value='__none__';
 for(const id of viewids){test('changeView("'+id+'")');assert(get('drawing').innerHTML.includes('data-hit='),id);report.views.push(id)}
@@ -174,5 +196,5 @@ for(const shift of [0,1,2,3,4]){
 }
 const sims=w=>w.Learning10.simulations.map(s=>[s.title,...[2,5,3].map(j=>s.calc(Object.fromEntries(s.controls.map(t=>[t[0],t[j]]))))]);
 report.sim=sims(c);
-if(process.argv[4])check('12 simulation baselines match Batch45',report.sim.length===12&&JSON.stringify(report.sim)===JSON.stringify(sims(run(fs.readFileSync(process.argv[4],'utf8')).c)));
+if(process.argv[4])check('12 simulation baselines match Batch46',report.sim.length===12&&JSON.stringify(report.sim)===JSON.stringify(sims(run(fs.readFileSync(process.argv[4],'utf8')).c)));
 write('NODE_RESULTS.json',JSON.stringify(report,null,1));console.log(Object.fromEntries(Object.entries(report).map(([k,v])=>[k,v.length])));

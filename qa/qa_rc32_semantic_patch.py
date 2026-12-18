@@ -24,7 +24,10 @@ with sync_playwright() as pw:
         ck('Semantic detail '+id,pg.evaluate("""({id,k})=>{showEdge(id);const el=document.querySelector('.edgebox .rc32-semantic');return el?.dataset.semantic===k&&document.querySelector('.edgebox h3').textContent===E[id].label&&[...document.querySelectorAll('.edgebox [data-organ]')].map(x=>x.dataset.organ).join('|')===E[id].a+'|'+E[id].b}""",dict(id=id,k=k)))
     added={'s2':'OPTICAL','s3':'CAUSAL','s4':'CAUSAL','s5':'CAUSAL','s13':'NEURAL','s27':'STRUCTURE'}
     assert len(classes)==114 and set(added).isdisjoint(classes)
-    ck('Original 114 and six specified B46 mappings only',pg.evaluate("()=>Object.fromEntries(DATA.links.filter(e=>rc32Semantic(e)).map(e=>[e.id,rc32Semantic(e).key]))")=={**classes,**added})
+    endocrine47={**dict.fromkeys(['e104','e105'],'INHIBITION'),**dict.fromkeys(['e21','e22','e23'],'RELEASE'),'e118':'SIGNAL',
+       **dict.fromkeys(['e115','e116','e117','e120','e121','e122','e124','e125','e126','e128','e129','e130','e131','e132','e133','e135'],'RECEPTOR')}
+    assert len(endocrine47)==22 and not (endocrine47.keys()&(classes.keys()|added.keys()))
+    ck('114 priority plus six sensory and 22 defined endocrine links only',pg.evaluate("()=>Object.fromEntries(DATA.links.filter(e=>rc32Semantic(e)).map(e=>[e.id,rc32Semantic(e).key]))")=={**classes,**added,**endocrine47})
     # Check actual SVG DOM on every rendered edge in default and endpoint views.
     style=pg.evaluate("""()=>{const seen=new Set(),bad=[];function capture(){for(const g of document.querySelectorAll('#edges [data-edge]')){const e=E[g.dataset.edge],sem=rc32Semantic(e);if(!sem)continue;const p=g.querySelector('.edgevisible');seen.add(e.id);if(!p||g.dataset.semantic!==sem.key||p.hasAttribute('marker-end')!==sem.arrow||(sem.dash&&p.getAttribute('stroke-dasharray')!==sem.dash))bad.push(e.id+'@'+state.view)}}if(!arrows)$('toggleEdges').click();for(const v of Object.keys(VIEWS)){changeView(v);capture();const ends=[...new Set(DATA.links.filter(e=>rc32Semantic(e)&&anchors[e.a]&&anchors[e.b]).flatMap(e=>[e.a,e.b]))];for(const id of ends){select(id,v);capture()}}return {seen:[...seen],bad}}""")
     ck('Rendered semantic styles match overlay',bool(style['seen']) and not style['bad'])
