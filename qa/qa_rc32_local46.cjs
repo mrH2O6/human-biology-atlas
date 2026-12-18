@@ -1,5 +1,5 @@
 // Offline unit/regression runner. A small in-memory element adapter, not a browser.
-// node qa/qa_rc32_local46.cjs [output directory] [index.html] [Batch48 index.html]
+// node qa/qa_rc32_local46.cjs [output directory] [index.html] [Batch49 index.html]
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
 const out=process.argv[2]||path.join(__dirname,'output46'), app=process.argv[3]||path.join(__dirname,'../index.html');
 fs.mkdirSync(out,{recursive:true});
@@ -231,6 +231,34 @@ for(const [i,k]of [1,0,2,1,0,2,1,0,2,1].entries()){
 }
 check('acid quiz total',content().includes('10 / 10 · ถูก 10 ข้อ'));ph('reset');ph('exit');
 check('acid independent',progress()===original&&writes()===0);
+// Batch 50. Distinguish a change in set point from a change in current temperature.
+mode('exam');
+const heat=k=>push('learnContent','data-ph50',k);
+heat('launch');check('temperature lab',content().includes('id="rc50"'));
+for(const [s,e] of ['favored','limited','low'].entries()){
+ heat('site'+s);check('skin '+s,content().includes('data-evap="'+e+'"')&&content().includes('data-lumen50="" cx="350" cy="177" r="'+(s===2?'11':'30')+'"'));
+ for(const [i,x]of(s===2?[66,69,70,76]:[65,68,71,75]).entries()){
+  heat('step'+i);check('flow '+s+'/'+i,content().includes('go-r4_0'+x));
+ }
+}
+heat('tab2');
+for(const [i,k]of [0,1,1,2,0].entries()){
+ heat('case'+i);
+ for(let j=0;j<3;j++){
+  heat('guess'+j);check('set point '+i+'/'+j,content().includes('id="caseWhy50"')&&content().includes(j===k?'ถูกต้อง':'เฉลย'));
+  assert(!heat('guess'+k));heat('retrycase');
+ }
+}
+heat('case2');heat('guess1');heat('edge-r4_077');heat('go-r4_077');
+check('pyrogen route',test("state.edge==='r4_077'&&state.view==='thermo'"));
+push('detail','data-ab50','r4_077');check('back to topic',content().includes('data-topic50="r4_077"'));heat('tab2');check('remember case',content().includes('ถูกต้อง'));
+heat('tab3');
+for(const [i,k]of [1,2,0,2,0,1,0,2,1,1].entries()){
+ heat('q'+i);heat('ans'+(k+1)%3);assert(content().includes('เฉลย '));assert(!heat('ans'+k));heat('retry');heat('ans'+k);
+ check('thermo question '+i,content().includes('<strong>ถูกต้อง</strong>'));heat('review');assert(content().includes('data-topic50="'));heat('tab3');assert(content().includes('id="why50"'));
+}
+check('thermo quiz total',content().includes('10 / 10 · ถูก 10 ข้อ'));heat('reset');heat('exit');
+check('thermo independent',progress()===original&&writes()===0);
 for(const v of ['recall','connection','simulation','exam','dashboard','explore']){mode(v);check('mode '+v,c.Learning10.mode()===v)}
 const viewids=test('Object.keys(VIEWS)');get('search').value='__none__';
 for(const id of viewids){test('changeView("'+id+'")');assert(get('drawing').innerHTML.includes('data-hit='),id);report.views.push(id)}
