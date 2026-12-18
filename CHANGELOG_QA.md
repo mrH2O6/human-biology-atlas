@@ -103,3 +103,18 @@
 - RC32-024 PARTIAL. New material is present for all 15 rows previously marked gap or partial. Seven simulated observations still need real-specimen or real-measurement checks. No automatic upgrade to complete.
 - RC32-025 FIXED. First run 50056208304 revealed a JavaScript type error entering from the organ panel and a non-unique test selector for the final menu. Pass the actual button and scope the menu test to the header. Added score summary, refined planarian schematic and replaced indirect references including e93, e63 and e27. Run 50056861163 passed. Exclude the first archive.
 - RC32-026 OPEN. Deep per-claim review remains for 366 initial rows. Topic indexing is complete. Retain original status fields and previously verified scopes.
+
+
+## RC3.2 Batch 46 • LOCAL • 17 December 2026
+
+- RC32-026 Corrected short causal SVG routes, optical endpoint, connector to the olfactory inset and the path to the olfactory bulb. Diagram render inspected. Browser hit testing pending.
+- RC32-027 Readiness label checked the RC3.1 key. Updated to match semantic20. 19 cache and status logic cases passed in memory. Native cold reopen pending.
+- RC32-028 Cancel the brief orientation trial on tab changes. State transition checked in the Node adapter. Actual device timing pending.
+- Scoped references for 20 node topics, 10 connections and 6 answer explanations. Legacy data and history schema unchanged. 66 Node checks plus separate text generation and scoring tests. New browser suite unexecuted.
+
+
+## Batch 46 • CI follow-up on 18 December 2026 • HOLD
+
+The local-only notes above describe the previous snapshot. The 18 December authorization covers this development branch. Tested 2741d66777f09586c3095c913fd8f1eb44c90be1 in [GitHub Actions 50209279380](https://github.com/mrH2O6/human-biology-atlas/actions/runs/50209279380). All steps passed. Verified downloaded artifact 17188551085 and both inner packages. The five extracted web files match the previously delivered Batch 46 archive byte for byte. See docs/RC32_BATCH46_CI.json.
+
+Chromium on Linux passed 2,062 regression checks, 53 learning checks, 11 native checks including the current cache label on cold reopen, 117 sensory lab checks, 21 layouts and 18 diagram interactions. Desktop 1440×960 and emulated touch 1024×768 and 820×1180. Reviewed sample rendered screenshots. Physical devices, actual sensory observations, full anatomy and final academic review pending. Main and deployment unchanged.

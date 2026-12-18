@@ -236,3 +236,16 @@ Next: verify exact textbook and external claim passages for all 114, separate co
 - Exam → เลือกกิจกรรม offers L01–L08 human biology and L09–L15 comparisons, 45 original statements, three charts with tables, seven switchable diagrams and an adjustable blind-spot demonstration. L08 includes 28 endocrine entries. Related node panels provide shortcuts. Practice is tab-local and independent of the timed exam.
 - Checked the 15 previously partial or gap rows against 40 outcomes. Keep 25 prior mappings, 8 new applied exercises and 7 simulated observations distinct. No universal syllabus sign-off. Additive evidence in docs/RC32_BATCH45_REPORT.md and RC32_BATCH45_EVIDENCE.json. Prior 77 scoped results retained. Rechecked 37 remaining labelled relations with public sources at key-point scope only. Fourteen historical evidence flags remain visible. The 366 initial rows have 74 reference groups and all remain pending final review.
 - Passed 2,062 legacy browser checks, 180 keys, 720 distractors, legacy practice, all 12 simulation baselines, 982 node and 929 connection panels. New checks 96, lesson cases 45, diagram states 60, endocrine entries 84 and mechanism panels 111 over 3 Chromium viewports. Downloaded ZIP SHA-256 / CRC checked with five web files identical to source (95 entries). Physical device, full Thai terminology, individual academic and anatomical validation remain open.
+
+
+## RC3.2 Batch 46 • 2026-12-17 ICT • LOCAL ONLY • HOLD
+
+Local candidate based on adf00c0ef8ba887d38bff7e009be2efe418ef100. Neither branch was advanced. No CI run, merge or deployment. Keep main at 168cf9c479beb6c8943d1e7d1697b5b58f8f8099. Do not reuse the prior CI result for this runtime.
+New sensory lab in Exam and L04, 5 practice checks, local observations, six presentation mappings, six adjusted connectors, semantic20 cache and corrected readiness check. Technical evidence in NODE_RESULTS.json and CACHE_RESULTS.json. Browser and device tests pending. See docs/RC32_BATCH46_REPORT.md and per-ID tables. Original ledgers and runtime dataset preserved. No final academic promotions.
+
+
+## Batch 46 • CI follow-up on 18 December 2026 • HOLD
+
+The local-only notes above describe the previous snapshot. The 18 December authorization covers this development branch. Tested 2741d66777f09586c3095c913fd8f1eb44c90be1 in [GitHub Actions 50209279380](https://github.com/mrH2O6/human-biology-atlas/actions/runs/50209279380). All steps passed. Verified downloaded artifact 17188551085 and both inner packages. The five extracted web files match the previously delivered Batch 46 archive byte for byte. See docs/RC32_BATCH46_CI.json.
+
+Chromium on Linux passed 2,062 regression checks, 53 learning checks, 11 native checks including the current cache label on cold reopen, 117 sensory lab checks, 21 layouts and 18 diagram interactions. Desktop 1440×960 and emulated touch 1024×768 and 820×1180. Reviewed sample rendered screenshots. Physical devices, actual sensory observations, full anatomy and final academic review pending. Main and deployment unchanged.

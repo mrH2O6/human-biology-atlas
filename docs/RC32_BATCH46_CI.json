@@ -1,0 +1,46 @@
+{
+ "batch": 46,
+ "run": 50209279380,
+ "artifact": 17188551085,
+ "digest": "sha256:760f2aad72305beee33d1deafacdbf03d960aad6dcd67e3d934a8f4c571f71d8",
+ "commit": "2741d66777f09586c3095c913fd8f1eb44c90be1",
+ "source": {
+  "file": "RC32_PARTIAL_CANDIDATE_Source.zip",
+  "sha256": "d6b41db6aec78997c81bc1dd30b3ce66f2ff9433394701dbf9309222ef70174f",
+  "files": 109,
+  "bytes": 2127896
+ },
+ "web": {
+  "file": "RC32_PARTIAL_CANDIDATE_Web.zip",
+  "sha256": "52235dbd986e602b95449a08f7df05ac7985f13a2cf83286eb11d780b0d419d1",
+  "files": 5,
+  "bytes": 322064
+ },
+ "checks": {
+  "LEARNING_TEST": 53,
+  "NATIVE": 11,
+  "RC32_STATIC": 25,
+  "RC32_SEMANTIC_PATCH": 133,
+  "RC32_CLOSURE": 39,
+  "RC32_FULL_EXAM": 8,
+  "RC32_EVIDENCE_SVG": 7,
+  "RC32_BATCH44": 57,
+  "RC32_BATCH44_screens": 91,
+  "RC32_BATCH45": 96,
+  "RC32_BATCH45_screens": 50,
+  "RC32_BATCH46": 117,
+  "RC32_BATCH46_screens": 38,
+  "browser": 2062,
+  "nodes": 982,
+  "links": 929,
+  "queue": 366,
+  "distractors": 720,
+  "simulation_baselines": 12,
+  "B46_routes": 18,
+  "B46_layouts": 21
+ },
+ "post_download": "Outer SHA-256 and CRC, inner web and source SHA-256 and CRC, all source bytes and five web files match working candidate.",
+ "index_sha256": "e06094a03bdbb7786d6fab4187a4223d2db4d197f526e935102e2ce9136eed2b",
+ "limits": "Chromium Linux with two emulated touch viewports and one desktop viewport. No physical-device or full academic acceptance.",
+ "release": "HOLD"
+}

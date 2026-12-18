@@ -1,0 +1,11 @@
+﻿id,source,target,tag,roster,tier,review,sources,pdf,related_questions,path,result,browser,full_academic
+s2,lens,retina,OPTICAL,ADJACENT,CORE,เลนส์และกระจกตาร่วมหักเหแสง แนวเส้นจบที่จอตา ใช้อธิบายทิศแสงเท่านั้น,B V,197–199,Q011 Q116,M209 320 H393,KEY_POINT_CHECKED,PENDING,PENDING
+s3,ciliary,zonule,CAUSAL,INITIAL,CORE,มองใกล้ กล้ามเนื้อซิเลียรีหดตัว แรงตึงเอ็นลดลง ส่วนมองไกลเกิดผลกลับกัน,B V,199 ภาพ 29,Q011 Q116,M151 240 L183 251,KEY_POINT_CHECKED,PENDING,PENDING
+s4,zonule,lens,CAUSAL,INITIAL,CORE,แรงตึงเอ็นลดลงช่วยให้เลนส์นูนขึ้นจากความยืดหยุ่นของเลนส์เอง,B V,199 ภาพ 29,Q011 Q116,M179 389 L199 377,KEY_POINT_CHECKED,PENDING,PENDING
+s5,iris,pupil,CAUSAL,ADJACENT,CORE,ม่านตาเป็นส่วนที่มีกล้ามเนื้อ รูม่านตาคือช่องเปิดที่ขนาดเปลี่ยนได้,B R,198 ภาพ 28,Q014,M149 279 L153 313,KEY_POINT_CHECKED,PENDING,PENDING
+s10,optic,thalamus,NEURAL,P2,CORE + SUPPORT relays,เส้นทางหลักผ่านจุดไขว้บางส่วนและ optic tract ไป LGN ในทาลามัส,R D,198 เฉพาะเส้นประสาทตา,Q013 บริบท,LAB_SEQUENCE_AND_DETAIL_ONLY,KEY_POINT_CHECKED,PENDING,PENDING
+s11,thalamus,occipital,NEURAL,P2,CORE + SUPPORT relays,ใยจาก LGN ไปยัง V1 ในกลีบท้ายทอยผ่าน optic radiations,R V1,ไม่มีหลักฐานตรงจากหน้าที่เปิด,-,LAB_SEQUENCE_AND_DETAIL_ONLY,KEY_POINT_CHECKED,PENDING,PENDING
+s12,optic,midbrain,NEURAL,P2,CORE + SUPPORT relays,ใยบางส่วนไปยัง pretectal nuclei ในสมองส่วนกลาง แยกแขนงจากทางไป LGN ธงหลักฐานเดิมยังอยู่,R,198 กล่าวถึงผลเท่านั้น,Q014,LAB_SEQUENCE_AND_DETAIL_ONLY,KEY_POINT_CHECKED,PENDING,PENDING
+s13,midbrain,iris,NEURAL,ADJACENT,CORE + SUPPORT relays,Edinger–Westphal ไป CN III แล้วถ่ายทอดที่ ciliary ganglion ก่อนถึงกล้ามเนื้อวงของม่านตา,R,198 กล่าวถึงผลเท่านั้น,Q014,LAB_SEQUENCE_AND_DETAIL_ONLY,KEY_POINT_CHECKED,PENDING,PENDING
+s27,olfepi,olfneuron,STRUCTURE,INITIAL,CORE,เซลล์รับกลิ่นอยู่ในเยื่อบุ ปลายซิเลียสัมผัสเมือก เส้นประไร้หัวเชื่อมภาพขยาย ไม่มีการส่งกระแสจากเยื่อบุไปเซลล์อีกต่อหนึ่ง,B O OC,200–201 ภาพ 31,-,M167 268 L57 412 Q9 450 9 476 V577 Q9 603 36 603 H149,KEY_POINT_CHECKED,PENDING,PENDING
+s28,olfneuron,olfbulb,NEURAL,P2,CORE + SUPPORT relays,แอกซอนของเซลล์รับกลิ่นผ่านแผ่นกระดูกไปยัง olfactory bulb วาดจากภาพขยายของเซลล์ เส้นส่วนล่างเป็นเส้นเชื่อมคนละมาตราส่วน,B OB,200–201 ภาพ 31,-,M165 498 Q171 449 168 410 V337 Q172 301 230 262 L225 208,KEY_POINT_CHECKED,PENDING,PENDING

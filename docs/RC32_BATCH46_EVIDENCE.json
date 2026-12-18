@@ -1,0 +1,371 @@
+{
+  "batch": 46,
+  "local_candidate": true,
+  "parent": "adf00c0ef8ba887d38bff7e009be2efe418ef100",
+  "current_release": "RC3.1",
+  "gate": "HOLD",
+  "date": "2026-12-17 ICT",
+  "app_sha256": "e06094a03bdbb7786d6fab4187a4223d2db4d197f526e935102e2ce9136eed2b",
+  "scripts_sha256": "13b3220000577a9e961ae1200882497c4365c20923ee3e188c205d2de083365d",
+  "audit_files_unchanged": 39,
+  "patch_replay": 18,
+  "data_unchanged": [
+    "dataset",
+    "questionBank10"
+  ],
+  "units": [
+    [
+      "จุดบอด",
+      "B D X EXP",
+      "197–198",
+      "blindspot optic retina",
+      "Q013",
+      "แยกขั้วประสาทตาด้านจมูกบนจอตาออกจากจุดบอดด้านขมับในลานสายตา สลับข้างตามตาที่เปิด"
+    ],
+    [
+      "โฟเวีย",
+      "B F",
+      "198–200",
+      "fovea cone retina",
+      "Q018 Q115",
+      "โฟเวียกลางมีเซลล์รูปกรวยหนาแน่น ผลจากเกมแยกช่องเปิดได้รับอิทธิพลจากการจ้องและความสนใจ"
+    ],
+    [
+      "สัมผัสสองจุด",
+      "B T TC TP",
+      "193 เฉพาะตัวรับ",
+      "twopoint skin",
+      "-",
+      "เทียบการตอบเมื่อแตะหนึ่งกับสองจุด การทดลองระยะเดียวใช้ระบุเกณฑ์ขั้นต่ำไม่ได้"
+    ],
+    [
+      "ปรับเลนส์",
+      "B V",
+      "197–199",
+      "ciliary zonule lens accommodation",
+      "Q011 Q116",
+      "สลับวัตถุไกลและใกล้ โดยให้แรงตึงลดลงเมื่อกล้ามเนื้อซิเลียรีหด"
+    ],
+    [
+      "เส้นทางประสาท",
+      "B R V1 D",
+      "198 ผลที่ม่านตา",
+      "optic thalamus occipital midbrain iris pupil lightreflex",
+      "Q014",
+      "เปรียบเทียบแขนงเห็นภาพกับแขนงหดรูม่านตา รายละเอียดนิวเคลียสเป็น SUPPORT"
+    ],
+    [
+      "โครงสร้างรับกลิ่น",
+      "B O OC OB",
+      "200–201",
+      "olfepi olfneuron olfbulb",
+      "-",
+      "แยกภาพขยายแบบไม่มีหัวลูกศรออกจากทางเดินแอกซอนที่มีหัวลูกศร"
+    ]
+  ],
+  "sources": {
+    "IPST": {
+      "location": "https://www.ipst.ac.th/wp-content/uploads/2022/05/SciCurriculum_2560.pdf#page=166",
+      "passage": "PDF 166–167, printed 159–160, สาระชีววิทยา 4 ม.6/7–8",
+      "access": "FULL"
+    },
+    "TCAS": {
+      "location": "https://www.mytcas.com/blueprint/a-level-66-bio/",
+      "passage": "A-Level 66 Biology, section 3 item 6. Topic scope only.",
+      "access": "FULL"
+    },
+    "B": {
+      "location": "ปลาหมึก Biology_.pdf",
+      "passage": "PDF 193 / 197–201, printed 179 / 183–187, unit 11, figs. 21, 27–31. Numbered pages in individual rows.",
+      "access": "USER_PDF_IMAGES"
+    },
+    "V": {
+      "location": "https://www.ncbi.nlm.nih.gov/books/NBK11079/",
+      "passage": "Purves et al., The Formation of Images on the Retina. Fig 11.2 and paragraphs on accommodation and lens elasticity.",
+      "access": "FULL"
+    },
+    "R": {
+      "location": "https://www.ncbi.nlm.nih.gov/books/NBK553169/",
+      "passage": "StatPearls, Neuroanatomy, Pupillary Light Reflexes and Pathway. Visual pathway, PLR afferent and efferent limbs, bilateral projections.",
+      "access": "FULL"
+    },
+    "V1": {
+      "location": "https://www.ncbi.nlm.nih.gov/books/NBK553189/",
+      "passage": "Neuroanatomy, Visual Pathway. Primary visual cortex on calcarine fissure of occipital lobe and LGN axons.",
+      "access": "INDEXED_EXCERPT"
+    },
+    "F": {
+      "location": "https://www.ncbi.nlm.nih.gov/books/NBK10848/",
+      "passage": "Purves et al., Anatomical Distribution of Rods and Cones. Cone density, convergence and decline of acuity with eccentricity.",
+      "access": "FULL"
+    },
+    "D": {
+      "location": "https://www.ncbi.nlm.nih.gov/books/NBK11145/",
+      "passage": "Purves et al., Central Projections of Retinal Ganglion Cells. Nasal optic disc, ganglion axons, photoreceptor absence.",
+      "access": "INDEXED_EXCERPT"
+    },
+    "X": {
+      "location": "https://pubmed.ncbi.nlm.nih.gov/21250064/",
+      "passage": "Spector, Visual Fields. Temporal hemifield paragraph.",
+      "access": "ABSTRACT"
+    },
+    "EXP": {
+      "location": "https://www.exploratorium.edu/snacks/blind-spot",
+      "passage": "Blind Spot, instructions for alternate eyes and disappearance and reappearance. Adapted to moving screen dot.",
+      "access": "FULL"
+    },
+    "T": {
+      "location": "https://www.ncbi.nlm.nih.gov/books/NBK11088/",
+      "passage": "Purves et al., Differences in Mechanosensory Discrimination Across the Body Surface. Fig. 9.4 and receptive field comparison.",
+      "access": "INDEXED_EXCERPT"
+    },
+    "TC": {
+      "location": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3772339/",
+      "passage": "Two-Point Orientation Discrimination Versus the Traditional Two-Point Test. Limitations from nonspatial cues.",
+      "access": "INDEXED_EXCERPT"
+    },
+    "TP": {
+      "location": "https://sfa.cems.umn.edu/somatosensation",
+      "passage": "University of Minnesota, Somatosensation. Task step 4. Randomized one vs two simultaneous touches at two sites.",
+      "access": "FULL"
+    },
+    "O": {
+      "location": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11446836/",
+      "passage": "Olfactory cilia, regulation and control of olfaction. Figure 1a–c and paragraph on mucus and ciliary receptors.",
+      "access": "FULL"
+    },
+    "OC": {
+      "location": "https://www.ncbi.nlm.nih.gov/books/NBK11039/",
+      "passage": "The Transduction of Olfactory Signals. Receptors at the ciliary surface.",
+      "access": "INDEXED_EXCERPT"
+    },
+    "OB": {
+      "location": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12931680/",
+      "passage": "What Does the Human Olfactory System Do, and How Does It Do It? Sensory axons crossing the cribriform plate into bulb glomeruli.",
+      "access": "INDEXED_EXCERPT"
+    }
+  },
+  "links": [
+    {
+      "id": "s2",
+      "source": "lens",
+      "target": "retina",
+      "tag": "OPTICAL",
+      "roster": "ADJACENT",
+      "tier": "CORE",
+      "review": "เลนส์และกระจกตาร่วมหักเหแสง แนวเส้นจบที่จอตา ใช้อธิบายทิศแสงเท่านั้น",
+      "sources": "B V",
+      "pdf": "197–199",
+      "related_questions": "Q011 Q116",
+      "path": "M209 320 H393",
+      "result": "KEY_POINT_CHECKED",
+      "browser": "PENDING",
+      "full_academic": "PENDING"
+    },
+    {
+      "id": "s3",
+      "source": "ciliary",
+      "target": "zonule",
+      "tag": "CAUSAL",
+      "roster": "INITIAL",
+      "tier": "CORE",
+      "review": "มองใกล้ กล้ามเนื้อซิเลียรีหดตัว แรงตึงเอ็นลดลง ส่วนมองไกลเกิดผลกลับกัน",
+      "sources": "B V",
+      "pdf": "199 ภาพ 29",
+      "related_questions": "Q011 Q116",
+      "path": "M151 240 L183 251",
+      "result": "KEY_POINT_CHECKED",
+      "browser": "PENDING",
+      "full_academic": "PENDING"
+    },
+    {
+      "id": "s4",
+      "source": "zonule",
+      "target": "lens",
+      "tag": "CAUSAL",
+      "roster": "INITIAL",
+      "tier": "CORE",
+      "review": "แรงตึงเอ็นลดลงช่วยให้เลนส์นูนขึ้นจากความยืดหยุ่นของเลนส์เอง",
+      "sources": "B V",
+      "pdf": "199 ภาพ 29",
+      "related_questions": "Q011 Q116",
+      "path": "M179 389 L199 377",
+      "result": "KEY_POINT_CHECKED",
+      "browser": "PENDING",
+      "full_academic": "PENDING"
+    },
+    {
+      "id": "s5",
+      "source": "iris",
+      "target": "pupil",
+      "tag": "CAUSAL",
+      "roster": "ADJACENT",
+      "tier": "CORE",
+      "review": "ม่านตาเป็นส่วนที่มีกล้ามเนื้อ รูม่านตาคือช่องเปิดที่ขนาดเปลี่ยนได้",
+      "sources": "B R",
+      "pdf": "198 ภาพ 28",
+      "related_questions": "Q014",
+      "path": "M149 279 L153 313",
+      "result": "KEY_POINT_CHECKED",
+      "browser": "PENDING",
+      "full_academic": "PENDING"
+    },
+    {
+      "id": "s10",
+      "source": "optic",
+      "target": "thalamus",
+      "tag": "NEURAL",
+      "roster": "P2",
+      "tier": "CORE + SUPPORT relays",
+      "review": "เส้นทางหลักผ่านจุดไขว้บางส่วนและ optic tract ไป LGN ในทาลามัส",
+      "sources": "R D",
+      "pdf": "198 เฉพาะเส้นประสาทตา",
+      "related_questions": "Q013 บริบท",
+      "path": "LAB_SEQUENCE_AND_DETAIL_ONLY",
+      "result": "KEY_POINT_CHECKED",
+      "browser": "PENDING",
+      "full_academic": "PENDING"
+    },
+    {
+      "id": "s11",
+      "source": "thalamus",
+      "target": "occipital",
+      "tag": "NEURAL",
+      "roster": "P2",
+      "tier": "CORE + SUPPORT relays",
+      "review": "ใยจาก LGN ไปยัง V1 ในกลีบท้ายทอยผ่าน optic radiations",
+      "sources": "R V1",
+      "pdf": "ไม่มีหลักฐานตรงจากหน้าที่เปิด",
+      "related_questions": "-",
+      "path": "LAB_SEQUENCE_AND_DETAIL_ONLY",
+      "result": "KEY_POINT_CHECKED",
+      "browser": "PENDING",
+      "full_academic": "PENDING"
+    },
+    {
+      "id": "s12",
+      "source": "optic",
+      "target": "midbrain",
+      "tag": "NEURAL",
+      "roster": "P2",
+      "tier": "CORE + SUPPORT relays",
+      "review": "ใยบางส่วนไปยัง pretectal nuclei ในสมองส่วนกลาง แยกแขนงจากทางไป LGN ธงหลักฐานเดิมยังอยู่",
+      "sources": "R",
+      "pdf": "198 กล่าวถึงผลเท่านั้น",
+      "related_questions": "Q014",
+      "path": "LAB_SEQUENCE_AND_DETAIL_ONLY",
+      "result": "KEY_POINT_CHECKED",
+      "browser": "PENDING",
+      "full_academic": "PENDING"
+    },
+    {
+      "id": "s13",
+      "source": "midbrain",
+      "target": "iris",
+      "tag": "NEURAL",
+      "roster": "ADJACENT",
+      "tier": "CORE + SUPPORT relays",
+      "review": "Edinger–Westphal ไป CN III แล้วถ่ายทอดที่ ciliary ganglion ก่อนถึงกล้ามเนื้อวงของม่านตา",
+      "sources": "R",
+      "pdf": "198 กล่าวถึงผลเท่านั้น",
+      "related_questions": "Q014",
+      "path": "LAB_SEQUENCE_AND_DETAIL_ONLY",
+      "result": "KEY_POINT_CHECKED",
+      "browser": "PENDING",
+      "full_academic": "PENDING"
+    },
+    {
+      "id": "s27",
+      "source": "olfepi",
+      "target": "olfneuron",
+      "tag": "STRUCTURE",
+      "roster": "INITIAL",
+      "tier": "CORE",
+      "review": "เซลล์รับกลิ่นอยู่ในเยื่อบุ ปลายซิเลียสัมผัสเมือก เส้นประไร้หัวเชื่อมภาพขยาย ไม่มีการส่งกระแสจากเยื่อบุไปเซลล์อีกต่อหนึ่ง",
+      "sources": "B O OC",
+      "pdf": "200–201 ภาพ 31",
+      "related_questions": "-",
+      "path": "M167 268 L57 412 Q9 450 9 476 V577 Q9 603 36 603 H149",
+      "result": "KEY_POINT_CHECKED",
+      "browser": "PENDING",
+      "full_academic": "PENDING"
+    },
+    {
+      "id": "s28",
+      "source": "olfneuron",
+      "target": "olfbulb",
+      "tag": "NEURAL",
+      "roster": "P2",
+      "tier": "CORE + SUPPORT relays",
+      "review": "แอกซอนของเซลล์รับกลิ่นผ่านแผ่นกระดูกไปยัง olfactory bulb วาดจากภาพขยายของเซลล์ เส้นส่วนล่างเป็นเส้นเชื่อมคนละมาตราส่วน",
+      "sources": "B OB",
+      "pdf": "200–201 ภาพ 31",
+      "related_questions": "-",
+      "path": "M165 498 Q171 449 168 410 V337 Q172 301 230 262 L225 208",
+      "result": "KEY_POINT_CHECKED",
+      "browser": "PENDING",
+      "full_academic": "PENDING"
+    }
+  ],
+  "node_keypoints": 20,
+  "legacy_key_review": [
+    {
+      "id": "Q011",
+      "correct_option": 4,
+      "answer": "กล้ามเนื้อ ciliary หด เอ็นหย่อน เลนส์นูนขึ้น",
+      "sources": "B V",
+      "scope": "Key and explanation reviewed. Difficulty calibration pending."
+    },
+    {
+      "id": "Q013",
+      "correct_option": 3,
+      "answer": "บริเวณ optic disc ไม่มี photoreceptor",
+      "sources": "B D X EXP",
+      "scope": "Key and explanation reviewed. Difficulty calibration pending."
+    },
+    {
+      "id": "Q014",
+      "correct_option": 2,
+      "answer": "หดลง",
+      "sources": "B R V1 D",
+      "scope": "Key and explanation reviewed. Difficulty calibration pending."
+    },
+    {
+      "id": "Q018",
+      "correct_option": 4,
+      "answer": "Fovea centralis",
+      "sources": "B F",
+      "scope": "Key and explanation reviewed. Difficulty calibration pending."
+    },
+    {
+      "id": "Q115",
+      "correct_option": 2,
+      "answer": "ความคมชัดและการแยกสีที่จุดมองตรงลดลง",
+      "sources": "B F",
+      "scope": "Key and explanation reviewed. Difficulty calibration pending."
+    },
+    {
+      "id": "Q116",
+      "correct_option": 5,
+      "answer": "คลายตัว เลนส์แบนลง",
+      "sources": "B V",
+      "scope": "Key and explanation reviewed. Difficulty calibration pending."
+    }
+  ],
+  "technical": {
+    "node_vm": 66,
+    "cache_mock": 19,
+    "nodes": 982,
+    "links": 929,
+    "views": 112,
+    "decisions": 900,
+    "simulations": 12,
+    "geometry_svg": 6
+  },
+  "release_limits": [
+    "no new GitHub Actions run",
+    "no real browser layout, pointer or cache persistence test",
+    "no human observations or device testing",
+    "no final academic promotions"
+  ]
+}

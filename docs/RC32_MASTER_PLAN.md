@@ -23,3 +23,17 @@ Initial gate: verified main SHA and exact 114 unique Priority 2 rows; developmen
 1. Continue from tested runtime 1d16b34 and its documentation overlay. All previous ledgers remain immutable. Use RC32_BATCH45_CONTENT_CHECKLIST.csv plus the prior paper map.
 2. Target independent observation evidence for L01, L02, L03, L04, L06, L10 and L11. Check teaching depth against unfamiliar questions. Review anatomy separately from the supplementary panel diagrams.
 3. The queue index has 74 topic groups. Check each ID against a specific passage, visual context, Thai term, tier and dependent question before final academic promotion. Preserve 14 older context flags. Recheck on physical iPadOS Safari and Windows Chrome/Edge before release. Continue on the development branch only.
+
+
+## Batch 46 • Local sensory companion • HOLD • 17 December 2026
+
+1. Use the Batch 46 local candidate and its patch log on top of adf00c0. Keep main unchanged. Validate the three viewport journeys on a real DOM and exercise offline migration and toolbar status before any acceptance. Confirm SVG tap targets and Thai layout in the eye and nose views.
+2. Keep M6/8 pending for human observation and device evidence. L01, L02, L03, L06, L10 and L11 still need independent observation support. Protect earlier results and retain all 14 specific flags.
+3. Initial queue groups G01 and G02 have new scoped evidence only. Continue G03 and onward and the 37 open priority entries. Reconcile the bilingual terms and drawings before changing any final status. A separate approval is required for production.
+
+
+## Batch 46 • CI follow-up on 18 December 2026 • HOLD
+
+The local-only notes above describe the previous snapshot. The 18 December authorization covers this development branch. Tested 2741d66777f09586c3095c913fd8f1eb44c90be1 in [GitHub Actions 50209279380](https://github.com/mrH2O6/human-biology-atlas/actions/runs/50209279380). All steps passed. Verified downloaded artifact 17188551085 and both inner packages. The five extracted web files match the previously delivered Batch 46 archive byte for byte. See docs/RC32_BATCH46_CI.json.
+
+Chromium on Linux passed 2,062 regression checks, 53 learning checks, 11 native checks including the current cache label on cold reopen, 117 sensory lab checks, 21 layouts and 18 diagram interactions. Desktop 1440×960 and emulated touch 1024×768 and 820×1180. Reviewed sample rendered screenshots. Physical devices, actual sensory observations, full anatomy and final academic review pending. Main and deployment unchanged.
