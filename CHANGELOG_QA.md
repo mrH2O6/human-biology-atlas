@@ -118,3 +118,11 @@
 The local-only notes above describe the previous snapshot. The 18 December authorization covers this development branch. Tested 2741d66777f09586c3095c913fd8f1eb44c90be1 in [GitHub Actions 50209279380](https://github.com/mrH2O6/human-biology-atlas/actions/runs/50209279380). All steps passed. Verified downloaded artifact 17188551085 and both inner packages. The five extracted web files match the previously delivered Batch 46 archive byte for byte. See docs/RC32_BATCH46_CI.json.
 
 Chromium on Linux passed 2,062 regression checks, 53 learning checks, 11 native checks including the current cache label on cold reopen, 117 sensory lab checks, 21 layouts and 18 diagram interactions. Desktop 1440×960 and emulated touch 1024×768 and 820×1180. Reviewed sample rendered screenshots. Physical devices, actual sensory observations, full anatomy and final academic review pending. Main and deployment unchanged.
+
+
+## Batch 47 • 18 December 2026 • Development only • HOLD
+
+Tested runtime 2fa625c9c56217e6b76b2b912a22ed6fc232aee3 passed [Actions 50211018571](https://github.com/mrH2O6/human-biology-atlas/actions/runs/50211018571). Post-download verification matched all 120 tested source files and five web files. Later documentation changes are separate from the tested runtime. See docs/RC32_BATCH47_REPORT.md and docs/RC32_BATCH47_CI.json.
+- Added receptor comparison, an independent switch per example, links to L08 and Explore, a local paracrine model, practice and explanations. Updated cache to semantic21. No data schema change.
+- RC32-029 FIXED. Visual inspection after run 50210741987 found the Alpha leader nearest a beta cell. Corrected the cell layout and added a test that pairs each of the three leader starts with the nearest caption and its endpoint with the nearest cell boundary. Passed at 1440, 1024 and 820 px. Checked the corrected screenshots.
+- Verified all 22 detail panels across three widths. Tested five islet and three receptor diagram paths with pointer input, including the two terminal inhibition bars. Fourteen other relationships use the new comparison and detail panels. Physical device QA and exhaustive scientific sign-off remain open.

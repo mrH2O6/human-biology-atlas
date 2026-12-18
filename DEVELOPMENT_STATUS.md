@@ -249,3 +249,11 @@ New sensory lab in Exam and L04, 5 practice checks, local observations, six pres
 The local-only notes above describe the previous snapshot. The 18 December authorization covers this development branch. Tested 2741d66777f09586c3095c913fd8f1eb44c90be1 in [GitHub Actions 50209279380](https://github.com/mrH2O6/human-biology-atlas/actions/runs/50209279380). All steps passed. Verified downloaded artifact 17188551085 and both inner packages. The five extracted web files match the previously delivered Batch 46 archive byte for byte. See docs/RC32_BATCH46_CI.json.
 
 Chromium on Linux passed 2,062 regression checks, 53 learning checks, 11 native checks including the current cache label on cold reopen, 117 sensory lab checks, 21 layouts and 18 diagram interactions. Desktop 1440×960 and emulated touch 1024×768 and 820×1180. Reviewed sample rendered screenshots. Physical devices, actual sensory observations, full anatomy and final academic review pending. Main and deployment unchanged.
+
+
+## Batch 47 • 18 December 2026 • Development only • HOLD
+
+Tested runtime 2fa625c9c56217e6b76b2b912a22ed6fc232aee3 passed [Actions 50211018571](https://github.com/mrH2O6/human-biology-atlas/actions/runs/50211018571). Post-download verification matched all 120 tested source files and five web files. Later documentation changes are separate from the tested runtime. See docs/RC32_BATCH47_REPORT.md and docs/RC32_BATCH47_CI.json.
+Exam, L08 and the linked Atlas details now open the endocrine comparison module. It has 14 receptor examples, five presets, local islet signaling and 10 practice questions. Preserves original dataset, bank, history and draft format. No deployment. Production baseline remains at 168cf9c479beb6c8943d1e7d1697b5b58f8f8099.
+
+Chromium Linux passed 2,062 regression cases, 53 learning checks, 11 migration and offline checks, 117 Batch 46 assertions and 99 Batch 47 assertions. Desktop and emulated touch only. Academic review covers named claims and terminology in 23 nodes, 22 relationships and nine legacy keys. See the accompanying source and coverage tables for limits. All final decisions remain pending.

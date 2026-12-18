@@ -1,0 +1,24 @@
+﻿id,th,en,tier,links,sources,scope,final_status
+soma_islet,โซมาโทสแตตินจากตับอ่อน,Islet somatostatin,SUPPORT,e104 e105 e23,SS PANC,Related claim and terminology only,PENDING
+alpha,เซลล์แอลฟา,Alpha cell,CORE,e104 e21,SS PANC GC,Related claim and terminology only,PENDING
+beta,เซลล์บีตา,Beta cell,CORE,e105 e22,SS PANC IR,Related claim and terminology only,PENDING
+peptide,ฮอร์โมนเปปไทด์และโปรตีน,Peptide / protein,CORE,e115,AMP IR GH,Related claim and terminology only,PENDING
+memrec,ตัวรับที่เยื่อหุ้มเซลล์,Membrane receptor,CORE,e115 e118 e135 e122 e124 e125 e126 e120 e121,AMP IR GH V2 EP B1 TS HPT AC AL GH2 GC TS2 V2B,Related claim and terminology only,PENDING
+camp,สารสื่อสัญญาณลำดับที่สอง,cAMP,SUPPORT,e118,AMP IR GH,Related claim and terminology only,PENDING
+steroid,ฮอร์โมนสเตียรอยด์,Steroid,CORE,e116,ST,Related claim and terminology only,PENDING
+intrarec,ตัวรับภายในเซลล์,Intracellular receptor,CORE,e116 e117 e128 e129 e130 e131 e132 e133,ST TH HPT CORT AL AR CY VD TH2 TS2 CORT2,Related claim and terminology only,PENDING
+t3t4,ฮอร์โมนไทรอยด์,T3 / T4,CORE,e117,TH HPT TH2 TS2,Related claim and terminology only,PENDING
+cortisol,คอร์ติซอล,Cortisol,CORE,e128,ST CORT CORT2,Related claim and terminology only,PENDING
+aldo,แอลโดสเตอโรน,Aldosterone,CORE,e129,ST AL,Related claim and terminology only,PENDING
+testosterone,เทสโทสเตอโรน,Testosterone,CORE,e130,ST AR,Related claim and terminology only,PENDING
+estrogen,เอสโทรเจน,Estrogen,CORE,e131,ST CY,Related claim and terminology only,PENDING
+progesterone,โพรเจสเตอโรน,Progesterone,CORE,e132,ST CY,Related claim and terminology only,PENDING
+calcitriol,แคลซิไตรออล,Calcitriol,SUPPORT,e133,VD,Related claim and terminology only,PENDING
+adh,ฮอร์โมน ADH,Antidiuretic hormone,CORE,e135,V2 V2B,Related claim and terminology only,PENDING
+epi,เอพิเนฟริน,Epinephrine (Adrenaline),CORE,e122,EP B1,Related claim and terminology only,PENDING
+tsh,ฮอร์โมนกระตุ้นไทรอยด์,TSH,CORE,e124,TS AMP HPT TS2,Related claim and terminology only,PENDING
+acth,ฮอร์โมน ACTH,ACTH,CORE,e125,AC AL,Related claim and terminology only,PENDING
+gh,โกรทฮอร์โมน,Growth hormone (GH),CORE,e126,GH GH2,Related claim and terminology only,PENDING
+glucagon,กลูคากอน,Glucagon,CORE,e21 e121,PANC SS GC AMP,Related claim and terminology only,PENDING
+insulin,อินซูลิน,Insulin,CORE,e22 e120,PANC SS IR,Related claim and terminology only,PENDING
+delta,เซลล์เดลตา,Delta cell,SUPPORT,e23,SS PANC,Related claim and terminology only,PENDING

@@ -1,0 +1,169 @@
+{
+ "SS": {
+  "name": "ฤทธิ์ของเซลล์เดลตา",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31993555/",
+  "access": "ABSTRACT",
+  "locator": "Opening sentences of abstract. Alpha, beta, delta secretion and local suppression of insulin and glucagon."
+ },
+ "PANC": {
+  "name": "การควบคุมกลูโคส",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+  "access": "FULL",
+  "locator": "17.9 Endocrine Pancreas. Glucagon, insulin and blood glucose control."
+ },
+ "AMP": {
+  "name": "ตัวรับและ cAMP",
+  "url": "https://openstax.org/books/anatomy-and-physiology/pages/17-2-hormones",
+  "access": "FULL",
+  "locator": "17.2, Figure 17.5, alternate second messengers. A G protein pathway can activate adenylyl cyclase. cAMP is not universal."
+ },
+ "ST": {
+  "name": "ตัวรับสเตียรอยด์",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2884628/",
+  "access": "FULL",
+  "locator": "NC-IUPHAR, Steroid hormone, overview and receptor table. Five endogenous ligand classes and transcriptional mechanisms. Other rapid effects exist."
+ },
+ "TH": {
+  "name": "การเข้าสู่เซลล์ของ T3 และ T4",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5003781/",
+  "access": "INDEXED",
+  "locator": "Scope and limitations of iodothyronine deiodinases, Figure 1, membrane transport and T3 binding to nuclear receptor."
+ },
+ "VD": {
+  "name": "แคลซิไตรออลกับ VDR",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7327788/",
+  "access": "FULL",
+  "locator": "Hormonal regulation of calcium absorption. VDR transcriptional action in intestinal cells."
+ },
+ "V2": {
+  "name": "ADH และ AQP2",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6907014/",
+  "access": "INDEXED",
+  "locator": "AVPR2 in basolateral principal cells and apical AQP2, cAMP, PKA and osmotic gradient."
+ },
+ "EP": {
+  "name": "ตัวรับอะดรีเนอร์จิก",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3522494/",
+  "access": "FULL",
+  "locator": "Adrenergic synapse illustration and adrenergic ligands from the adrenal medulla."
+ },
+ "B1": {
+  "name": "เบตา 1 ที่หัวใจ",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4077138/",
+  "access": "FULL",
+  "locator": "Beta adrenergic receptor signaling in heart. GPCR, Gs and cAMP in cardiac responses."
+ },
+ "TS": {
+  "name": "ตัวรับ TSH",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5569899/",
+  "access": "INDEXED",
+  "locator": "Resistance to thyrotropin, TSHR structure, basolateral thyroid follicle cell surface and G protein coupling."
+ },
+ "AC": {
+  "name": "ACTH และการสร้างคอร์ติซอล",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4770035/",
+  "access": "FULL",
+  "locator": "Signaling in Fasciculata Cells, paragraph 1, ACTH via MC2R and cAMP stimulates glucocorticoids."
+ },
+ "AL": {
+  "name": "แอลโดสเตอโรนและไต",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK279079/",
+  "access": "FULL",
+  "locator": "Endotext, Aldosterone Deficiency and Resistance. Major regulators, tubular effects and mineralocorticoid receptor."
+ },
+ "GH": {
+  "name": "ตัวรับโกรทฮอร์โมน",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25211187/",
+  "access": "ABSTRACT",
+  "locator": "GH receptor spans the membrane and recruits JAK2 and STAT5 to regulate IGF-1."
+ },
+ "GH2": {
+  "name": "สัญญาณ GH ในตับ",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4101637/",
+  "access": "FULL",
+  "locator": "Introduction, liver GHR-JAK2 complex and STAT5, context of animal models, no human quantitative inference."
+ },
+ "IR": {
+  "name": "ตัวรับอินซูลิน",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK378978/?report=reader",
+  "access": "FULL",
+  "locator": "The Insulin Receptor and Its Signal Transduction Network, abstract and receptor structure. Translocation of GLUT4 and intrinsic tyrosine kinase."
+ },
+ "GC": {
+  "name": "กลูคากอนกับตับ",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7602561/",
+  "access": "FULL",
+  "locator": "GCGR and glucose production in hepatocytes. Gs, cAMP and glycogen breakdown."
+ },
+ "CORT": {
+  "name": "การสร้างกลูโคสที่ตับ",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5927596/",
+  "access": "INDEXED",
+  "locator": "Regulation of gluconeogenesis by glucocorticoid receptors in the liver during fasting."
+ },
+ "CY": {
+  "name": "เยื่อบุโพรงมดลูก",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9496326/",
+  "access": "FULL",
+  "locator": "The Regulators of Human Endometrial Stromal Cell Decidualization, paragraph describing two phases of the endometrial cycle. Estradiol and proliferation, then progesterone and secretory transformation."
+ },
+ "IPST": {
+  "name": "สสวท. ม.6/16",
+  "url": "https://www.ipst.ac.th/wp-content/uploads/2022/05/SciCurriculum_2560.pdf#page=170",
+  "access": "FULL",
+  "locator": "สาระชีววิทยา 4 ม.6/16 หน้าเล่ม 163–164 หน้าตัวอ่าน PDF 170–171"
+ },
+ "TCAS": {
+  "name": "A-Level 66 Biology",
+  "url": "https://www.mytcas.com/blueprint/a-level-66-bio/",
+  "access": "FULL",
+  "locator": "ส่วนที่ 3 ข้อ 8 ระดับหัวข้อระบบต่อมไร้ท่อ"
+ },
+ "HPT": {
+  "name": "การป้อนกลับลบของแกนไทรอยด์",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK500006/?report=reader",
+  "access": "FULL",
+  "locator": "Physiology, Thyroid Hormone. Regulation of TSH secretion by TRH and negative feedback from free T4 and T3."
+ },
+ "MORPH": {
+  "name": "การกระจายเซลล์ในไอส์เลตมนุษย์",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/16461897/",
+  "access": "ABSTRACT",
+  "locator": "Cabrera et al., human islet cytoarchitecture, observations from confocal immunofluorescence. Diagram uses mixed cells, not measured densities."
+ },
+ "AR": {
+  "name": "ตัวรับแอนโดรเจน",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279028/",
+  "access": "FULL",
+  "locator": "Androgen Physiology. Figure 1 and description of T–AR binding to specific DNA sequences."
+ },
+ "BOOK": {
+  "name": "ปลาหมึก Biology_.pdf",
+  "access": "PROJECT_PDF",
+  "locator": "Unit 11, chapter 15. PDF and printed page numbers given per row. These pages give context where indicated, not all receptor subtypes."
+ },
+ "TH2": {
+  "name": "การขนส่งและการตอบสนองต่อไทรอยด์ฮอร์โมน",
+  "access": "FULL",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK278958/",
+  "locator": "Endotext, Physiology of the Hypothalamic-Pituitary-Thyroid Axis, discussion of Fig. 5 and Fig. 10. Membrane carriers and conversion of T4 to T3 in the feedback circuit. Binding of T3 to a nuclear receptor."
+ },
+ "V2B": {
+  "name": "วาโซเพรสซินกับท่อรวม",
+  "access": "FULL",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK279157/",
+  "locator": "Endotext, The Neurohypophysis. Receptor comparison table, V2 column, and Vasopressin and Renal Water Handling. Basolateral receptor, Gs and cAMP, PKA, trafficking and luminal AQP2 under an osmotic gradient."
+ },
+ "TS2": {
+  "name": "ตำแหน่งตัวรับของ TSH",
+  "access": "FULL",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK499850/?report=printable",
+  "locator": "Physiology, Thyroid Stimulating Hormone. Function, opening paragraph on basolateral TSHR and Gs or Gq. Preceding section on T4 conversion and nuclear T3 receptor."
+ },
+ "CORT2": {
+  "name": "ผลของคอร์ติซอลต่อการสร้างกลูโคส",
+  "access": "FULL",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK538239/",
+  "locator": "Physiology, Cortisol. Function, Carbohydrate Metabolism. Effect on hepatic gluconeogenesis."
+ }
+}

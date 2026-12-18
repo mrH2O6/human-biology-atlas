@@ -1,0 +1,10 @@
+﻿id,key,answer,source_ids,scope,final_status
+Q021,1,Insulin,IR PANC,Key and explanation. No difficulty calibration.,PENDING
+Q022,1,Glucagon,GC PANC,Key and explanation. No difficulty calibration.,PENDING
+Q023,1,สูงขึ้น,HPT TS TS2,Key and explanation. No difficulty calibration.,PENDING
+Q025,3,Adrenal cortex,AC,Key and explanation. No difficulty calibration.,PENDING
+Q026,1,ภายในเซลล์,ST,Key and explanation. No difficulty calibration.,PENDING
+Q028,5,ดูดกลับ Na⁺ เพิ่มและส่งเสริมการหลั่ง K⁺,AL,Key and explanation. No difficulty calibration.,PENDING
+Q117,5,การนำกลูโคสเข้ากล้ามเนื้อที่กระตุ้นด้วย insulin ลดลง,IR,Key and explanation. No difficulty calibration.,PENDING
+Q118,5,ลดลง,TS HPT TS2,Key and explanation. No difficulty calibration.,PENDING
+Q119,3,ตัวรับบนเยื่อหุ้มเซลล์,AMP IR GH,Key and explanation. No difficulty calibration.,PENDING
