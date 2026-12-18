@@ -185,10 +185,10 @@
 #rc48 .info48 strong,#rc48 .gold48{color:var(--gold)}
 #rc48 p{margin:7px 0}#rc48 .hint48{font-size:14px;color:#bbccdc}
 #rc48 .chain48{display:grid;grid-template-columns:1fr 1fr;gap:20px 34px;margin:16px auto;max-width:540px}
-#rc48 .chain48 button{position:relative;min-width:0;min-height:67px;padding:9px 5px;text-align:center}
+#rc48 .chain48 .cell48{position:relative;min-width:0}#rc48 .chain48 button{width:100%;height:100%;min-width:0;min-height:67px;padding:9px 5px;text-align:center}
 #rc48 .chain48 span{display:block;color:#b9ccdf;font-size:13px;margin-top:4px}
 #rc48 .chain48 b{color:var(--gold);margin-right:5px}
-#rc48 .chain48 button:after{position:absolute;color:var(--gold);font-size:21px;line-height:22px;pointer-events:none}
+#rc48 .chain48 .cell48:after{position:absolute;color:var(--gold);font-size:21px;line-height:22px;pointer-events:none}
 #rc48 .chain48 .rt48:after{content:"→";right:-29px;top:calc(50% - 11px)}
 #rc48 .chain48 .lt48:after{content:"←";left:-29px;top:calc(50% - 11px)}
 #rc48 .chain48 .dn48:after{content:"↓";left:calc(50% - 8px);bottom:-21px}
@@ -603,11 +603,11 @@ function renalUnit(){
  a+=rShape('efferent',161,122,`<path class="shape" d="M131 150 L173 110" fill="none" style="stroke:#e88e88;stroke-width:7"/>`,196,100,'Efferent');
  a+=rShape('pct',213,199,`<path class="shape" d="M156 190 Q174 208 185 186 Q202 160 221 185 Q240 207 215 228 Q192 248 209 263" fill="none" style="stroke:#e9c68c;stroke-width:15;stroke-linecap:round"/>`,277,189,'PCT');
  a+=rShape('descending',209,388,`<path class="shape" d="M209 263 V484 Q209 523 239 523" fill="none" style="stroke:#e9c68c;stroke-width:13;stroke-linecap:round"/>`,24,395,'Descending');
- a+=rShape('ascending',270,387,`<path class="shape" d="M239 523 Q270 523 270 484 V263" fill="none" style="stroke:#e9c68c;stroke-width:13;stroke-linecap:round"/>`,352,407,'Ascending');
+ a+=rShape('ascending',270,387,`<path class="shape" d="M239 523 Q270 523 270 484 V263" fill="none" style="stroke:#e9c68c;stroke-width:13;stroke-linecap:round"/>`,314,407,'Ascending');
  a+=rShape('dct',340,228,`<path class="shape" d="M270 263 Q279 234 301 250 Q327 265 337 239 Q341 205 364 217 L397 248" fill="none" style="stroke:#e9c68c;stroke-width:15;stroke-linecap:round"/>`,337,188,'DCT');
  a+=rShape('duct',406,312,path('M397 216 H415 V553 H397Z','#75cfc4'),475,567,'Collecting duct','end');
  a+=rShape('pericap',253,138,`<path class="shape" d="M174 110 Q210 125 220 145 Q240 158 256 133 Q275 108 293 142 Q309 162 348 135" fill="none" style="stroke:#7eacdf;stroke-width:6;stroke-linecap:round"/>`,475,108,'Peritubular','end');
- a+=rShape('vasarecta',166,420,`<path class="shape" d="M168 270 V488 Q168 550 236 550 Q305 550 305 488 V286" fill="none" style="stroke:#7eacdf;stroke-width:5;stroke-dasharray:8 5"/>`,20,480,'Vasa recta');
+ a+=rShape('vasarecta',166,420,`<path class="shape" d="M168 270 V488 Q168 550 236 550 Q296 550 296 488 V286" fill="none" style="stroke:#7eacdf;stroke-width:5;stroke-dasharray:8 5"/>`,20,480,'Vasa recta');
  // Explicit physical flow, blue for graph arrows; labels not over structures
  rRoute('afferent','glomerulus','M26 147 L80 165',20,180);
  rRoute('glomerulus','efferent','M130 150 L169 114',152,153);
@@ -1986,7 +1986,8 @@ const lab48=(()=>{
   }
   const steps=tract.map((id,i)=>{
    const [r,c]=[[1,1],[1,2],[2,2],[2,1],[3,1],[3,2],[4,2]][i];
-   return btn('step'+i,'<b>'+(i+1)+'</b>'+N[id].th+'<span>'+N[id].en+'</span>','style="grid-row:'+r+';grid-column:'+c+'" class="'+['rt48','dn48','lt48','dn48','rt48','dn48',''][i]+(z.at===i?' chosen48':'')+'" aria-pressed="'+(z.at===i)+'"');
+   const arrow=['rt48','dn48','lt48','dn48','rt48','dn48',''][i];
+   return '<div class="cell48 '+arrow+'" style="grid-row:'+r+';grid-column:'+c+'">'+btn('step'+i,'<b>'+(i+1)+'</b>'+N[id].th+'<span>'+N[id].en+'</span>','class="'+(z.at===i?'chosen48':'')+'" aria-pressed="'+(z.at===i)+'"')+'</div>';
   }).join('');
   return '<div class="cols48"><section class="panel">'+small('URINE FLOW · ทางระบาย')+'<h3>จากท่อรวมถึงภายนอก</h3>'+hint('แตะชื่อเพื่อดูขั้นที่เชื่อมกัน หรือปิดแผนผังแล้วลองเรียงเอง')+
    '<div class="chain48">'+steps+'</div>'+row(btn('arrange','ลองเรียงเอง 7 ตำแหน่ง','class="main44"')+press('product','ปัสสาวะคืออะไร',z.at===7))+

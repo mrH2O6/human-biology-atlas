@@ -48,6 +48,15 @@ def verify(root,html,shim):
                 click('#organlist [data-organ=ureter]');click('#detail [data-go48=ureter]')
                 ck('Thai search shortcut',pg.locator('[data-note48="003"]').count()==1)
                 shot('tract')
+                ck('ordered arrows between buttons',pg.evaluate("""()=>{
+                   const cells=[...document.querySelectorAll('#rc48 .cell48')];
+                   const boxes=cells.map(t=>t.querySelector('button').getBoundingClientRect());
+                   return boxes.length===7 && cells.slice(0,-1).every((c,i)=>{
+                     const a=boxes[i],b=boxes[i+1],arrow=['→','↓','←','↓','→','↓'][i];
+                     return getComputedStyle(c,'::after').content.includes(arrow) && (arrow==='→'?b.left-a.right>=30:arrow==='←'?a.left-b.right>=30:b.top-a.bottom>=18);
+                   });
+                }"""))
+
                 for i,k in enumerate(['022','009','010','002','003','004','004']):
                     do('step'+str(i))
                     ck('stage '+str(i),pg.locator('[data-note48="'+k+'"]').count()==1)
@@ -126,7 +135,14 @@ def verify(root,html,shim):
                     pg.locator('#atlas').scroll_into_view_if_needed()
                     shot(view,'#atlas')
                     if view=='urinary':
-                        ck('front right below left',pg.evaluate("""()=>{const d=document.querySelector('[data-hit=kidney] .shape').getAttribute('d');return d.includes('M140 140')&&d.includes('M360 118')}"""))
+                        ck('front right below left',pg.evaluate("""()=>{const pair=[...document.querySelectorAll('#drawing [data-hit=kidney] path.shape')].map(t=>t.getBBox()).sort((a,b)=>a.x-b.x);
+                         return pair.length===2&&pair[0].x+pair[0].width<pair[1].x&&pair[0].y>pair[1].y&&pair[0].y+pair[0].height>pair[1].y+pair[1].height}"""))
+                    if view=='renalunit':
+                        ck('ascending clear of collecting duct and vasa recta',pg.evaluate("""()=>{
+                          const bbox=s=>document.querySelector('#drawing [data-hit='+s).getBBox();
+                          const a=bbox('ascending] text.label'),d=bbox('duct] .shape'),v=bbox('vasarecta] .shape');
+                          return a.x+a.width+3<d.x && a.x>v.x+v.width+3;
+                        }"""))
                     for i,ab in paths.items():
                         id=f'r4_{i:03d}'
                         item=pg.evaluate("""([w,v,id,[a,b]])=>{
