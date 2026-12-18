@@ -112,6 +112,26 @@ def verify(root,html,shim):
                     pg.evaluate("([v,a])=>{select(a,v);if(!arrows)$('toggleEdges').click()}",[view,source])
                     pg.locator('#atlas').scroll_into_view_if_needed()
                     shot(view,'#atlas')
+                    if view=='isletview':
+                        # Match the actual leader endpoints to the nearest cell boundaries, including repeated cell types.
+                        labels=pg.evaluate("""()=>{
+                          const leaders=document.querySelector('#drawing > path.leader');
+                          if(!leaders)return [];
+                          const pts=leaders.getAttribute('d').match(/[0-9]+/g).map(Number);
+                          const cells=Array.from(document.querySelectorAll('#drawing [data-hit] circle'));
+                          const captions=Array.from(document.querySelectorAll('#drawing > text.label'));
+                          const found=[];
+                          for(let i=0;i<pts.length;i+=4){
+                            const [x,y,u,v]=pts.slice(i,i+4);
+                            const gap=c=>Math.hypot(c.cx.baseVal.value-u,c.cy.baseVal.value-v)-c.r.baseVal.value;
+                            const dist=t=>Math.hypot(t.x.baseVal[0].value-x,t.y.baseVal[0].value-y);
+                            const cell=cells.slice().sort((a,b)=>gap(a)-gap(b))[0];
+                            const lab=captions.slice().sort((a,b)=>dist(a)-dist(b))[0];
+                            found.push([lab.textContent.toLowerCase(),cell.closest('[data-hit]').dataset.hit,Math.abs(gap(cell))<4,dist(lab)<20]);
+                          }
+                          return found;
+                        }""")
+                        ck('three islet leaders',labels==[[k,k,True,True]for k in ['alpha','beta','delta']])
                     for id,(a,dest) in paths.items():
                         r=pg.evaluate("""([w,id,a,dest])=>{
                           const g=document.querySelector('#edges [data-edge='+id+']'),p=g.querySelector('.edgevisible'),n=p.getTotalLength(),m=p.getScreenCTM();
