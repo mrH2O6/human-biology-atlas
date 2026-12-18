@@ -1,5 +1,5 @@
 // Offline unit/regression runner. A small in-memory element adapter, not a browser.
-// node qa/qa_rc32_local46.cjs [output directory] [index.html] [Batch47 index.html]
+// node qa/qa_rc32_local46.cjs [output directory] [index.html] [Batch48 index.html]
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
 const out=process.argv[2]||path.join(__dirname,'output46'), app=process.argv[3]||path.join(__dirname,'../index.html');
 fs.mkdirSync(out,{recursive:true});
@@ -198,6 +198,39 @@ for(let [i,k]of [0,1,2,0,2,1,0,1,2,1].entries()){
 }
 check('complete 10 renal questions',content().includes('10 / 10 · ถูก 10 ข้อ'));
 rx('again');rx('exit');check('renal independent',progress()===original&&writes()===0);
+// Batch 49. All four expected responses and ten independent keys.
+mode('exam');
+const ph=k=>push('learnContent','data-ph49',k);
+ph('launch');check('entry acid-base',content().includes('id="rc49"'));
+for (const i of [0,1]){
+ ph('site'+i);
+ for(const j of [0,1,2]){
+  ph('step'+j);
+  for(const [gas,dir]of [['co2',1],['hco3',1],['cl',-1]]){
+   check('RBC '+[i,j,gas].join(' '),content().includes('data-flux49="'+gas+'" data-dir="'+(i?-dir:dir)+'"'));
+  }
+  assert(content().includes('data-step49="'+j+'" opacity="1"'));
+ }
+ ph('advance');assert(content().includes('data-step49="0" opacity="1"'));
+}
+ph('tab2');
+for(const [i,[id,side]]of [['060','↓'],['062','↑'],['061','↓'],['063','↑']].entries()){
+ ph('case'+i);check('primary '+i,content().includes('data-trend49="'+side+'" data-reveal49="0"'));
+ for(let j=0;j<4;j++){
+  ph('guess'+j);check('mechanism '+i+'/'+j,content().includes(j===i?'ถูกต้อง':'ลองดูทิศอีกครั้ง')&&content().includes('go-r4_'+id));
+  assert(!ph('guess'+i));ph('againcase');
+ }
+ ph('showcase');assert(content().includes('id="whycase49"'));ph('againcase');
+}
+ph('case0');ph('guess0');ph('go-r4_060');check('acid compensation arrow',test("state.edge==='r4_060'&&state.view==='acidbase'"));
+push('detail','data-ab49','r4_060');check('jump back to topic',content().includes('data-topic49="r4_060"'));ph('see0');check('maintain answer',content().includes('ถูกต้อง'));
+ph('tab3');
+for(const [i,k]of [1,0,2,1,0,2,1,0,2,1].entries()){
+ ph('q'+i);ph('ans'+(k+1)%3);assert(content().includes('เฉลย '));assert(!ph('ans'+k));ph('retry');ph('ans'+k);
+ check('acid question '+i,content().includes('<strong>ถูกต้อง</strong>'));ph('review');assert(content().includes('data-topic49="'));ph('tab3');assert(content().includes('id="why49"'));
+}
+check('acid quiz total',content().includes('10 / 10 · ถูก 10 ข้อ'));ph('reset');ph('exit');
+check('acid independent',progress()===original&&writes()===0);
 for(const v of ['recall','connection','simulation','exam','dashboard','explore']){mode(v);check('mode '+v,c.Learning10.mode()===v)}
 const viewids=test('Object.keys(VIEWS)');get('search').value='__none__';
 for(const id of viewids){test('changeView("'+id+'")');assert(get('drawing').innerHTML.includes('data-hit='),id);report.views.push(id)}
