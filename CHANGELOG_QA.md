@@ -143,3 +143,13 @@ Tested runtime 1c50c48f3805b4a0cd8384dd8ee817fd6f6eb07f passed [Actions 50288378
 - RC32-033 fixed the reversed Pons to Medulla arrow. The old gap between nodes was shorter than the endpoint offsets. Set a positive gap and an explicit left-facing route, checked in three viewports.
 - RC32-034 added four previously omitted compensation links to the acid-base view. Each card opens its own relationship even when the source node is shared. Reworked the carbon transport view with clickable routes and a distinct pulmonary return path.
 - Verified 26 details and 20 clickable SVG paths per viewport, including eight respiratory control paths. Independently checked chloride movement, two CO2 directions, four response combinations and ten answer keys. Updated cache to semantic23.
+
+
+## Batch 50 • 22 December 2026 • Development only • HOLD
+
+Tested runtime a22cdf9120f2cbe986ce4bab342b0204661cd6dd passed [Actions 51001005449](https://github.com/mrH2O6/human-biology-atlas/actions/runs/51001005449). Confirmed artifact digest, embedded ZIP checksums, CRC, 154 source files and five web files. See docs/RC32_BATCH50_REPORT.md and docs/RC32_BATCH50_CI.json. The following report commit only adds documentation.
+- RC32-035 separated parallel thermoregulatory responses. Checked all 13 routes in three viewports for direction, activation and crossings of unrelated tiles. Added a pyrogen route and kept feedback loops separate.
+- RC32-036 fixed the endpoint text mismatch on r4_077 from Actions 50293091753. The added explanation about pyrogenic signals now has its own paragraph. The existing panel checks still require the canonical endpoints and new tests check the explanation too.
+- RC32-037 resolved an identifier collision in the local draft for the return from Atlas. Confirmed independent topic selection and practice answers.
+- RC32-038 scoped the direct file check to the tab bar after run 50999948245 matched a tab and a shortcut for the same action. Runtime unchanged.
+- Cache semantic24. Checked offline cold and fever activities by opening the actual local HTML without a network or a learner fixture.

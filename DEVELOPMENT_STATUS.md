@@ -273,3 +273,11 @@ Tested runtime 1c50c48f3805b4a0cd8384dd8ee817fd6f6eb07f passed [Actions 50288378
 Exam and related Atlas panels open a qualitative acid-base study. It includes two linked erythrocyte diagrams, a mechanism browser, four prediction scenarios and ten practice questions. Learner data, exam bank and baseline simulations are unchanged.
 
 Linux Chromium passed 252 new assertions, 2,062 regression cases, 53 learning checks and 11 migration and offline checks. Desktop mouse and two emulated touch sizes only. The scope includes teaching claims and terms in 23 nodes, 26 relationships and 10 existing answer explanations. Physical device testing and final academic acceptance remain pending. No deployment.
+
+
+## Batch 50 • 22 December 2026 • Development only • HOLD
+
+Tested runtime a22cdf9120f2cbe986ce4bab342b0204661cd6dd passed [Actions 51001005449](https://github.com/mrH2O6/human-biology-atlas/actions/runs/51001005449). Confirmed artifact digest, embedded ZIP checksums, CRC, 154 source files and five web files. See docs/RC32_BATCH50_REPORT.md and docs/RC32_BATCH50_CI.json. The following report commit only adds documentation.
+Open Exam or a related Atlas panel to compare skin heat transfer, the response to cold, and the febrile set point. Includes five prediction cases and ten practice items. The original data, test bank and progress format are unchanged.
+
+Chromium on Linux passed 272 new assertions, 2,062 regression cases, 53 learning checks and 11 worker migration and offline checks. Includes a direct network-disabled file test. Academic review covered named claims and terms on 18 nodes, 20 relationships and three existing answer explanations. Device checks and final academic acceptance are pending. Production remains on RC3.1.

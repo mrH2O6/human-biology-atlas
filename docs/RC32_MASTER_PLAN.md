@@ -64,3 +64,12 @@ Tested runtime 1c50c48f3805b4a0cd8384dd8ee817fd6f6eb07f passed [Actions 50288378
 2. G11 and G12 account for seven of the 13 original queue rows with new scoped evidence. Preserve the historical ledgers. Cumulative scoped additions B46–B49 now cover 40 of the 366 initial rows. All 366 remain pending for final academic acceptance. Keep the separate Priority 2 baseline of 77 scoped entries and 37 open entries including 14 flags.
 3. Continue with G13 and temperature regulation. Distinguish altered hypothalamic set point from heat gain and loss. Connect the role of skin, circulation, sweat glands and skeletal muscles, and check M4/4 separately.
 4. Continue anatomical and source-level verification and device checks on iPadOS Safari and Windows Chrome and Edge before a release decision. Production remains on hold.
+
+
+## Batch 50 • 22 December 2026 • Development only • HOLD
+
+Tested runtime a22cdf9120f2cbe986ce4bab342b0204661cd6dd passed [Actions 51001005449](https://github.com/mrH2O6/human-biology-atlas/actions/runs/51001005449). Confirmed artifact digest, embedded ZIP checksums, CRC, 154 source files and five web files. See docs/RC32_BATCH50_REPORT.md and docs/RC32_BATCH50_CI.json. The following report commit only adds documentation.
+1. Retain 40 biology outcomes and track the two core indicators M4/3 and M4/4 separately. M6/4–6 have examples only. Learner assessment and complete anatomy validation remain open.
+2. G13, G21, G66 and G73 contributed six rows of scoped evidence. B46–50 cover 46 of the original 366 rows. All remain pending for final acceptance. Preserve the separate Priority 2 baseline of 77 scoped and 37 open including 14 flags.
+3. Next review G14. Trace nitrogen waste from tissue to liver and kidney, distinguishing urea production, blood transport and urinary excretion. Separate advanced urea cycle chemistry from the school-level model.
+4. Continue source verification, anatomical review, and physical iPadOS Safari and Windows Chrome and Edge tests before deployment consideration.

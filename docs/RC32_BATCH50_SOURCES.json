@@ -1,0 +1,79 @@
+{
+ "IP": {
+  "title": "สสวท. · วิทยาศาสตร์ชีวภาพ ม.4/4",
+  "url": "https://www.ipst.ac.th/wp-content/uploads/2022/05/SciCurriculum_2560.pdf#page=36",
+  "locator": "มาตรฐาน ว 1.2 ม.4/4 หน้าเล่ม 29 หน้าไฟล์ 36 ระบบหมุนเวียนเลือด ผิวหนัง และกล้ามเนื้อโครงร่าง",
+  "access": "PASSAGE_IN_DOCUMENT"
+ },
+ "TC": {
+  "title": "myTCAS · A-Level 66 Biology",
+  "url": "https://www.mytcas.com/blueprint/a-level-66-bio/",
+  "locator": "ส่วนที่ 3 เชื่อมหัวข้อ 2 ระบบหมุนเวียนเลือด 3 ระบบน้ำเหลืองและภูมิคุ้มกัน และ 6 ระบบประสาทและการเคลื่อนที่ เฉพาะหัวข้อที่สัมพันธ์กัน",
+  "access": "PASSAGE_IN_DOCUMENT"
+ },
+ "T": {
+  "title": "StatPearls · Physiology, Temperature Regulation",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK507838/",
+  "locator": "Introduction and Organ Systems Involved. Peripheral and central inputs, hypothalamic responses to heat and cold, sweat, arterioles and skeletal muscle.",
+  "access": "PASSAGE_IN_DOCUMENT"
+ },
+ "H": {
+  "title": "Cramer และคณะ · Human temperature regulation under heat stress",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9394784/",
+  "locator": "Heat balance, metabolic heat production, dry heat exchange, evaporation, humidity and human sweat gland innervation.",
+  "access": "PASSAGE_IN_DOCUMENT"
+ },
+ "V": {
+  "title": "Current concepts of active vasodilation in human skin",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5356216/",
+  "locator": "Abstract. Blood flow from core to skin and sympathetic control. No attribution to a single vasodilator.",
+  "access": "PASSAGE_IN_DOCUMENT"
+ },
+ "M": {
+  "title": "Merck Manual · Fever",
+  "url": "https://www.merckmanuals.com/professional/infectious-diseases/biology-of-infectious-disease/fever",
+  "locator": "Pathophysiology of Fever. Raised and reset set point, heat retention, sweating, pyrogens and cytokines.",
+  "access": "PASSAGE_IN_DOCUMENT"
+ },
+ "N": {
+  "title": "Tan และ Knight · Regulation of body temperature by the nervous system",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6034117/",
+  "locator": "Physiological responses, shivering and PGE₂ in fever. Only the general mechanism is used, without extrapolation of animal circuitry to humans.",
+  "access": "PASSAGE_IN_DOCUMENT"
+ },
+ "S": {
+  "title": "StatPearls · Histology, Skin Appendages",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK482237/",
+  "locator": "Eccrine gland. Coiled secretory portion and duct through the epidermis. Schematic only.",
+  "access": "PASSAGE_IN_DOCUMENT"
+ },
+ "R": {
+  "title": "StatPearls · Physiology, Peripheral Vascular Resistance",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK538308/",
+  "locator": "Vascular resistance and changes in arteriolar radius. Comparison at constant pressure difference.",
+  "access": "PASSAGE_IN_DOCUMENT"
+ },
+ "BOOK": {
+  "title": "ปลาหมึก Biology_.pdf",
+  "access": "PROJECT_PDF",
+  "locator": "บทที่ 8 หน้าไฟล์ 107–109 หน้าเล่ม 93–95 ใช้นิยามดุลยภาพ การป้อนกลับลบ การสั่น บทบาทหลอดเลือดผิวหนัง และจุดตั้งในช่วงไข้"
+ },
+ "IB": {
+  "title": "สสวท. · สาระชีววิทยา 4",
+  "url": "https://www.ipst.ac.th/wp-content/uploads/2022/05/SciCurriculum_2560.pdf#page=165",
+  "locator": "ม.6/4–6 หน้าเล่ม 158–159 ระบบประสาทส่วนกลาง สมองและระบบประสาทอัตโนวัติ ใช้เชื่อมตัวอย่างกลไกเท่านั้น",
+  "access": "PASSAGE_IN_DOCUMENT"
+ },
+ "F": {
+  "title": "Fever and the thermal regulation of immunity",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4786079/",
+  "locator": "The IL-6–COX2–PGE2 axis drives fever. Reinforces the order of events in the final supplementary question. Experimental evidence includes animal studies.",
+  "access": "PASSAGE_IN_DOCUMENT"
+ },
+ "G": {
+  "title": "StatPearls · Anatomy, Skin (Integument), Epidermis",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK470464/",
+  "locator": "Arrector pili and piloerection. Smooth muscle attached to hair follicles. Used to distinguish goosebumps from shivering.",
+  "access": "PASSAGE_IN_DOCUMENT"
+ }
+}

@@ -1,0 +1,19 @@
+﻿id,th,en,tier,links,entry,checked_claim,claim_sources,sources,scope,final_status
+hot,อุณหภูมิสูง,Increased core temperature,CORE,r4_065 r4_075,r4_065,เมื่อแกนกลางร้อนกว่าจุดตั้งเดิม ร่างกายเพิ่มการระบายความร้อน,T V,T IP V,Related teaching claim and Thai-English term only,PENDING
+hypo,ไฮโพทาลามัส,Hypothalamus,CORE,r4_065 r4_066 r4_067 r4_068 r4_069 r4_070 r4_077 i8_131 i8_132,r4_065,ไฮโพทาลามัสบูรณาการสัญญาณจากส่วนกลางและผิวหนัง,T N,T IP H S V N R M F,Related teaching claim and Thai-English term only,PENDING
+cold,อุณหภูมิต่ำ,Decreased core temperature,CORE,r4_066 r4_076,r4_066,เมื่อเย็นมากพอ เลือดไปผิวน้อยลงและอาจหนาวสั่น,T N,T IP N,Related teaching claim and Thai-English term only,PENDING
+sweat,ต่อมเหงื่อ,Sweat gland,CORE,r4_067 r4_071,r4_071,ต่อมเอคไครน์ส่งเหงื่อออกสู่ผิว การระเหยใช้ความร้อนจากผิว,S H,T H S,Related teaching claim and Thai-English term only,PENDING
+vasodilation,หลอดเลือดผิวหนังขยาย,Cutaneous vasodilation,CORE,r4_068 r4_072 c5_080,r4_068,เลือดไหลผ่านผิวเพิ่ม การถ่ายเทสู่ภายนอกขึ้นกับสภาพแวดล้อม,V H,T V H R,Related teaching claim and Thai-English term only,PENDING
+vasoconstriction,หลอดเลือดผิวหนังหด,Cutaneous vasoconstriction,CORE,r4_069 r4_073 c5_081,r4_069,การหดหลอดเลือดผิวช่วยลดการสูญเสียความร้อนในที่เย็น,T R,T N R V,Related teaching claim and Thai-English term only,PENDING
+shivering,การสั่น,Shivering,CORE,r4_070 r4_074,r4_074,กล้ามเนื้อโครงร่างหดซ้ำเพื่อเพิ่มการสร้างความร้อน แยกจากขนลุก,N T G,T N IP H G,Related teaching claim and Thai-English term only,PENDING
+heatloss,การระบายความร้อน,Heat loss,CORE,r4_071 r4_072 r4_075,r4_075,เมื่อระบายความร้อนได้เพียงพอ อุณหภูมิที่สูงลดเข้าใกล้จุดตั้ง,H T,H T V IP,Related teaching claim and Thai-English term only,PENDING
+heatgain,การสร้างและคงความร้อน,Heat conservation and production,CORE,r4_073 r4_074 r4_076,r4_076,การลดความร้อนที่เสียและการเพิ่มความร้อนที่สร้างเป็นคนละกลไก,N T,T N H G IP,Related teaching claim and Thai-English term only,PENDING
+fever,ไข้,Fever,CORE,r4_077 i8_132,r4_077,เริ่มไข้จุดตั้งยกขึ้น ช่วงไข้ลงจุดตั้งลดกลับก่อนอุณหภูมิจริงได้,M N,M N T,Related teaching claim and Thai-English term only,PENDING
+cytokine8,ไซโตไคน์,Cytokine,CORE,i8_129,i8_129,ไซโตไคน์และไซโทไคน์ใช้แทนคำว่า cytokine ในสื่อ มีบางชนิดเกี่ยวกับไข้ เช่น IL-6,M F,M T F,Related teaching claim and Thai-English term only,PENDING
+pyrogen8,สารก่อไข้,Pyrogen,SUPPORT,i8_129 i8_130,i8_130,สารก่อไข้กระตุ้นการเปลี่ยนจุดตั้งผ่านวงจรประสาทและสารสื่อ,N M F,M T N F,Related teaching claim and Thai-English term only,PENDING
+pge8,พรอสตาแกลนดินอีสอง,PGE2,SUPPORT,i8_130 i8_131,i8_131,PGE₂ มีผลต่อบริเวณพรีออปติกที่เกี่ยวข้องกับการเกิดไข้,N F,M N F,Related teaching claim and Thai-English term only,PENDING
+arteriole5,หลอดเลือดแดงเล็ก,Arteriole,CORE,c5_080 c5_081,c5_080,กล้ามเนื้อเรียบที่ผนังหลอดเลือดแดงเล็กปรับรัศมีและความต้านทาน,R T,T V R,Related teaching claim and Thai-English term only,PENDING
+exercise9,การประสานระบบขณะออกกำลังกาย,Exercise integration,CORE,v9_114,v9_114,กล้ามเนื้อที่ออกแรงปล่อยความร้อน เมื่อสร้างมากกว่าระบายจึงสะสม,H,H V,Related teaching claim and Thai-English term only,PENDING
+thermo,การรักษาอุณหภูมิ,Thermoregulation,CORE,v9_114,r4_065,การควบคุมอุณหภูมิอาศัยการประสานตัวรับ ศูนย์ควบคุม และอวัยวะตอบสนอง,T IP,H V T IP,Related teaching claim and Thai-English term only,PENDING
+skin,ผิวหนัง,Skin / Somatosensation,CORE,-,r4_068,ผิวหนังรับข้อมูลอุณหภูมิและมีท่อเหงื่อผ่านชั้นหนังกำพร้า,T S,T S,Related teaching claim and Thai-English term only,PENDING
+skelem9,กล้ามเนื้อโครงร่าง,Skeletal muscle,CORE,-,r4_074,กล้ามเนื้อโครงร่างทำงานขณะสั่น ต่างจากกล้ามเนื้อเรียบที่รูขุมขน,T G,T G,Related teaching claim and Thai-English term only,PENDING
