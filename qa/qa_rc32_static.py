@@ -81,6 +81,10 @@ b50=json.loads((R/'audit/rc32/RC32_BATCH50_PATCH.json').read_text())
 for before,after in b50['patches']:
     assert expected.count(before)==1
     expected=expected.replace(before,after,1)
+b51=json.loads((R/'audit/rc32/RC32_BATCH51_PATCH.json').read_text())
+for before,after in b51['patches']:
+    assert expected.count(before)==1
+    expected=expected.replace(before,after,1)
 b52=json.loads((R/'audit/rc32/RC32_BATCH52_PATCH.json').read_text())
 for before,after in b52['patches']:
     assert expected.count(before)==1
