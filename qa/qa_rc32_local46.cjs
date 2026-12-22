@@ -1,5 +1,5 @@
 // Offline unit/regression runner. A small in-memory element adapter, not a browser.
-// node qa/qa_rc32_local46.cjs [output directory] [index.html] [Batch49 index.html]
+// node qa/qa_rc32_local46.cjs [output directory] [index.html] [Batch50 index.html]
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
 const out=process.argv[2]||path.join(__dirname,'output46'), app=process.argv[3]||path.join(__dirname,'../index.html');
 fs.mkdirSync(out,{recursive:true});
@@ -259,6 +259,40 @@ for(const [i,k]of [1,2,0,2,0,1,0,2,1,1].entries()){
 }
 check('thermo quiz total',content().includes('10 / 10 · ถูก 10 ข้อ'));heat('reset');heat('exit');
 check('thermo independent',progress()===original&&writes()===0);
+// B51. Fixed independent key, solute balance, animal structures and panel navigation.
+mode('exam');
+const nx=k=>push('learnContent','data-ph51',k);
+nx('launch');check('nitrogen start',content().includes('id="rc51"')&&content().includes('data-stage51="0"'));
+for(const [i,id]of ['dg7_120','dg7_121','r4_079','r4_080','r4_015','r4_004'].entries()){
+ check('track '+i,content().includes('data-stage51="'+i+'"')&&content().includes('data-ph51="go-'+id+'"'));
+ nx('advance');
+}
+for(const [i,[key,e,v]]of [[0,20,10],[2,80,40],[2,80,40],[1,60,15],[0,60,15]].entries()){
+ nx('case'+i);
+ for(let j=0;j<3;j++){
+  nx('guess'+j);
+  check('balance '+i+'/'+j,content().includes('<strong>'+(j===key?'ถูกต้อง':'เฉลย'))&&content().includes('= <b>'+e+'</b>')&&content().includes('= <b>'+v+'</b>'));
+  assert(!nx('guess0'));if(j!==2)nx('retrycase');
+ }
+}
+nx('edge-r4_021');nx('go-r4_021');check('return to duct',test('state.edge')==='r4_021');
+push('detail','data-ab51','r4_021');check('back to nitrogen',content().includes('data-topic51="r4_021"'));nx('tab2');check('keep balance',content().includes('id="caseWhy51"'));
+nx('tab3');
+for(const [i,k]of [0,0,1,2,3,4].entries()){
+ nx('animal'+i);
+ for(let j=0;j<5;j++){
+  nx('pair'+j);check('species '+i+'/'+j,content().includes('id="pairWhy51"')&&content().includes('<strong>'+(k===j?'ถูกต้อง':'ดูคำตอบ')));
+  assert(!nx('pair1'));if(j!==4)nx('rematch');
+ }
+}
+nx('tab4');
+for(const [i,k]of [1,0,2,1,2,0,1,2,0,1].entries()){
+ nx('q'+i);nx('ans'+(k+1)%3);assert(content().includes('เฉลย '));assert(!nx('ans'+k));nx('retry');nx('ans'+k);
+ check('nitrogen question '+i,content().includes('<strong>ถูกต้อง</strong>'));nx('review');
+ assert(content().includes(i===6||i===7?'data-match51="':'data-topic51="'));nx('tab4');assert(content().includes('id="why51"'));
+}
+check('nitrogen quiz total',content().includes('10 / 10 · ถูก 10 ข้อ'));nx('reset');nx('exit');
+check('nitrogen independent',progress()===original&&writes()===0);
 for(const v of ['recall','connection','simulation','exam','dashboard','explore']){mode(v);check('mode '+v,c.Learning10.mode()===v)}
 const viewids=test('Object.keys(VIEWS)');get('search').value='__none__';
 for(const id of viewids){test('changeView("'+id+'")');assert(get('drawing').innerHTML.includes('data-hit='),id);report.views.push(id)}
