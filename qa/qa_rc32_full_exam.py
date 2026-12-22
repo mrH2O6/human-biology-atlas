@@ -85,3 +85,6 @@ verify_batch50(R,h,shim)
 
 from qa_rc32_batch51 import verify as verify_batch51
 verify_batch51(R,h,shim)
+
+from qa_rc32_batch52 import verify as verify_batch52
+verify_batch52(R,h,shim)

@@ -1,5 +1,5 @@
 // Offline unit/regression runner. A small in-memory element adapter, not a browser.
-// node qa/qa_rc32_local46.cjs [output directory] [index.html] [Batch50 index.html]
+// node qa/qa_rc32_local46.cjs [output directory] [index.html] [Batch51 index.html]
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
 const out=process.argv[2]||path.join(__dirname,'output46'), app=process.argv[3]||path.join(__dirname,'../index.html');
 fs.mkdirSync(out,{recursive:true});
@@ -293,6 +293,50 @@ for(const [i,k]of [1,0,2,1,2,0,1,2,0,1].entries()){
 }
 check('nitrogen quiz total',content().includes('10 / 10 · ถูก 10 ข้อ'));nx('reset');nx('exit');
 check('nitrogen independent',progress()===original&&writes()===0);
+// B52. Independent checks of topology, phase, retained responses, and non-flow relationships.
+mode('exam');
+const tract52=k=>push('learnContent','data-ph52',k);
+tract52('launch');check('urinary start',content().includes('id="rc52"')&&content().includes('data-scene52="0"'));
+for(let i=0;i<6;i++){
+ tract52('scene'+i);
+ for(const side of [1,2,5].includes(i)?[0,1]:[0]){
+  if([1,2,5].includes(i))tract52('side'+side);
+  for(const phase of i===3?[1]:[0,1]){
+   if(i!==3)tract52('phase'+phase);
+   const m=content();
+   check('outlet '+[i,side,phase],m.includes('data-out52="'+(i===3?'blocked':phase?'open':'store')+'"'));
+   for(const s of [0,1])assert(m.includes('data-flow52="'+s+'" data-through="'+(i===2&&s===side?0:1)+'"'));
+   check('infection '+[i,side,phase],m.includes('data-enter52="1"')===(i===4||i===5)&&m.includes('data-up52="'+side+'"')===(i===5));
+   assert(m.includes('data-stone52="1"')===(i===1||i===2));
+  }
+ }
+}
+for(const [j,id] of ['r4_001','r4_002','r4_003','r4_004'].entries()){
+ tract52('part'+j);check('urinary part '+j,content().includes('data-ph52="go-'+id+'"'));
+}
+tract52('edge-r4_084');tract52('go-r4_084');
+check('infection site no arrow',test('state.view')==='renaldis'&&test('state.edge')==='r4_084'&&!test('rc32Semantic(E.r4_084).arrow'));
+push('detail','data-ab52','r4_084');check('UTI site returns',content().includes('data-topic52="r4_084"'));tract52('tab2');
+for(const [i,k] of [1,0,2,1,0,2].entries()){
+ tract52('case'+i);
+ for(let j=0;j<3;j++){
+  tract52('guess'+j);check('urinary case '+[i,j],content().includes('<strong>'+(j===k?'ถูกต้อง':'เฉลย')+' ·'));
+  assert(!tract52('guess'+j));if(j!==2)tract52('retrycase');
+ }
+}
+tract52('tab3');
+for(const [i,n]of [4,5,4].entries()){
+ tract52('path'+i);tract52('pick5');check('wrong path '+i,content().includes('ยังไม่ใช่จุดที่ 1')&&content().includes('data-count52="0"'));
+ for(let j=0;j<n;j++){tract52('pick'+j);check('path '+[i,j],content().includes('data-count52="'+(j+1)+'"'));assert(!tract52('pick'+j))}
+ assert(content().includes('เรียงถูกครบทุกจุด'));tract52('redo');
+}
+tract52('tab4');
+for(const [i,k]of [1,2,0,1,0,2,1,2,0,1].entries()){
+ tract52('q'+i);tract52('ans'+(k+1)%3);assert(content().includes('เฉลย '));assert(!tract52('ans'+k));tract52('retry');tract52('ans'+k);
+ check('urinary question '+i,content().includes('<strong>ถูกต้อง</strong>'));tract52('review');assert(content().includes('data-topic52="'));tract52('tab4');assert(content().includes('id="why52"'));
+}
+check('urinary quiz total',content().includes('10 / 10 · ถูก 10 ข้อ'));tract52('reset');tract52('exit');
+check('urinary independent',progress()===original&&writes()===0);
 for(const v of ['recall','connection','simulation','exam','dashboard','explore']){mode(v);check('mode '+v,c.Learning10.mode()===v)}
 const viewids=test('Object.keys(VIEWS)');get('search').value='__none__';
 for(const id of viewids){test('changeView("'+id+'")');assert(get('drawing').innerHTML.includes('data-hit='),id);report.views.push(id)}
