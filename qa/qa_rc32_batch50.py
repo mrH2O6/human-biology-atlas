@@ -161,7 +161,7 @@ def verify(root,html,shim):
             local.locator('button[data-ph50=launch]').click()
             local.locator('button[data-ph50=site2]').click()
             results['checks']['file offline cold']=local.locator('[data-skin50="2"][data-shiver="1"]').count()==1
-            local.locator('button[data-ph50=tab2]').click()
+            local.locator('#rc50 .nav49 button[data-ph50=tab2]').click()
             local.locator('button[data-ph50=case2]').click()
             local.locator('button[data-ph50=guess1]').click()
             results['checks']['file offline fever']='ถูกต้อง' in local.locator('#caseWhy50').inner_text()
