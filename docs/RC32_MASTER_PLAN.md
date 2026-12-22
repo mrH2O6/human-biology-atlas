@@ -73,3 +73,12 @@ Tested runtime a22cdf9120f2cbe986ce4bab342b0204661cd6dd passed [Actions 51001005
 2. G13, G21, G66 and G73 contributed six rows of scoped evidence. B46–50 cover 46 of the original 366 rows. All remain pending for final acceptance. Preserve the separate Priority 2 baseline of 77 scoped and 37 open including 14 flags.
 3. Next review G14. Trace nitrogen waste from tissue to liver and kidney, distinguishing urea production, blood transport and urinary excretion. Separate advanced urea cycle chemistry from the school-level model.
 4. Continue source verification, anatomical review, and physical iPadOS Safari and Windows Chrome and Edge tests before deployment consideration.
+
+
+## Batch 51 • 22 December 2026 • Development only • HOLD
+
+Tested runtime 2fa9a5e53e6b2ac0d76f1a0ccc0a8ed31570f8fe passed [Actions 51005539050](https://github.com/mrH2O6/human-biology-atlas/actions/runs/51005539050). Confirmed artifact digest, embedded ZIP checksums, CRC, 166 source files and five web files. See docs/RC32_BATCH51_REPORT.md and docs/RC32_BATCH51_CI.json. A separate commit adds these reports after testing.
+1. Preserve 40 biology outcomes and two core indicators. M5/18 now covers structure and function across all six groups in the match activity. M5/19–20 include a six-stage walkthrough and quantitative practice. Independent explanation, diagrams and full anatomy review are pending.
+2. G14 and part of G50 add four distinct scoped rows. B46–51 cover 50 of the original 366 rows. Retain all rows as pending final acceptance. Priority 2 remains a separate baseline of 77 scoped and 37 open including 14 flagged.
+3. Next review G15 in the context of M5/21. Relate stones, obstruction and urinary tract infection to normal urinary anatomy. Distinguish cause and location, separate learning scenarios from personal diagnosis and keep clinical advice outside the activity.
+4. Continue source checks and physical iPadOS Safari and Windows Chrome and Edge testing before release consideration.

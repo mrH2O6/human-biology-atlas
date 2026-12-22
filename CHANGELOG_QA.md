@@ -153,3 +153,12 @@ Tested runtime a22cdf9120f2cbe986ce4bab342b0204661cd6dd passed [Actions 51001005
 - RC32-037 resolved an identifier collision in the local draft for the return from Atlas. Confirmed independent topic selection and practice answers.
 - RC32-038 scoped the direct file check to the tab bar after run 50999948245 matched a tab and a shortcut for the same action. Runtime unchanged.
 - Cache semantic24. Checked offline cold and fever activities by opening the actual local HTML without a network or a learner fixture.
+
+
+## Batch 51 • 22 December 2026 • Development only • HOLD
+
+Tested runtime 2fa9a5e53e6b2ac0d76f1a0ccc0a8ed31570f8fe passed [Actions 51005539050](https://github.com/mrH2O6/human-biology-atlas/actions/runs/51005539050). Confirmed artifact digest, embedded ZIP checksums, CRC, 166 source files and five web files. See docs/RC32_BATCH51_REPORT.md and docs/RC32_BATCH51_CI.json. A separate commit adds these reports after testing.
+- RC32-039 corrected the brief M5/18 description and added excretory structures in six animal groups alongside the waste comparison. Independent research and explanation by learners are still pending.
+- RC32-040 expanded the waste view with two amino acid nitrogen links. Checked direction, hit testing, markers and unrelated tiles along all seven routes in three viewports.
+- RC32-041 corrected an initial test assumption about G50 membership. The group contains two respiration links in addition to the two amino acid links in scope.
+- Added five practice tabs, separate transient responses and cache semantic25. Verified the archived app against the source, including the previous simulation baseline.

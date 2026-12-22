@@ -1,0 +1,27 @@
+﻿id,th,en,entry,checked_claim,claim_sources,level,scope,final_status
+aa7,กรดอะมิโน,Amino acids,dg7_120,กรดอะมิโนมีไนโตรเจน เมื่อสลายต้องจัดการส่วนไนโตรเจน,O U,CORE,Named claim and terminology only,PENDING
+aaN7,ไนโตรเจนจากกรดอะมิโน,Amino acid nitrogen,dg7_120,กล้ามเนื้อส่งไนโตรเจนส่วนหนึ่งในรูปอะลานีนหรือกลูตามีนได้,A U,SUPPORT,Named claim and terminology only,PENDING
+ureacycle,วัฏจักรยูเรีย,Urea cycle,dg7_121,เซลล์ตับใช้พลังงานเพื่อสร้างยูเรีย แอมโมเนียและแอสพาร์เทตให้ไนโตรเจนคนละอะตอม,U O,CORE,Named claim and terminology only,PENDING
+ammonia,แอมโมเนีย,Ammonia,r4_078,แอมโมเนียเป็นพิษสูง สัตว์น้ำหลายชนิดขับเป็นรูปหลัก,O G BOOK,CORE,Named claim and terminology only,PENDING
+urea,ยูเรีย,Urea,r4_079,ยูเรียเป็นของเสียไนโตรเจนหลักในมนุษย์และละลายในน้ำเลือดได้,B O,CORE,Named claim and terminology only,PENDING
+kidney,ไต,Kidney,r4_080,ไตกรองพลาสมาและปรับปริมาณสารในของเหลวที่จะเป็นปัสสาวะ,K I BOOK,CORE,Named claim and terminology only,PENDING
+glomerulus,โกลเมอรูลัส,Glomerulus,r4_015,กลุ่มหลอดเลือดฝอยกรองน้ำและสารขนาดเล็กเข้าสู่ช่องแคปซูล,K B BOOK,CORE,Named claim and terminology only,PENDING
+bowman,โบว์แมนส์แคปซูล,Bowman’s capsule,r4_015,ช่องโบว์แมนส์แคปซูลรับของเหลวที่กรองได้,K BOOK,CORE,Named claim and terminology only,PENDING
+pct,ท่อขดส่วนต้น,Proximal convoluted tubule (PCT),r4_023,ท่อขดส่วนต้นมีทั้งการดูดกลับและการหลั่งขึ้นกับชนิดของสาร,F BOOK,CORE,Named claim and terminology only,PENDING
+pericap,หลอดเลือดฝอยรอบท่อ,Peritubular capillaries,r4_023,เลือดในหลอดเลือดฝอยรอบท่อรับสารที่ดูดกลับผ่านเนื้อเยื่อคั่นกลาง,K BOOK,CORE,Named claim and terminology only,PENDING
+duct,ท่อรวม,Collecting duct,r4_021,ของเหลวผ่านท่อรวมที่ยังปรับองค์ประกอบได้ก่อนเข้าสู่ทางระบาย,R BOOK,CORE,Named claim and terminology only,PENDING
+urine,ปัสสาวะ,Urine,r4_021,ปริมาณสารที่ขับออกเท่ากับความเข้มข้นคูณปริมาตรของตัวอย่างรวมในช่วงเดียวกัน,F,CORE,Named claim and terminology only,PENDING
+pelvis,กรวยไต,Renal pelvis,r4_002,กรวยไตรับปัสสาวะจากถ้วยไตและต่อกับท่อไต,I BOOK,CORE,Named claim and terminology only,PENDING
+ureter,ท่อไต,Ureter,r4_002,ท่อไตลำเลียงปัสสาวะจากไตไปกระเพาะปัสสาวะ,I K BOOK,CORE,Named claim and terminology only,PENDING
+bladder,กระเพาะปัสสาวะ,Urinary bladder,r4_003,กระเพาะปัสสาวะเก็บปัสสาวะไว้ชั่วคราว,I K BOOK,CORE,Named claim and terminology only,PENDING
+urethra,ท่อปัสสาวะ,Urethra,r4_004,ท่อปัสสาวะนำของเหลวออกจากกระเพาะปัสสาวะสู่ภายนอก,BOOK K,CORE,Named claim and terminology only,PENDING
+urearecycle,การหมุนเวียนยูเรีย,Urea recycling,r4_034,การหมุนเวียนยูเรียในไตรวมการเคลื่อนจากท่อรวมส่วนลึกและกลับเข้าห่วงบางส่วน,R,SUPPORT,Named claim and terminology only,PENDING
+gradient,ความชันความเข้มข้น,Medullary osmotic gradient,r4_034,ยูเรียมีส่วนเพิ่มความเข้มข้นออสโมติกในเมดัลลาชั้นใน,R B,SUPPORT,Named claim and terminology only,PENDING
+uricacid,กรดยูริก,Uric acid,r4_081,มนุษย์สลายพิวรีนเป็นกรดยูริก ในเลือดพบเป็นยูเรตเป็นหลัก,H P,CORE,Named claim and terminology only,PENDING
+creatinine,ครีอะตินีน,Creatinine,r4_082,ครีอะตินีนเกี่ยวข้องกับครีเอทีนในกล้ามเนื้อ ผ่านการกรองและมีการหลั่งบางส่วน,B,SUPPORT,Named claim and terminology only,PENDING
+liver,ตับ,Liver (target),r4_079,ตับเป็นแหล่งสังเคราะห์ยูเรียหลัก ชื่ออังกฤษเดิม Liver (target) มาจากบริบทฮอร์โมน,U B,CORE,Named claim and terminology only,PENDING
+nitrogenwaste,ของเสียไนโตรเจน,Nitrogenous wastes,dg7_120,ของเสียหลักต่างกันตามกลุ่มสัตว์และข้อจำกัดด้านน้ำ,O G BOOK,CORE,Named claim and terminology only,PENDING
+renalart,หลอดเลือดแดงไต,Renal artery,r4_080,เลือดเข้าทางหลอดเลือดแดงไต ปัสสาวะออกจากไตทางท่อไต,K BOOK,CORE,Named claim and terminology only,PENDING
+filtration,การกรอง,Glomerular filtration,r4_015,การกรองทำให้ของเหลวและยูเรียออกจากเลือดเข้าสู่ช่องแคปซูล,B K,CORE,Named claim and terminology only,PENDING
+reabsorption,การดูดกลับ,Tubular reabsorption,r4_023,การดูดกลับนำสารออกจากของเหลวในท่อกลับสู่ด้านเลือด,K F,CORE,Named claim and terminology only,PENDING
+secretion,การหลั่ง,Tubular secretion,r4_024,การหลั่งเพิ่มสารจากด้านเลือดลงในของเหลวในท่อ,K F BOOK,CORE,Named claim and terminology only,PENDING

@@ -281,3 +281,11 @@ Tested runtime a22cdf9120f2cbe986ce4bab342b0204661cd6dd passed [Actions 51001005
 Open Exam or a related Atlas panel to compare skin heat transfer, the response to cold, and the febrile set point. Includes five prediction cases and ten practice items. The original data, test bank and progress format are unchanged.
 
 Chromium on Linux passed 272 new assertions, 2,062 regression cases, 53 learning checks and 11 worker migration and offline checks. Includes a direct network-disabled file test. Academic review covered named claims and terms on 18 nodes, 20 relationships and three existing answer explanations. Device checks and final academic acceptance are pending. Production remains on RC3.1.
+
+
+## Batch 51 • 22 December 2026 • Development only • HOLD
+
+Tested runtime 2fa9a5e53e6b2ac0d76f1a0ccc0a8ed31570f8fe passed [Actions 51005539050](https://github.com/mrH2O6/human-biology-atlas/actions/runs/51005539050). Confirmed artifact digest, embedded ZIP checksums, CRC, 166 source files and five web files. See docs/RC32_BATCH51_REPORT.md and docs/RC32_BATCH51_CI.json. A separate commit adds these reports after testing.
+Open Exam or a related Atlas panel to follow nitrogen from amino acids to hepatic urea synthesis, blood transport, filtration and excretion. Includes five hypotheticals on solute balance, six animal structure matches, three waste forms and ten practice items. No changes to the dataset, exam bank or saved progress format.
+
+Linux Chromium passed 321 new assertions, 2,062 regression cases, 53 learning checks and 11 worker migration and offline checks. Direct loading and reloading of the local HTML was tested without network access. The academic review covers named claims and terminology on 26 nodes, 15 relationships, and two existing exam keys. Pending physical devices and final academic review. Production remains on RC3.1.

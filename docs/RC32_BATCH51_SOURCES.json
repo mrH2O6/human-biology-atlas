@@ -1,0 +1,77 @@
+{
+ "I": {
+  "title": "สสวท. · ม.5/18–20",
+  "url": "https://www.ipst.ac.th/wp-content/uploads/2022/05/SciCurriculum_2560.pdf#page=164",
+  "locator": "สาระชีววิทยา 4 หน้าเล่ม 157 หน้าไฟล์ 164 โครงสร้างขับถ่ายสัตว์ ทางเดินปัสสาวะและกลไกหน่วยไต"
+ },
+ "T": {
+  "title": "myTCAS · A-Level 66 Bio",
+  "url": "https://www.mytcas.com/blueprint/a-level-66-bio/",
+  "locator": "ส่วนที่ 3 หัวข้อ 4 ระบบขับถ่าย เชื่อมกับข้อ 1 และ 2 ไม่ระบุน้ำหนักรายกลไก"
+ },
+ "O": {
+  "title": "OpenStax · Nitrogenous Wastes",
+  "url": "https://openstax.org/books/biology/pages/41-4-nitrogenous-wastes",
+  "locator": "Biology 41.4 · forms of nitrogen, water trade-off, urea cycle and uric acid"
+ },
+ "A": {
+  "title": "StatPearls · Ammonia",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK541039/?report=printable",
+  "locator": "Biochemistry, Ammonia · glucose-alanine cycle and glutamine transport"
+ },
+ "U": {
+  "title": "StatPearls · Urea Cycle",
+  "url": "https://ncbi.nlm.nih.gov/books/NBK513323/?report=reader",
+  "locator": "Physiology, Urea Cycle · steps 1 and 3, organ systems, function, nitrogen donors and hepatic handling"
+ },
+ "K": {
+  "title": "NIDDK · Your Kidneys",
+  "url": "https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work",
+  "locator": "How kidneys work, glomerulus and tubule, blood flow, renal artery and urine"
+ },
+ "B": {
+  "title": "Clinical Methods · BUN and Creatinine",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK305/?report=reader",
+  "locator": "Ch. 193 Basic Science · formation, filtration and partial reabsorption of urea, origin and tubular secretion of creatinine"
+ },
+ "R": {
+  "title": "Sands & Layton · Urinary Concentration",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2709207/",
+  "locator": "The Physiology of Urinary Concentration · urea recycling, inner medulla and Figure 3. Mechanistic examples, no fixed human fractions."
+ },
+ "P": {
+  "title": "Clinical Methods · Uric Acid",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK273/?report=reader",
+  "locator": "Definition and basic science · purine catabolism, urate and renal disposal"
+ },
+ "H": {
+  "title": "Urate Handling in the Human Body",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4841844/",
+  "locator": "Renal handling · glomerular filtration, proximal reabsorption and secretion"
+ },
+ "F": {
+  "title": "Guyton & Hall · Urine Formation",
+  "url": "https://tsmu.edu/ts/images/file/1587647430Med.Physiology_Excretion.pdf",
+  "locator": "Ch. 26, urinary excretion equation, and renal clearance section on excretion rate = urine solute concentration × urine flow"
+ },
+ "S": {
+  "title": "OpenStax · Excretion Systems",
+  "url": "https://openstax.org/books/biology/pages/41-3-excretion-systems",
+  "locator": "Biology 41.3 · flame cells, nephridia, Malpighian tubules"
+ },
+ "G": {
+  "title": "Ip & Chew · Ammonia in Fish",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3059970/",
+  "locator": "Ammonia Production, Excretion, Toxicity, and Defense in Fish · gills and ammonia output"
+ },
+ "C": {
+  "title": "NHLBI · How Blood Flows",
+  "url": "https://www.nhlbi.nih.gov/health/heart/blood-flow",
+  "locator": "Body to right heart, lungs and left heart to systemic circulation"
+ },
+ "BOOK": {
+  "title": "ปลาหมึก Biology_.pdf · บทที่ 9",
+  "url": null,
+  "locator": "หน้าไฟล์ 112–117 ตรงกับหน้าเล่ม 98–103 ตารางของเสีย ภาพโครงสร้างขับถ่าย ภาพไตและหน่วยไต กลไกกรอง ดูดกลับและหลั่ง อ่านจากสำเนาโครงการ ไม่มีไฟล์หนังสือแนบในชุดส่งมอบ"
+ }
+}
