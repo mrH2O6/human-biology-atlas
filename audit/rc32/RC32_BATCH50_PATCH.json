@@ -23,8 +23,8 @@
    "${guide49(e.id)}${guide50(e.id)}"
   ],
   [
-   "${esc(name(e.a))}",
-   "${esc(name(e.a))}${e.id===\"r4_077\"?\" (สัญญาณก่อไข้)\":\"\"}"
+   "<p>${esc(name(e.a))}",
+   "${e.id===\"r4_077\"?\"<p class=info50><b>อ่านต้นทางว่า สัญญาณก่อไข้ (pyrogen)</b></p>\":\"\"}<p>${esc(name(e.a))}"
   ],
   [
    "function thermoView(){return rFlow('THERMOREGULATION','วงจร negative feedback · เงื่อนไขร้อน/หนาว',[\n ['hot',125,96,224,'Core temp ↑'],['cold',375,96,224,'Core temp ↓'],\n ['hypo',250,185,220,'Hypothalamus'],\n ['sweat',125,285,224,'Sweat gland'],['shivering',375,285,224,'Shivering'],\n ['vasodilation',125,375,224,'Vasodilation'],['vasoconstriction',375,375,224,'Vasoconstriction'],\n ['heatloss',125,485,224,'Heat loss'],['heatgain',375,485,224,'Heat production / conserve'],\n ['thermo',125,610,224,'Temperature balance'],['fever',375,610,224,'Fever · set point']\n ],[['hot','hypo'],['cold','hypo'],['hypo','sweat'],['hypo','shivering'],['hypo','vasodilation','M140 185 H8 V375 H13',20,255],['hypo','vasoconstriction','M360 185 H492 V375 H487',355,255],['sweat','heatloss','M95 307 V463',40,450],['vasodilation','heatloss'],['shivering','heatgain','M405 307 V463',410,450],['vasoconstriction','heatgain'],['heatloss','hot','M13 485 H3 V96 H13',20,470,true],['heatgain','cold','M487 485 H497 V96 H487',360,470,true]],'ร้อน: ซ้าย · หนาว: ขวา · เส้นประ = ต้านการเปลี่ยนแปลง');}\n",

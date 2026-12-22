@@ -94,7 +94,8 @@ def verify(root,html,shim):
                 do('case2')
                 ck('remember answer',pg.locator('#caseWhy50').inner_text().startswith('ถูกต้อง'))
                 do('edge-r4_077');do('go-r4_077')
-                ck('fever alias','สัญญาณก่อไข้' in pg.locator('#detail .edgebox').inner_text())
+                ck('fever alias','สัญญาณก่อไข้' in pg.locator('#detail .edgebox .info50').inner_text())
+                ck('fever endpoints',pg.evaluate("""()=>[...document.querySelectorAll('.edgebox > p')].some(t=>t.textContent===name('fever')+' → '+name('hypo'))"""))
                 click('#detail [data-ab50=r4_077]')
                 do('tab3')
                 for i,key in enumerate(KEY):
@@ -149,6 +150,22 @@ def verify(root,html,shim):
                     click('#toggleEdges');ck(view+' hidden',pg.locator('#edges [data-edge]').count()==0)
                     click('#toggleEdges');ck(view+' restored',pg.locator('#edges [data-edge]').count()>=len(paths))
                 dump();pg.close()
+            # Direct opening with the network disabled, without injecting the exam fixture.
+            local=b.new_page(viewport=dict(width=1280,height=800))
+            local.on('pageerror',lambda e:results['errors'].append(str(e)))
+            local.context.set_offline(True)
+            local.set_default_timeout(8000)
+            local.goto((root/'index.html').resolve().as_uri(),wait_until='domcontentloaded')
+            local.locator('#startupNotice').wait_for(state='hidden')
+            local.locator('[data-mode10=exam]').click()
+            local.locator('button[data-ph50=launch]').click()
+            local.locator('button[data-ph50=site2]').click()
+            results['checks']['file offline cold']=local.locator('[data-skin50="2"][data-shiver="1"]').count()==1
+            local.locator('button[data-ph50=tab2]').click()
+            local.locator('button[data-ph50=case2]').click()
+            local.locator('button[data-ph50=guess1]').click()
+            results['checks']['file offline fever']='ถูกต้อง' in local.locator('#caseWhy50').inner_text()
+            local.close()
         finally:
             dump();b.close()
 
