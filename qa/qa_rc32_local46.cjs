@@ -622,6 +622,79 @@ for(const [i,k]of [1,0,2,1,2,0,1,2,0,1].entries()){
 }
 check('B57 quiz total',content().includes('10 / 10 · ถูก 10 ข้อ'));flow57('reset');flow57('exit');
 check('B57 independent',progress()===original&&writes()===0);
+// Gas exchange and Hb. Compare independent arithmetic with the rendered controls.
+mode('exam');
+const flow58=k=>push('learnContent','data-ph58',k);
+flow58('launch');check('B58 start',content().includes('id="rc58"')&&content().includes('data-scene58="0"'));
+for(let i=0;i<6;i++){
+ flow58('scene'+i);
+ for(let j=0;j<2;j++){
+  flow58('phase'+j);
+  check('B58 state '+[i,j],content().includes('data-scene58="'+i+'" data-phase58="'+j+'"')&&content().includes(test('B58.scenes['+i+'].'+(j?'effect':'main')))&&(content().match(/data-place58=/g)||[]).length===3);
+ }
+ flow58('try');check('B58 scene to experiment '+i,content().includes('data-model58="'+[1,0,1,1,0,2][i]+'"'));flow58('tab0');
+}
+flow58('tab5');
+const result58=(model,want)=>{
+ const values=content().match(/data-values58="([^"]+)"/)[1].split('|').map(Number);
+ check('B58 model '+model+' '+want.slice(0,2),content().includes('data-model58="'+model+'"')&&values.length===want.length&&want.every((v,i)=>Math.abs(v-values[i])<.000501));
+};
+flow58('model0');
+for(const [i,n]of [2,4,6,8].entries()){
+ flow58('count'+i);
+ for(const [j,v] of [25,50,75,100].entries()){
+  flow58('sat'+j);result58(0,[n,v,4*n,n*v/25]);assert.equal((content().match(/data-bound58="1"/g)||[]).length,n*v/25+12);
+ }
+}
+flow58('base');result58(0,[4,75,16,12]);
+flow58('model1');
+for(const [i,p] of [20,26.6,40,60,100].entries()){
+ flow58('po'+i);
+ for(const [j,f] of [20,26.6,34].entries()){
+  flow58('shift'+j);const sat=f=>100*p**2.7/(p**2.7+f**2.7);
+  result58(1,[p,f,sat(f),sat(26.6)]);
+ }
+}
+flow58('base');
+flow58('model2');
+for(const [i,hb]of [8,10,12,15].entries()){
+ flow58('hb'+i);
+ for(const [j,co] of [4,5,6,7].entries()){
+  flow58('co'+j);const bound=hb*13132/10000;
+  result58(2,[hb,co,bound,bound+.3,(bound+.3)*co*10]);
+ }
+}
+flow58('base');result58(2,[15,5,19.698,19.998,999.9]);
+for(const [i,k]of [4,8,9].entries()){
+ flow58('model'+i);flow58('calcquiz');check('B58 exercise '+i,content().includes('data-ph58="q'+k+'" class="" aria-current="step"'));flow58('tab5');
+}
+flow58('tab1');
+for(const k of ['r6_050','r6_051','r6_052','r6_053','r6_054','r6_055','c5_087','c5_088','c5_089','c5_091']){
+ flow58('edge-'+k);flow58('go-'+k);
+ check('B58 atlas '+k,test('state.view')==='exchange6'&&test('state.edge')===k&&get('edges').innerHTML.includes('data-edge="'+k+'"'));
+ push('detail','data-ab58',k);check('B58 return '+k,content().includes('data-topic58="'+k+'"'));
+}
+flow58('tab2');
+for(const [i,k] of [1,0,2,1,0,2].entries()){
+ flow58('case'+i);
+ for(let j=0;j<3;j++){
+  flow58('guess'+j);check('B58 case '+[i,j],content().includes('<strong>'+(j===k?'ถูกต้อง':'เฉลย')+' ·'));
+  assert(!flow58('guess'+j));if(j!==2)flow58('retrycase');
+ }
+}
+flow58('tab3');
+for(const [i,n]of [5,5,5].entries()){
+ flow58('path'+i);flow58('pick5');check('wrong path '+i,content().includes('ยังไม่ใช่จุดที่ 1')&&content().includes('data-count58="0"'));
+ for(let j=0;j<n;j++){flow58('pick'+j);check('path '+[i,j],content().includes('data-count58="'+(j+1)+'"'));assert(!flow58('pick'+j))}
+ assert(content().includes('เรียงถูกครบทุกจุด'));flow58('redo');
+}
+flow58('tab4');
+for(const [i,k]of [1,0,2,1,2,0,1,2,0,1].entries()){
+ flow58('q'+i);flow58('ans'+(k+1)%3);assert(content().includes('เฉลย '));assert(!flow58('ans'+k));flow58('retry');flow58('ans'+k);
+ check('B58 question '+i,content().includes('<strong>ถูกต้อง</strong>'));flow58('review');assert(content().includes('data-topic58="'));flow58('tab4');assert(content().includes('id="why58"'));
+}
+check('B58 quiz total',content().includes('10 / 10 · ถูก 10 ข้อ'));flow58('reset');flow58('exit');
+check('B58 independent',progress()===original&&writes()===0);
 for(const v of ['recall','connection','simulation','exam','dashboard','explore']){mode(v);check('mode '+v,c.Learning10.mode()===v)}
 const viewids=test('Object.keys(VIEWS)');get('search').value='__none__';
 for(const id of viewids){test('changeView("'+id+'")');assert(get('drawing').innerHTML.includes('data-hit='),id);report.views.push(id)}
