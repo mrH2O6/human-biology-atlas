@@ -1,0 +1,97 @@
+{
+ "I": {
+  "title": "สสวท. · สาระชีววิทยา 4",
+  "url": "https://www.ipst.ac.th/wp-content/uploads/2022/05/SciCurriculum_2560.pdf#page=164",
+  "locator": "หน้าเล่ม 157 หน้าไฟล์ 164 ม.5/19–21 ไตและทางเดินปัสสาวะ หน่วยไต และตัวอย่างนิ่วกับไตวาย"
+ },
+ "T": {
+  "title": "myTCAS · A-Level 66 Biology",
+  "url": "https://www.mytcas.com/blueprint/a-level-66-bio/",
+  "locator": "ส่วนที่ 3 ระบบและการทำงานต่าง ๆ ของสัตว์และมนุษย์ หัวข้อ 4 ระบบขับถ่าย"
+ },
+ "A": {
+  "title": "NIDDK · The Urinary Tract",
+  "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-tract-how-it-works",
+  "locator": "Two ureters, bladder storage, sphincters and voiding"
+ },
+ "K": {
+  "title": "StatPearls · Kidney anatomy",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK482385/",
+  "locator": "Structure and function · renal position, papillae, minor and major calyces, renal pelvis"
+ },
+ "U": {
+  "title": "StatPearls · Ureter anatomy",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK532980/?report=classic",
+  "locator": "Muscles and peristaltic transport from the pelvis"
+ },
+ "V": {
+  "title": "StatPearls · Urination",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK562181/",
+  "locator": "Bladder stretch, afferents, pontine control, parasympathetic drive and detrusor contraction"
+ },
+ "S": {
+  "title": "NIDDK · Kidney Stones",
+  "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/definition-facts",
+  "locator": "What are kidney stones? Mineral deposits, movement and possible obstruction of a ureter"
+ },
+ "O": {
+  "title": "MSD Manual · Urinary Tract Obstruction",
+  "url": "https://www.msdmanuals.com/home/urinary-tract-disorders/obstruction-of-the-urinary-tract/urinary-tract-obstruction",
+  "locator": "Obstruction and hydronephrosis · pressure upstream, kidney damage, infection risk"
+ },
+ "D": {
+  "title": "MSD Manual · Obstructive Uropathy",
+  "url": "https://www.msdmanuals.com/professional/genitourinary-disorders/obstructive-uropathy/obstructive-uropathy",
+  "locator": "Signs and symptoms · unilateral obstruction with a functioning opposite kidney vs complete outlet obstruction"
+ },
+ "H": {
+  "title": "StatPearls · Hydronephrosis",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK563217/",
+  "locator": "Definition and pathophysiology · dilated collecting system, duration and effect on kidney function"
+ },
+ "C": {
+  "title": "CDC · UTI Basics",
+  "url": "https://www.cdc.gov/uti/about/index.html",
+  "locator": "About and types · entry through the urethra and infection in the bladder"
+ },
+ "B": {
+  "title": "NIDDK · Bladder Infection",
+  "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-infection-uti-in-adults/definition-facts",
+  "locator": "Definition and complications · bacteria in bladder and possible kidney infection"
+ },
+ "P": {
+  "title": "NIDDK · Kidney Infection",
+  "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-infection-pyelonephritis/definition-facts",
+  "locator": "What is a kidney infection? Possible ascent from the bladder via ureters to one or both kidneys"
+ },
+ "F": {
+  "title": "NIDDK · Kidney Failure",
+  "url": "https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/what-is-kidney-failure",
+  "locator": "Waste accumulation, water, minerals and kidney functions"
+ },
+ "M": {
+  "title": "NIDDK · Hemodialysis",
+  "url": "https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/hemodialysis",
+  "locator": "Blood and dialysate in separate compartments, removal of waste and water, limits of replacement"
+ },
+ "R": {
+  "title": "StatPearls · Renal Physiology",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK538339/",
+  "locator": "Glomerular filtration and tubular secretion"
+ },
+ "BOOK": {
+  "title": "ปลาหมึก Biology_.pdf · บทที่ 9",
+  "url": null,
+  "locator": "หน้าไฟล์ 114–115 หน้าเล่ม 100–101 ภาพระบบขับถ่ายปัสสาวะและภาพตัดไต ใช้เทียบกายวิภาคเท่านั้น ไม่ได้แนบหนังสือหรือภาพจากหนังสือ"
+ },
+ "Q": {
+  "title": "StatPearls · Aldosterone",
+  "url": "https://ncbi.nlm.nih.gov/books/NBK470339/",
+  "locator": "Effect on principal cells, sodium channel expression and potassium movement. Q028."
+ },
+ "G": {
+  "title": "NIDDK · Your Kidneys and How They Work",
+  "url": "https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work",
+  "locator": "Filtration at the glomerulus and return of substances by the tubule"
+ }
+}

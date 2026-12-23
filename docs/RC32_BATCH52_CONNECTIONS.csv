@@ -1,0 +1,14 @@
+﻿id,source,target,kind,direction,tier_of_note,claim,source_ids,view,interaction,queue,final_academic
+r4_083,stone,ureter,OBSTRUCTION,A_TO_B,CORE,นิ่วเกิดจากสารในปัสสาวะที่ตกผลึกรวมกัน ก้อนที่เคลื่อนมาติดท่อไตอาจกีดขวางการไหล ทำให้ความดันเหนือจุดอุดกั้นเพิ่มขึ้น ถ้าค้างอยู่นานอาจกระทบการทำงานของไตข้างนั้น,I S O D H,renaldis,SVG_PASS_B52,NEW_SCOPE,PENDING
+r4_084,uti,bladder,UTI_SITE,SITE_NO_ARROW,SUPPORT,UTI คือการติดเชื้อทางเดินปัสสาวะ กระเพาะปัสสาวะเป็นตำแหน่งที่พบได้บ่อย เส้นประคู่นี้บอกตำแหน่งที่อาจติดเชื้อ ส่วนทิศทางการลุกลามดูในภาพทดลอง,C B P,renaldis,SVG_PASS_B52,NEW_SCOPE,PENDING
+r4_085,failure,dialysis,REPLACEMENT,A_TO_B,CORE,เมื่อไตทำงานไม่เพียงพอ ของเสียและน้ำส่วนเกินอาจสะสม การฟอกไตช่วยกำจัดของเสียและน้ำได้บางส่วน แต่ทดแทนการทำงานของไตได้ไม่ครบทุกด้าน,I F M,renaldis,SVG_PASS_B52,CROSS_REFERENCE,PENDING
+r4_015,glomerulus,bowman,FILTER,A_TO_B,CORE,ที่โกลเมอรูลัส น้ำและสารขนาดเล็กผ่านผนังกรองเข้าสู่ช่องโบว์แมนส์แคปซูล ของเหลวนี้ยังผ่านการเปลี่ยนแปลงในท่อหน่วยไต การกรองกับการระบายปัสสาวะจึงเป็นคนละขั้น,I R K,renalunit,SVG_PASS_B48_RERUN,CROSS_REFERENCE,PENDING
+r4_022,duct,papillaren,URINE,A_TO_B,CORE,ของเหลวจากท่อรวมหลายท่อไหลมารวมในท่อที่เปิดบริเวณยอดพีระมิดไต (renal papilla) ก่อนลงถ้วยไต,K I,renalcut,SVG_PASS_B48_RERUN,CROSS_REFERENCE,PENDING
+r4_009,papillaren,calyx,URINE,A_TO_B,CORE,ถ้วยไตเล็ก (minor calyx) รองรับปัสสาวะจากยอดพีระมิดไต,K,renalcut,SVG_PASS_B48_RERUN,CROSS_REFERENCE,PENDING
+r4_010,calyx,pelvis,URINE,A_TO_B,CORE,ถ้วยไตเล็กรวมเข้าสู่ถ้วยไตใหญ่ แล้วระบายเข้ากรวยไต (renal pelvis) ซึ่งต่อกับท่อไต,K,renalcut,SVG_PASS_B48_RERUN,CROSS_REFERENCE,PENDING
+r4_001,kidney,pelvis,URINE,A_TO_B,CORE,เมื่อสรุปในระดับอวัยวะ ปัสสาวะในไตผ่านยอดพีระมิดไตและถ้วยไตสู่กรวยไต แล้วจึงเข้าสู่ท่อไต,K I,detail,DETAIL_PASS,CROSS_REFERENCE,PENDING
+r4_002,pelvis,ureter,URINE,A_TO_B,CORE,ท่อไต (ureter) แต่ละข้างเริ่มที่กรวยไต กล้ามเนื้อเรียบที่ผนังบีบตัวเป็นคลื่น (peristalsis) ช่วยส่งปัสสาวะลงไป,A K U,urinary,SVG_PASS_B48_RERUN,CROSS_REFERENCE,PENDING
+r4_003,ureter,bladder,URINE,A_TO_B,CORE,ท่อไตซ้ายและขวานำปัสสาวะมาสู่กระเพาะปัสสาวะเดียวกัน ถ้าข้างหนึ่งอุดตันแต่อีกข้างยังทำงานและมีทางเปิด ปัสสาวะจากข้างที่เปิดยังมาถึงกระเพาะปัสสาวะได้,A U D,urinary,SVG_PASS_B48_RERUN,CROSS_REFERENCE,PENDING
+r4_004,bladder,urethra,URINE,A_TO_B,CORE,ขณะถ่ายปัสสาวะ กล้ามเนื้อผนังกระเพาะปัสสาวะหดตัวร่วมกับการคลายหูรูด ปัสสาวะออกทางท่อปัสสาวะ (urethra) ซึ่งเป็นทางออกหลังจุดเก็บร่วม,A D,urinary,SVG_PASS_B48_RERUN,CROSS_REFERENCE,PENDING
+r4_008,bladder,micturition,STRETCH,A_TO_B,SUPPORT,เมื่อมีปัสสาวะสะสม ผนังกระเพาะปัสสาวะยืด ตัวรับการยืดส่งสัญญาณประสาทเข้าสู่ไขสันหลัง การถ่ายปัสสาวะยังขึ้นกับการประสานงานกับสมอง,A V,detail,DETAIL_PASS,CROSS_REFERENCE,PENDING
+r4_007,para,micturition,NEURAL,A_TO_B,SUPPORT,ระยะถ่ายปัสสาวะมีการกระตุ้นจากพาราซิมพาเทติก ช่วยให้กล้ามเนื้อเดทรูเซอร์ (detrusor) หดตัว ต้องประสานกับการคลายหูรูดด้วย,A V,detail,DETAIL_PASS,CROSS_REFERENCE,PENDING

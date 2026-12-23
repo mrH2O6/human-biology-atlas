@@ -162,3 +162,11 @@ Tested runtime 2fa9a5e53e6b2ac0d76f1a0ccc0a8ed31570f8fe passed [Actions 51005539
 - RC32-040 expanded the waste view with two amino acid nitrogen links. Checked direction, hit testing, markers and unrelated tiles along all seven routes in three viewports.
 - RC32-041 corrected an initial test assumption about G50 membership. The group contains two respiration links in addition to the two amino acid links in scope.
 - Added five practice tabs, separate transient responses and cache semantic25. Verified the archived app against the source, including the previous simulation baseline.
+
+
+## Batch 52 • 23 December 2026 • Development only • HOLD
+
+Tested commit f89d1331f93a58358a9a90a6662f402645e186e0 passed [Actions 51011855741](https://github.com/mrH2O6/human-biology-atlas/actions/runs/51011855741). Verified artifact digest, ZIP checksums and CRC, 180 source files and five web files. See docs/RC32_BATCH52_REPORT.md and docs/RC32_BATCH52_CI.json for the test scope. Reports are committed separately after testing.
+- RC32-042 distinguished a possible obstruction from a site association in the renal disorders view. The bladder association has a dashed line without an arrow. Three relationships were tested with pointer and touch input in three viewports.
+- RC32-043 separated the paired ureters from the shared outlet. Six scenes distinguish storage and voiding, the side of an obstruction and a possible ascending infection. Added five tabs and cache semantic26.
+- RC32-044 restored Batch 51 in the static reconstruction sequence before applying Batch 52. Re-ran the workflow after the initial recovery check failed.

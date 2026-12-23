@@ -289,3 +289,11 @@ Tested runtime 2fa9a5e53e6b2ac0d76f1a0ccc0a8ed31570f8fe passed [Actions 51005539
 Open Exam or a related Atlas panel to follow nitrogen from amino acids to hepatic urea synthesis, blood transport, filtration and excretion. Includes five hypotheticals on solute balance, six animal structure matches, three waste forms and ten practice items. No changes to the dataset, exam bank or saved progress format.
 
 Linux Chromium passed 321 new assertions, 2,062 regression cases, 53 learning checks and 11 worker migration and offline checks. Direct loading and reloading of the local HTML was tested without network access. The academic review covers named claims and terminology on 26 nodes, 15 relationships, and two existing exam keys. Pending physical devices and final academic review. Production remains on RC3.1.
+
+
+## Batch 52 • 23 December 2026 • Development only • HOLD
+
+Tested commit f89d1331f93a58358a9a90a6662f402645e186e0 passed [Actions 51011855741](https://github.com/mrH2O6/human-biology-atlas/actions/runs/51011855741). Verified artifact digest, ZIP checksums and CRC, 180 source files and five web files. See docs/RC32_BATCH52_REPORT.md and docs/RC32_BATCH52_CI.json for the test scope. Reports are committed separately after testing.
+Open Exam → นิ่วและทางเดินปัสสาวะ or search for นิ่ว. Compare flow from the two kidneys, a non-obstructive stone, a blocked ureter, a blocked bladder outlet and two examples of urinary infection. The module has six prediction cases, three path-ordering exercises and ten practice items. The dataset, exam bank and persisted exam format are unchanged.
+
+Linux Chromium passed 411 new assertions, 2,062 regression cases, 53 learning checks and 11 worker migration and offline checks. Direct offline loading and reloading of the HTML was tested. Academic review is scoped to selected claims on 19 nodes, 13 relationships and two existing exam keys. Physical devices and final academic acceptance remain pending. Production remains on RC3.1.

@@ -82,3 +82,12 @@ Tested runtime 2fa9a5e53e6b2ac0d76f1a0ccc0a8ed31570f8fe passed [Actions 51005539
 2. G14 and part of G50 add four distinct scoped rows. B46–51 cover 50 of the original 366 rows. Retain all rows as pending final acceptance. Priority 2 remains a separate baseline of 77 scoped and 37 open including 14 flagged.
 3. Next review G15 in the context of M5/21. Relate stones, obstruction and urinary tract infection to normal urinary anatomy. Distinguish cause and location, separate learning scenarios from personal diagnosis and keep clinical advice outside the activity.
 4. Continue source checks and physical iPadOS Safari and Windows Chrome and Edge testing before release consideration.
+
+
+## Batch 52 • 23 December 2026 • Development only • HOLD
+
+Tested commit f89d1331f93a58358a9a90a6662f402645e186e0 passed [Actions 51011855741](https://github.com/mrH2O6/human-biology-atlas/actions/runs/51011855741). Verified artifact digest, ZIP checksums and CRC, 180 source files and five web files. See docs/RC32_BATCH52_REPORT.md and docs/RC32_BATCH52_CI.json for the test scope. Reports are committed separately after testing.
+1. Retain 40 biology outcomes and two core indicators. M5/19 and M5/21 now include a bilateral urine-flow model, stones and an example of renal failure. Infection sites and ascending infection are supporting examples. Independent investigation by learners and the complete anatomy review remain pending.
+2. G15 adds two distinct rows. B46–52 now cover selected claims for 52 of the original 366 rows. Retain all 366 as pending final acceptance. The Priority 2 baseline stays separate at 77 scoped and 37 open including 14 flagged.
+3. Next review G16, r4_086 and r4_087. Relate the kidneys to acid–base balance and erythropoietin with separate sources, direction checks and learning exercises.
+4. Continue verifying claims against sources and test on physical iPadOS Safari and Windows Chrome and Edge before release consideration.

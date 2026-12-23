@@ -1,0 +1,20 @@
+﻿id,th,en,entry,checked_claim,claim_sources,level,scope,final_status
+stone,นิ่ว,Kidney stones,r4_083,นิ่วอาจอยู่โดยไม่อุดกั้น หรือกีดขวางการไหลเมื่อเคลื่อนมาติดในท่อไต,S O H,CORE,Selected claim and terminology,PENDING
+uti,การติดเชื้อทางเดินปัสสาวะ,Urinary tract infection,r4_084,การติดเชื้อทางเดินปัสสาวะเกิดได้หลายตำแหน่ง ตัวอย่างแยกกระเพาะปัสสาวะกับไต,C B P,SUPPORT,Selected claim and terminology,PENDING
+ureter,ท่อไต,Ureter,r4_003,ผนังท่อไตบีบตัวเป็นคลื่น นำปัสสาวะจากกรวยไตไปกระเพาะปัสสาวะ,U A BOOK,CORE,Selected claim and terminology,PENDING
+bladder,กระเพาะปัสสาวะ,Urinary bladder,r4_004,กระเพาะปัสสาวะรับปัสสาวะจากท่อไตทั้งสองข้างและเก็บไว้ชั่วคราว,A BOOK,CORE,Selected claim and terminology,PENDING
+failure,ไตทำงานบกพร่อง,Kidney failure,r4_085,บทนี้ใช้ไตวายสำหรับภาวะที่สูญเสียการทำงานมาก คำเดิม ไตทำงานบกพร่อง มีความหมายกว้างกว่า,F I,CORE,Selected claim and terminology,PENDING
+dialysis,การบำบัดทดแทนไตด้วยการฟอก,Dialysis,r4_085,การฟอกไตเป็นการทดแทนหน้าที่บางส่วน ไม่รับประกันการทำหน้าที่ครบทุกด้าน,M F,CORE,Selected claim and terminology,PENDING
+glomerulus,โกลเมอรูลัส,Glomerulus,r4_015,น้ำและสารขนาดเล็กผ่านตัวกรองจากกลุ่มหลอดเลือดฝอยเข้าสู่ช่องแคปซูล,R I G,CORE,Selected claim and terminology,PENDING
+bowman,โบว์แมนส์แคปซูล,Bowman’s capsule,r4_015,โบว์แมนส์แคปซูลล้อมโกลเมอรูลัส ช่องแคปซูลรับของเหลวที่กรองได้,I K BOOK,CORE,Selected claim and terminology,PENDING
+duct,ท่อรวม,Collecting duct,r4_022,ท่อรวมส่งของเหลวไปยังท่อที่เปิดออกบริเวณยอดพีระมิดไต,K BOOK,CORE,Selected claim and terminology,PENDING
+papillaren,ยอดพีระมิดไต,Renal papilla,r4_022,ยอดพีระมิดไตเป็นบริเวณที่ระบายปัสสาวะเข้าถ้วยไตเล็ก,K,CORE,Selected claim and terminology,PENDING
+calyx,ถ้วยไต,Renal calyces,r4_009,ถ้วยไตเล็กรวมสู่ถ้วยไตใหญ่และกรวยไตตามลำดับ,K BOOK,CORE,Selected claim and terminology,PENDING
+pelvis,กรวยไต,Renal pelvis,r4_002,กรวยไตรับปัสสาวะจากถ้วยไต เมื่อการระบายติดขัดกรวยไตอาจขยาย,K O H,CORE,Selected claim and terminology,PENDING
+kidney,ไต,Kidney,r4_001,ไตมีรอยเว้าหันเข้าด้านใน ไตขวามักอยู่ต่ำกว่าไตซ้ายเล็กน้อย,K BOOK,CORE,Selected claim and terminology,PENDING
+urethra,ท่อปัสสาวะ,Urethra,r4_004,ท่อปัสสาวะเป็นทางออกจากกระเพาะปัสสาวะสู่ภายนอก,A BOOK,CORE,Selected claim and terminology,PENDING
+micturition,การถ่ายปัสสาวะ,Micturition,r4_008,ขณะถ่ายปัสสาวะ กล้ามเนื้อกระเพาะปัสสาวะหดตัวประสานกับการคลายหูรูด,V A,CORE,Selected claim and terminology,PENDING
+para,พาราซิมพาเทติก,Parasympathetic,r4_007,สัญญาณพาราซิมพาเทติกส่งเสริมการหดของเดทรูเซอร์ผ่านอะเซทิลโคลีนที่ตัวรับ M3 ในระยะถ่าย,V,SUPPORT,Selected claim and terminology,PENDING
+urinary,ระบบขับถ่ายปัสสาวะ,Urinary system,r4_002,ทางเดินปัสสาวะปกติมีไตคู่ ท่อไตสองเส้น กระเพาะปัสสาวะและท่อปัสสาวะ,A BOOK,CORE,Selected claim and terminology,PENDING
+filtration,การกรอง,Glomerular filtration,r4_015,การกรองเป็นขั้นเริ่มที่หน่วยไต แยกจากการลำเลียงและขับปัสสาวะออกนอกร่างกาย,R G I,CORE,Selected claim and terminology,PENDING
+hemodialysis,การฟอกเลือด,Hemodialysis,r4_085,การฟอกเลือดให้เลือดและน้ำยาฟอกไหลสวนทิศคนละด้านของเยื่อ ของเสียบางส่วนผ่านเยื่อได้,M,SUPPORT,Selected claim and terminology,PENDING
