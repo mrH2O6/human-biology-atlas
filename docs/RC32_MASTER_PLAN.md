@@ -91,3 +91,12 @@ Tested commit f89d1331f93a58358a9a90a6662f402645e186e0 passed [Actions 510118557
 2. G15 adds two distinct rows. B46–52 now cover selected claims for 52 of the original 366 rows. Retain all 366 as pending final acceptance. The Priority 2 baseline stays separate at 77 scoped and 37 open including 14 flagged.
 3. Next review G16, r4_086 and r4_087. Relate the kidneys to acid–base balance and erythropoietin with separate sources, direction checks and learning exercises.
 4. Continue verifying claims against sources and test on physical iPadOS Safari and Windows Chrome and Edge before release consideration.
+
+
+## Batch 53 • 23 December 2026 • Development only • HOLD
+
+Tested commit 055406ea33fc4f2cf5f03d5d7af0ec0c9d4f6254 passed [Actions 51235006341](https://github.com/mrH2O6/human-biology-atlas/actions/runs/51235006341). Checked artifact digest, ZIP integrity, 194 source files and the five web files. See docs/RC32_BATCH53_REPORT.md and docs/RC32_BATCH53_CI.json. Reports are committed separately after the tests.
+1. Keep the 40 outcomes and two indicators distinct. The M4/3 activity addresses both organs and ionic species. M5/12 and M5/20–21 are linked to M6/16 through an example of hormone feedback. Individual clinical scenarios extend the core content.
+2. G16 r4_086 now has a direct SVG check after detail review in Batch 49. G16 r4_087, G22 c5_084 and G38 r6_089 add three unique rows. B46–53 cover selected claims for 55 of the original 366 rows. All 366 remain pending final acceptance. Priority 2 remains a separate baseline of 77 scoped and 37 open including 14 flagged.
+3. Next address G17 r4_091. Revisit ADH, water permeability of the collecting duct and dilute urine. Compare solute concentration with total urine volume and track feedback to plasma osmolality. Reuse existing controls and preserve the original simulation baselines.
+4. Continue the wider academic review and run device checks before release consideration.

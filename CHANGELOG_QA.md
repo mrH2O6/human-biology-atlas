@@ -170,3 +170,14 @@ Tested commit f89d1331f93a58358a9a90a6662f402645e186e0 passed [Actions 510118557
 - RC32-042 distinguished a possible obstruction from a site association in the renal disorders view. The bladder association has a dashed line without an arrow. Three relationships were tested with pointer and touch input in three viewports.
 - RC32-043 separated the paired ureters from the shared outlet. Six scenes distinguish storage and voiding, the side of an obstruction and a possible ascending infection. Added five tabs and cache semantic26.
 - RC32-044 restored Batch 51 in the static reconstruction sequence before applying Batch 52. Re-ran the workflow after the initial recovery check failed.
+
+
+## Batch 53 • 23 December 2026 • Development only • HOLD
+
+Tested commit 055406ea33fc4f2cf5f03d5d7af0ec0c9d4f6254 passed [Actions 51235006341](https://github.com/mrH2O6/human-biology-atlas/actions/runs/51235006341). Checked artifact digest, ZIP integrity, 194 source files and the five web files. See docs/RC32_BATCH53_REPORT.md and docs/RC32_BATCH53_CI.json. Reports are committed separately after the tests.
+- RC32-045 made the two effects of renal impairment separately selectable in the renal disorders SVG. Rechecked the existing three routes and the dialysis diagram alongside the new pair.
+- RC32-046 separated respiratory and renal responses to a pH disturbance in the interactive timeline. Distinguished reclamation of filtered bicarbonate from the addition of new bicarbonate through net acid excretion.
+- RC32-047 distinguished the kidney as a hormone source from red marrow as the production site. The EPO diagram separates the initial signal, delayed response, recovery and a limited response in chronic kidney disease.
+- RC32-048 fixed the initial test sequence by returning to Mechanisms before opening the two kidney branches. Added a transition assertion and explicit organ action labels.
+- RC32-049 check the retained position after the anemia shortcut and explicitly start on question 1 for the sequential quiz checks. This correction only changes the test.
+- New practice answers are transient. Updated the offline cache to semantic27 and checked cache migration and direct file behavior.

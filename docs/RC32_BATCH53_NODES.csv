@@ -1,0 +1,15 @@
+﻿id,th,en,entry,checked_claim,claim_sources,level,scope,final_status
+failure,ไตทำงานบกพร่อง,Kidney failure,r4_086,ไตที่เสียหน้าที่มากอาจขับกรดสุทธิไม่พอและอาจสร้าง EPO ไม่เพียงพอ ทั้งสองกลไกเกิดแยกกันได้,K N J,SUPPORT,Selected claim and terminology,PENDING
+acidbase,ดุลยภาพกรดเบส,Acid–base homeostasis,r4_057,บัฟเฟอร์ในเลือด การระบาย CO₂ ที่ปอดและการขับกรดที่ไตทำงานร่วมกันเพื่อรักษา pH,I A R,CORE,Selected claim and terminology,PENDING
+buffer,บัฟเฟอร์ไบคาร์บอเนต,Bicarbonate buffer,r4_057,ไบคาร์บอเนตรับ H⁺ ได้ ระบบบัฟเฟอร์ช่วยจำกัดการเปลี่ยน pH,A BOOK,CORE,Selected claim and terminology,PENDING
+lungph,ปอดกับ pH,Respiratory pH regulation,r4_058,เมื่อสร้าง CO₂ คงที่ การเพิ่มการระบายอากาศถุงลมช่วยลดความดันย่อย CO₂ ในเลือดแดง,A C BOOK,CORE,Selected claim and terminology,PENDING
+renalph,ไตกับ pH,Renal pH regulation,r4_059,ไตดูดกลับไบคาร์บอเนตและขับกรดในรูปแอมโมเนียมและกรดที่จับกับบัฟเฟอร์ เช่น ฟอสเฟต แยกจากท่อไตที่ลำเลียงปัสสาวะ,I R A BOOK U,CORE,Selected claim and terminology,PENDING
+acidosis,ภาวะเป็นกรด,Acidosis,r4_060,pH ลดได้จาก CO₂ ค้างหรือ HCO₃⁻ ต่ำ การแยกสาเหตุหลักช่วยเลือกกลไกชดเชยในตัวอย่างอย่างง่าย,A C,CORE,Selected claim and terminology,PENDING
+alkalosis,ภาวะเป็นด่าง,Alkalosis,r4_063,เมื่อระบาย CO₂ มากเกินการสร้างต่อเนื่อง ไตที่ทำงานได้ช่วยลด HCO₃⁻ ในเลือด,C A,CORE,Selected claim and terminology,PENDING
+kidney,ไต,Kidney,e32,ไตเป็นแหล่งหลักของ EPO ในผู้ใหญ่ และช่วยรักษาสมดุลกรด–เบสของเลือด,E H I,CORE,Selected claim and terminology,PENDING
+hypox6,ภาวะออกซิเจนในเนื้อเยื่อไม่เพียงพอ,Hypoxia,r6_089,ภาวะพร่องออกซิเจนในเนื้อเยื่อไตกระตุ้นการสร้าง EPO ในไตที่ตอบสนองได้,E H,CORE,Selected claim and terminology,PENDING
+epo,อีริโทรพอยอีทิน,Erythropoietin (EPO),e110,EPO จากไตกระตุ้นการสร้างเม็ดเลือดแดง เมื่อออกซิเจนที่ไตเพียงพอสัญญาณจะลดลง,E H,CORE,Selected claim and terminology,PENDING
+marrow,ไขกระดูกแดง,Red bone marrow,c5_084,ไขกระดูกแดงเป็นแหล่งสำคัญของการสร้างเม็ดเลือดแดงในผู้ใหญ่,H E N,CORE,Selected claim and terminology,PENDING
+erypo5,การสร้างเม็ดเลือดแดง,Erythropoiesis,c5_085,เรติคูโลไซต์ที่ออกจากไขกระดูกใช้เวลาเจริญเป็นเม็ดเลือดแดงตัวเต็มวัยในเลือด,E,SUPPORT,Selected claim and terminology,PENDING
+rbc5,เม็ดเลือดแดง,Erythrocyte (RBC),c5_086,เม็ดเลือดแดงเต็มวัยมีลักษณะแผ่นเว้าสองด้านและมีฮีโมโกลบินสำหรับขนส่งออกซิเจน,J E,CORE,Selected claim and terminology,PENDING
+hb5,ฮีโมโกลบิน,Hemoglobin,c5_086,ปริมาณ O₂ ที่จับกับ Hb ขึ้นกับทั้งปริมาณ Hb และสัดส่วนตำแหน่งที่จับกับ O₂,E BOOK,CORE,Selected claim and terminology,PENDING

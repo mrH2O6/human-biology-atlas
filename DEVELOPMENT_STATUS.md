@@ -297,3 +297,11 @@ Tested commit f89d1331f93a58358a9a90a6662f402645e186e0 passed [Actions 510118557
 Open Exam → นิ่วและทางเดินปัสสาวะ or search for นิ่ว. Compare flow from the two kidneys, a non-obstructive stone, a blocked ureter, a blocked bladder outlet and two examples of urinary infection. The module has six prediction cases, three path-ordering exercises and ten practice items. The dataset, exam bank and persisted exam format are unchanged.
 
 Linux Chromium passed 411 new assertions, 2,062 regression cases, 53 learning checks and 11 worker migration and offline checks. Direct offline loading and reloading of the HTML was tested. Academic review is scoped to selected claims on 19 nodes, 13 relationships and two existing exam keys. Physical devices and final academic acceptance remain pending. Production remains on RC3.1.
+
+
+## Batch 53 • 23 December 2026 • Development only • HOLD
+
+Tested commit 055406ea33fc4f2cf5f03d5d7af0ec0c9d4f6254 passed [Actions 51235006341](https://github.com/mrH2O6/human-biology-atlas/actions/runs/51235006341). Checked artifact digest, ZIP integrity, 194 source files and the five web files. See docs/RC32_BATCH53_REPORT.md and docs/RC32_BATCH53_CI.json. Reports are committed separately after the tests.
+Open Exam → ไตกับ pH และ EPO or the new shortcuts in Atlas. Compare the initial and later responses to a nonvolatile acid load, CO₂ retention, increased ventilation, impaired acid excretion, reduced renal oxygen, restored oxygen delivery and inadequate EPO against a reference state. The module includes eight scenes, six prediction cases, three sequences and ten practice questions. No change to the dataset, exam bank, persisted exam format or simulation baselines.
+
+Linux Chromium passed 460 module assertions, 2,062 regression cases, 53 learning checks and 11 worker migration and offline checks. Checked direct offline loading and reloading with the network disabled. Source review covers selected claims on 14 nodes, 15 relationships and four existing exam keys. Final academic acceptance, real iPadOS Safari and Windows Chrome and Edge remain pending. Production remains on RC3.1.

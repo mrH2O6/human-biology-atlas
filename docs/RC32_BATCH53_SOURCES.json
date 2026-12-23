@@ -1,0 +1,62 @@
+{
+ "I": {
+  "title": "สสวท. · ม.4/3",
+  "url": "https://www.ipst.ac.th/wp-content/uploads/2022/05/SciCurriculum_2560.pdf#page=36",
+  "locator": "หน้าเล่ม 29 หน้าไฟล์ 36 การทำงานร่วมกันของไตกับปอดเพื่อรักษาดุลยภาพกรด–เบสของเลือด"
+ },
+ "J": {
+  "title": "สสวท. · สาระชีววิทยา 4",
+  "url": "https://www.ipst.ac.th/wp-content/uploads/2022/05/SciCurriculum_2560.pdf#page=162",
+  "locator": "หน้าเล่ม 155 และ 157 ม.5/12 เซลล์เม็ดเลือด ม.5/19–21 หน่วยไตและตัวอย่างไตวาย"
+ },
+ "T": {
+  "title": "myTCAS · A-Level Biology",
+  "url": "https://www.mytcas.com/blueprint/a-level-66-bio/",
+  "locator": "ส่วนที่ 3 หัวข้อ 2, 4, 5, 8 ระบบหมุนเวียนเลือด ขับถ่าย หายใจ และต่อมไร้ท่อ ระบุเป็นขอบเขตระดับระบบ"
+ },
+ "A": {
+  "title": "MSD · Acid-Base Regulation",
+  "url": "https://www.msdmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-regulation",
+  "locator": "Buffers, pulmonary and renal regulation. CO₂, H⁺, HCO₃⁻ and urinary buffers."
+ },
+ "C": {
+  "title": "MSD · Acid-Base Disorders",
+  "url": "https://www.msdmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-disorders",
+  "locator": "Primary changes and compensations in simple acid-base disorders. A compensatory response limits the initial change."
+ },
+ "R": {
+  "title": "Hamm et al. · Acid-Base Homeostasis",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4670772/",
+  "locator": "Renal Control of Plasma HCO₃⁻. Reclaiming filtered bicarbonate and generation of new bicarbonate by net acid excretion."
+ },
+ "K": {
+  "title": "National Kidney Foundation · Serum bicarbonate",
+  "url": "https://www.kidney.org/kidney-failure-risk-factor-serum-bicarbonate",
+  "locator": "Acid retention, bicarbonate consumption and metabolic acidosis in CKD."
+ },
+ "E": {
+  "title": "OpenStax · Erythrocytes",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+  "locator": "Hemoglobin, transport of oxygen, erythrocyte production, renal interstitial cells and negative feedback."
+ },
+ "H": {
+  "title": "Cleveland Clinic · Erythropoietin",
+  "url": "https://my.clevelandclinic.org/health/articles/14573-erythropoietin",
+  "locator": "Function. The kidney responds to oxygen availability. EPO stimulates bone marrow and the signal declines as oxygen recovers."
+ },
+ "N": {
+  "title": "NIDDK · Anemia in CKD",
+  "url": "https://www.niddk.nih.gov/health-information/kidney-disease/anemia",
+  "locator": "Causes of anemia in CKD. Lower EPO, shortened red cell survival and other contributors including iron deficiency."
+ },
+ "U": {
+  "title": "StatPearls · Ureter anatomy",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK532980/?report=classic",
+  "locator": "Structure and function. The renal pelvis, ureter and bladder in the terminology note for r4_064."
+ },
+ "BOOK": {
+  "title": "ปลาหมึก Biology_.pdf · ระบบขับถ่ายและการหายใจ",
+  "url": null,
+  "locator": "หน้าไฟล์ 117 และ 168–170 หน้าเล่ม 103 และ 154–156 การหลั่งที่หน่วยไต การขนส่ง CO₂ และการควบคุมการหายใจ ใช้เทียบภาพกับกลไกเท่านั้น ไม่มีต้นฉบับแนบในชุดนี้"
+ }
+}
