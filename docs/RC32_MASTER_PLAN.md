@@ -127,3 +127,12 @@ Tested commit 47a8c13cf35621727c302d5a1ad28edb8d544b7a passed [Actions 512805759
 2. G19 adds c5_046 and c5_059. G26 adds c5_108 to c5_111 and c5_114. B46–56 now cover selected claims for 71 distinct rows of the original 366. All 366 await final academic acceptance. The separate Priority 2 baseline retains 77 scoped and 37 open including 14 flagged.
 3. Next address G20 c5_078 and c5_079. Compare arteriole resistance with aggregate capillary cross-sectional area and velocity. Tie c5_112 to cardiac output without inferring pressure from flow alone. State which quantities are held constant.
 4. Continue broader academic review and device checks before any release decision.
+
+
+## Batch 57 • 23 December 2026 • Development only • HOLD
+
+Tested commit a1821948e8c8e27a304155b2b758bd9ba951ae55 passed [Actions 51331806650](https://github.com/mrH2O6/human-biology-atlas/actions/runs/51331806650). Checked artifact digest, ZIP integrity, 253 source files and the five web files. See docs/RC32_BATCH57_REPORT.md and docs/RC32_BATCH57_CI.json. Reports are committed separately after the tests.
+1. Track 40 biology outcomes and three science indicators. M5/9 covers flow direction and speed only in the model. Observation of fish tail blood flow remains open. M5/10 covers vessel structure and function. M6/6 includes a worked autonomic example. The single-tube law and quantitative MAP exercise are supplemental.
+2. G20 adds c5_078 and c5_079. The pressure exercise extends G26 input relationships with c5_112 and c5_113 outside the original queue. B46–57 cover selected claims for 73 distinct rows of the original 366. All 366 await final academic acceptance. The separate Priority 2 baseline retains 77 scoped and 37 open including 14 flagged.
+3. G21 c5_080 and c5_081 have targeted work in Batch 50 and G22 c5_084 in Batch 53. Next review G23 c5_087, c5_088, c5_089 and c5_091. Trace oxygen loading in the lungs and unloading in tissues. Distinguish hemoglobin amount, oxygen binding and oxygen delivery when discussing anemia and thalassemia.
+4. Continue broader academic review and device checks before any release decision.

@@ -1,0 +1,87 @@
+{
+ "I": {
+  "title": "สสวท. · ม.5/9–10",
+  "url": "https://www.ipst.ac.th/wp-content/uploads/2022/05/SciCurriculum_2560.pdf#page=161",
+  "locator": "หน้าเล่ม 154–155 หน้าไฟล์ 161–162 สังเกตทิศทางและความเร็วการไหลในหางปลา โครงสร้างและการทำงานของหัวใจและหลอดเลือดมนุษย์"
+ },
+ "N": {
+  "title": "สสวท. · ม.6/6",
+  "url": "https://www.ipst.ac.th/wp-content/uploads/2022/05/SciCurriculum_2560.pdf#page=165",
+  "locator": "หน้าเล่ม 158–159 หน้าไฟล์ 165–166 ระบบประสาทอัตโนวัติ"
+ },
+ "T": {
+  "title": "myTCAS · A-Level Biology",
+  "url": "https://www.mytcas.com/blueprint/a-level-66-bio/",
+  "locator": "ส่วนที่ 3 หัวข้อ 2 และ 6 ระบบหมุนเวียนเลือดและระบบประสาท"
+ },
+ "V": {
+  "title": "OpenStax · Blood vessels",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels",
+  "locator": "A&P 2e §20.1. Arteries, arterioles, capillary beds, venules and veins. Walls and direction of flow."
+ },
+ "F": {
+  "title": "OpenStax · Pressure, area and velocity",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-2-blood-flow-blood-pressure-and-resistance",
+  "locator": "A&P 2e §20.2. Pressure difference, flow, resistance, radius and Figure 20.13 on total area and velocity."
+ },
+ "B": {
+  "title": "OpenStax · Baroreceptor reflex",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-4-homeostatic-regulation-of-the-vascular-system",
+  "locator": "A&P 2e §20.4. Cardiovascular centers, firing frequency and autonomic changes after rising or falling pressure."
+ },
+ "H": {
+  "title": "OpenStax · Cardiac output",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+  "locator": "A&P 2e §19.4. Cardiac output and factors affecting stroke volume."
+ },
+ "Q": {
+  "title": "OpenStax · Continuity",
+  "url": "https://openstax.org/books/college-physics-2e/pages/12-1-flow-rate-and-its-relation-to-velocity",
+  "locator": "College Physics 2e §12.1. Flow rate, continuity and branch area example."
+ },
+ "P": {
+  "title": "OpenStax · Poiseuille",
+  "url": "https://openstax.org/books/college-physics-2e/pages/12-4-viscosity-and-laminar-flow-poiseuilles-law",
+  "locator": "College Physics 2e §12.4. Resistance of a tube in laminar flow. Radius to the fourth power."
+ },
+ "M": {
+  "title": "NCBI · Vascular resistance",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK538308/",
+  "locator": "Peripheral vascular resistance, arterial to venous pressure gradient divided by cardiac output."
+ },
+ "A": {
+  "title": "NCBI · Mean arterial pressure",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK538226/",
+  "locator": "Physiology, Mean Arterial Pressure. CO, systemic resistance and mean pressure."
+ },
+ "R": {
+  "title": "NCBI · Baroreceptors",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK538172/",
+  "locator": "Carotid sinus and aortic arch. Stretch signals via cranial nerves IX and X to the medulla."
+ },
+ "BOOK": {
+  "title": "เอกสารประกอบโครงการ · บทที่ 11",
+  "url": "",
+  "locator": "หน้าเล่ม 131–132 ตรงกับหน้าไฟล์ 145–146 ภาพที่ 11–12 เครือข่ายหลอดเลือดและการเปลี่ยนแปลงความดัน อัตราเร็ว พื้นที่หน้าตัดรวม ใช้เทียบแนวโน้ม ไม่ใช้เกณฑ์วินิจฉัย"
+ },
+ "D": {
+  "title": "OpenStax · Circulatory pathways",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+  "locator": "A&P 2e §20.5. Hepatic portal system as an exception to a single capillary network."
+ },
+ "C": {
+  "title": "OpenStax · Control of breathing",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+  "locator": "A&P 2e §22.3. Medulla, chemoreceptors and ventilation, Q058 and Q114."
+ },
+ "G": {
+  "title": "NCBI · Parasympathetic nervous system",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK553141/?report=reader",
+  "locator": "Gastrointestinal motility following parasympathetic stimulation, Q007."
+ },
+ "W": {
+  "title": "West Virginia University · Hemodynamics",
+  "url": "https://medicine.hsc.wvu.edu/media/1732/micuhandbookpart2.pdf#page=29",
+  "locator": "Systemic vascular resistance equation using MAP minus CVP. The handbook converts to dyn·s/cm⁵. Here SVR is kept in mmHg·min/L without that conversion."
+ }
+}

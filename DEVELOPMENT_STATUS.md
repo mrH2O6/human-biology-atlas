@@ -329,3 +329,11 @@ Tested commit 47a8c13cf35621727c302d5a1ad28edb8d544b7a passed [Actions 512805759
 Open Exam → ควบคุมหัวใจ or a shortcut on 16 nodes and 20 relationships. Select SA, AV or the LV wall and compare sympathetic, vagal and circulating adrenal signals. The CO calculator derives SV and passes it to the existing simulation. Six predictions, three sequences and ten practice items use temporary state. Dataset, main bank and stored exam format unchanged.
 
 Linux Chromium passed 698 module assertions, 2,062 regression cases, 53 learning checks and 11 storage migration and offline checks. Covered 64 volume/rate combinations at three viewports. Both CO controls and reload were exercised on a local file with networking disabled. Checked selected claims and all 17 legacy keys attached to these nodes. Final academic acceptance, real iPadOS Safari and Windows Chrome and Edge remain pending. No publication.
+
+
+## Batch 57 • 23 December 2026 • Development only • HOLD
+
+Tested commit a1821948e8c8e27a304155b2b758bd9ba951ae55 passed [Actions 51331806650](https://github.com/mrH2O6/human-biology-atlas/actions/runs/51331806650). Checked artifact digest, ZIP integrity, 253 source files and the five web files. See docs/RC32_BATCH57_REPORT.md and docs/RC32_BATCH57_CI.json. Reports are committed separately after the tests.
+Open Exam → การไหลและความดัน from the main screen or follow shortcuts on 18 concepts and 19 relationships. Trace the vessel network, compare total area and speed at fixed flow, test single-tube radius at fixed pressure difference or fixed flow, then vary CO and SVR with CVP fixed. Six predictions, three sequences and ten practice items use temporary state. No change to the main dataset, question bank or saved exam format.
+
+Chromium on Linux passed 676 module assertions, 2,062 regression cases, 53 learning checks and 11 storage migration and offline checks. Tested every model setting and activated all 19 arrows at each of three viewport sizes. Reopened an offline local file. Reviewed selected claims and all 16 main-bank keys linked to these concepts. Real iPadOS Safari and Windows Chrome and Edge tests and final academic acceptance remain pending. No publication.

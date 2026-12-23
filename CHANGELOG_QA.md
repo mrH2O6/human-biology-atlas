@@ -210,3 +210,12 @@ Tested commit 47a8c13cf35621727c302d5a1ad28edb8d544b7a passed [Actions 512805759
 - RC32-059 added a single-ventricle EDV and ESV exercise. Uses unrounded mL/min as the percentage baseline. Tested 64 combinations per viewport including Q127. No changes to exam scoring or simulation baselines.
 - RC32-060 run 51279923013 stopped because the offline locator matched two calculator controls. Scoped each locator and retested both paths. Rechecked every percentage change and increased arrow label clearance.
 - Updated cache version to semantic30. No deployment.
+
+
+## Batch 57 • 23 December 2026 • Development only • HOLD
+
+Tested commit a1821948e8c8e27a304155b2b758bd9ba951ae55 passed [Actions 51331806650](https://github.com/mrH2O6/human-biology-atlas/actions/runs/51331806650). Checked artifact digest, ZIP integrity, 253 source files and the five web files. See docs/RC32_BATCH57_REPORT.md and docs/RC32_BATCH57_CI.json. Reports are committed separately after the tests.
+- RC32-061 rerouted c5_070 away from the Artery label. Added clickable c5_078 and c5_079. The four flow segments are solid and the two variable relationships are dashed. Checked six vessel and thirteen pressure paths and their arrowheads.
+- RC32-062 separated volume per time from mean speed. Added 16 parallel network settings and 10 single-tube settings. Displayed the held quantity and distinguished total area from the cross section of a single branch.
+- RC32-063 connected CO and SVR to pressure with stated units, CVP and assumptions. Added 16 settings and both negative feedback directions. Marked advanced calculations and afferent nerve details as supplemental. Retained prior simulation baselines and the main exam.
+- RC32-064 [first run](https://github.com/mrH2O6/human-biology-atlas/actions/runs/51330524965) failed the vessel diagram bounds check at all three widths. A missing y coordinate put the vessel-wall caption outside the drawing. Set x to 250 and y to 462. Rechecked 36 text positions locally and repeated the unchanged browser suite.

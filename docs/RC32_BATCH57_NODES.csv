@@ -1,0 +1,19 @@
+﻿id,th,en,entry,checked_claim,claim_sources,level,scope,final_status
+artery5,หลอดเลือดแดง,Artery,c5_070,หลอดเลือดแดงนำเลือดออกจากหัวใจ ผนังมีกล้ามเนื้อและเนื้อเยื่อยืดหยุ่น,V I BOOK,CORE,Selected claim and terminology,PENDING
+arteriole5,หลอดเลือดแดงเล็ก,Arteriole,c5_078,กล้ามเนื้อเรียบที่ผนังหลอดเลือดแดงเล็กปรับรัศมี ความต้านทาน และการไหลเข้าเนื้อเยื่อ,V F BOOK,CORE,Selected claim and terminology,PENDING
+cap5,หลอดเลือดฝอย,Capillary,c5_079,หลอดเลือดฝอยมีผนังบาง ประกอบด้วยเซลล์บุผนังชั้นเดียวและเยื่อฐาน เอื้อต่อการแลกเปลี่ยน,V F BOOK,CORE,Selected claim and terminology,PENDING
+venule5,หลอดเลือดดำเล็ก,Venule,c5_072,หลอดเลือดดำเล็กรับเลือดจากหลอดเลือดฝอยในเส้นทางที่ยกตัวอย่าง,V BOOK,CORE,Selected claim and terminology,PENDING
+vein5,หลอดเลือดดำ,Vein,c5_073,หลอดเลือดดำนำเลือดกลับหัวใจ หลายแห่งมีลิ้นช่วยลดการไหลย้อน,V BOOK,CORE,Selected claim and terminology,PENDING
+resist5,ความต้านทานหลอดเลือด,Vascular resistance,c5_078,แรงต้านในท่อขึ้นกับรัศมี ความหนืดและความยาว แยกจากแรงต้านรวมของวงจร,F P M,CORE + SUPPORT,Selected claim and terminology,PENDING
+velocity5,ความเร็วเลือด,Blood velocity,c5_079,อัตราเร็วเฉลี่ยเท่ากับอัตราการไหลเชิงปริมาตรหารพื้นที่รวมของหน้าตัดที่กำลังพิจารณา,Q F BOOK,CORE + SUPPORT,Selected claim and terminology,PENDING
+hr5,อัตราการเต้นหัวใจ,Heart rate (HR),c5_108,HR คือจำนวนครั้งที่หัวใจเต้นในหนึ่งนาที,H,CORE,Selected claim and terminology,PENDING
+co5,ปริมาตรเลือดต่อนาที,Cardiac output (CO),c5_112,CO ของห้องล่างข้างหนึ่งเท่ากับ HR × SV,H A,CORE,Selected claim and terminology,PENDING
+sv5,ปริมาตรเลือดต่อครั้ง,Stroke volume (SV),c5_109,SV คือปริมาตรที่สูบออกต่อครั้ง เท่ากับ EDV ลบ ESV ของห้องเดิม,H,CORE,Selected claim and terminology,PENDING
+bp5,ความดันเลือด,Blood pressure,c5_112,ความดันเลือดแดงเฉลี่ยตลอดรอบสัมพันธ์กับ CO และ SVR โดยคำนึงถึงความดันทางกลับ,A M W,CORE + SUPPORT,Selected claim and terminology,PENDING
+barolo5,ความดันลดลง,Low arterial pressure,c5_115,ความดันเลือดแดงลดฉับพลันทำให้ตัวรับถูกยืดน้อยลง,B R,CORE,Selected claim and terminology,PENDING
+barohi5,ความดันเพิ่มขึ้น,High arterial pressure,c5_116,ความดันเลือดแดงเพิ่มฉับพลันทำให้ตัวรับถูกยืดมากขึ้น,B R,CORE,Selected claim and terminology,PENDING
+baro5,ตัวรับความดัน,Baroreceptors,c5_117,ตัวรับการยืดที่คาโรติดไซนัสและส่วนโค้งเอออร์ตาส่งสัญญาณผ่านคู่ IX และ X ตามลำดับ,B R,CORE + SUPPORT,Selected claim and terminology,PENDING
+medulla,เมดัลลาออบลองกาตา,Medulla oblongata,c5_117,เมดัลลารับข้อมูลจากตัวรับและปรับการทำงานของระบบประสาทอัตโนมัติ,B N R,CORE + SUPPORT,Selected claim and terminology,PENDING
+sym,ซิมพาเทติก,Sympathetic,c5_118,เมื่อความดันลดลง ซิมพาเทติกช่วยเพิ่มการสูบของหัวใจและเพิ่มแรงต้านในหลายบริเวณ,B N R,CORE,Selected claim and terminology,PENDING
+para,พาราซิมพาเทติก,Parasympathetic,c5_119,เมื่อความดันเพิ่มขึ้น พาราซิมพาเทติกที่หัวใจทำให้หัวใจเต้นช้าลง,B N R,CORE,Selected claim and terminology,PENDING
+barorest5,การคืนความดัน,Pressure compensation,c5_131,การป้อนกลับลบในระยะสั้นช่วยให้ความดันเคลื่อนกลับใกล้ระดับเดิม,B R,CORE,Selected claim and terminology,PENDING
