@@ -125,6 +125,9 @@ def verify(root,html,shim):
                     if idx==2:shot('route')
                     do('redo');ck('redo '+str(idx),pg.locator('[data-count53="0"]').count()==1)
                 do('tab4')
+                # The anemia shortcut was the last quiz position before leaving the module.
+                ck('preserved anemia position',pg.locator('#rc53 [aria-current=step]').get_attribute('data-ph53')=='q9')
+                do('q0')
                 for i,key in enumerate(KEY):
                     if i:do('next')
                     ck('index '+str(i),pg.locator('#rc53 [aria-current=step]').get_attribute('data-ph53')=='q'+str(i))
