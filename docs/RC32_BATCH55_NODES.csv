@@ -1,0 +1,19 @@
+﻿id,th,en,entry,checked_claim,claim_sources,level,scope,final_status
+circ,ระบบหมุนเวียนเลือด,Circulatory system,c5_002,จัดกลุ่มตามทางลำเลียงของเหลว ระบบหมุนเวียนช่วยลำเลียงสารระยะไกล หน้าที่ขนส่งแก๊สต่างกันระหว่างกลุ่มสัตว์,I B A R,CORE,Selected claim and terminology,PENDING
+nocirc,ไม่มีระบบหมุนเวียน,No circulatory system,c5_001,ไฮดราแลกเปลี่ยนแก๊สโดยการแพร่กับน้ำที่ผิวและในช่องแกสโทรวาสคิวลาร์ ฟองน้ำไม่มีระบบเลือดเฉพาะเช่นกัน,B I Y BOOK,CORE,Selected claim and terminology,PENDING
+opencl,ระบบหมุนเวียนแบบเปิด,Open circulation,c5_002,ของเหลวหมุนเวียนในแมลงมีช่วงออกจากหลอดไปอาบอวัยวะในฮีโมซีล แล้วกลับเข้าหัวใจทาง ostia,A B I,CORE,Selected claim and terminology,PENDING
+closedcl,ระบบหมุนเวียนแบบปิด,Closed circulation,c5_003,เลือดในระบบปิดไหลในหัวใจและหลอดเลือด สารแลกเปลี่ยนผ่านผนังได้ ไส้เดือนดินและหมึกมีระบบปิด,I B H,CORE,Selected claim and terminology,PENDING
+singlecl,วงจรเดียว,Single circulation,c5_004,ในปลาแบบวงจรเดียวที่ใช้เหงือก เลือดหนึ่งรอบผ่านหัวใจหนึ่งครั้ง,B BOOK,CORE,Selected claim and terminology,PENDING
+doublecl,สองวงจร,Double circulation,c5_005,เส้นทางที่ตามครบวงจรปอดและร่างกายผ่านหัวใจสองครั้ง ภาพนี้ย่อทางแยกและทางลัด,B H C,CORE,Selected claim and terminology,PENDING
+fishcirc,วงจรของปลา,Fish circulation,c5_006,ในปลาที่ใช้เหงือกแบบทั่วไป เลือดจากห้องล่างไปเหงือก แล้วไปเนื้อเยื่อก่อนกลับหัวใจ,B BOOK,CORE,Selected claim and terminology,PENDING
+amphcirc,วงจรสัตว์สะเทินน้ำสะเทินบก,Amphibian circulation,c5_007,กบตัวเต็มวัยมีห้องบนสองห้องและห้องล่างหนึ่งห้อง ในกบตัวอย่างทางกลับจากผิวหนังรวมกับทางกลับของร่างกาย ส่วนทางกลับจากปอดเข้าห้องบนซ้าย,B F,CORE + SUPPORT,Selected claim and terminology,PENDING
+reptcirc,วงจรสัตว์เลื้อยคลาน,Reptile circulation,c5_008,กิ้งก่าตัวอย่างมีห้องล่างแบ่งบางส่วน จระเข้มีหัวใจสี่ห้องและอาจมีทางลัดผ่านปอด,B C BOOK,CORE + SUPPORT,Selected claim and terminology,PENDING
+mammcirc,วงจรนกและสัตว์เลี้ยงลูกด้วยนม,Bird / mammal circulation,c5_009,นกและสัตว์เลี้ยงลูกด้วยนมมีห้องหัวใจแยกสี่ห้อง ตัวอย่างมนุษย์ใช้การไหลในผู้ใหญ่ปกติ,B H BOOK,CORE,Selected claim and terminology,PENDING
+spiracle6,ช่องเปิดท่อลม,Spiracle,r6_011,ในแมลงทั่วไป อากาศเข้าสู่เครือข่ายท่อลมผ่าน spiracle ซึ่งต่างจาก ostium ที่หัวใจ,A R,CORE,Selected claim and terminology,PENDING
+tracheole6,ท่อลมฝอยแมลง,Tracheole,r6_011,แขนงท่อลมฝอยอยู่ใกล้เซลล์ ทำให้แก๊สแพร่ถึงเนื้อเยื่อแมลงได้,R,CORE,Selected claim and terminology,PENDING
+pulv5,ลิ้นพัลโมนารี,Pulmonary semilunar valve,c5_015,เมื่อห้องล่างขวามีความดันสูงกว่าในหลอดเลือดแดงปอดใหญ่ ลิ้นพัลโมนารีเปิดให้เลือดผ่าน,H,CORE,Selected claim and terminology,PENDING
+ptrunk5,หลอดเลือดแดงปอดใหญ่,Pulmonary trunk,c5_015,หลอดเลือดแดงปอดใหญ่รับเลือดจากห้องล่างขวาแล้วแยกไปปอดทั้งสองข้าง,H,CORE,Selected claim and terminology,PENDING
+pa5,หลอดเลือดแดงปอด,Pulmonary arteries,c5_016,หลอดเลือดแดงปอดนำเลือด O₂ ค่อนข้างต่ำไปปอดในมนุษย์หลังเกิดปกติ,I H,CORE,Selected claim and terminology,PENDING
+lung5,ปอดและหลอดเลือดฝอยปอด,Lung capillaries,c5_017,เลือดที่ไหลผ่านหลอดเลือดฝอยรอบถุงลมรับ O₂ และปล่อย CO₂ ในภาวะปกติ,H,CORE,Selected claim and terminology,PENDING
+pv5,หลอดเลือดดำปอด,Pulmonary veins,c5_019,หลอดเลือดดำปอดนำเลือด O₂ สูงจากปอดกลับเข้าสู่หัวใจ,H,CORE,Selected claim and terminology,PENDING
+la5,หัวใจห้องบนซ้าย,Left atrium (LA),c5_019,เลือดจากปอดเข้าห้องบนซ้ายแล้วไหลผ่านลิ้นไมตรัลลงสู่ห้องล่างซ้าย,I H,CORE,Selected claim and terminology,PENDING

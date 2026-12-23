@@ -190,3 +190,13 @@ Tested commit cfbbde669f9053f0b8f17a401b810684c995193f passed [Actions 512386718
 - RC32-051 added separate solute amount and volume controls. All 16 combinations display the molar concentration of one solute. This exercise uses its own values, independent of plasma osmolality.
 - RC32-052 separated low hormone supply, reduced response and reduced osmotic gradient. The diagram places V2 and AQP2 on opposite sides of the principal cell and provides text controls for each selectable region.
 - New exercises use transient answers. Updated the offline cache to semantic28 and checked migration and direct file behavior.
+
+
+## Batch 55 • 23 December 2026 • Development only • HOLD
+
+Tested commit ddf88186c6f848fe43a19f70bc8ce07a9963a52e passed [Actions 51270470463](https://github.com/mrH2O6/human-biology-atlas/actions/runs/51270470463). Checked artifact digest, ZIP integrity, 223 source files and the five web files. See docs/RC32_BATCH55_REPORT.md and docs/RC32_BATCH55_CI.json. Reports are committed separately after the tests.
+- RC32-053 separated category relationships and transport. Nine links in the comparative overview now have no arrowheads, with separate paths to the three double-circuit examples.
+- RC32-054 distinguished the two passes through the same ventricular compartment in the frog and lizard schematics. Added notes on cutaneous return and crocodilian shunting. The insect example separates gas transport from hemolymph circulation.
+- RC32-055 covered open and closed transport, single and double circuits, and independent chamber counts in the comparison table. Added 64 ordered pair checks per viewport.
+- RC32-056 run 51269819483 caught six layouts where two path starts in each touched the source boundary. Moved those starts one SVG unit outward. The revised run used the same geometric checks. Reduced the height of the top selection menu at tablet widths.
+- Updated the offline cache to semantic29. New activities use temporary state.

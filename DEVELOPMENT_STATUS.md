@@ -313,3 +313,11 @@ Tested commit cfbbde669f9053f0b8f17a401b810684c995193f passed [Actions 512386718
 Open Exam → ADH และสมดุลน้ำ or use the shortcuts on 14 nodes and 15 relationships. The lesson includes six states, a two-beaker comparison with 16 settings, six prediction cases, three sequences and ten practice questions. The original exam bank, dataset, saved exam format and simulation baselines are unchanged.
 
 Linux Chromium passed 493 module assertions, 2,062 regression cases, 53 learning checks and 11 worker migration and offline checks. Direct offline loading and reloading checked with the network disabled. Selected claims and four existing exam keys cross-checked. Final academic acceptance, actual iPadOS Safari and Windows Chrome and Edge remain pending. No publication.
+
+
+## Batch 55 • 23 December 2026 • Development only • HOLD
+
+Tested commit ddf88186c6f848fe43a19f70bc8ce07a9963a52e passed [Actions 51270470463](https://github.com/mrH2O6/human-biology-atlas/actions/runs/51270470463). Checked artifact digest, ZIP integrity, 223 source files and the five web files. See docs/RC32_BATCH55_REPORT.md and docs/RC32_BATCH55_CI.json. Reports are committed separately after the tests.
+Open Exam → วงจรเลือดสัตว์ or the shortcuts on 18 nodes and 15 relationships. Follow 38 steps across eight diagrams and compare any two examples. Six prediction cases, three ordering activities and ten practice questions are separate from saved exam scores. Classification lines have no arrows. The lesson uses directional arrows for transport. The dataset, exam bank, persisted exam format and simulation baselines are unchanged.
+
+Linux Chromium passed 772 module checks, 2,062 regression cases, 53 learning checks and 11 worker migration and offline checks. The new lesson was opened and reloaded directly from disk while offline. Checked selected scientific claims and four existing exam keys. Final academic acceptance, actual iPadOS Safari and Windows Chrome and Edge remain pending. No publication.

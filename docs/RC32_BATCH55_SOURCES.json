@@ -1,0 +1,52 @@
+{
+ "I": {
+  "title": "สสวท. · ชีววิทยา ม.5/8–11",
+  "url": "https://www.ipst.ac.th/wp-content/uploads/2022/05/SciCurriculum_2560.pdf#page=161",
+  "locator": "หน้าเล่ม 154–155 หน้าไฟล์ 161–162 การแพร่ การหมุนเวียนแบบเปิดและปิด หัวใจและทิศทางเลือด"
+ },
+ "T": {
+  "title": "myTCAS · A-Level Biology",
+  "url": "https://www.mytcas.com/blueprint/a-level-66-bio/",
+  "locator": "ส่วนที่ 3 หัวข้อ 2 ระบบหมุนเวียนเลือด และ 5 ระบบหายใจ"
+ },
+ "B": {
+  "title": "OpenStax · Circulation",
+  "url": "https://openstax.org/books/biology-2e/pages/40-1-overview-of-the-circulatory-system",
+  "locator": "Biology 2e §40.1, figures 40.2–40.4. Diffusion, open and closed systems, squid, fish and vertebrate circuits. For skin return and crocodilian shunts see F and C."
+ },
+ "H": {
+  "title": "OpenStax · Mammalian heart",
+  "url": "https://openstax.org/books/biology-2e/pages/40-3-mammalian-heart-and-blood-vessels",
+  "locator": "Biology 2e §40.3, figure 40.10. Valves, pulmonary and systemic vessels and blood flow."
+ },
+ "A": {
+  "title": "NC State · Insect circulation",
+  "url": "https://genent.cals.ncsu.edu/bug-bytes/circulatory-system/",
+  "locator": "ENT 425. Dorsal vessel, aorta, hemolymph and ostia."
+ },
+ "R": {
+  "title": "NC State · Insect respiration",
+  "url": "https://genent.cals.ncsu.edu/bug-bytes/respiratory-system/",
+  "locator": "ENT 425. Spiracle, tracheal trunk, tracheae and tracheoles."
+ },
+ "F": {
+  "title": "Cambridge · Skin breathing in amphibians",
+  "url": "https://www.cambridge.org/core/books/abs/endothelial-biomedicine/skin-breathing-in-amphibians/2FD778E408DA8C7273E43531880773C0",
+  "locator": "Tattersall, Endothelial Biomedicine, chapter 9. Public summary on skin exchange and distinct paths of venous return."
+ },
+ "C": {
+  "title": "Crocodilian cardiac shunt",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2905305/",
+  "locator": "Introduction. Four chambers, dual aortic arches and possible pulmonary bypass in crocodilians."
+ },
+ "Y": {
+  "title": "OpenStax via LibreTexts · Phylum Cnidaria",
+  "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/General_Biology_2e_%28OpenStax%29/05%3A_Unit_V-_Biological_Diversity/5.08%3A_Invertebrates/5.8.03%3A_Phylum_Cnidaria",
+  "locator": "Cnidarian gas exchange. Diffusion at the epidermis and gastrodermis."
+ },
+ "BOOK": {
+  "title": "ปลาหมึก Biology_.pdf · บท 11",
+  "url": null,
+  "locator": "หน้าไฟล์ 135–136 หน้าเล่ม 121–122 ภาพ 1–2 ใช้เทียบตัวอย่าง กลุ่มสัตว์ และทิศทาง การกลับจากผิวหนังของกบตรวจแยกด้วย F ไม่มีภาพจากต้นฉบับในชุดเว็บหรือรายงาน"
+ }
+}
