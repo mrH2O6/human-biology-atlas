@@ -1,0 +1,57 @@
+{
+ "I": {
+  "title": "สสวท. · ม.4/2",
+  "url": "https://www.ipst.ac.th/wp-content/uploads/2022/05/SciCurriculum_2560.pdf#page=35",
+  "locator": "หน้าเล่ม 28 หน้าไฟล์ 35 การทำงานของไตกับดุลยภาพของน้ำและสารในเลือด"
+ },
+ "J": {
+  "title": "สสวท. · ม.5/19–20",
+  "url": "https://www.ipst.ac.th/wp-content/uploads/2022/05/SciCurriculum_2560.pdf#page=164",
+  "locator": "หน้าเล่ม 157 ไตและการทำงานของหน่วยไต"
+ },
+ "H": {
+  "title": "สสวท. · ม.6/16",
+  "url": "https://www.ipst.ac.th/wp-content/uploads/2022/05/SciCurriculum_2560.pdf#page=170",
+  "locator": "หน้าเล่ม 163–164 แหล่งสร้าง การหลั่ง ADH และการควบคุมฮอร์โมน"
+ },
+ "T": {
+  "title": "myTCAS · A-Level Biology",
+  "url": "https://www.mytcas.com/blueprint/a-level-66-bio/",
+  "locator": "ส่วนที่ 3 หัวข้อ 4 และ 8 ระบบขับถ่ายและระบบต่อมไร้ท่อ"
+ },
+ "W": {
+  "title": "OpenStax · Water Balance",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-2-water-balance",
+  "locator": "Regulation of water intake, osmoreceptors, ADH and water output. Figure 26.11."
+ },
+ "M": {
+  "title": "Molecular Physiology of Water Balance",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6444926/",
+  "locator": "Figures 1–4. Plasma osmolality feedback, water vs solute excretion, medullary gradient and the principal cell membrane."
+ },
+ "V": {
+  "title": "StatPearls · Vasopressin",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK526069/",
+  "locator": "Synthesis, release, volume input, V2 receptor and AQP2 in collecting duct cells."
+ },
+ "D": {
+  "title": "NIDDK · Diabetes insipidus",
+  "url": "https://www.niddk.nih.gov/health-information/kidney-disease/diabetes-insipidus",
+  "locator": "Central and nephrogenic mechanisms. Distinguish inadequate hormone production from inadequate kidney response."
+ },
+ "C": {
+  "title": "OpenStax · Molarity",
+  "url": "https://openstax.org/books/chemistry-2e/pages/3-3-molarity",
+  "locator": "Concentration as amount of one solute per volume of solution. Dilution at fixed amount."
+ },
+ "O": {
+  "title": "StatPearls · Physiology, Osmoregulation and Excretion",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK541108/",
+  "locator": "Introduction. Osmolality and osmolarity use different denominators. See C for single-solute molarity."
+ },
+ "BOOK": {
+  "title": "ปลาหมึก Biology_.pdf · บทที่ 9",
+  "url": null,
+  "locator": "หน้าไฟล์ 118–119 หน้าเล่ม 104–105 ระบบขับถ่ายและการควบคุมดุลน้ำด้วย ADH เทียบกับสื่อที่ให้มา ไม่มีไฟล์หนังสือหรือภาพจากหนังสือในชุดนี้"
+ }
+}

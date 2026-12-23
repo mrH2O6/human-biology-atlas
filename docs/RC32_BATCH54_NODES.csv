@@ -1,0 +1,15 @@
+﻿id,th,en,entry,checked_claim,claim_sources,level,scope,final_status
+osmollow,ความเข้มข้นพลาสมาต่ำ,Low plasma osmolality,r4_040,เมื่อได้รับน้ำมากเกินความต้องการและสารละลายคงเดิม พลาสมาเจือจางลง ออสโมลาลิตีลดลง,I W M O,CORE,Selected claim and terminology,PENDING
+adhlow,การหลั่ง ADH ลด,Decreased ADH,r4_041,หากไม่มีสิ่งกระตุ้นอื่น การหลั่ง ADH ลดลงเมื่อออสโมลาลิตีของพลาสมาลดลง,W V BOOK,CORE,Selected claim and terminology,PENDING
+urinedilute,ปัสสาวะเจือจาง,Dilute urine,r4_091,เมื่อไตตอบสนองตามปกติและปริมาณสารที่ขับต่อเวลาคงเดิม การดูดน้ำกลับลดลงทำให้ปัสสาวะมากและจาง,W M BOOK,CORE,Selected claim and terminology,PENDING
+water,ดุลยภาพน้ำ,Water homeostasis,r4_091,การขับน้ำส่วนเกินช่วยให้ออสโมลาลิตีของพลาสมากลับใกล้ค่าเดิม ตัวรับติดตามสภาวะในร่างกาย ไม่ได้วัดปัสสาวะที่ขับออกมา,I M W,CORE,Selected claim and terminology,PENDING
+osmolhigh,ความเข้มข้นพลาสมาสูง,High plasma osmolality,r4_035,เมื่อเสียน้ำมากกว่าสารละลายตามสัดส่วน ออสโมลาลิตีของพลาสมาสูงขึ้น,M W O,CORE,Selected claim and terminology,PENDING
+osmoreceptor,ออสโมรีเซพเตอร์,Osmoreceptor,r4_035,เซลล์รับการเปลี่ยนแปลงแรงดันออสโมติกช่วยควบคุมทั้งความกระหายและการหลั่ง ADH,W M V,CORE,Selected claim and terminology,PENDING
+hypo,ไฮโพทาลามัส,Hypothalamus,l1,เซลล์ประสาทในไฮโพทาลามัสสร้าง ADH แล้วลำเลียงไปตามแอกซอนสู่ต่อมใต้สมองส่วนหลัง,H V W,CORE,Selected claim and terminology,PENDING
+adhhigh,การหลั่ง ADH เพิ่ม,Increased ADH,r4_089,การขาดน้ำกระตุ้นการหลั่ง ADH ได้ทั้งทางออสโมลาลิตีและสัญญาณจากปริมาตรเลือดที่ลดลงมาก,M W V,CORE,Selected claim and terminology,PENDING
+aqp2,ช่องน้ำอะควาพอริน 2,Aquaporin-2,r4_038,ADH จับตัวรับ V2 ด้านเนื้อเยื่อ ทำให้ AQP2 แทรกที่เยื่อเซลล์ด้านช่องท่อรวมมากขึ้น,M V,SUPPORT,Selected claim and terminology,PENDING
+urineconc,ปัสสาวะเข้มข้น,Concentrated urine,r4_090,เมื่อมีความชันเพียงพอและไตตอบสนองได้ การดูดน้ำกลับเพิ่มทำให้ปัสสาวะน้อยและเข้มข้นขึ้นเมื่อขับสารในอัตราเดิม,W M,CORE,Selected claim and terminology,PENDING
+post,ต่อมใต้สมองส่วนหลัง,Posterior pituitary,l2,ส่วนปลายแอกซอนในต่อมใต้สมองส่วนหลังปล่อย ADH เข้ากระแสเลือด,H V BOOK,CORE,Selected claim and terminology,PENDING
+adh,ฮอร์โมน ADH,Antidiuretic hormone,l3,ADH หรือ vasopressin เพิ่มการผ่านน้ำของท่อรวม การมีฮอร์โมนน้อยกับการตอบสนองลดลงเป็นคนละกลไก,V M D,CORE,Selected claim and terminology,PENDING
+duct,ท่อรวม,Collecting duct,l3,น้ำผ่าน AQP2 เข้าสู่เซลล์หลักจากช่องท่อรวมและผ่าน AQP3 หรือ AQP4 ทางด้านเนื้อเยื่อได้,J M,SUPPORT,Selected claim and terminology,PENDING
+gradient,ความชันความเข้มข้น,Medullary osmotic gradient,r4_032,ความแตกต่างของออสโมลาลิตีระหว่างของเหลวในท่อและเนื้อเยื่อไตเป็นแรงขับให้น้ำเคลื่อนที่แบบออสโมซิส,M O,SUPPORT,Selected claim and terminology,PENDING

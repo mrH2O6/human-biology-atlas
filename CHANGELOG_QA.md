@@ -181,3 +181,12 @@ Tested commit 055406ea33fc4f2cf5f03d5d7af0ec0c9d4f6254 passed [Actions 512350063
 - RC32-048 fixed the initial test sequence by returning to Mechanisms before opening the two kidney branches. Added a transition assertion and explicit organ action labels.
 - RC32-049 check the retained position after the anemia shortcut and explicitly start on question 1 for the sequential quiz checks. This correction only changes the test.
 - New practice answers are transient. Updated the offline cache to semantic27 and checked cache migration and direct file behavior.
+
+
+## Batch 54 • 23 December 2026 • Development only • HOLD
+
+Tested commit cfbbde669f9053f0b8f17a401b810684c995193f passed [Actions 51238671812](https://github.com/mrH2O6/human-biology-atlas/actions/runs/51238671812). Checked artifact digest, ZIP integrity, 208 source files and the five web files. See docs/RC32_BATCH54_REPORT.md and docs/RC32_BATCH54_CI.json. Reports are committed separately after the tests.
+- RC32-050 distinguished excretion of excess water from the signal for negative feedback. Nine arrows in the two branches of the water balance diagram now have direct interaction and endpoint checks.
+- RC32-051 added separate solute amount and volume controls. All 16 combinations display the molar concentration of one solute. This exercise uses its own values, independent of plasma osmolality.
+- RC32-052 separated low hormone supply, reduced response and reduced osmotic gradient. The diagram places V2 and AQP2 on opposite sides of the principal cell and provides text controls for each selectable region.
+- New exercises use transient answers. Updated the offline cache to semantic28 and checked migration and direct file behavior.

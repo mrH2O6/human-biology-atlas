@@ -305,3 +305,11 @@ Tested commit 055406ea33fc4f2cf5f03d5d7af0ec0c9d4f6254 passed [Actions 512350063
 Open Exam → ไตกับ pH และ EPO or the new shortcuts in Atlas. Compare the initial and later responses to a nonvolatile acid load, CO₂ retention, increased ventilation, impaired acid excretion, reduced renal oxygen, restored oxygen delivery and inadequate EPO against a reference state. The module includes eight scenes, six prediction cases, three sequences and ten practice questions. No change to the dataset, exam bank, persisted exam format or simulation baselines.
 
 Linux Chromium passed 460 module assertions, 2,062 regression cases, 53 learning checks and 11 worker migration and offline checks. Checked direct offline loading and reloading with the network disabled. Source review covers selected claims on 14 nodes, 15 relationships and four existing exam keys. Final academic acceptance, real iPadOS Safari and Windows Chrome and Edge remain pending. Production remains on RC3.1.
+
+
+## Batch 54 • 23 December 2026 • Development only • HOLD
+
+Tested commit cfbbde669f9053f0b8f17a401b810684c995193f passed [Actions 51238671812](https://github.com/mrH2O6/human-biology-atlas/actions/runs/51238671812). Checked artifact digest, ZIP integrity, 208 source files and the five web files. See docs/RC32_BATCH54_REPORT.md and docs/RC32_BATCH54_CI.json. Reports are committed separately after the tests.
+Open Exam → ADH และสมดุลน้ำ or use the shortcuts on 14 nodes and 15 relationships. The lesson includes six states, a two-beaker comparison with 16 settings, six prediction cases, three sequences and ten practice questions. The original exam bank, dataset, saved exam format and simulation baselines are unchanged.
+
+Linux Chromium passed 493 module assertions, 2,062 regression cases, 53 learning checks and 11 worker migration and offline checks. Direct offline loading and reloading checked with the network disabled. Selected claims and four existing exam keys cross-checked. Final academic acceptance, actual iPadOS Safari and Windows Chrome and Edge remain pending. No publication.

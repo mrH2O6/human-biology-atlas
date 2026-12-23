@@ -100,3 +100,12 @@ Tested commit 055406ea33fc4f2cf5f03d5d7af0ec0c9d4f6254 passed [Actions 512350063
 2. G16 r4_086 now has a direct SVG check after detail review in Batch 49. G16 r4_087, G22 c5_084 and G38 r6_089 add three unique rows. B46–53 cover selected claims for 55 of the original 366 rows. All 366 remain pending final acceptance. Priority 2 remains a separate baseline of 77 scoped and 37 open including 14 flagged.
 3. Next address G17 r4_091. Revisit ADH, water permeability of the collecting duct and dilute urine. Compare solute concentration with total urine volume and track feedback to plasma osmolality. Reuse existing controls and preserve the original simulation baselines.
 4. Continue the wider academic review and run device checks before release consideration.
+
+
+## Batch 54 • 23 December 2026 • Development only • HOLD
+
+Tested commit cfbbde669f9053f0b8f17a401b810684c995193f passed [Actions 51238671812](https://github.com/mrH2O6/human-biology-atlas/actions/runs/51238671812). Checked artifact digest, ZIP integrity, 208 source files and the five web files. See docs/RC32_BATCH54_REPORT.md and docs/RC32_BATCH54_CI.json. Reports are committed separately after the tests.
+1. Track the 40 biology outcomes and three science indicators separately. Added M4/2 with water regulation as partial coverage. Connect M5/19–20 to M6/16 through renal water reabsorption and ADH. Preserve the distinction between basic feedback and supplemental channel physiology.
+2. G17 r4_091 adds one new row. B46–54 cover selected claims for 56 of the original 366 rows. All 366 await final acceptance. Priority 2 remains a separate baseline of 77 scoped and 37 open including 14 flagged.
+3. Next address G18 comparative circulation (c5_001, c5_002, c5_003, c5_005, c5_007, c5_008, c5_009). Distinguish absence of a dedicated circulation, open and closed circulation, then single and double circulation. Check animal examples and exceptions before drawing routes.
+4. Continue the broader academic and physical device review before release consideration.
