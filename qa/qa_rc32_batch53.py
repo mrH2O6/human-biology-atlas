@@ -69,7 +69,7 @@ def verify(root,html,shim):
                          const direction=key=>{const a=s(key+' path'),b=a.getPointAtLength(0),e=a.getPointAtLength(a.getTotalLength());return [e.x-b.x,e.y-b.y]};
                          let signal=s('[data-signal53]')?.dataset.signal53,loop=s('[data-feedback53]')?.dataset.feedback53;
                          const vectors=scene<5?[direction('[data-control53=lung]'),direction('[data-control53=kidney]')]:[direction('[data-signal53]'),direction('[data-feedback53]')];
-                         const correct=scene<5?!signal&&!loop&&vectors.every(p=>p[1]>0)&&svg.textContent.includes('CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻'):
+                         const correct=scene<5?!signal&&!loop&&vectors.every(p=>p[1]>0)&&svg.textContent.includes('ระบาย CO₂')&&svg.textContent.includes('ขับกรดสุทธิ')&&svg.textContent.includes('CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻'):
                             vectors[0][0]>0&&vectors[1][0]<0&&vectors[1][1]<0&&signal===(scene===7||scene===6&&phase?'limited':'active')&&loop===(scene===6?'restored':'loop');
                          const ok=+g.dataset.scene53===scene&&+g.dataset.phase53===phase&&JSON.stringify(displayed)===JSON.stringify(expected)&&correct&&
                             document.getElementById('stage53').textContent===B53.scenes[scene][3+phase];
@@ -102,7 +102,9 @@ def verify(root,html,shim):
                         ck('reveal '+str(i),pg.locator('[data-scene53="'+str(target)+'"][data-phase53="'+str(phase)+'"]').count()==1)
                         do('tab2')
                         ck('keep case '+str(i),pg.locator('#caseWhy53').inner_text().startswith('ถูกต้อง'))
-                do('edge-r4_086');do('edge-r4_087');shot('mechanism')
+                do('tab1');do('edge-r4_086')
+                ck('reopen renal mechanism',pg.locator('[data-topic53=r4_086]').count()==1)
+                do('edge-r4_087');shot('mechanism')
                 do('inspect');ck('inspect anemia',pg.locator('[data-scene53="7"]').count()==1)
                 do('tab1');do('go-r4_087')
                 ck('EPO panel',pg.evaluate("state.view==='renaldis'&&state.edge==='r4_087'"))

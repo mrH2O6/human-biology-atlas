@@ -3073,7 +3073,7 @@ const lab53=(()=>{
   }else{
    d+='<g data-control53="lung">'+tip('M108 180 V210 Q108 221 119 221 H152 L173 244','M176 238 L181 253 L166 249Z',ice)+'</g>'+
       '<g data-control53="kidney">'+tip('M372 180 V210 Q372 221 361 221 H328 L307 244','M304 238 L299 253 L314 249Z',mint)+'</g>'+
-      txt(172,203,'CO₂',ice)+txt(296,203,'H⁺ / NH₄⁺',mint)+
+      txt(170,203,'ระบาย CO₂',ice)+txt(307,203,'ขับกรดสุทธิ',mint)+
       '<g data-ph53="part2" tabindex="0" role="button" aria-label="บัฟเฟอร์" aria-pressed="'+(z.part===2)+'">'+
       '<rect x="13" y="259" width="454" height="132" rx="17" fill="#1c3446" stroke="'+(z.part===2?mint:'#426278')+'" stroke-width="2"/>'+
       txt(240,287,'บัฟเฟอร์ในเลือด · Bicarbonate buffer',ice)+txt(240,327,'CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻','#f8f5ed',22)+txt(240,368,'pH เลือด · '+v[2],gold,21)+'</g>';
@@ -3082,7 +3082,7 @@ const lab53=(()=>{
  }
  function lab(){
   const sc=b.scenes[z.scene],e=b.links[sc[2]],ps=parts(),id=z.part<0?sc[2]:ps[z.part][1],isEpo=z.scene>=5;
-  const caption=isEpo?'ลูกศรประชมพูแสดงผลย้อนกลับผ่านการส่ง O₂ ส่วนเส้น EPO สีเหลืองหมายถึงสัญญาณลดลงหรือไม่พอ':'ลูกศรแสดงผลต่อสมดุลในเลือด · PCO₂ คือความดันย่อย CO₂ ในเลือดแดง';
+  const caption=isEpo?'ลูกศรประชมพูแสดงผลย้อนกลับผ่านการส่ง O₂ ส่วนเส้น EPO สีเหลืองหมายถึงสัญญาณลดลงหรือไม่พอ':'ลูกศรแสดงผลต่อ pH · ปอดระบาย CO₂ ออกสู่ภายนอก ไตขับกรดทางปัสสาวะ · PCO₂ คือความดันย่อย CO₂ ในเลือดแดง';
   return '<div class="modes53">'+b.scenes.map((s,i)=>pick('scene'+i,s[0],i===z.scene)).join('')+'</div>'+
     '<div class="grid49"><section class="panel">'+tag('แตะภาพเพื่อดูกลไก · '+sc[1])+diagram()+hint(caption)+'</section>'+
     '<section class="panel">'+tag(e.level+' · '+sc[0])+row(pick('phase0','ช่วงเริ่มต้น',!z.phase)+pick('phase1','ช่วงตอบสนอง',z.phase===1))+
@@ -3090,7 +3090,7 @@ const lab53=(()=>{
     hint(isEpo?'ภาพย่อวงจรฮอร์โมน · แต่ละขั้นเกิดต่างเวลากัน จำนวนรูปเซลล์เป็นสัญลักษณ์':'ดูทิศทางการเปลี่ยนแปลงเมื่อปัจจัยอื่นคงที่ คำว่า “ขยับ” เทียบกับช่วงเริ่มต้น')+
     row(ps.map(([t],i)=>pick('part'+i,t,i===z.part)).join(''))+
     '<div id="explain53" tabindex="-1" role="status">'+(z.part<0?'':notice('<b>'+ps[z.part][0]+'</b> · '+b.links[id].note))+
-    row(jump(id,'อ่านกลไก')+go(id,'เปิด Atlas')+btn('practice','ลองทำนาย','class="primary49"'))+'</div>'+
+    row(jump(id,'อ่านกลไก')+go(id,'เปิด Atlas')+btn('practice',z.scene===7?'ฝึกข้อ 10':'ลองทำนาย','class="primary49"'))+'</div>'+
     ref(sc[7].split(' ').concat(b.links[id].refs))+'</section></div>';
  }
  function mechanism(){
