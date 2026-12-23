@@ -441,6 +441,60 @@ for(const [i,k]of [1,0,2,1,2,0,1,2,0,1].entries()){
 }
 check('B54 quiz total',content().includes('10 / 10 · ถูก 10 ข้อ'));renal54('reset');renal54('exit');
 check('B54 independent',progress()===original&&writes()===0);
+// Comparative circulation. All path steps and ordered pairs.
+mode('exam');
+const circ55=k=>push('learnContent','data-ph55',k);
+circ55('launch');check('Circulation start',content().includes('id="rc55"')&&content().includes('data-scene55="3"'));
+for(const [i,count] of [3,4,3,4,6,6,6,6].entries()){
+ circ55('scene'+i);
+ for(let j=0;j<count;j++){
+  const m=content();
+  check('B55 stage '+[i,j],m.includes('data-scene55="'+i+'" data-phase55="'+j+'"'));
+  check('B55 flow '+[i,j],(m.match(/data-flow55=/g)||[]).length===count-Number(i===0||i===2));
+  check('B55 chambers '+[i,j],(m.match(/data-place55=/g)||[]).length===count-Number(i===4||i===5));
+  circ55('advance');
+ }
+ check('B55 loop '+i,content().includes('data-phase55="0"')&&!circ55('backstep'));
+ circ55('advance');circ55('backstep');assert(content().includes('data-phase55="0"'));
+}
+circ55('tab5');
+for(let i=0;i<8;i++){
+ circ55('left'+i);
+ for(let j=0;j<8;j++){
+  circ55('right'+j);check('B55 pair '+[i,j],content().includes('data-pair55="'+i+'-'+j+'"')&&(content().match(/data-diff55=/g)||[]).length===4);
+ }
+}
+circ55('reptpair');circ55('openB');check('Crocodile',content().includes('data-scene55="6"'));
+circ55('pair');circ55('openB');check('Lizard',content().includes('data-scene55="5"'));
+circ55('tab5');circ55('fishpair');circ55('openA');check('Fish',content().includes('data-scene55="3"'));
+circ55('tab5');circ55('pairquiz');check('Pair practice',content().includes('data-ph55="q4" class="" aria-current="step"'));
+circ55('tab1');
+for(const k of ['c5_004','c5_005']){
+ circ55('edge-'+k);circ55('go-'+k);
+ check('B55 atlas '+k,test('state.view')==='circover'&&test('state.edge')===k&&get('edges').innerHTML.includes('data-edge="'+k+'"'));
+ push('detail','data-ab55',k);check('B55 return '+k,content().includes('data-topic55="'+k+'"'));
+}
+circ55('tab2');
+for(const [i,k] of [1,0,2,1,0,2].entries()){
+ circ55('case'+i);
+ for(let j=0;j<3;j++){
+  circ55('guess'+j);check('B55 case '+[i,j],content().includes('<strong>'+(j===k?'ถูกต้อง':'เฉลย')+' ·'));
+  assert(!circ55('guess'+j));if(j!==2)circ55('retrycase');
+ }
+}
+circ55('tab3');
+for(const [i,n]of [5,5,5].entries()){
+ circ55('path'+i);circ55('pick5');check('wrong path '+i,content().includes('ยังไม่ใช่จุดที่ 1')&&content().includes('data-count55="0"'));
+ for(let j=0;j<n;j++){circ55('pick'+j);check('path '+[i,j],content().includes('data-count55="'+(j+1)+'"'));assert(!circ55('pick'+j))}
+ assert(content().includes('เรียงถูกครบทุกจุด'));circ55('redo');
+}
+circ55('tab4');
+for(const [i,k]of [1,0,2,1,2,0,1,2,0,1].entries()){
+ circ55('q'+i);circ55('ans'+(k+1)%3);assert(content().includes('เฉลย '));assert(!circ55('ans'+k));circ55('retry');circ55('ans'+k);
+ check('B55 question '+i,content().includes('<strong>ถูกต้อง</strong>'));circ55('review');assert(content().includes('data-topic55="'));circ55('tab4');assert(content().includes('id="why55"'));
+}
+check('B55 quiz total',content().includes('10 / 10 · ถูก 10 ข้อ'));circ55('reset');circ55('exit');
+check('B55 independent',progress()===original&&writes()===0);
 for(const v of ['recall','connection','simulation','exam','dashboard','explore']){mode(v);check('mode '+v,c.Learning10.mode()===v)}
 const viewids=test('Object.keys(VIEWS)');get('search').value='__none__';
 for(const id of viewids){test('changeView("'+id+'")');assert(get('drawing').innerHTML.includes('data-hit='),id);report.views.push(id)}
