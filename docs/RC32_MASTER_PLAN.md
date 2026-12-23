@@ -136,3 +136,13 @@ Tested commit a1821948e8c8e27a304155b2b758bd9ba951ae55 passed [Actions 513318066
 2. G20 adds c5_078 and c5_079. The pressure exercise extends G26 input relationships with c5_112 and c5_113 outside the original queue. B46–57 cover selected claims for 73 distinct rows of the original 366. All 366 await final academic acceptance. The separate Priority 2 baseline retains 77 scoped and 37 open including 14 flagged.
 3. G21 c5_080 and c5_081 have targeted work in Batch 50 and G22 c5_084 in Batch 53. Next review G23 c5_087, c5_088, c5_089 and c5_091. Trace oxygen loading in the lungs and unloading in tissues. Distinguish hemoglobin amount, oxygen binding and oxygen delivery when discussing anemia and thalassemia.
 4. Continue broader academic review and device checks before any release decision.
+
+
+## Batch 58 • 23 December 2026 • Development only • HOLD
+
+Tested commit 90962108cb71c1e21731d8cb81fbc2266e24a6c5 passed [Actions 51338239410](https://github.com/mrH2O6/human-biology-atlas/actions/runs/51338239410). Checked artifact digest, ZIP integrity, 268 source files and the five web files. See docs/RC32_BATCH58_REPORT.md and docs/RC32_BATCH58_CI.json. Reports are committed separately after the tests.
+
+1. Track 40 biology outcomes and three science indicators. This activity focuses on M5/6 gas exchange and the erythrocyte component of M5/12. It connects blood and respiratory topics 2 and 5 in section 3 of the myTCAS Biology blueprint. The quantitative model is supplemental.
+2. G23 adds c5_087, c5_088, c5_089 and c5_091. G34 adds r6_050 through r6_055. B46–58 cover selected claims for 83 distinct rows of the original 366. All 366 await final academic acceptance. The separate Priority 2 baseline retains 77 scoped and 37 open including 14 flagged.
+3. Next review G24 c5_092, c5_093 and c5_094. Compare erythrocyte antigens, plasma antibodies and agglutination in ABO typing, then link Rh and M5/13. Separate classroom diagrams from clinical compatibility decisions.
+4. Continue broader academic review and device checks before any release decision.

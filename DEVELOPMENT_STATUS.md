@@ -337,3 +337,12 @@ Tested commit a1821948e8c8e27a304155b2b758bd9ba951ae55 passed [Actions 513318066
 Open Exam → การไหลและความดัน from the main screen or follow shortcuts on 18 concepts and 19 relationships. Trace the vessel network, compare total area and speed at fixed flow, test single-tube radius at fixed pressure difference or fixed flow, then vary CO and SVR with CVP fixed. Six predictions, three sequences and ten practice items use temporary state. No change to the main dataset, question bank or saved exam format.
 
 Chromium on Linux passed 676 module assertions, 2,062 regression cases, 53 learning checks and 11 storage migration and offline checks. Tested every model setting and activated all 19 arrows at each of three viewport sizes. Reopened an offline local file. Reviewed selected claims and all 16 main-bank keys linked to these concepts. Real iPadOS Safari and Windows Chrome and Edge tests and final academic acceptance remain pending. No publication.
+
+
+## Batch 58 • 23 December 2026 • Development only • HOLD
+
+Tested commit 90962108cb71c1e21731d8cb81fbc2266e24a6c5 passed [Actions 51338239410](https://github.com/mrH2O6/human-biology-atlas/actions/runs/51338239410). Checked artifact digest, ZIP integrity, 268 source files and the five web files. See docs/RC32_BATCH58_REPORT.md and docs/RC32_BATCH58_CI.json. Reports are committed separately after the tests.
+
+Open Exam → ฮีโมโกลบินและ O₂ or follow a shortcut from 21 concepts and 19 relationships. Follow O₂ and CO₂ across two exchange surfaces. Compare occupied heme sites, read a shifted saturation curve and vary Hb and CO in a delivery example. Six prediction cases, three ordering tasks and ten practice items use temporary state. Main dataset, question bank and saved exam format unchanged.
+
+Linux Chromium passed 684 module checks, 2,062 regression cases, 53 learning checks and 11 migration and offline checks. Tested 47 configurations and activated all ten exchange arrows at each of three viewports. Repeated the three exercises offline from a local file. Checked six existing answer keys attached to these nodes. Final academic acceptance and real iPadOS Safari and Windows Chrome and Edge tests are pending. No change to main or publication.

@@ -1,0 +1,72 @@
+{
+ "I": {
+  "title": "สสวท. · ม.5/6 และ 12",
+  "url": "https://www.ipst.ac.th/wp-content/uploads/2022/05/SciCurriculum_2560.pdf#page=161",
+  "locator": "หน้าเล่ม 154–155 หน้าไฟล์ 161–162 การแลกเปลี่ยนแก๊สในคนและองค์ประกอบของเลือด"
+ },
+ "T": {
+  "title": "myTCAS · A-Level Biology",
+  "url": "https://www.mytcas.com/blueprint/a-level-66-bio/",
+  "locator": "ส่วนที่ 3 หัวข้อ 2 ระบบหมุนเวียนเลือด และ 5 ระบบหายใจ"
+ },
+ "E": {
+  "title": "OpenStax · Gas exchange",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
+  "locator": "A&P 2e §22.4 External and internal respiration. Partial pressure gradients for each gas."
+ },
+ "H": {
+  "title": "OpenStax · Gas transport",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+  "locator": "A&P 2e §22.5 Figures 22.25–27. Reversible binding, saturation, cooperativity, dissociation curve and Bohr effect."
+ },
+ "R": {
+  "title": "OpenStax · Erythrocytes",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+  "locator": "A&P 2e §18.3 Hemoglobin, heme sites, iron, biconcave erythrocytes and gas transport."
+ },
+ "A": {
+  "title": "WHO · Anaemia",
+  "url": "https://www.who.int/news-room/fact-sheets/detail/anaemia",
+  "locator": "Overview, diagnosis and causes. Thresholds depend on age, sex and physiological status."
+ },
+ "B": {
+  "title": "NHLBI · Thalassemia",
+  "url": "https://www.nhlbi.nih.gov/health/thalassemia/causes",
+  "locator": "Inherited defects in alpha or beta globin production. Carriers and variable severity."
+ },
+ "C": {
+  "title": "CDC · About thalassemia",
+  "url": "https://www.cdc.gov/thalassemia/about/index.html",
+  "locator": "Types, inheritance and anemia. Trait can have no symptoms or only mild anemia."
+ },
+ "D": {
+  "title": "NCBI · Oxygen saturation",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK525974/?report=classic",
+  "locator": "Oxygen content and delivery equations. SaO₂ is a fraction. For CO in L/min and CaO₂ in mL/dL, 1 L = 10 dL."
+ },
+ "F": {
+  "title": "NCBI · Diffusion",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK54103/",
+  "locator": "Regulation of Tissue Oxygenation, chapter Oxygen Transport. Fick’s first law for gas transfer across a membrane."
+ },
+ "P": {
+  "title": "Dash & Bassingthwaighte · Hill model",
+  "url": "https://www.imagwiki.nibib.nih.gov/sites/default/files/642dash10%20%281%29_2.pdf#page=2",
+  "locator": "p. 1684. Approximate Hill equation, n of 2.7 and reference P50 about 26.8 mmHg. This exercise uses 26.6 to match the Atlas and illustrates shifts with 20 and 34."
+ },
+ "O": {
+  "title": "NCBI · Oxygen transport",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK538336/?report=printable",
+  "locator": "Oxygen content calculation using 1.34 and 0.003 with saturation entered as a percentage divided by 100."
+ },
+ "V": {
+  "title": "OpenStax · Circulatory pathways",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+  "locator": "A&P 2e §20.5 Pulmonary circuit and the systemic arterial pathway."
+ },
+ "BOOK": {
+  "title": "เอกสารประกอบโครงการ · บทที่ 13",
+  "url": "",
+  "locator": "หน้าเล่ม 153–154 หน้าไฟล์ 167–168 การลำเลียงแก๊สและภาพที่ 12 การปล่อย O₂ ที่เนื้อเยื่อและการเลื่อนกราฟเมื่อ pH ลด ใช้เทียบแนวโน้ม ไม่ได้คัดลอกภาพ"
+ }
+}

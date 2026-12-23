@@ -219,3 +219,13 @@ Tested commit a1821948e8c8e27a304155b2b758bd9ba951ae55 passed [Actions 513318066
 - RC32-062 separated volume per time from mean speed. Added 16 parallel network settings and 10 single-tube settings. Displayed the held quantity and distinguished total area from the cross section of a single branch.
 - RC32-063 connected CO and SVR to pressure with stated units, CVP and assumptions. Added 16 settings and both negative feedback directions. Marked advanced calculations and afferent nerve details as supplemental. Retained prior simulation baselines and the main exam.
 - RC32-064 [first run](https://github.com/mrH2O6/human-biology-atlas/actions/runs/51330524965) failed the vessel diagram bounds check at all three widths. A missing y coordinate put the vessel-wall caption outside the drawing. Set x to 250 and y to 462. Rechecked 36 text positions locally and repeated the unchanged browser suite.
+
+
+## Batch 58 • 23 December 2026 • Development only • HOLD
+
+Tested commit 90962108cb71c1e21731d8cb81fbc2266e24a6c5 passed [Actions 51338239410](https://github.com/mrH2O6/human-biology-atlas/actions/runs/51338239410). Checked artifact digest, ZIP integrity, 268 source files and the five web files. See docs/RC32_BATCH58_REPORT.md and docs/RC32_BATCH58_CI.json. Reports are committed separately after the tests.
+
+- RC32-065 rebuilt exchange6 to show the two gas gradients, four transfer directions and four G23 relationships. Added labeled dashed links for factors and blood conditions. Fixed the missing y coordinate of the legend during local testing. Checked endpoints, markers and accessible selection in the browser.
+- RC32-066 separated oxygen saturation, oxygen bound to Hb, total arterial oxygen content and systemic oxygen delivery. Added 16 binding examples and 16 Hb and flow comparisons with units.
+- RC32-067 added an interactive Hill curve with 15 PO₂ and P50 pairs. Checked the plotted point, the half-saturation identity and comparison at equal PO₂. The equation is labeled supplemental.
+- RC32-068 distinguished anemia from the mechanism of thalassemia. Reviewed 21 concepts, 19 relationships, six prior keys and the explanations attached to the new exercises. No diagnostic thresholds or treatment guidance.

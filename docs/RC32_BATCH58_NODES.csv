@@ -1,0 +1,22 @@
+﻿id,th,en,entry,checked_claim,claim_sources,level,scope,final_status
+alve6,ถุงลมปอด,Alveolus,r6_050,ถุงลมปอดแลกเปลี่ยน O₂ และ CO₂ ผ่านเยื่อแลกเปลี่ยนแก๊สกับเลือดฝอย,I E,CORE,Selected claim and terminology,PENDING
+lung5,ปอดและหลอดเลือดฝอยปอด,Lung capillaries,r6_050,เลือดที่เข้าถึงหลอดเลือดฝอยปอดตามปกติรับ O₂ และปล่อย CO₂ ตามผลต่างความดันย่อยของแก๊สแต่ละชนิด,E H,CORE,Selected claim and terminology,PENDING
+tissues5,หลอดเลือดฝอยร่างกาย,Systemic capillaries,c5_088,หลอดเลือดฝอยร่างกายเป็นบริเวณที่เลือดแลกเปลี่ยนแก๊สกับเนื้อเยื่อ,I E,CORE,Selected claim and terminology,PENDING
+o26,ออกซิเจน,Oxygen (O₂),r6_052,O₂ ที่ละลายแพร่ออกจากเลือดไปยังเนื้อเยื่อที่มี PO₂ ต่ำกว่า,E H,CORE,Selected claim and terminology,PENDING
+co26,คาร์บอนไดออกไซด์,Carbon dioxide (CO₂),r6_053,CO₂ จากเซลล์แพร่เข้าสู่เลือดเมื่อ PCO₂ ที่เนื้อเยื่อสูงกว่า ส่วนใหญ่ลำเลียงในรูปไบคาร์บอเนต,E H,CORE,Selected claim and terminology,PENDING
+partial6,ความดันย่อย,Partial pressure,r6_054,ความดันย่อยเป็นส่วนของความดันที่เกิดจากแก๊สชนิดนั้น ใช้เปรียบเทียบสองฝั่งเพื่อหาทิศการแพร่สุทธิ,E F,CORE,Selected claim and terminology,PENDING
+external6,การแลกเปลี่ยนแก๊สที่ปอด,External respiration,r6_054,การแลกเปลี่ยนแก๊สภายนอกเกิดระหว่างถุงลมและเลือดในหลอดเลือดฝอยปอด,E I,CORE,Selected claim and terminology,PENDING
+internal6,การแลกเปลี่ยนแก๊สที่เนื้อเยื่อ,Internal respiration,r6_055,การแลกเปลี่ยนแก๊สภายในเกิดระหว่างเลือดฝอยร่างกายกับเนื้อเยื่อ,E I,CORE,Selected claim and terminology,PENDING
+hb5,ฮีโมโกลบิน,Hemoglobin,c5_087,Hb อยู่ภายในเม็ดเลือดแดง จับ O₂ แบบย้อนกลับได้สูงสุด 4 โมเลกุลต่อ Hb หนึ่งโมเลกุล,H R BOOK,CORE,Selected claim and terminology,PENDING
+anemia5,ภาวะโลหิตจาง,Anemia,c5_089,ภาวะโลหิตจางพิจารณาจากความเข้มข้น Hb เทียบกับเกณฑ์ที่เหมาะสม ความอิ่มตัวเท่าเดิมเกิดร่วมกับปริมาณ O₂ ที่จับลดลงได้,A D O,CORE + SUPPORT,Selected claim and terminology,PENDING
+thal5,ธาลัสซีเมีย,Thalassemia,c5_091,ธาลัสซีเมียเป็นความผิดปกติทางพันธุกรรมที่ลดการสร้างสายโกลบินบางชนิด พาหะอาจไม่มีอาการหรือมีภาวะซีดเล็กน้อย,B C,CORE + SUPPORT,Selected claim and terminology,PENDING
+rbc5,เม็ดเลือดแดง,Erythrocyte (RBC),c5_086,เม็ดเลือดแดงคนเมื่อเจริญเต็มที่เว้าสองด้านและไม่มีนิวเคลียส มี Hb สำหรับจับและขนส่ง O₂,R I,CORE,Selected claim and terminology,PENDING
+heme6,หมู่ฮีม,Heme,r6_058,ฮีมหนึ่งหมู่มี Fe²⁺ ที่จับ O₂ ได้หนึ่งโมเลกุล,H R,CORE,Selected claim and terminology,PENDING
+oxyhb6,ออกซีฮีโมโกลบิน,Oxyhemoglobin,r6_056,ออกซีฮีโมโกลบินคือ Hb ที่มี O₂ จับอยู่ การจับนี้ย้อนกลับได้,H R BOOK,CORE,Selected claim and terminology,PENDING
+deoxy6,ดีออกซีฮีโมโกลบิน,Deoxyhemoglobin,r6_057,Hb ที่ไม่มี O₂ จับอยู่เป็น deoxyhemoglobin ในเลือดพบ Hb ที่มี O₂ จับเพียงบางตำแหน่งด้วย,H R,CORE,Selected claim and terminology,PENDING
+curve6,กราฟการจับออกซิเจน,Oxygen dissociation curve,r6_059,การจับแบบร่วมมือกันทำให้กราฟ Hb–O₂ เป็นรูปตัว S แบบจำลอง Hill ใช้อธิบายแนวโน้ม,H P BOOK,CORE + SUPPORT,Selected claim and terminology,PENDING
+sat6,ความอิ่มตัวออกซิเจน,Hemoglobin saturation,r6_059,ความอิ่มตัวเป็นร้อยละของตำแหน่งจับที่มี O₂ ครอบครอง ปริมาณ O₂ ต่อปริมาตรเลือดขึ้นกับ Hb ด้วย,D H O BOOK,CORE + SUPPORT,Selected claim and terminology,PENDING
+bohr6,ปรากฏการณ์โบร์,Bohr effect,r6_060,CO₂ เพิ่มและ pH ลด ทำให้ความชอบจับ O₂ ลดลงและเอื้อต่อการปล่อย O₂,H D BOOK,CORE,Selected claim and terminology,PENDING
+right6,กราฟเลื่อนขวา,Right shift,r6_060,การเลื่อนไปทางขวาทำให้ความอิ่มตัวต่ำลงที่ PO₂ เดียวกันช่วงกลางกราฟ และ P50 สูงขึ้น,H P D,CORE + SUPPORT,Selected claim and terminology,PENDING
+left6,กราฟเลื่อนซ้าย,Left shift,r6_062,การเลื่อนไปทางซ้ายบ่งถึงความชอบจับ O₂ ที่เพิ่มขึ้น ที่ PO₂ เดิมช่วงกลางกราฟจะอิ่มตัวสูงขึ้น,H D P,SUPPORT,Selected claim and terminology,PENDING
+hbf6,ฮีโมโกลบินทารกในครรภ์,Fetal hemoglobin,r6_063,HbF มีความชอบจับ O₂ สูงกว่า HbA ภายใต้เงื่อนไขเปรียบเทียบเดียวกัน,H,SUPPORT,Selected claim and terminology,PENDING
