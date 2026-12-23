@@ -353,7 +353,7 @@
 #rc56 [data-scene56] .steps49 button{min-width:0;width:auto;padding:8px 10px;white-space:normal}
 #rc56 .row49 button{white-space:normal;overflow-wrap:anywhere;min-height:44px}
 
-#rc56 .controls56{margin:16px 0}#rc56 .controls56 button{flex:1;min-width:48px}
+#rc56 .controls56{margin:16px 0}#rc56 .controls56 button{flex:1;min-width:48px;text-align:center}
 #rc56 .pic49 g[data-ph56] text{pointer-events:none}
 #rc56 .modes56 button{min-height:44px;white-space:normal}
 #rc56 h3{line-height:1.55;overflow-wrap:anywhere}
@@ -639,7 +639,7 @@ function autonomic(){
   flowRoutes['n'+s]={d:`M${x} 136 V${y} H180`,hideLabel:true};
   flowRoutes['n'+p]={d:`M${500-x} 136 V${y} H320`,hideLabel:true};
   const left=['เพิ่มอัตรา','บีบตัว ↓','ขยาย'][(s-19)/2],right=['ลดอัตรา','บีบตัว ↑','หด'][(s-19)/2];
-  a+=label([105,133,157][(s-19)/2],y-10,left,'middle')+label([395,367,343][(s-19)/2],y-10,right,'middle');
+  a+=label([105,133,157][(s-19)/2],y-17,left,'middle')+label([395,367,343][(s-19)/2],y-17,right,'middle');
  }
  a+=tile('epi',111,534,178,58,'#72523c','Epinephrine')+tile('heart5',389,534,178,58,'#43566b','Heart · Atlas');
  flowRoutes.e91={d:'M123 503 L213 435',hideLabel:true};
@@ -3801,9 +3801,9 @@ const lab56=(()=>{
    rect(25,167,base*.027,22,'#97baf2',4)+rect(25,209,co*.027,22,mint,4)+
    txt(25+base*.027+66,184,'เดิม 5,250',ice)+txt(25+co*.027+65,226,'ใหม่ '+co,mint);
   return '<div class="grid49"><section class="panel">'+tag('CORE · เปลี่ยนค่าแล้วเทียบกับจุดตั้งต้น')+
-   row(btn('base','ตั้งต้น')+btn('fast','HR +20%')+btn('both','เปลี่ยนทั้งคู่'))+
+   row(btn('base','ตั้งต้น')+btn('fast','เพิ่ม HR อย่างเดียว')+btn('both','เปลี่ยนทั้งคู่'))+
    group('hr','HR · ความถี่ (ครั้ง/นาที)')+group('edv','EDV · ปริมาตรก่อนบีบ (mL)')+group('esv','ESV · ปริมาตรหลังบีบ (mL)')+
-   hint('ตั้งต้น HR 75 และ SV 70 · ปุ่มเปลี่ยนทั้งคู่เพิ่ม HR 20% และลด SV 20% โดยลด EDV เหลือ 106 mL')+
+   hint('ตั้งต้น HR 75 และ SV 70 · ลองเพิ่ม HR 20% อย่างเดียว จากนั้นกดเปลี่ยนทั้งคู่เพื่อลด SV 20% ด้วย โดยลด EDV เหลือ 106 mL')+
    hint('แบบฝึกนี้ปรับค่าแยกกันได้ ตัวเลขเป็นโจทย์สมมติ ไม่ได้จำลองว่าฮอร์โมนจะเปลี่ยนปริมาตรเท่าใด')+'</section>'+
    '<section class="panel" data-co56="'+co+'" data-sv56="'+sv+'">'+tag('ผลของห้องล่างหนึ่งข้าง')+'<div id="result56" role="status"><h3>'+calc+' · '+diff+'</h3>'+
    info('SV = '+edv+' − '+esv+' = <b>'+sv+' mL/ครั้ง</b><br>CO = '+hr+' × '+sv+' = <b>'+co+' mL/min</b>')+'</div>'+

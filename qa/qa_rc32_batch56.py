@@ -87,6 +87,10 @@ def verify(root,html,shim):
                                 sizes[1]+sizes[2]===edv*3&&sizes[1]===esv*3&&Math.abs(sizes[4]/sizes[3]-co/5250)<1e-6;
                               return {hr,edv,esv,sv,co,litres,ok}
                             }""",[hr,edv,esv,sv,co,litres])
+                            delta=round(abs(co-5250)/52.5,2)
+                            diff='เท่าค่าตั้งต้น' if co==5250 else ('เพิ่มขึ้น ' if co>5250 else 'ลดลง ')+f'{delta:g}%'
+                            val['delta']=diff
+                            val['ok']=val['ok'] and diff in pg.locator('#result56 h3').text_content()
                             results['pairs'].append(dict(w=w,**val));ck('CO '+str([i,j,t]),val['ok'])
                 for k,v in [('base','5.25 L/min · เท่าค่าตั้งต้น'),('fast','6.30 L/min · เพิ่มขึ้น 20%'),('both','5.04 L/min · ลดลง 4%')]:
                     do(k);ck('preset '+k,v in pg.locator('#result56').text_content());shot(k)
@@ -199,7 +203,10 @@ def verify(root,html,shim):
             local.locator('button[data-ph56=scene4]').click()
             local.locator('button[data-ph56=phase1]').click()
             results['checks']['file offline AV']=local.locator('[data-scene56="4"][data-phase56="1"] g[data-place56="1"][aria-pressed=true]').count()==1 and 'มัดฮิส' in local.locator('#stage56').text_content()
-            local.locator('button[data-ph56=tab5]').click()
+            local.locator('#stage56 button[data-ph56=tab5]').click()
+            results['checks']['file offline CO shortcut']='5.25 L/min' in local.locator('#result56').text_content()
+            local.locator('.nav49 button[data-ph56=tab0]').click()
+            local.locator('.nav49 button[data-ph56=tab5]').click()
             local.locator('button[data-ph56=both]').click()
             results['checks']['file offline CO']='5.04 L/min · ลดลง 4%' in local.locator('#result56').text_content()
             local.locator('button[data-ph56=tab2]').click()
