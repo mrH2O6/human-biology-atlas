@@ -200,3 +200,13 @@ Tested commit ddf88186c6f848fe43a19f70bc8ce07a9963a52e passed [Actions 512704704
 - RC32-055 covered open and closed transport, single and double circuits, and independent chamber counts in the comparison table. Added 64 ordered pair checks per viewport.
 - RC32-056 run 51269819483 caught six layouts where two path starts in each touched the source boundary. Moved those starts one SVG unit outward. The revised run used the same geometric checks. Reduced the height of the top selection menu at tablet widths.
 - Updated the offline cache to semantic29. New activities use temporary state.
+
+
+## Batch 56 • 23 December 2026 • Development only • HOLD
+
+Tested commit 47a8c13cf35621727c302d5a1ad28edb8d544b7a passed [Actions 51280575969](https://github.com/mrH2O6/human-biology-atlas/actions/runs/51280575969). Checked artifact digest, ZIP integrity, 238 source files and the five web files. See docs/RC32_BATCH56_REPORT.md and docs/RC32_BATCH56_CI.json. Reports are committed separately after the tests.
+- RC32-057 removed the directional arrow from the reference between hearttarget and heart5. Classified conduction, transmitters, target effects and input variables independently. Retained the six autonomic examples and added epi and heart5.
+- RC32-058 distinguished SA automaticity, AV delay and ventricular contraction in the front-view schematic. Separated neural NE and ACh from adrenal catecholamines. Receptor details appear in support material.
+- RC32-059 added a single-ventricle EDV and ESV exercise. Uses unrounded mL/min as the percentage baseline. Tested 64 combinations per viewport including Q127. No changes to exam scoring or simulation baselines.
+- RC32-060 run 51279923013 stopped because the offline locator matched two calculator controls. Scoped each locator and retested both paths. Rechecked every percentage change and increased arrow label clearance.
+- Updated cache version to semantic30. No deployment.

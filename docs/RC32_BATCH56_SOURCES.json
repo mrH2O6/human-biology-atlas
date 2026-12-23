@@ -1,0 +1,82 @@
+{
+ "I": {
+  "title": "สสวท. · ม.5/10",
+  "url": "https://www.ipst.ac.th/wp-content/uploads/2022/05/SciCurriculum_2560.pdf#page=162",
+  "locator": "หน้าเล่ม 155 หน้าไฟล์ 162 โครงสร้างและการทำงานของหัวใจ"
+ },
+ "N": {
+  "title": "สสวท. · ม.6/6",
+  "url": "https://www.ipst.ac.th/wp-content/uploads/2022/05/SciCurriculum_2560.pdf#page=165",
+  "locator": "หน้าเล่ม 158–159 หน้าไฟล์ 165–166 ระบบประสาทโซมาติกและระบบประสาทอัตโนวัติ"
+ },
+ "A": {
+  "title": "สสวท. · ม.6/16",
+  "url": "https://www.ipst.ac.th/wp-content/uploads/2022/05/SciCurriculum_2560.pdf#page=170",
+  "locator": "หน้าเล่ม 163–164 หน้าไฟล์ 170–171 ต่อมหมวกไตส่วนใน เอพิเนฟรินและนอร์เอพิเนฟริน"
+ },
+ "T": {
+  "title": "myTCAS · A-Level Biology",
+  "url": "https://www.mytcas.com/blueprint/a-level-66-bio/",
+  "locator": "ส่วนที่ 3 หัวข้อ 2, 6, 8 ระบบหมุนเวียนเลือด ระบบประสาทและระบบต่อมไร้ท่อ"
+ },
+ "H": {
+  "title": "OpenStax · Cardiac physiology",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+  "locator": "A&P 2e §19.4 Cardiac Output, autonomic control and stroke volume. For the adrenal source use §17.6 and IPST instead of the inconsistent wording in the inotropy paragraph."
+ },
+ "E": {
+  "title": "OpenStax · Cardiac conduction",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+  "locator": "A&P 2e §19.2 Conduction system, SA node, AV node and AV bundle."
+ },
+ "D": {
+  "title": "OpenStax · Adrenal medulla",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands",
+  "locator": "A&P 2e §17.6 Adrenal medulla and catecholamines."
+ },
+ "R": {
+  "title": "NCBI · Neural regulation of cardiac rhythm",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK597441/",
+  "locator": "Cardiac autonomic transmitters, vagal ACh and sympathetic NE versus circulating Epi."
+ },
+ "V": {
+  "title": "NCBI · Stroke volume",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK547686/",
+  "locator": "Stroke volume, EDV − ESV and cardiac output."
+ },
+ "P": {
+  "title": "Colorado State · Adrenal medulla",
+  "url": "https://vivo.colostate.edu/hbooks/pathphys/endocrine/adrenal/medhormones.html",
+  "locator": "Preganglionic acetylcholine release and control of chromaffin cells."
+ },
+ "C": {
+  "title": "PMC · Cardiac autonomic control",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2752648/",
+  "locator": "Parasympathetic effects on SA discharge and AV conduction velocity, sympathetic effects."
+ },
+ "BOOK": {
+  "title": "เอกสารประกอบของโครงการ · ชีววิทยา บทที่ 11",
+  "url": "",
+  "locator": "หน้าเล่ม 125–126 ตรงกับหน้าไฟล์ 139–140 ภาพที่ 5–7 ระบบนำไฟฟ้าหัวใจและคำอธิบายการควบคุมอัตราการเต้น ตรวจเฉพาะส่วนที่ใช้ ไม่แนบต้นฉบับ"
+ },
+ "X": {
+  "title": "OpenStax · Heart anatomy",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+  "locator": "A&P 2e §19.1. Septa, anterior view, and greater thickness of LV myocardium."
+ },
+ "Y": {
+  "title": "TeachMeAnatomy · Conducting system",
+  "url": "https://teachmeanatomy.info/thorax/organs/heart/conducting-system/",
+  "locator": "Sinoatrial node at SVC and RA junction. AV node near the coronary sinus, conduction delay and AV bundle."
+ },
+ "Z": {
+  "title": "OpenStax · Autonomic divisions",
+  "url": "https://assets.openstax.org/oscms-prodcms/media/documents/Psychology-OP.pdf#page=98",
+  "locator": "Chapter 3. Autonomic nervous system diagram. Pupil diameter and direction of digestive activity."
+ },
+ "G": {
+  "title": "PMC · Central control of gastrointestinal motility",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6512320/",
+  "locator": "Extrinsic control of GI smooth muscle and the contribution of excitatory and inhibitory pathways. Qualifies the rest-and-digest shorthand."
+ }
+}

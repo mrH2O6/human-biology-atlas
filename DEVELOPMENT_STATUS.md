@@ -321,3 +321,11 @@ Tested commit ddf88186c6f848fe43a19f70bc8ce07a9963a52e passed [Actions 512704704
 Open Exam → วงจรเลือดสัตว์ or the shortcuts on 18 nodes and 15 relationships. Follow 38 steps across eight diagrams and compare any two examples. Six prediction cases, three ordering activities and ten practice questions are separate from saved exam scores. Classification lines have no arrows. The lesson uses directional arrows for transport. The dataset, exam bank, persisted exam format and simulation baselines are unchanged.
 
 Linux Chromium passed 772 module checks, 2,062 regression cases, 53 learning checks and 11 worker migration and offline checks. The new lesson was opened and reloaded directly from disk while offline. Checked selected scientific claims and four existing exam keys. Final academic acceptance, actual iPadOS Safari and Windows Chrome and Edge remain pending. No publication.
+
+
+## Batch 56 • 23 December 2026 • Development only • HOLD
+
+Tested commit 47a8c13cf35621727c302d5a1ad28edb8d544b7a passed [Actions 51280575969](https://github.com/mrH2O6/human-biology-atlas/actions/runs/51280575969). Checked artifact digest, ZIP integrity, 238 source files and the five web files. See docs/RC32_BATCH56_REPORT.md and docs/RC32_BATCH56_CI.json. Reports are committed separately after the tests.
+Open Exam → ควบคุมหัวใจ or a shortcut on 16 nodes and 20 relationships. Select SA, AV or the LV wall and compare sympathetic, vagal and circulating adrenal signals. The CO calculator derives SV and passes it to the existing simulation. Six predictions, three sequences and ten practice items use temporary state. Dataset, main bank and stored exam format unchanged.
+
+Linux Chromium passed 698 module assertions, 2,062 regression cases, 53 learning checks and 11 storage migration and offline checks. Covered 64 volume/rate combinations at three viewports. Both CO controls and reload were exercised on a local file with networking disabled. Checked selected claims and all 17 legacy keys attached to these nodes. Final academic acceptance, real iPadOS Safari and Windows Chrome and Edge remain pending. No publication.

@@ -1,0 +1,17 @@
+﻿id,th,en,entry,checked_claim,claim_sources,level,scope,final_status
+hearttarget,หัวใจ,Heart (ANS target),c5_046,ระบบประสาทอัตโนมัติปรับการเต้นของหัวใจ,N H R BOOK,CORE,Selected claim and terminology,PENDING
+heart5,หัวใจ,Heart,c5_046,หัวใจมีกล้ามเนื้อและมีห้องบนกับห้องล่างอย่างละสองห้อง,I E X BOOK,CORE,Selected claim and terminology,PENDING
+sym,ซิมพาเทติก,Sympathetic,n19,ปลายใยซิมพาเทติกหลังปมที่หัวใจส่วนใหญ่ปล่อย NE เพิ่มอัตราและแรงบีบ,R C H BOOK,CORE + SUPPORT,Selected claim and terminology,PENDING
+para,พาราซิมพาเทติก,Parasympathetic,n20,ใยหลังปมของพาราซิมพาเทติกที่หัวใจปล่อย ACh ลดความถี่ของ SA และชะลอการนำผ่าน AV,R C BOOK,CORE + SUPPORT,Selected claim and terminology,PENDING
+sa5,ปมไซโนเอเทรียล,SA node,c5_047,จุดกำหนดจังหวะหลักอยู่ที่ผนังห้องบนขวาใกล้หลอดเลือดดำใหญ่ส่วนบน,E Y BOOK,CORE,Selected claim and terminology,PENDING
+av5,ปมเอทริโอเวนทริคิวลาร์,AV node,c5_048,AV node รับและหน่วงสัญญาณก่อนส่งต่อไปมัดฮิส,E C Y BOOK,CORE,Selected claim and terminology,PENDING
+adrmed,ต่อมหมวกไตชั้นใน,Adrenal medulla,e19,เซลล์โครมาฟฟินในต่อมหมวกไตส่วนในตอบสนองต่อ ACh จากใยประสาทก่อนปม,A D P,CORE + SUPPORT,Selected claim and terminology,PENDING
+epi,เอพิเนฟริน,Epinephrine (Adrenaline),e91,เอพิเนฟรินหรืออะดรีนาลีนเดินทางผ่านเลือดไปกระตุ้นหัวใจ,A D R BOOK,CORE,Selected claim and terminology,PENDING
+norepi,นอร์เอพิเนฟริน,Norepinephrine,e20,นอร์เอพิเนฟรินทำหน้าที่เป็นสารสื่อประสาทหรือฮอร์โมนได้ขึ้นกับแหล่งปล่อย,A D R BOOK,CORE + SUPPORT,Selected claim and terminology,PENDING
+atrdep5,ดีโพลาไรซ์ห้องบน,Atrial depolarization,c5_047,สัญญาณไฟฟ้าแผ่จาก SA node ไปยังกล้ามเนื้อห้องบนก่อนห้องบนหดตัว,E Y BOOK,CORE,Selected claim and terminology,PENDING
+his5,มัดฮิส,AV bundle (His),c5_049,มัดฮิสนำสัญญาณจาก AV ไปยังแขนงซ้ายและขวา,E Y BOOK,CORE,Selected claim and terminology,PENDING
+hr5,อัตราการเต้นหัวใจ,Heart rate (HR),c5_114,HR วัดเป็นจำนวนครั้งที่หัวใจเต้นในหนึ่งนาที,H,CORE,Selected claim and terminology,PENDING
+edv5,ปริมาตรท้ายไดแอสโทลี,End-diastolic volume,c5_110,EDV คือปริมาตรในห้องล่างเมื่อสิ้นสุดระยะคลายตัว,H V,CORE,Selected claim and terminology,PENDING
+esv5,ปริมาตรท้ายซิสโทลี,End-systolic volume,c5_111,ESV คือปริมาตรที่เหลือในห้องล่างเมื่อสิ้นสุดระยะบีบตัว,H V,CORE,Selected claim and terminology,PENDING
+sv5,ปริมาตรเลือดต่อครั้ง,Stroke volume (SV),c5_109,SV = EDV − ESV ของห้องล่างข้างเดียวกัน,H V,CORE,Selected claim and terminology,PENDING
+co5,ปริมาตรเลือดต่อนาที,Cardiac output (CO),c5_108,"คำนวณ CO จาก HR คูณ SV ของห้องล่างหนึ่งข้าง แปลงจาก mL เป็น L โดยหาร 1,000",H V,CORE,Selected claim and terminology,PENDING
