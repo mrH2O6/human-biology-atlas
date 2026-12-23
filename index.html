@@ -332,7 +332,7 @@
 #rc55 .steps49{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}#rc55 .steps49 [aria-pressed=true]{border-color:#ffd18a;color:#ffd18a}
 #rc55 [data-scene55] .steps49 button{min-width:0;width:auto;padding:8px 10px;white-space:normal}
 #rc55 .row49 button{white-space:normal;overflow-wrap:anywhere;min-height:44px}
-@media(max-width:1100px){#rc55 .modes55{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:1100px){#rc55 .grid49 .modes55{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style><meta name="theme-color" content="#101923"><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icon-192.png"></head><body><header><div><div class="eyebrow">A-Level Biology / กสพท.70</div><h1>Human Biology Interactive Atlas</h1></div><div class="topright"><small>LEARNING · ATLAS · PARTIAL CONNECTION AUDIT</small><span class="pill" id="offlineStatus" role="status">V1.0-RC3.2 · WEB</span></div></header>
 <nav id="learnNav" aria-label="Learning modes"><button data-mode10="explore" class="active">Explore</button><button data-mode10="recall">Active Recall</button><button data-mode10="connection">Connection</button><button data-mode10="simulation">Simulation</button><button data-mode10="exam">Exam</button><button data-mode10="dashboard">Dashboard</button><button id="bookmark10" title="บันทึกโหนดที่เลือกใน Explore">☆ Bookmark</button><span id="learnStore" role="status"></span></nav>
 <section id="learning" hidden aria-label="Learning workspace"><div class="wrap" id="learnContent"></div></section>
@@ -3520,7 +3520,7 @@ const lab55=(()=>{
    }
   }else if(n===1||n===3){
    pos=[[85,185,148],[240,48,160],[395,185,148],[240,322,160]];
-   lines=['M85 152 V70 Q85 48 107 48 H155','M320 48 H373 Q395 48 395 70 V147','M395 218 V300 Q395 322 373 322 H325','M160 322 H107 Q85 322 85 300 V223'];
+   lines=['M85 152 V70 Q85 48 107 48 H155','M321 48 H373 Q395 48 395 70 V147','M395 218 V300 Q395 322 373 322 H325','M159 322 H107 Q85 322 85 300 V223'];
    colors=n===3?[low,low,high,low]:[mint,mint,mint,mint];
    if(n===3){
     d+='<path fill="#3c778d" stroke="'+ice+'" stroke-width="2" d="M185 179 Q219 134 269 169 L292 150 L289 208 L269 190 Q221 222 185 179Z"/>'+dot(207,175,4,'#101f2e')+line('M221 162 Q240 179 221 197',ice)+line('M227 161 Q246 179 227 198',ice);
@@ -3532,13 +3532,13 @@ const lab55=(()=>{
    d+=txt(240,252,n===1?'ฮีโมลิมฟ์':'วงจรเดียว',mint);
   }else if(shared){
    pos=[[77,185,142],[240,185,148],[240,48,146],[403,185,142],[240,185,148],[240,322,146]];
-   lines=['M103 152 V137 H188 V147','M240 152 V86','M313 48 H381 Q403 48 403 70 V147','M377 218 V233 H292 V223','M240 218 V284','M167 322 H99 Q77 322 77 300 V223'];
+   lines=['M103 152 V137 H188 V147','M240 152 V86','M314 48 H381 Q403 48 403 70 V147','M377 218 V233 H292 V223','M240 218 V284','M166 322 H99 Q77 322 77 300 V223'];
    colors=[low,mix,high,high,mix,low];
    d+=txt(114,78,'ไปปอด',mix)+txt(366,299,'ไปเลี้ยงร่างกาย',mix);
    if(n===4)d+=txt(90,46,'+ ผิวหนัง*',gold,15);
   }else{
    pos=[[91,247,158],[91,123,158],[240,48,144],[389,123,158],[389,247,158],[240,322,144]];
-   lines=['M91 214 V161','M91 90 V63 Q91 48 106 48 H163','M312 48 H374 Q389 48 389 63 V85','M389 156 V209','M389 280 V307 Q389 322 374 322 H317','M168 322 H106 Q91 322 91 307 V285'];
+   lines=['M91 214 V161','M91 90 V63 Q91 48 106 48 H163','M313 48 H374 Q389 48 389 63 V85','M389 156 V209','M389 280 V307 Q389 322 374 322 H317','M167 322 H106 Q91 322 91 307 V285'];
    colors=[low,low,high,high,high,low];
    d+=txt(240,154,'หัวใจ',mint)+txt(240,191,'4',mint,32)+txt(240,217,'ห้อง',mint);
   }
