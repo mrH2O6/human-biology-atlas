@@ -337,6 +337,51 @@ for(const [i,k]of [1,2,0,1,0,2,1,2,0,1].entries()){
 }
 check('urinary quiz total',content().includes('10 / 10 · ถูก 10 ข้อ'));tract52('reset');tract52('exit');
 check('urinary independent',progress()===original&&writes()===0);
+// B53. Reference expectations are independent of the embedded scene records.
+mode('exam');
+const renal53=k=>push('learnContent','data-ph53',k);
+renal53('launch');check('pH and EPO start',content().includes('id="rc53"')&&content().includes('data-scene53="0"'));
+for(const [i,pair] of [['ใกล้เดิม','ใกล้เดิม'],['ลดลง','ขยับขึ้น'],['ลดลง','ขยับขึ้น'],['เพิ่มขึ้น','ขยับลง'],['ลดลง','ขยับขึ้น'],['ยังไม่เพิ่ม','ทยอยเพิ่ม'],['เพิ่มขึ้น','ยังคงอยู่'],['ยังไม่สรุป','อาจลดลง']].entries()){
+ renal53('scene'+i);
+ for(const j of [0,1]){
+  renal53('phase'+j);const m=content();
+  check('B53 state '+[i,j],m.includes('data-scene53="'+i+'" data-phase53="'+j+'"'));
+  check('B53 timing '+[i,j],m.includes('>'+(i<5?'pH เลือด · ':'')+pair[j]+'</text>'));
+  check('B53 feedback '+[i,j],m.includes('data-feedback53=')===(i>=5)&&m.includes('data-control53="kidney"')===(i<5));
+  if(i>=5)check('B53 signal '+[i,j],m.includes('data-signal53="'+(i===7||i===6&&j?'limited':'active')+'"'));
+ }
+ for(const [part,id] of (i<5?['r4_058','r4_059','r4_057']:['e32','e110','c5_086']).entries()){
+  renal53('part'+part);check('B53 point '+[i,part],content().includes('data-ph53="go-'+id+'"'));
+ }
+}
+renal53('practice');check('B53 anemia question',content().includes('data-ph53="q9" class="" aria-current="step"'));
+renal53('tab1');
+for(const k of ['r4_086','r4_087']){
+ renal53('edge-'+k);renal53('go-'+k);
+ check('B53 atlas '+k,test('state.view')==='renaldis'&&test('state.edge')===k&&get('edges').innerHTML.includes('data-edge="'+k+'"'));
+ push('detail','data-ab53',k);check('B53 return '+k,content().includes('data-topic53="'+k+'"'))
+}
+renal53('tab2');
+for(const [i,k] of [1,0,2,1,0,2].entries()){
+ renal53('case'+i);
+ for(let j=0;j<3;j++){
+  renal53('guess'+j);check('B53 case '+[i,j],content().includes('<strong>'+(j===k?'ถูกต้อง':'เฉลย')+' ·'));
+  assert(!renal53('guess'+j));if(j!==2)renal53('retrycase');
+ }
+}
+renal53('tab3');
+for(const [i,n]of [5,5,5].entries()){
+ renal53('path'+i);renal53('pick5');check('wrong path '+i,content().includes('ยังไม่ใช่จุดที่ 1')&&content().includes('data-count53="0"'));
+ for(let j=0;j<n;j++){renal53('pick'+j);check('path '+[i,j],content().includes('data-count53="'+(j+1)+'"'));assert(!renal53('pick'+j))}
+ assert(content().includes('เรียงถูกครบทุกจุด'));renal53('redo');
+}
+renal53('tab4');
+for(const [i,k]of [1,0,2,1,2,0,1,2,0,1].entries()){
+ renal53('q'+i);renal53('ans'+(k+1)%3);assert(content().includes('เฉลย '));assert(!renal53('ans'+k));renal53('retry');renal53('ans'+k);
+ check('B53 question '+i,content().includes('<strong>ถูกต้อง</strong>'));renal53('review');assert(content().includes('data-topic53="'));renal53('tab4');assert(content().includes('id="why53"'));
+}
+check('B53 quiz total',content().includes('10 / 10 · ถูก 10 ข้อ'));renal53('reset');renal53('exit');
+check('B53 independent',progress()===original&&writes()===0);
 for(const v of ['recall','connection','simulation','exam','dashboard','explore']){mode(v);check('mode '+v,c.Learning10.mode()===v)}
 const viewids=test('Object.keys(VIEWS)');get('search').value='__none__';
 for(const id of viewids){test('changeView("'+id+'")');assert(get('drawing').innerHTML.includes('data-hit='),id);report.views.push(id)}
