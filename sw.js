@@ -1,4 +1,4 @@
-const CACHE='human-biology-atlas-v1.0-rc3.2-semantic27';
+const CACHE='human-biology-atlas-v1.0-rc3.2-semantic28';
 const ROOT=new URL('./',self.location.href);
 const FILES=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'].map(p=>new URL(p,ROOT).href);
 self.addEventListener('install',e=>e.waitUntil((async()=>{

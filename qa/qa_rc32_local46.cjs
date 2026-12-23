@@ -382,6 +382,65 @@ for(const [i,k]of [1,0,2,1,2,0,1,2,0,1].entries()){
 }
 check('B53 quiz total',content().includes('10 / 10 · ถูก 10 ข้อ'));renal53('reset');renal53('exit');
 check('B53 independent',progress()===original&&writes()===0);
+// B54. Independent normal, low ADH, resistant, and reduced-gradient conditions.
+mode('exam');
+const renal54=k=>push('learnContent','data-ph54',k);
+renal54('launch');check('ADH start',content().includes('id="rc54"')&&content().includes('data-scene54="0"'));
+const direction54=[['ฐาน','ฐาน','ฐาน','ฐาน'],['ลด','ลด','เพิ่ม','ลด'],['เพิ่ม','เพิ่ม','ลด','เพิ่ม'],['ไม่พอ','ลด','เพิ่ม','ลด'],['สูง','ลด','เพิ่ม','ลด'],['สูง','ลด','เพิ่ม','ลด']];
+for(const [i,values] of direction54.entries()){
+ renal54('scene'+i);
+ for(const phase of [0,1]){
+  renal54('phase'+phase);
+  const m=content();
+  check('B54 scene '+[i,phase],m.includes('data-scene54="'+i+'" data-phase54="'+phase+'"'));
+  check('B54 directions '+[i,phase],JSON.stringify([...m.matchAll(/data-value54="\d">[^<]*<b>([^<]*)<\/b>/g)].map(v=>v[1]))===JSON.stringify(values));
+  check('B54 AQP2 '+[i,phase],(m.match(/data-channel54=/g)||[]).length===[2,1,3,1,1,3][i]);
+  check('B54 water '+[i,phase],(m.match(/data-return54=/g)||[]).length===[2,1,3,1,1,1][i]);
+ }
+ for(const [part,id] of ['r4_038','l3','r4_032'].entries()){
+  renal54('part'+part);check('B54 point '+[i,part],content().includes('data-ph54="go-'+id+'"'));
+ }
+}
+renal54('tab5');
+for(const [i,amount] of [2,4,6,8].entries()){
+ renal54('amt'+i);
+ for(const [j,volume] of [100,200,400,800].entries()){
+  renal54('vol'+j);const c=amount*1000/volume;
+  check('B54 solute '+[amount,volume],content().includes('data-ratio54="'+c+'"')&&content().includes('ข '+(c===20?'เท่ากับ ก':c<20?'ต่ำกว่า ก':'สูงกว่า ก')));
+  check('B54 amount markers '+[amount,volume],(content().match(/data-unit54=/g)||[]).length===4+amount);
+ }
+}
+for(const [act,expected] of [['same',20],['dilute',10],['double',20]]){
+ renal54(act);check('B54 preset '+act,content().includes('data-ratio54="'+expected+'"'));
+}
+renal54('ratioquiz');check('B54 ratio quiz',content().includes('data-ph54="q5" class="" aria-current="step"'));
+renal54('tab1');
+for(const k of ['r4_091','r4_090']){
+ renal54('edge-'+k);renal54('go-'+k);
+ check('B54 atlas '+k,test('state.view')==='fluidbalance'&&test('state.edge')===k&&get('edges').innerHTML.includes('data-edge="'+k+'"'));
+ push('detail','data-ab54',k);check('B54 return '+k,content().includes('data-topic54="'+k+'"'));
+}
+renal54('tab2');
+for(const [i,k] of [1,0,2,1,0,2].entries()){
+ renal54('case'+i);
+ for(let j=0;j<3;j++){
+  renal54('guess'+j);check('B54 case '+[i,j],content().includes('<strong>'+(j===k?'ถูกต้อง':'เฉลย')+' ·'));
+  assert(!renal54('guess'+j));if(j!==2)renal54('retrycase');
+ }
+}
+renal54('tab3');
+for(const [i,n]of [5,5,5].entries()){
+ renal54('path'+i);renal54('pick5');check('wrong path '+i,content().includes('ยังไม่ใช่จุดที่ 1')&&content().includes('data-count54="0"'));
+ for(let j=0;j<n;j++){renal54('pick'+j);check('path '+[i,j],content().includes('data-count54="'+(j+1)+'"'));assert(!renal54('pick'+j))}
+ assert(content().includes('เรียงถูกครบทุกจุด'));renal54('redo');
+}
+renal54('tab4');
+for(const [i,k]of [1,0,2,1,2,0,1,2,0,1].entries()){
+ renal54('q'+i);renal54('ans'+(k+1)%3);assert(content().includes('เฉลย '));assert(!renal54('ans'+k));renal54('retry');renal54('ans'+k);
+ check('B54 question '+i,content().includes('<strong>ถูกต้อง</strong>'));renal54('review');assert(content().includes('data-topic54="'));renal54('tab4');assert(content().includes('id="why54"'));
+}
+check('B54 quiz total',content().includes('10 / 10 · ถูก 10 ข้อ'));renal54('reset');renal54('exit');
+check('B54 independent',progress()===original&&writes()===0);
 for(const v of ['recall','connection','simulation','exam','dashboard','explore']){mode(v);check('mode '+v,c.Learning10.mode()===v)}
 const viewids=test('Object.keys(VIEWS)');get('search').value='__none__';
 for(const id of viewids){test('changeView("'+id+'")');assert(get('drawing').innerHTML.includes('data-hit='),id);report.views.push(id)}
