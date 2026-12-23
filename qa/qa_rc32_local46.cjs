@@ -495,6 +495,60 @@ for(const [i,k]of [1,0,2,1,2,0,1,2,0,1].entries()){
 }
 check('B55 quiz total',content().includes('10 / 10 · ถูก 10 ข้อ'));circ55('reset');circ55('exit');
 check('B55 independent',progress()===original&&writes()===0);
+// Autonomic control, heart conduction and output.
+mode('exam');
+const ctrl56=k=>push('learnContent','data-ph56',k);
+ctrl56('launch');check('B56 start',content().includes('id="rc56"')&&content().includes('data-scene56="0"'));
+for(let i=0;i<6;i++){
+ ctrl56('scene'+i);
+ for(let j=0;j<2;j++){
+  ctrl56('phase'+j);
+  check('B56 state '+[i,j],content().includes('data-scene56="'+i+'" data-phase56="'+j+'"')&&content().includes(test('B56.scenes['+i+'].'+(j?'effect':'main')))&&(content().match(/data-place56=/g)||[]).length===3);
+ }
+}
+ctrl56('tab5');
+for(const [i,h]of [60,75,90,110].entries()){
+ ctrl56('hr'+i);
+ for(const [j,d] of [100,106,120,140].entries()){
+  ctrl56('edv'+j);
+  for(const [k,s]of [35,50,60,70].entries()){
+   ctrl56('esv'+k);
+   const co=h*(d-s);
+   check('B56 calculation '+[h,d,s],content().includes('data-co56="'+co+'" data-sv56="'+(d-s)+'"')&&content().includes((Math.floor((co+5)/10)/100).toFixed(2)+' L/min'));
+  }
+ }
+}
+for(const [k,v] of [['base','5.25 L/min · เท่าค่าตั้งต้น'],['fast','6.30 L/min · เพิ่มขึ้น 20%'],['both','5.04 L/min · ลดลง 4%']]){
+ ctrl56(k);check('B56 example '+k,content().includes(v));
+}
+ctrl56('calcquiz');check('B56 percentage',content().includes('data-ph56="q4" class="" aria-current="step"'));
+ctrl56('tab1');
+for(const k of ['c5_046','n19','n20','c5_059']){
+ ctrl56('edge-'+k);ctrl56('go-'+k);
+ check('B56 atlas '+k,test('state.view')==='autonomic'&&test('state.edge')===k&&get('edges').innerHTML.includes('data-edge="'+k+'"'));
+ push('detail','data-ab56',k);check('B56 return '+k,content().includes('data-topic56="'+k+'"'));
+}
+ctrl56('tab2');
+for(const [i,k] of [1,0,2,1,0,2].entries()){
+ ctrl56('case'+i);
+ for(let j=0;j<3;j++){
+  ctrl56('guess'+j);check('B56 case '+[i,j],content().includes('<strong>'+(j===k?'ถูกต้อง':'เฉลย')+' ·'));
+  assert(!ctrl56('guess'+j));if(j!==2)ctrl56('retrycase');
+ }
+}
+ctrl56('tab3');
+for(const [i,n]of [5,5,5].entries()){
+ ctrl56('path'+i);ctrl56('pick5');check('wrong path '+i,content().includes('ยังไม่ใช่จุดที่ 1')&&content().includes('data-count56="0"'));
+ for(let j=0;j<n;j++){ctrl56('pick'+j);check('path '+[i,j],content().includes('data-count56="'+(j+1)+'"'));assert(!ctrl56('pick'+j))}
+ assert(content().includes('เรียงถูกครบทุกจุด'));ctrl56('redo');
+}
+ctrl56('tab4');
+for(const [i,k]of [1,0,2,1,2,0,1,2,0,1].entries()){
+ ctrl56('q'+i);ctrl56('ans'+(k+1)%3);assert(content().includes('เฉลย '));assert(!ctrl56('ans'+k));ctrl56('retry');ctrl56('ans'+k);
+ check('B56 question '+i,content().includes('<strong>ถูกต้อง</strong>'));ctrl56('review');assert(content().includes('data-topic56="'));ctrl56('tab4');assert(content().includes('id="why56"'));
+}
+check('B56 quiz total',content().includes('10 / 10 · ถูก 10 ข้อ'));ctrl56('reset');ctrl56('exit');
+check('B56 independent',progress()===original&&writes()===0);
 for(const v of ['recall','connection','simulation','exam','dashboard','explore']){mode(v);check('mode '+v,c.Learning10.mode()===v)}
 const viewids=test('Object.keys(VIEWS)');get('search').value='__none__';
 for(const id of viewids){test('changeView("'+id+'")');assert(get('drawing').innerHTML.includes('data-hit='),id);report.views.push(id)}
