@@ -695,6 +695,76 @@ for(const [i,k]of [1,0,2,1,2,0,1,2,0,1].entries()){
 }
 check('B58 quiz total',content().includes('10 / 10 · ถูก 10 ข้อ'));flow58('reset');flow58('exit');
 check('B58 independent',progress()===original&&writes()===0);
+// ABO, RhD and IgG. Check typed outcomes against a fixed table.
+mode('exam');
+const flow59=k=>push('learnContent','data-ph59',k);
+flow59('launch');check('B59 start',content().includes('id="rc59"')&&content().includes('data-scene59="0"'));
+for(let i=0;i<6;i++){
+ flow59('scene'+i);
+ for(let j=0;j<2;j++){
+  flow59('phase'+j);
+  check('B59 state '+[i,j],content().includes('data-scene59="'+i+'" data-phase59="'+j+'"')&&content().includes(test('B59.scenes['+i+'].'+(j?'effect':'main')))&&(content().match(/data-place59=/g)||[]).length===3);
+ }
+ flow59('try');check('B59 scene to experiment '+i,content().includes('data-model59="'+[0,0,0,1,2,3][i]+'"'));flow59('tab0');
+}
+flow59('tab5');
+const result59=(model,want)=>{
+ const values=content().match(/data-values59="([^"]+)"/)[1].split('|').map(Number);
+ check('B59 model '+model+' '+want.slice(0,2),content().includes('data-model59="'+model+'"')&&values.length===want.length&&want.every((v,i)=>Math.abs(v-values[i])<.000501));
+};
+flow59('model0');
+for(let i=0;i<8;i++){
+ flow59('a'+Math.floor(i/4));flow59('b'+(Math.floor(i/2)%2));flow59('d'+i%2);
+ result59(0,[i,0,[0,0,2,2,1,1,3,3][i],i%2]);
+}
+flow59('base');result59(0,[5,0,1,1]);
+const abo59=[[0,0,0,0],[1,0,1,0],[2,2,0,0],[3,2,1,0]];
+for(const m of [1,2]){
+ flow59('model'+m);
+ const n=m===1?8:4;
+ for(let i=0;i<n;i++){
+  flow59((m===1?'donor':'pg')+i);
+  for(let j=0;j<n;j++){
+   flow59((m===1?'recipient':'pr')+j);
+   result59(m,[i,j,m===1?abo59[i>>1][j>>1]:abo59[j][i],Number(m===1&&i%2===1&&j%2===0)]);
+  }
+ }
+ flow59('base');result59(m,m===1?[0,3,0,0]:[0,1,1,0]);
+}
+flow59('model1');result59(1,[0,3,0,0]);
+flow59('model3');
+for(let i=0;i<2;i++){flow59('immune'+i);for(let j=0;j<2;j++){flow59('fetus'+j);result59(3,[i,j,i*j])}}
+flow59('base');result59(3,[1,1,1]);
+for(const [i,k]of [2,4,5,9].entries()){
+ flow59('model'+i);flow59('calcquiz');check('B59 exercise '+i,content().includes('data-ph59="q'+k+'" class="" aria-current="step"'));flow59('tab5');
+}
+flow59('tab1');
+for(const k of ['c5_092','c5_093','c5_094','c5_095']){
+ flow59('edge-'+k);flow59('go-'+k);
+ check('B59 atlas '+k,test('state.view')==='abo5'&&test('state.edge')===k&&get('edges').innerHTML.includes('data-edge="'+k+'"'));
+ push('detail','data-ab59',k);check('B59 return '+k,content().includes('data-topic59="'+k+'"'));
+}
+flow59('tab2');
+for(const [i,k] of [1,0,2,1,0,2].entries()){
+ flow59('case'+i);
+ for(let j=0;j<3;j++){
+  flow59('guess'+j);check('B59 case '+[i,j],content().includes('<strong>'+(j===k?'ถูกต้อง':'เฉลย')+' ·'));
+  assert(!flow59('guess'+j));if(j!==2)flow59('retrycase');
+ }
+}
+flow59('tab3');
+for(const [i,n]of [5,5,5].entries()){
+ flow59('path'+i);flow59('pick5');check('wrong path '+i,content().includes('ยังไม่ใช่จุดที่ 1')&&content().includes('data-count59="0"'));
+ for(let j=0;j<n;j++){flow59('pick'+j);check('path '+[i,j],content().includes('data-count59="'+(j+1)+'"'));assert(!flow59('pick'+j))}
+ assert(content().includes('เรียงถูกครบทุกจุด'));flow59('redo');
+}
+flow59('tab4');
+for(const [i,k]of [1,0,2,1,2,0,1,2,0,1].entries()){
+ flow59('q'+i);flow59('ans'+(k+1)%3);assert(content().includes('เฉลย '));assert(!flow59('ans'+k));flow59('retry');flow59('ans'+k);
+ check('B59 question '+i,content().includes('<strong>ถูกต้อง</strong>'));flow59('review');assert(content().includes('data-topic59="'));flow59('tab4');assert(content().includes('id="why59"'));
+}
+check('B59 quiz total',content().includes('10 / 10 · ถูก 10 ข้อ'));flow59('reset');flow59('exit');
+check('B59 independent',progress()===original&&writes()===0);
 for(const v of ['recall','connection','simulation','exam','dashboard','explore']){mode(v);check('mode '+v,c.Learning10.mode()===v)}
 const viewids=test('Object.keys(VIEWS)');get('search').value='__none__';
 for(const id of viewids){test('changeView("'+id+'")');assert(get('drawing').innerHTML.includes('data-hit='),id);report.views.push(id)}
