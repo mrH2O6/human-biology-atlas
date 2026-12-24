@@ -1,0 +1,82 @@
+{
+ "I": {
+  "title": "สสวท. · ม.4/2",
+  "url": "https://www.ipst.ac.th/wp-content/uploads/2022/05/SciCurriculum_2560.pdf#page=35",
+  "locator": "หน้า 28 การทำงานของไตกับดุลยภาพของน้ำและสารในเลือด"
+ },
+ "J": {
+  "title": "สสวท. · ม.5/20",
+  "url": "https://www.ipst.ac.th/wp-content/uploads/2022/05/SciCurriculum_2560.pdf#page=164",
+  "locator": "หน้า 157 การดูดกลับและการขับสารออกทางหน่วยไต"
+ },
+ "H": {
+  "title": "สสวท. · ม.6/16",
+  "url": "https://www.ipst.ac.th/wp-content/uploads/2022/05/SciCurriculum_2560.pdf#page=170",
+  "locator": "หน้า 163–164 แหล่งสร้างและการควบคุมฮอร์โมน รวมถึงมิเนราโลคอร์ติคอยด์"
+ },
+ "C": {
+  "title": "สสวท. · ม.5/10",
+  "url": "https://www.ipst.ac.th/wp-content/uploads/2022/05/SciCurriculum_2560.pdf#page=162",
+  "locator": "หน้า 155 การทำงานของหัวใจห้องบนและหลอดเลือด"
+ },
+ "T": {
+  "title": "myTCAS · A-Level Biology",
+  "url": "https://www.mytcas.com/blueprint/a-level-66-bio/",
+  "locator": "ส่วนที่ 3 หัวข้อ 2, 4 และ 8 ระบบหมุนเวียนเลือด ขับถ่าย และต่อมไร้ท่อ"
+ },
+ "R": {
+  "title": "NCBI · Physiology, Renin Angiotensin System",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK470410/",
+  "locator": "Mechanism. Renal perfusion, JG cells, hepatic substrate, ACE on vascular endothelium, angiotensin II and adrenal cortex."
+ },
+ "K": {
+  "title": "OpenStax · Endocrine regulation of kidney function",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-8-endocrine-regulation-of-kidney-function",
+  "locator": "§25.8 Renin–angiotensin–aldosterone, ADH and natriuretic hormones. Sodium, potassium and water transport."
+ },
+ "A": {
+  "title": "OpenStax · Heart as an endocrine organ",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-10-organs-with-secondary-endocrine-functions",
+  "locator": "§17.10 Heart. Atrial stretch, secretion of ANP and sodium excretion."
+ },
+ "N": {
+  "title": "CV Physiology · Natriuretic peptides",
+  "url": "https://cvphysiology.com/blood-pressure/bp017",
+  "locator": "Formation and release, atrial distension, renal effects and RAAS inhibition."
+ },
+ "D": {
+  "title": "OpenStax · Adrenal glands",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands",
+  "locator": "§17.6 Adrenal cortex and mineralocorticoids. Control of aldosterone release."
+ },
+ "W": {
+  "title": "OpenStax · Water balance",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-2-water-balance",
+  "locator": "§26.2 Plasma osmolality, hypothalamus and ADH release."
+ },
+ "F": {
+  "title": "NCBI · Physiology, Vasopressin",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK526069/",
+  "locator": "Synthesis in the hypothalamus, posterior pituitary release, V2 receptor and AQP2 in principal cells."
+ },
+ "U": {
+  "title": "OpenStax · Tubular reabsorption",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+  "locator": "§25.6 Distal convoluted tubule and collecting ducts. Sodium and water transport."
+ },
+ "BOOK": {
+  "title": "เอกสารประกอบโครงการ · บทที่ 9",
+  "url": "",
+  "locator": "หน้าเล่ม 104–105 หน้าไฟล์ 118–119 ภาพที่ 8–9 การดูดกลับในหน่วยไตและการควบคุมดุลน้ำผ่าน ADH ใช้เปรียบเทียบกับบทเดิม ไม่ใช้ยืนยันรายละเอียด RAAS หรือ ANP"
+ },
+ "P": {
+  "title": "OpenStax · Pressure and resistance",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-2-blood-flow-blood-pressure-and-resistance",
+  "locator": "§20.2 Relationship between pressure gradient, flow and resistance. Mean arterial pressure."
+ },
+ "V": {
+  "title": "OpenStax · Heart anatomy",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+  "locator": "§19.1 Chambers, right atrium, venae cavae, coronary sinus and tricuspid valve."
+ }
+}

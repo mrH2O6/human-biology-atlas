@@ -166,3 +166,13 @@ Tested commit 4e9de0bce1f8467a1b35b8d573d801af785c3b83 passed [Actions 515245448
 2. G25 c5_098 adds one targeted evidence row. Eleven supporting connections fall outside the original queue. B46–60 cover 89 distinct rows of 366. All 366 await final academic sign-off.
 3. Next review G27 c5_122 and c5_124, relating reduced renal perfusion to RAAS and atrial stretch to ANP. Check overlap with existing renal and blood pressure lessons.
 4. Continue scientific, anatomical and real-device verification before any release decision.
+
+
+## Batch 61 • 24 December 2026 • Development only • HOLD
+
+Tested commit e89855eb922ba3e53b387cb5350a183f650368ed passed [Actions 51582553440](https://github.com/mrH2O6/human-biology-atlas/actions/runs/51582553440). Checked artifact digest, ZIP integrity, 313 source files and all five web files. See docs/RC32_BATCH61_REPORT.md and docs/RC32_BATCH61_CI.json. Reporting follows in a separate commit.
+
+1. Connect M4/2, M5/10, M5/20 and M6/16. Keep the detailed enzyme cascade and ANP physiology in supporting material.
+2. G27 c5_122 and c5_124 add two distinct targeted evidence records. B46–61 now cover 91 of 366 rows. All 366 await final scientific acceptance.
+3. Next review G28 c5_128 and c5_129. Distinguish reduced coronary flow, acute obstruction and downstream myocardial injury. Link to hemostasis and circulation.
+4. Continue academic and anatomical review, then verify touch and desktop workflows on the target devices before release.

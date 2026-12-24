@@ -364,3 +364,12 @@ Tested commit 4e9de0bce1f8467a1b35b8d573d801af785c3b83 passed [Actions 515245448
 Open Exam → เกล็ดเลือดและการแข็งตัว or follow a shortcut from 12 concepts and 12 clot5 relationships. Compare adhesion, aggregation, local ADP feedback, thrombin, fibrin and fibrinolysis. The lesson includes six before/after scenes, four qualitative exercises, six predictions, three ordering tasks and ten practice questions. Main exam, dataset, saved draft format and simulation results remain unchanged.
 
 Chromium on Linux passed 784 module checks, 2,062 regression cases, 53 learning checks and 11 migration and offline checks. Tested 30 configurations at three sizes, including two emulated touch viewports. Tested all four exercises offline. Checked 6,159 node fields and 1,858 relationship fields against tracked registers. Scientific acceptance and actual iPadOS Safari and Windows Chrome and Edge remain pending. Development branch only.
+
+
+## Batch 61 • 24 December 2026 • Development only • HOLD
+
+Tested commit e89855eb922ba3e53b387cb5350a183f650368ed passed [Actions 51582553440](https://github.com/mrH2O6/human-biology-atlas/actions/runs/51582553440). Checked artifact digest, ZIP integrity, 313 source files and all five web files. See docs/RC32_BATCH61_REPORT.md and docs/RC32_BATCH61_CI.json. Reporting follows in a separate commit.
+
+Open Exam → ไต หัวใจ และความดัน. Six interactive diagram pairs, four models with 32 configurations, six prediction cases, three ordering exercises and ten independent practice questions. The updated raasview contains 16 topics and 18 interactive links. The 180-item exam, dataset, saved draft format and baseline simulation outputs are unchanged.
+
+Chromium on Linux passed 805 module checks, 2,062 regression cases, 53 learning checks and 11 migration and offline checks. Validated three viewports including two emulated touch sizes, direct offline opening and cache migration. Actual iPadOS Safari and Windows Chrome and Edge, full science and anatomical review remain pending.

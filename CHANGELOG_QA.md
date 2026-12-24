@@ -249,3 +249,13 @@ Tested commit 4e9de0bce1f8467a1b35b8d573d801af785c3b83 passed [Actions 515245448
 - RC32-074 moved the thrombin feedback loop c5_106 from 2 to 15 SVG units inside the right edge. Verified both feedback arrowheads, dash patterns and activation.
 - RC32-075 added hemostasis diagrams, four exercises and independent practice. Compared 160 rendered states including all six orders of the three switches in each binary model.
 - RC32-076 corrected navigation order in local QA to follow displayed mechanism groups. Retained checks for all twelve connections.
+
+
+## Batch 61 • 24 December 2026 • Development only • HOLD
+
+Tested commit e89855eb922ba3e53b387cb5350a183f650368ed passed [Actions 51582553440](https://github.com/mrH2O6/human-biology-atlas/actions/runs/51582553440). Checked artifact digest, ZIP integrity, 313 source files and all five web files. See docs/RC32_BATCH61_REPORT.md and docs/RC32_BATCH61_CI.json. Reporting follows in a separate commit.
+
+- RC32-077 connected renal perfusion to RAAS and atrial stretch to ANP. Restored visibility at both endpoints when jumping from the lesson.
+- RC32-078 traced 18 directed paths with 3,298 samples. Added the parallel pressure response, negative feedback and ANP inhibition.
+- RC32-079 checked 192 rendered outcomes including all six orders of the three controls in each model. Preserved exam draft and Q028 and Q038.
+- RC32-080 fixed a false positive in local QA by checking distinct dash patterns for existing CAUSAL edge r4_051 and feedback r4_054. Checked inhibition marker on r4_056.

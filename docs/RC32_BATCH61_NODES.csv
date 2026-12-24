@@ -1,0 +1,17 @@
+﻿id,th,en,entry,checked_claim,claim_sources,level,scope,final_status
+lowperf,เลือดไปเลี้ยงไตลดลง,Reduced renal perfusion,scene0,แรงดันที่ไปเลี้ยงไตลดกระตุ้นเรนินได้โดยไม่ต้องรอให้พลาสมาเข้มข้นขึ้น แยกจากสัญญาณออสโมลาลิตี,R W,SUPPORT,Selected claim and terminology,PENDING
+raas,ระบบเรนินแองจิโอเทนซิน,RAAS,scene0,เรนินเริ่มการตัด AGT ต่อด้วย ACE ในระบบหลักที่แสดง ผลของ Ang II เกี่ยวข้องกับทั้งแรงต้านหลอดเลือดและการคงโซเดียม,R K,SUPPORT,Selected claim and terminology,PENDING
+bp5,ความดันเลือด,Blood pressure,c5_123,ความดันเป็นแรงต่อพื้นที่ แยกจากอัตราเร็ว การหดของหลอดเลือดแดงเล็กเพิ่มความต้านทาน เมื่ออัตราการไหลคงที่ต้องเพิ่มผลต่างความดัน,P R,CORE + SUPPORT,Selected claim and terminology,PENDING
+ra5,หัวใจห้องบนขวา,Right atrium (RA),c5_124,ห้องบนขวารับเลือดจากหลอดเลือดดำใหญ่และ coronary sinus ตัวอย่างในภาพแสดงการหลั่ง ANP จากเนื้อเยื่อห้องบนเมื่อถูกยืด,V A N,CORE + SUPPORT,Selected claim and terminology,PENDING
+anp,เอเทรียลแนทริยูเรติกเปปไทด์,ANP,scene4,เซลล์กล้ามเนื้อหัวใจห้องบนหลั่ง atrial natriuretic peptide มากขึ้นเมื่อตึงยืด ส่งเสริมการขับโซเดียมและต้านการคงน้ำ,A N K,SUPPORT,Selected claim and terminology,PENDING
+jg,เซลล์จั๊กซ์ตาโกลเมอรูลาร์,Juxtaglomerular cell,r4_042,เซลล์แกรนูลาร์ที่ผนังหลอดเลือดขาเข้าหลั่งเรนินเมื่อแรงดันลด สัญญาณจาก macula densa และ sympathetic β₁ มีส่วนด้วย,R,SUPPORT,Selected claim and terminology,PENDING
+renin,เรนิน,Renin,r4_044,เรนินเป็นเอนไซม์ที่หลั่งจากไตและตัด AGT ให้ Ang I แยกจากแอลโดสเตอโรนซึ่งเป็นสเตียรอยด์,R D,SUPPORT,Selected claim and terminology,PENDING
+liver,ตับ,Liver (target),r4_045,ตับเป็นแหล่งหลักของ AGT ในระบบไหลเวียน ทบทวนเฉพาะบทบาทนี้ ไม่รวมทุกหน้าที่ที่เกี่ยวกับเมแทบอลิซึม,R K,SUPPORT,Selected claim and terminology,PENDING
+agt,แองจิโอเทนซิโนเจน,Angiotensinogen,scene1,Angiotensinogen คือสารตั้งต้นจากตับที่เรนินตัด ผลิตภัณฑ์ขั้นนี้คือ Ang I,R K,SUPPORT,Selected claim and terminology,PENDING
+ang1,แองจิโอเทนซิน I,Angiotensin I,r4_046,Ang I เป็นสารที่ถูก ACE ตัดเพื่อให้ได้ Ang II ในเส้นทางที่สอน,R K,SUPPORT,Selected claim and terminology,PENDING
+ang2,แองจิโอเทนซินสอง,Angiotensin II,scene2,Ang II ออกฤทธิ์ที่กล้ามเนื้อเรียบของหลอดเลือดแดงเล็ก และกระตุ้นต่อมหมวกไตส่วนนอกให้หลั่งแอลโดสเตอโรน,R D,SUPPORT,Selected claim and terminology,PENDING
+ace,เอนไซม์เอซีอี,Angiotensin-converting enzyme,r4_049,ACE เร่งการสร้าง Ang II จาก Ang I พบที่เยื่อบุหลอดเลือดรวมถึงที่ปอด ตำแหน่งดังกล่าวไม่จำกัดเพียงอวัยวะเดียว,R,SUPPORT,Selected claim and terminology,PENDING
+aldo,แอลโดสเตอโรน,Aldosterone,scene3,แอลโดสเตอโรนจากต่อมหมวกไตส่วนนอกช่วยเพิ่มการดูด Na⁺ กลับและหลั่ง K⁺ เข้าท่อไตส่วนปลาย Ang II และ K⁺ สูงเป็นสิ่งกระตุ้น,D K R,CORE + SUPPORT,Selected claim and terminology,PENDING
+naret,การคงโซเดียม,Sodium retention,r4_051,เก็บโซเดียมเพิ่มโดยเพิ่มการดูดกลับ การเคลื่อนของน้ำต้องพิจารณาการยอมให้น้ำผ่านและความต่างออสโมติกด้วย,K W,CORE + SUPPORT,Selected claim and terminology,PENDING
+volrestore,ปริมาตรเลือดฟื้นตัว,Volume/pressure restoration,scene5,การคง Na⁺ และน้ำช่วยพยุงปริมาตร แยกจากการเพิ่มความต้านทาน เมื่อแรงดันที่ไตฟื้น สิ่งกระตุ้นเรนินจากแรงดันต่ำจะลดลง,K R,CORE + SUPPORT,Selected claim and terminology,PENDING
+natriuresis,การขับโซเดียม,Natriuresis,r4_055,Natriuresis หมายถึงการขับ Na⁺ เพิ่มผ่านปัสสาวะ ยกตัวอย่างผลของ ANP แยกจากความเข้มข้นโซเดียมในเลือด,N A K,SUPPORT,Selected claim and terminology,PENDING

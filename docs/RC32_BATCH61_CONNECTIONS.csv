@@ -1,0 +1,19 @@
+﻿id,source,target,kind,direction,tier_of_note,claim,source_ids,view,interaction,queue,final_academic
+c5_122,lowperf,raas,START61,STIMULUS,SUPPORT,เมื่อความดันเลือดที่ไปเลี้ยงไตลดลง เซลล์ข้างโกลเมอรูลัสหลั่งเรนินเพิ่ม นี่เป็นทางหนึ่งที่กระตุ้นระบบ renin–angiotensin–aldosterone (RAAS) แม้พลาสมาไม่ได้เข้มข้นขึ้น,R K,raasview,SVG_PASS_B61,NEW_SCOPE,PENDING
+c5_123,raas,bp5,UP61,PROMOTION,SUPPORT,Ang II ช่วยเพิ่มความต้านทานของหลอดเลือดโดยตรง และกระตุ้นการหลั่งแอลโดสเตอโรน การคง Na⁺ และน้ำช่วยพยุงปริมาตรเลือดเมื่อมีน้ำเพียงพอ,R K,raasview,SVG_PASS_B61,CROSS_REFERENCE,PENDING
+c5_124,ra5,anp,START61,STIMULUS,SUPPORT,เมื่อผนังหัวใจห้องบนยืดมากขึ้น เซลล์กล้ามเนื้อหัวใจห้องบนหลั่ง atrial natriuretic peptide (ANP) เพิ่ม ใช้ห้องบนขวาเป็นตัวอย่าง แหล่งหลั่งไม่ได้จำกัดที่ด้านขวา,A N C,raasview,SVG_PASS_B61,NEW_SCOPE,PENDING
+c5_125,anp,bp5,DOWN61,REDUCTION,SUPPORT,ANP ส่งเสริมการขับ Na⁺ และน้ำ ช่วยลดปริมาตรเลือดและมีแนวโน้มลดความดัน ผลสุทธิขึ้นกับกลไกอื่นด้วย,A N,raasview,SVG_PASS_B61,CROSS_REFERENCE,PENDING
+r4_042,lowperf,jg,START61,STIMULUS,SUPPORT,แรงดันในหลอดเลือดเล็กขาเข้า (afferent arteriole) ลดลง ผนังยืดน้อยลง จึงกระตุ้นเซลล์ juxtaglomerular (JG) ให้หลั่งเรนิน,R,raasview,SVG_PASS_B61,CROSS_REFERENCE,PENDING
+r4_044,jg,renin,SOURCE61,SECRETION,SUPPORT,เซลล์ JG ที่ผนังหลอดเลือดเล็กขาเข้าหลั่งเรนิน (renin) เข้าสู่เลือด เรนินทำหน้าที่เป็นเอนไซม์,R K,raasview,SVG_PASS_B61,CROSS_REFERENCE,PENDING
+r4_045,liver,agt,SOURCE61,SECRETION,SUPPORT,ตับผลิตแองจิโอเทนซิโนเจน (angiotensinogen หรือ AGT) ปล่อยสู่เลือดก่อนที่เรนินจะมาตัด,R K,raasview,SVG_PASS_B61,CROSS_REFERENCE,PENDING
+r4_046,renin,ang1,ENZYME61,CATALYSIS,SUPPORT,เรนินตัด AGT ให้ได้ angiotensin I หรือ Ang I ลูกศรนี้ชี้ไปยังผลิตภัณฑ์ของปฏิกิริยา ตัวเรนินเองยังเป็นเอนไซม์,R K,raasview,SVG_PASS_B61,CROSS_REFERENCE,PENDING
+r4_047,agt,ang1,SUB61,SUBSTRATE,SUPPORT,Ang I เป็นเปปไทด์ที่ถูกตัดออกมาจาก AGT โดยเรนิน ให้แยกสารตั้งต้นจากตัวเร่ง,R K,raasview,SVG_PASS_B61,CROSS_REFERENCE,PENDING
+r4_048,ang1,ang2,SUB61,SUBSTRATE,SUPPORT,ในเส้นทางหลักที่แสดง angiotensin-converting enzyme (ACE) ตัด Ang I ให้เป็น Ang II ซึ่งออกฤทธิ์หดหลอดเลือดเด่นชัด,R K,raasview,SVG_PASS_B61,CROSS_REFERENCE,PENDING
+r4_049,ace,ang2,ENZYME61,CATALYSIS,SUPPORT,ACE เป็นเอนไซม์บนเยื่อบุหลอดเลือด พบมากในหลอดเลือดปอดและยังพบที่อื่น ผลิตภัณฑ์เกิดจาก Ang I,R,raasview,SVG_PASS_B61,CROSS_REFERENCE,PENDING
+r4_050,ang2,aldo,START61,STIMULUS,SUPPORT,Ang II กระตุ้นต่อมหมวกไตส่วนนอกให้หลั่งแอลโดสเตอโรน (aldosterone) ระดับ K⁺ ในเลือดที่สูงขึ้นกระตุ้นการหลั่งได้อีกทาง,R D,raasview,SVG_PASS_B61,CROSS_REFERENCE,PENDING
+r4_051,aldo,naret,CAUSAL,CAUSAL,CORE,แอลโดสเตอโรนเพิ่มการดูด Na⁺ กลับจากของเหลวในท่อเข้าสู่ร่างกาย และส่งเสริมการหลั่ง K⁺ เข้าในท่อที่หน่วยไตส่วนปลาย,J H K D,raasview,SVG_PASS_B61,CROSS_REFERENCE,PENDING
+r4_052,naret,volrestore,UP61,PROMOTION,CORE,เมื่อมีน้ำเพียงพอและท่อไตยอมให้น้ำผ่านได้ การคง Na⁺ ส่งเสริมการคงน้ำและช่วยฟื้นปริมาตรของเหลวนอกเซลล์ ไม่ควรสรุปว่าความเข้มข้น Na⁺ ในเลือดเพิ่มเสมอ,K D,raasview,SVG_PASS_B61,CROSS_REFERENCE,PENDING
+r4_053,ang2,volrestore,UP61,PROMOTION,SUPPORT,Ang II ทำให้กล้ามเนื้อเรียบของหลอดเลือดแดงเล็กหดตัว ความต้านทานจึงเพิ่ม ลูกศรนี้พยุงความดันได้ก่อนผลด้านปริมาตร ไม่ได้สร้างเลือดเพิ่มทันที,R K,raasview,SVG_PASS_B61,CROSS_REFERENCE,PENDING
+r4_054,volrestore,jg,NEG61,NEGATIVE_FEEDBACK,CORE,เมื่อความดันที่ไปเลี้ยงไตฟื้น สิ่งกระตุ้นการหลั่งเรนินจากแรงดันต่ำจะลดลง เป็นการป้อนกลับเชิงลบ (negative feedback) โดยสมมติให้สัญญาณอื่นคงที่,R K,raasview,SVG_PASS_B61,CROSS_REFERENCE,PENDING
+r4_055,anp,natriuresis,UP61,PROMOTION,SUPPORT,ANP ทำให้ไตลดการดูด Na⁺ กลับและขับ Na⁺ ออกทางปัสสาวะเพิ่ม (natriuresis) น้ำจึงมีแนวโน้มถูกขับเพิ่มด้วย,A N K,raasview,SVG_PASS_B61,CROSS_REFERENCE,PENDING
+r4_056,anp,aldo,BRAKE61,INHIBITION,SUPPORT,ANP ลดการหลั่งแอลโดสเตอโรนได้ แถบปลายเส้นแสดงการยับยั้ง จึงลดแรงส่งเสริมการคง Na⁺ จากกลไกนี้,N K,raasview,SVG_PASS_B61,CROSS_REFERENCE,PENDING
