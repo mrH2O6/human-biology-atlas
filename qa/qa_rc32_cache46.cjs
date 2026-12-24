@@ -3,7 +3,7 @@ const fs=require('node:fs'), vm=require('node:vm'), assert=require('node:assert/
 const root=process.argv[2]||path.join(__dirname,'..');
 const html=fs.readFileSync(path.join(root,'index.html'),'utf8'),sw=fs.readFileSync(path.join(root,'sw.js'),'utf8');
 const script=Array.from(html.matchAll(/<script>([\s\S]*?)<\/script>/g),m=>m[1]).find(x=>x.includes("getElementById('offlineStatus')"));
-const old='human-biology-atlas-v1.0-rc3.1',prev='human-biology-atlas-v1.0-rc3.2-semantic33',current='human-biology-atlas-v1.0-rc3.2-semantic34';
+const old='human-biology-atlas-v1.0-rc3.1',prev='human-biology-atlas-v1.0-rc3.2-semantic34',current='human-biology-atlas-v1.0-rc3.2-semantic35';
 const runs=[];
 function ok(k,x){assert(x,k);runs.push(k)}
 async function probe(keys,protocol='https:',worker=true){
@@ -12,7 +12,7 @@ async function probe(keys,protocol='https:',worker=true){
  await new Promise(resolve=>setImmediate(resolve));return el.textContent;
 }
 async function main(){
- for(const [keys,name,expected]of [[[old],'RC3.1','UPDATE / REOPEN'],[[prev],'older B59','UPDATE / REOPEN'],[[],'empty cache','UPDATE / REOPEN'],[[current],'B60 only','OFFLINE READY'],[null,'cache failure','CACHE ERROR']])ok(name,(await probe(keys)).endsWith(expected));
+ for(const [keys,name,expected]of [[[old],'RC3.1','UPDATE / REOPEN'],[[prev],'older B60','UPDATE / REOPEN'],[[],'empty cache','UPDATE / REOPEN'],[[current],'B61 only','OFFLINE READY'],[null,'cache failure','CACHE ERROR']])ok(name,(await probe(keys)).endsWith(expected));
  ok('file indicator',(await probe([],'file:')).endsWith('LOCAL'));
  ok('no service worker',(await probe([],'https:',false)).endsWith('ONLINE ONLY'));
  const u='https://atlas.invalid/test/',handlers={},db=new Map([[old,{}],[prev,{}],['other-app',{}]]);

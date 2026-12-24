@@ -830,6 +830,64 @@ for(const [i,k]of [1,0,2,1,2,0,1,2,0,1].entries()){
 }
 check('B60 quiz total',content().includes('10 / 10 · ถูก 10 ข้อ'));flow60('reset');flow60('exit');
 check('B60 independent',progress()===original&&writes()===0);
+// RAAS and ANP. Independent expectations for local causal effects.
+mode('exam');
+const flow61=k=>push('learnContent','data-ph61',k);
+flow61('launch');check('B61 start',content().includes('id="rc61"')&&content().includes('data-scene61="0"'));
+for(let i=0;i<6;i++){
+ flow61('scene'+i);
+ for(let j=0;j<2;j++){
+  flow61('phase'+j);
+  check('B61 state '+[i,j],content().includes('data-scene61="'+i+'" data-phase61="'+j+'"')&&content().includes(test('B61.scenes['+i+'].'+(j?'effect':'main')))&&(content().match(/data-place61=/g)||[]).length===3);
+ }
+ flow61('try');check('B61 scene to experiment '+i,content().includes('data-model61="'+[0,1,2,2,3,0][i]+'"'));flow61('tab0');
+}
+flow61('tab5');
+const result61=(model,want)=>{
+ const values=content().match(/data-values61="([^"]+)"/)[1].split('|').map(Number);
+ check('B61 model '+model+' '+want.slice(0,2),content().includes('data-model61="'+model+'"')&&values.length===want.length&&want.every((v,i)=>Math.abs(v-values[i])<.000501));
+};
+for(let m=0;m<=3;m++){
+ flow61('model'+m);
+ let controls=[['low','stretch','osm'],['agt','ren','ace'],['ang','cortex','tubule'],['fill','gland','renal']][m];
+ for(let n=0;n<8;n++){
+  const bits=n.toString(2).padStart(3,'0');
+  controls.forEach((k,i)=>flow61(k+bits[i]));
+  const chain=[n,+(n>=6),+(n===7)];
+  result61(m,m===0?[n,+(n>=4),+([2,3,6,7].includes(n)),n%2]:m===2?[n,+(n>=4),...chain.slice(1)]:chain);
+ }
+ flow61('base');result61(m,[[4,1,0,0],[7,1,1],[7,1,1,1],[7,1,1]][m]);
+}
+for(const [i,k]of [1,3,4,8].entries()){
+ flow61('model'+i);flow61('calcquiz');check('B61 exercise '+i,content().includes('data-ph61="q'+k+'" class="" aria-current="step"'));flow61('tab5');
+}
+flow61('tab1');
+for(const k of ['c5_122', 'c5_123', 'c5_124', 'c5_125', 'r4_042', 'r4_044', 'r4_045', 'r4_046', 'r4_047', 'r4_048', 'r4_049', 'r4_050', 'r4_051', 'r4_052', 'r4_053', 'r4_054', 'r4_055', 'r4_056']){
+ flow61('edge-'+k);flow61('go-'+k);
+ check('B61 atlas '+k,test('state.view')==='raasview'&&test('state.edge')===k&&get('edges').innerHTML.includes('data-edge="'+k+'"'));
+ push('detail','data-ab61',k);check('B61 return '+k,content().includes('data-topic61="'+k+'"'));
+}
+flow61('tab2');
+for(const [i,k] of [1,0,2,1,0,2].entries()){
+ flow61('case'+i);
+ for(let j=0;j<3;j++){
+  flow61('guess'+j);check('B61 case '+[i,j],content().includes('<strong>'+(j===k?'ถูกต้อง':'เฉลย')+' ·'));
+  assert(!flow61('guess'+j));if(j!==2)flow61('retrycase');
+ }
+}
+flow61('tab3');
+for(const [i,n]of [5,5,5].entries()){
+ flow61('path'+i);flow61('pick5');check('wrong path '+i,content().includes('ยังไม่ใช่จุดที่ 1')&&content().includes('data-count61="0"'));
+ for(let j=0;j<n;j++){flow61('pick'+j);check('path '+[i,j],content().includes('data-count61="'+(j+1)+'"'));assert(!flow61('pick'+j))}
+ assert(content().includes('เรียงถูกครบทุกจุด'));flow61('redo');
+}
+flow61('tab4');
+for(const [i,k]of [1,0,2,1,2,0,1,2,0,1].entries()){
+ flow61('q'+i);flow61('ans'+(k+1)%3);assert(content().includes('เฉลย '));assert(!flow61('ans'+k));flow61('retry');flow61('ans'+k);
+ check('B61 question '+i,content().includes('<strong>ถูกต้อง</strong>'));flow61('review');assert(content().includes('data-topic61="'));flow61('tab4');assert(content().includes('id="why61"'));
+}
+check('B61 quiz total',content().includes('10 / 10 · ถูก 10 ข้อ'));flow61('reset');flow61('exit');
+check('B61 independent',progress()===original&&writes()===0);
 for(const v of ['recall','connection','simulation','exam','dashboard','explore']){mode(v);check('mode '+v,c.Learning10.mode()===v)}
 const viewids=test('Object.keys(VIEWS)');get('search').value='__none__';
 for(const id of viewids){test('changeView("'+id+'")');assert(get('drawing').innerHTML.includes('data-hit='),id);report.views.push(id)}
