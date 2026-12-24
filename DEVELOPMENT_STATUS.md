@@ -346,3 +346,12 @@ Tested commit 90962108cb71c1e21731d8cb81fbc2266e24a6c5 passed [Actions 513382394
 Open Exam → ฮีโมโกลบินและ O₂ or follow a shortcut from 21 concepts and 19 relationships. Follow O₂ and CO₂ across two exchange surfaces. Compare occupied heme sites, read a shifted saturation curve and vary Hb and CO in a delivery example. Six prediction cases, three ordering tasks and ten practice items use temporary state. Main dataset, question bank and saved exam format unchanged.
 
 Linux Chromium passed 684 module checks, 2,062 regression cases, 53 learning checks and 11 migration and offline checks. Tested 47 configurations and activated all ten exchange arrows at each of three viewports. Repeated the three exercises offline from a local file. Checked six existing answer keys attached to these nodes. Final academic acceptance and real iPadOS Safari and Windows Chrome and Edge tests are pending. No change to main or publication.
+
+
+## Batch 59 • 24 December 2026 • Development only • HOLD
+
+Tested commit 28091e69635dfc3e8ad760014d7b775a6dd9b03a passed [Actions 51516549034](https://github.com/mrH2O6/human-biology-atlas/actions/runs/51516549034). Checked artifact digest, ZIP integrity, 283 source files and all five web files. See docs/RC32_BATCH59_REPORT.md and docs/RC32_BATCH59_CI.json. The documentation follows in a separate commit.
+
+Open Exam → หมู่เลือด ABO และ Rh or follow a shortcut from 18 concepts and 9 relationships. Read three simulated reaction fields. Compare the same donor and recipient across red cell and plasma exercises. Check both conditions for maternal IgG anti-D to bind fetal red cells. Six scenes, six prediction cases, three ordering tasks and ten practice questions use temporary state.
+
+Linux Chromium passed 1030 module checks, 2,062 regression cases, 53 learning checks and 11 migration and offline checks. Tested 92 configurations and activated four ABO and RhD arrows at each of three viewports. Tested all four exercises from a file with the network disabled. No changes to the main dataset, bank, exam storage format or simulation baselines. Final academic review and physical iPadOS Safari, Windows Chrome and Edge tests are pending. No changes to main or publication.

@@ -1,0 +1,19 @@
+﻿id,th,en,entry,checked_claim,claim_sources,level,scope,final_status
+abo5,หมู่เลือด ABO,ABO blood groups,scene0,ชื่อหมู่ ABO พิจารณาจาก A และ B บนผิวเม็ดเลือดแดง กรณีตัวอย่างเป็นหมู่หลักสี่หมู่,I A B BOOK,CORE,Selected claim and terminology,PENDING
+typea5,หมู่เลือด A,Type A,c5_092,หมู่ A มี A บนเซลล์และโดยทั่วไปมี anti-B ในพลาสมา,A B C,CORE,Selected claim and terminology,PENDING
+typeb5,หมู่เลือด B,Type B,c5_093,หมู่ B มี B บนเซลล์และโดยทั่วไปมี anti-A ในพลาสมา,A B C,CORE,Selected claim and terminology,PENDING
+typeab5,หมู่เลือด AB,Type AB,c5_094,หมู่ AB มีทั้ง A และ B โดยทั่วไปพลาสมาไม่มี anti-A และ anti-B,A B,CORE,Selected claim and terminology,PENDING
+typeo5,หมู่เลือด O,Type O,scene1,หมู่ O ไม่มี A หรือ B บนเซลล์ แต่มีแอนติเจนอื่นได้ ในผู้ใหญ่โดยทั่วไปพบ anti-A และ anti-B ในพลาสมา,A B C,CORE,Selected claim and terminology,PENDING
+aggl5,การเกาะกลุ่มเม็ดเลือด,Agglutination,scene2,เม็ดเลือดแดงเกาะกลุ่มเมื่อแอนติบอดีเชื่อมเซลล์ที่มีแอนติเจนตรงกัน ผลบวกในช่องน้ำยาบอกแอนติเจนบนเซลล์ตามเงื่อนไขโจทย์,A F H,CORE,Selected claim and terminology,PENDING
+rh5,หมู่เลือด Rh,Rh (D) blood group,scene2,เครื่องหมายบวกหรือลบในโจทย์ RhD ขึ้นอยู่กับว่าตรวจพบ D หรือไม่ ไม่ได้ระบุว่าเคยสร้าง anti-D แล้ว,I A C R,CORE + SUPPORT,Selected claim and terminology,PENDING
+hdn5,ภาวะเม็ดเลือดแดงทารกถูกทำลาย,Hemolytic disease of fetus/newborn,c5_095,IgG anti-D ที่มารดาสร้างขึ้นอาจผ่านรกและทำให้เม็ดเลือดแดง D+ ของทารกถูกทำลาย ความต่างของ D ไม่ใช่เงื่อนไขเพียงข้อเดียว,R N G,SUPPORT,Selected claim and terminology,PENDING
+cross5,ทดสอบความเข้ากัน,Crossmatch,scene3,การตรวจความเข้ากันของเม็ดเลือดแดงเป็นส่วนหนึ่งของการตรวจจริง ยังต้องพิจารณาผลคัดกรองและแอนติบอดีอื่นด้วย,F X,SUPPORT,Selected claim and terminology,PENDING
+plasmacell8,พลาสมาเซลล์,Plasma cell,i8_094,พลาสมาเซลล์พัฒนาจากเซลล์บีที่ถูกกระตุ้นและหลั่งแอนติบอดี,G J,CORE,Selected claim and terminology,PENDING
+antibodyroot8,แอนติบอดี,Antibody / Immunoglobulin,i8_094,แอนติบอดีจับกับส่วนของแอนติเจนที่จำเพาะผ่านบริเวณแปรผันและสามารถเชื่อมอนุภาคหลายชิ้นได้,G A U,CORE,Selected claim and terminology,PENDING
+antigen8,แอนติเจน,Antigen,i8_095,แอนติเจนมีตำแหน่งที่ถูกจดจำ เรียกว่าเอพิโทป (epitope) ตัวอย่างในบทนี้คือ A และ B บนเม็ดเลือดแดง,G B A,CORE,Selected claim and terminology,PENDING
+agglut8,การจับกลุ่ม,Agglutination,i8_097,การเกาะกลุ่มเกิดจากการเชื่อมอนุภาค ส่วนการแข็งตัวของเลือดมีการสร้างใยไฟบริน,G A H,CORE,Selected claim and terminology,PENDING
+igg8,อิมมูโนโกลบูลินจี,IgG,i8_107,แอนติบอดีชนิด IgG สามารถผ่านรกได้ ความจำเพาะของ IgG กำหนดเป้าหมายที่จับ แอนติบอดี IgG บางชนิดช่วยเคลือบเป้าหมายให้เซลล์ฟาโกไซต์จับกินได้ง่ายขึ้น,G R U,CORE + SUPPORT,Selected claim and terminology,PENDING
+maternal8,แอนติบอดีจากมารดา,Maternal antibodies,i8_107,ทารกได้รับภูมิคุ้มกันรับมาจากการได้รับแอนติบอดีสำเร็จรูปผ่านรก ผลคุ้มกันนี้เป็นชั่วคราว ส่วน IgA ในน้ำนมมีส่วนในการป้องกันบริเวณเยื่อเมือก,J G,CORE,Selected claim and terminology,PENDING
+maternal9,ภูมิคุ้มกันจากมารดา,Maternal passive immunity,v9_115,IgG ของมารดาเข้าสู่เลือดทารกผ่านรกได้ การแลกเปลี่ยนที่รกไม่ใช่การที่เลือดสองฝ่ายไหลรวมกันเป็นปกติ,G R P,CORE + SUPPORT,Selected claim and terminology,PENDING
+rbc5,เม็ดเลือดแดง,Erythrocyte (RBC),scene3,ใช้แอนติเจนบนเม็ดเลือดแดงเป็นข้อมูลหลักในโจทย์ตรวจหมู่เลือดด้านเซลล์ เมื่อโจทย์ให้เม็ดเลือดแดงให้หาแอนติเจนที่มากับผู้ให้ เม็ดเลือดแดงมนุษย์ที่โตเต็มที่มีรูปร่างเว้าสองด้าน ไม่มีนิวเคลียสหรือไมโทคอนเดรีย อายุเฉลี่ยประมาณ 120 วัน,I F C E,CORE,Selected claim and terminology,PENDING
+plasma5,พลาสมา,Plasma,scene4,พลาสมาเป็นของเหลวที่มีแอนติบอดีได้ ถ้าโจทย์ให้พลาสมา ให้เทียบแอนติบอดี ABO ของผู้ให้กับแอนติเจนที่เซลล์ผู้รับ ซีรัมคือของเหลวที่เหลือหลังเลือดแข็งตัว,I C B S,CORE + SUPPORT,Selected claim and terminology,PENDING

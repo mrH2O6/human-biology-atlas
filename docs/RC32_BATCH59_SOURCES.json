@@ -1,0 +1,87 @@
+{
+ "I": {
+  "title": "สสวท. · ม.5/12–13",
+  "url": "https://www.ipst.ac.th/wp-content/uploads/2022/05/SciCurriculum_2560.pdf#page=162",
+  "locator": "หน้าเล่ม 155 หน้าไฟล์ 162 องค์ประกอบของเลือด หมู่ ABO และ Rh หลักการให้และรับเม็ดเลือดแดง"
+ },
+ "J": {
+  "title": "สสวท. · ม.5/15–16",
+  "url": "https://www.ipst.ac.th/wp-content/uploads/2022/05/SciCurriculum_2560.pdf#page=163",
+  "locator": "หน้าเล่ม 156 หน้าไฟล์ 163 ภูมิคุ้มกันจำเพาะและภูมิคุ้มกันรับมา"
+ },
+ "T": {
+  "title": "myTCAS · A-Level Biology",
+  "url": "https://www.mytcas.com/blueprint/a-level-66-bio/",
+  "locator": "ส่วนที่ 3 หัวข้อ 2 ระบบหมุนเวียนเลือด และ 3 ระบบน้ำเหลืองและภูมิคุ้มกัน"
+ },
+ "A": {
+  "title": "OpenStax · Blood typing",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-6-blood-typing",
+  "locator": "A&P 2e §18.6 ABO antigens, RhD, agglutination and interpretation of a typing card."
+ },
+ "B": {
+  "title": "NCBI · The ABO blood group",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK2267/",
+  "locator": "Blood Groups and Red Cell Antigens, chapter 5. Antigens, reciprocal antibodies, the H precursor and transfusion reactions."
+ },
+ "C": {
+  "title": "Lifeblood · Component compatibility",
+  "url": "https://www.lifeblood.com.au/health-professionals/products/component-compatibility",
+  "locator": "Red cells, RhD and plasma tables. Exercises use standard ABO combinations without exceptional low-titre or emergency policies."
+ },
+ "X": {
+  "title": "Lifeblood · Compatibility testing",
+  "url": "https://www.lifeblood.com.au/health-professionals/clinical-practice/transfusion-process/pretransfusion-specimen-collection-compatibility-testing",
+  "locator": "Group and screen, antibody identification and crossmatching of red cells."
+ },
+ "N": {
+  "title": "NHS · HDFN",
+  "url": "https://www.nhs.uk/conditions/rhesus-disease-hdfn/",
+  "locator": "Maternal antibodies, fetal D status and prevention before sensitisation."
+ },
+ "R": {
+  "title": "NCBI · RhD sensitisation",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK488001/",
+  "locator": "Background, rhesus D sensitisation and haemolytic disease of the fetus and newborn. Consequences of maternal antibodies and placental transfer."
+ },
+ "G": {
+  "title": "OpenStax · Antibodies",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies",
+  "locator": "A&P 2e §21.4 Plasma cells, specificity, IgG transfer and passive immunity. Classes of antibodies (IgG vs secretory IgA) and naturally acquired passive immunity."
+ },
+ "F": {
+  "title": "Canadian Blood Services · Pre-transfusion testing",
+  "url": "https://professionaleducation.blood.ca/en/transfusion/clinical-guide/pre-transfusion-testing",
+  "locator": "ABO forward and reverse grouping, RhD typing, antibody screening and compatibility tests."
+ },
+ "BOOK": {
+  "title": "เอกสารประกอบโครงการ · ตารางหมู่เลือด",
+  "url": "",
+  "locator": "หน้าเล่ม 130 หน้าไฟล์ 144 ตารางที่ 1 และคำอธิบาย Rh ใช้ตรวจคำศัพท์และหัวข้อ ข้อสรุปจำกัดเฉพาะระบบที่พิจารณา"
+ },
+ "H": {
+  "title": "OpenStax · Hemostasis",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-5-hemostasis",
+  "locator": "A&P 2e §18.5 Platelet plug and coagulation with a fibrin mesh. Compare with i8_097."
+ },
+ "P": {
+  "title": "OpenStax · Embryonic development",
+  "url": "https://openstax.org/books/anatomy-and-physiology/pages/28-2-embryonic-development",
+  "locator": "A&P §28.2 Placenta and fetal circulation. Compare v9_115."
+ },
+ "E": {
+  "title": "OpenStax · Erythrocytes",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+  "locator": "A&P 2e §18.3 Structure, absence of mitochondria in mature erythrocytes and mean life span."
+ },
+ "S": {
+  "title": "NCBI · Physiology, Blood Plasma",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK531504/",
+  "locator": "Composition of plasma, proteins and serum after coagulation."
+ },
+ "U": {
+  "title": "NCBI · Immunoglobulin",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK513460/?report=printable",
+  "locator": "Antigen-binding regions, IgG subclasses, function and placental transfer."
+ }
+}

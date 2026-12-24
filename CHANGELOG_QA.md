@@ -229,3 +229,13 @@ Tested commit 90962108cb71c1e21731d8cb81fbc2266e24a6c5 passed [Actions 513382394
 - RC32-066 separated oxygen saturation, oxygen bound to Hb, total arterial oxygen content and systemic oxygen delivery. Added 16 binding examples and 16 Hb and flow comparisons with units.
 - RC32-067 added an interactive Hill curve with 15 PO₂ and P50 pairs. Checked the plotted point, the half-saturation identity and comparison at equal PO₂. The equation is labeled supplemental.
 - RC32-068 distinguished anemia from the mechanism of thalassemia. Reviewed 21 concepts, 19 relationships, six prior keys and the explanations attached to the new exercises. No diagnostic thresholds or treatment guidance.
+
+
+## Batch 59 • 24 December 2026 • Development only • HOLD
+
+Tested commit 28091e69635dfc3e8ad760014d7b775a6dd9b03a passed [Actions 51516549034](https://github.com/mrH2O6/human-biology-atlas/actions/runs/51516549034). Checked artifact digest, ZIP integrity, 283 source files and all five web files. See docs/RC32_BATCH59_REPORT.md and docs/RC32_BATCH59_CI.json. The documentation follows in a separate commit.
+
+- RC32-069 added the three-field blood typing exercise, revised abo5 labels and conditional agglutination arrows. Verified all eight model readings.
+- RC32-070 added reversible switches between red cells and plasma with retained D status. Verified all 64 red-cell and 16 plasma pairs plus round trips.
+- RC32-071 linked IgG transfer with RhD sensitisation. Verified the four maternal-antibody and fetal-antigen combinations. Scoped review of 18 concepts, 9 relationships and two prior answer keys.
+- RC32-072 fixed a fixture identifier in the semantic disjointness check after failed run 51516059191. Restored ctrl56 and reran the complete suite with the full expected mapping.
