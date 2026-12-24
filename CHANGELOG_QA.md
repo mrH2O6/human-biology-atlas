@@ -239,3 +239,13 @@ Tested commit 28091e69635dfc3e8ad760014d7b775a6dd9b03a passed [Actions 515165490
 - RC32-070 added reversible switches between red cells and plasma with retained D status. Verified all 64 red-cell and 16 plasma pairs plus round trips.
 - RC32-071 linked IgG transfer with RhD sensitisation. Verified the four maternal-antibody and fetal-antigen combinations. Scoped review of 18 concepts, 9 relationships and two prior answer keys.
 - RC32-072 fixed a fixture identifier in the semantic disjointness check after failed run 51516059191. Restored ctrl56 and reran the complete suite with the full expected mapping.
+
+
+## Batch 60 • 24 December 2026 • Development only • HOLD
+
+Tested commit 4e9de0bce1f8467a1b35b8d573d801af785c3b83 passed [Actions 51524544889](https://github.com/mrH2O6/human-biology-atlas/actions/runs/51524544889). Checked artifact digest, ZIP integrity, 298 source files and all five web files. See docs/RC32_BATCH60_REPORT.md and docs/RC32_BATCH60_CI.json. Reporting follows in a separate commit.
+
+- RC32-073 routed c5_105 and c5_107 clear of the vascular spasm tile. Measured 3,076 centerline samples on 12 updated paths. No unrelated shape intersections.
+- RC32-074 moved the thrombin feedback loop c5_106 from 2 to 15 SVG units inside the right edge. Verified both feedback arrowheads, dash patterns and activation.
+- RC32-075 added hemostasis diagrams, four exercises and independent practice. Compared 160 rendered states including all six orders of the three switches in each binary model.
+- RC32-076 corrected navigation order in local QA to follow displayed mechanism groups. Retained checks for all twelve connections.

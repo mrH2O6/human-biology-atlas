@@ -156,3 +156,13 @@ Tested commit 28091e69635dfc3e8ad760014d7b775a6dd9b03a passed [Actions 515165490
 2. Three G24 relationships plus i8_107 in G61 and v9_115 in G70 carry new targeted evidence. B46–59 cover 88 distinct rows of the initial 366. Final review of all 366 remains pending.
 3. Next examine G25 c5_098. Connect platelet adhesion and plug formation to coagulation and fibrin. Contrast these mechanisms with antibody-mediated red cell agglutination.
 4. Continue the academic review and real-device tests before a release decision.
+
+
+## Batch 60 • 24 December 2026 • Development only • HOLD
+
+Tested commit 4e9de0bce1f8467a1b35b8d573d801af785c3b83 passed [Actions 51524544889](https://github.com/mrH2O6/human-biology-atlas/actions/runs/51524544889). Checked artifact digest, ZIP integrity, 298 source files and all five web files. See docs/RC32_BATCH60_REPORT.md and docs/RC32_BATCH60_CI.json. Reporting follows in a separate commit.
+
+1. Target M5/12 and distinguish platelet aggregation from ABO agglutination in M5/13. Retain the inventory of 40 outcomes and three indicators.
+2. G25 c5_098 adds one targeted evidence row. Eleven supporting connections fall outside the original queue. B46–60 cover 89 distinct rows of 366. All 366 await final academic sign-off.
+3. Next review G27 c5_122 and c5_124, relating reduced renal perfusion to RAAS and atrial stretch to ANP. Check overlap with existing renal and blood pressure lessons.
+4. Continue scientific, anatomical and real-device verification before any release decision.

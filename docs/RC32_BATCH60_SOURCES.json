@@ -1,0 +1,77 @@
+{
+ "I": {
+  "title": "สสวท. · ชีววิทยา ม.5/12",
+  "url": "https://www.ipst.ac.th/wp-content/uploads/2022/05/SciCurriculum_2560.pdf#page=162",
+  "locator": "หน้าเล่ม 155 หน้าไฟล์ 162 องค์ประกอบและหน้าที่ของเซลล์เม็ดเลือด เพลตเลต และพลาสมา เชื่อม ม.5/13 เฉพาะการแยกจากการเกาะกลุ่มของเม็ดเลือดแดง"
+ },
+ "T": {
+  "title": "myTCAS · A-Level Biology",
+  "url": "https://www.mytcas.com/blueprint/a-level-66-bio/",
+  "locator": "ส่วนที่ 3 หัวข้อ 2 ระบบหมุนเวียนเลือด"
+ },
+ "H": {
+  "title": "OpenStax · Hemostasis",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-5-hemostasis",
+  "locator": "A&P 2e §18.5 Vascular spasm, platelet plug formation, coagulation, common pathway and fibrinolysis."
+ },
+ "P": {
+  "title": "OpenStax · Platelets",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-4-leukocytes-and-platelets",
+  "locator": "A&P 2e §18.4 Platelets and megakaryocytes, figure 18.12."
+ },
+ "B": {
+  "title": "OpenStax · Blood typing",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-6-blood-typing",
+  "locator": "A&P 2e §18.6 Agglutination of red blood cells during typing."
+ },
+ "N": {
+  "title": "NHLBI · How does blood clot?",
+  "url": "https://www.nhlbi.nih.gov/health/clotting-disorders/how-blood-clots",
+  "locator": "Vessel narrowing, platelet plug, fibrin and removal of a clot."
+ },
+ "S": {
+  "title": "สสวท. SciMath · การแข็งตัวของเลือด",
+  "url": "https://www.scimath.org/escivocab-biology/item/13466-blood-clotting",
+  "locator": "ศัพท์ชีววิทยา blood clotting และบทบาทของไฟบรินที่รอยฉีกขาด"
+ },
+ "M": {
+  "title": "Merck Manual · Overview of Hemostasis",
+  "url": "https://www.merckmanuals.com/professional/hematology/hemostasis/overview-of-hemostasis",
+  "locator": "Vascular and platelet factors, coagulation reactions, physiological control and fibrinolysis."
+ },
+ "C": {
+  "title": "NCBI · Physiology, Hemostasis",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK545263/",
+  "locator": "Platelet adhesion, activation and aggregation. Tissue factor, common pathway and Xa with Va."
+ },
+ "A": {
+  "title": "P2 receptors and platelet function",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3166986/",
+  "locator": "Introduction and platelet ADP receptors. Local positive feedback from released nucleotides."
+ },
+ "F": {
+  "title": "NCBI · Physiology, Factor V",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK544237/",
+  "locator": "Thrombin activates factor V and Va participates in prothrombin activation."
+ },
+ "X": {
+  "title": "Blood · Prothrombinase assembly",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6851895/",
+  "locator": "Abstract. Va, Xa, phospholipid surface and calcium ions in prothrombinase assembly."
+ },
+ "K": {
+  "title": "NIH ODS · Vitamin K",
+  "url": "https://ods.od.nih.gov/factsheets/VitaminK-HealthProfessional/",
+  "locator": "Introduction. Vitamin K as a coenzyme for carboxylation and prothrombin as a vitamin K dependent protein."
+ },
+ "BOOK": {
+  "title": "เอกสารประกอบโครงการ · เกล็ดเลือดและการแข็งตัว",
+  "url": "",
+  "locator": "หน้าเล่ม 128–129 หน้าไฟล์ 142–143 ภาพที่ 10 ใช้เทียบกรอบ ม.ปลายและศัพท์ ไม่มีการคัดลอกภาพ"
+ },
+ "L": {
+  "title": "NCBI · Physiology, Blood Plasma",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK531504/",
+  "locator": "Composition of blood plasma and distinction from serum. Corroborating source for fibrinogen."
+ }
+}

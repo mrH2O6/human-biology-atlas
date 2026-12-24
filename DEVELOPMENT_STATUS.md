@@ -355,3 +355,12 @@ Tested commit 28091e69635dfc3e8ad760014d7b775a6dd9b03a passed [Actions 515165490
 Open Exam → หมู่เลือด ABO และ Rh or follow a shortcut from 18 concepts and 9 relationships. Read three simulated reaction fields. Compare the same donor and recipient across red cell and plasma exercises. Check both conditions for maternal IgG anti-D to bind fetal red cells. Six scenes, six prediction cases, three ordering tasks and ten practice questions use temporary state.
 
 Linux Chromium passed 1030 module checks, 2,062 regression cases, 53 learning checks and 11 migration and offline checks. Tested 92 configurations and activated four ABO and RhD arrows at each of three viewports. Tested all four exercises from a file with the network disabled. No changes to the main dataset, bank, exam storage format or simulation baselines. Final academic review and physical iPadOS Safari, Windows Chrome and Edge tests are pending. No changes to main or publication.
+
+
+## Batch 60 • 24 December 2026 • Development only • HOLD
+
+Tested commit 4e9de0bce1f8467a1b35b8d573d801af785c3b83 passed [Actions 51524544889](https://github.com/mrH2O6/human-biology-atlas/actions/runs/51524544889). Checked artifact digest, ZIP integrity, 298 source files and all five web files. See docs/RC32_BATCH60_REPORT.md and docs/RC32_BATCH60_CI.json. Reporting follows in a separate commit.
+
+Open Exam → เกล็ดเลือดและการแข็งตัว or follow a shortcut from 12 concepts and 12 clot5 relationships. Compare adhesion, aggregation, local ADP feedback, thrombin, fibrin and fibrinolysis. The lesson includes six before/after scenes, four qualitative exercises, six predictions, three ordering tasks and ten practice questions. Main exam, dataset, saved draft format and simulation results remain unchanged.
+
+Chromium on Linux passed 784 module checks, 2,062 regression cases, 53 learning checks and 11 migration and offline checks. Tested 30 configurations at three sizes, including two emulated touch viewports. Tested all four exercises offline. Checked 6,159 node fields and 1,858 relationship fields against tracked registers. Scientific acceptance and actual iPadOS Safari and Windows Chrome and Edge remain pending. Development branch only.
