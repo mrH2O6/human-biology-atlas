@@ -765,6 +765,71 @@ for(const [i,k]of [1,0,2,1,2,0,1,2,0,1].entries()){
 }
 check('B59 quiz total',content().includes('10 / 10 · ถูก 10 ข้อ'));flow59('reset');flow59('exit');
 check('B59 independent',progress()===original&&writes()===0);
+// Hemostasis. Separate binary mechanism tests from the sequence of events.
+mode('exam');
+const flow60=k=>push('learnContent','data-ph60',k);
+flow60('launch');check('B60 start',content().includes('id="rc60"')&&content().includes('data-scene60="0"'));
+for(let i=0;i<6;i++){
+ flow60('scene'+i);
+ for(let j=0;j<2;j++){
+  flow60('phase'+j);
+  check('B60 state '+[i,j],content().includes('data-scene60="'+i+'" data-phase60="'+j+'"')&&content().includes(test('B60.scenes['+i+'].'+(j?'effect':'main')))&&(content().match(/data-place60=/g)||[]).length===3);
+ }
+ flow60('try');check('B60 scene to experiment '+i,content().includes('data-model60="'+[0,0,1,2,2,3][i]+'"'));flow60('tab0');
+}
+flow60('tab5');
+const result60=(model,want)=>{
+ const values=content().match(/data-values60="([^"]+)"/)[1].split('|').map(Number);
+ check('B60 model '+model+' '+want.slice(0,2),content().includes('data-model60="'+model+'"')&&values.length===want.length&&want.every((v,i)=>Math.abs(v-values[i])<.000501));
+};
+flow60('model0');
+for(let s=0;s<6;s++){
+ if(s)flow60('later');
+ result60(0,[s,0,+[3,4].includes(s),+(s===4),+(s===5)]);
+}
+assert(!flow60('later'));flow60('earlier');result60(0,[4,0,1,1,0]);
+flow60('base');result60(0,[0,0,0,0,0]);assert(!flow60('earlier'));
+for(let m=1;m<=3;m++){
+ flow60('model'+m);
+ let controls=[[],['seed','release','respond'],['pro','enzyme','substrate'],['plug','mesh','lysis']][m];
+ for(let n=0;n<8;n++){
+  const bits=n.toString(2).padStart(3,'0');
+  controls.forEach((k,i)=>flow60(k+bits[i]));
+  result60(m,m===3?[n,0,+[2,6].includes(n),+(n===6),+[3,7].includes(n)]:[n,0,+(n>=6),+(n===7)]);
+ }
+ flow60('base');result60(m,m===3?[6,0,1,1,0]:[7,0,1,1]);
+}
+for(const [i,k]of [1,3,4,9].entries()){
+ flow60('model'+i);flow60('calcquiz');check('B60 exercise '+i,content().includes('data-ph60="q'+k+'" class="" aria-current="step"'));flow60('tab5');
+}
+flow60('tab1');
+for(const i of [96,97,99,98,107,100,101,106,102,103,104,105]){
+ let k='c5_'+String(i).padStart(3,'0');
+ flow60('edge-'+k);flow60('go-'+k);
+ check('B60 atlas '+k,test('state.view')==='clot5'&&test('state.edge')===k&&get('edges').innerHTML.includes('data-edge="'+k+'"'));
+ push('detail','data-ab60',k);check('B60 return '+k,content().includes('data-topic60="'+k+'"'));
+}
+flow60('tab2');
+for(const [i,k] of [1,0,2,1,0,2].entries()){
+ flow60('case'+i);
+ for(let j=0;j<3;j++){
+  flow60('guess'+j);check('B60 case '+[i,j],content().includes('<strong>'+(j===k?'ถูกต้อง':'เฉลย')+' ·'));
+  assert(!flow60('guess'+j));if(j!==2)flow60('retrycase');
+ }
+}
+flow60('tab3');
+for(const [i,n]of [5,5,5].entries()){
+ flow60('path'+i);flow60('pick5');check('wrong path '+i,content().includes('ยังไม่ใช่จุดที่ 1')&&content().includes('data-count60="0"'));
+ for(let j=0;j<n;j++){flow60('pick'+j);check('path '+[i,j],content().includes('data-count60="'+(j+1)+'"'));assert(!flow60('pick'+j))}
+ assert(content().includes('เรียงถูกครบทุกจุด'));flow60('redo');
+}
+flow60('tab4');
+for(const [i,k]of [1,0,2,1,2,0,1,2,0,1].entries()){
+ flow60('q'+i);flow60('ans'+(k+1)%3);assert(content().includes('เฉลย '));assert(!flow60('ans'+k));flow60('retry');flow60('ans'+k);
+ check('B60 question '+i,content().includes('<strong>ถูกต้อง</strong>'));flow60('review');assert(content().includes('data-topic60="'));flow60('tab4');assert(content().includes('id="why60"'));
+}
+check('B60 quiz total',content().includes('10 / 10 · ถูก 10 ข้อ'));flow60('reset');flow60('exit');
+check('B60 independent',progress()===original&&writes()===0);
 for(const v of ['recall','connection','simulation','exam','dashboard','explore']){mode(v);check('mode '+v,c.Learning10.mode()===v)}
 const viewids=test('Object.keys(VIEWS)');get('search').value='__none__';
 for(const id of viewids){test('changeView("'+id+'")');assert(get('drawing').innerHTML.includes('data-hit='),id);report.views.push(id)}
