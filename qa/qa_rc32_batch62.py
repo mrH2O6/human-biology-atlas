@@ -34,6 +34,7 @@ def verify(root,html,shim):
                 def do(k):click('button[data-ph62="'+k+'"]')
                 def shot(k,q='#learning'):
                     name=f'preview_B62_{w}_{k}.png'
+                    assert name not in results['screens'], f'Duplicate Batch 62 capture {name}'
                     pg.locator(q).screenshot(path=str(out/name),animations='disabled')
                     results['screens'].append(name)
                     if q=='#learning':
@@ -190,7 +191,7 @@ def verify(root,html,shim):
                 for view,(source,paths) in ROUTES.items():
                     pg.evaluate("([a,v])=>{select(a,v);if(!arrows)$('toggleEdges').click()}",[source,view])
                     pg.locator('#atlas').scroll_into_view_if_needed()
-                    shot(view,'#atlas')
+                    shot('atlas_'+view,'#atlas')
 
                     ck('inside SVG '+view,pg.evaluate("""()=>[...document.querySelectorAll('#drawing text')].every(t=>{let a=t.getBBox();return a.x>=-1&&a.x+a.width<501&&a.y>=0&&a.y+a.height<=701})"""))
                     for i,ab in paths.items():
@@ -214,6 +215,11 @@ def verify(root,html,shim):
                     click('#toggleEdges');ck(view+' hidden',pg.locator('#edges [data-edge]').count()==0)
                     click('#toggleEdges');ck(view+' restored',pg.locator('#edges [data-edge]').count()>=len(paths))
                 dump();pg.close()
+            screens=results['screens']
+            results['checks']['unique screenshots']=len(screens)==len(set(screens))==75 and all((out/name).stat().st_size>0 for name in screens)
+            results['checks']['separate model and atlas captures']=all(
+                f'preview_B62_{w}_{label}.png' in screens
+                for w,_,_ in VIEWS for label in ('clot5','atlas_clot5','atlas_dis5'))
             # Direct opening with the network disabled, without injecting the exam fixture.
             local=b.new_page(viewport=dict(width=1280,height=800))
             local.on('pageerror',lambda e:results['errors'].append(str(e)))
