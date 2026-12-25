@@ -888,6 +888,65 @@ for(const [i,k]of [1,0,2,1,2,0,1,2,0,1].entries()){
 }
 check('B61 quiz total',content().includes('10 / 10 · ถูก 10 ข้อ'));flow61('reset');flow61('exit');
 check('B61 independent',progress()===original&&writes()===0);
+// Coronary models. Independent expectations for local causal effects.
+mode('exam');
+const flow62=k=>push('learnContent','data-ph62',k);
+flow62('launch');check('B62 start',content().includes('id="rc62"')&&content().includes('data-scene62="0"'));
+for(let i=0;i<6;i++){
+ flow62('scene'+i);
+ for(let j=0;j<2;j++){
+  flow62('phase'+j);
+  check('B62 state '+[i,j],content().includes('data-scene62="'+i+'" data-phase62="'+j+'"')&&content().includes(test('B62.scenes['+i+'].'+(j?'effect':'main')))&&(content().match(/data-place62=/g)||[]).length===3);
+ }
+ flow62('try');check('B62 scene to experiment '+i,content().includes('data-model62="'+[0,0,1,2,3,3][i]+'"'));flow62('tab0');
+}
+flow62('tab5');
+const result62=(model,want)=>{
+ const values=content().match(/data-values62="([^"]+)"/)[1].split('|').map(Number);
+ check('B62 model '+model+' '+want.slice(0,2),content().includes('data-model62="'+model+'"')&&values.length===want.length&&want.every((v,i)=>Math.abs(v-values[i])<.000501));
+};
+for(let m=0;m<=3;m++){
+ flow62('model'+m);
+ let controls=[['main', 'left', 'right'], ['size', 'wall', 'clot'], ['damage', 'plate', 'mesh'], ['flow', 'unit', 'need']][m];
+ for(let n=0;n<8;n++){
+  const bits=n.toString(2).padStart(3,'0');
+  controls.forEach((k,i)=>flow62(k+bits[i]));
+  const base=n>=4?12:8,open=base-4*([2,3,6,7].includes(n)?1:0)-4*(n%2);
+  const cap=[2,2,4,4,4,4,8,8][n],need=n%2?5:3;
+  result62(m,m===1?[n,base,open]:m===3?[n,cap,need,Math.max(0,need-cap)]:[n,+(n>=6),+(n===5||n===7)]);
+ }
+ flow62('base');result62(m,[[7,1,1],[6,12,8],[7,1,1],[5,4,5,1]][m]);
+}
+for(const [i,k]of [1,3,4,8].entries()){
+ flow62('model'+i);flow62('calcquiz');check('B62 exercise '+i,content().includes('data-ph62="q'+k+'" class="" aria-current="step"'));flow62('tab5');
+}
+flow62('tab1');
+for(const k of ['c5_027', 'c5_028', 'c5_029', 'c5_030', 'c5_031', 'c5_128', 'c5_129', 'c5_098', 'c5_102', 'c5_103', 'c5_104', 'c5_105']){
+ flow62('edge-'+k);flow62('go-'+k);
+ check('B62 atlas '+k,test('state.view')===([98,102,103,104,105].includes(Number(k.slice(3)))?'clot5':'dis5')&&test('state.edge')===k&&get('edges').innerHTML.includes('data-edge="'+k+'"'));
+ push('detail','data-ab62',k);check('B62 return '+k,content().includes('data-topic62="'+k+'"'));
+}
+flow62('tab2');
+for(const [i,k] of [1,0,2,1,0,2].entries()){
+ flow62('case'+i);
+ for(let j=0;j<3;j++){
+  flow62('guess'+j);check('B62 case '+[i,j],content().includes('<strong>'+(j===k?'ถูกต้อง':'เฉลย')+' ·'));
+  assert(!flow62('guess'+j));if(j!==2)flow62('retrycase');
+ }
+}
+flow62('tab3');
+for(const [i,n]of [5,5,5].entries()){
+ flow62('path'+i);flow62('pick5');check('wrong path '+i,content().includes('ยังไม่ใช่จุดที่ 1')&&content().includes('data-count62="0"'));
+ for(let j=0;j<n;j++){flow62('pick'+j);check('path '+[i,j],content().includes('data-count62="'+(j+1)+'"'));assert(!flow62('pick'+j))}
+ assert(content().includes('เรียงถูกครบทุกจุด'));flow62('redo');
+}
+flow62('tab4');
+for(const [i,k]of [1,0,2,1,2,0,1,2,0,1].entries()){
+ flow62('q'+i);flow62('ans'+(k+1)%3);assert(content().includes('เฉลย '));assert(!flow62('ans'+k));flow62('retry');flow62('ans'+k);
+ check('B62 question '+i,content().includes('<strong>ถูกต้อง</strong>'));flow62('review');assert(content().includes('data-topic62="'));flow62('tab4');assert(content().includes('id="why62"'));
+}
+check('B62 quiz total',content().includes('10 / 10 · ถูก 10 ข้อ'));flow62('reset');flow62('exit');
+check('B62 independent',progress()===original&&writes()===0);
 for(const v of ['recall','connection','simulation','exam','dashboard','explore']){mode(v);check('mode '+v,c.Learning10.mode()===v)}
 const viewids=test('Object.keys(VIEWS)');get('search').value='__none__';
 for(const id of viewids){test('changeView("'+id+'")');assert(get('drawing').innerHTML.includes('data-hit='),id);report.views.push(id)}

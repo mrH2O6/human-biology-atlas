@@ -7,6 +7,8 @@ Q=json.loads(re.search(r'<script id="questionBank10" type="application/json">([\
 now=int(time.time()*1000)
 fixture={'schema':1,'events':[],'bookmarks':[],'draft':{'id':'qa-180','ids':[x['id'] for x in Q],'answers':{},'started':now,'deadline':now+1800000,'index':0}}
 shim='<script>window.__store='+json.dumps({'human-biology-atlas-learning-v1':json.dumps(fixture)})+';Object.defineProperty(window,"localStorage",{configurable:true,value:{getItem:k=>window.__store[k]??null,setItem:(k,v)=>{window.__store[k]=String(v)},removeItem:k=>delete window.__store[k]}});</script>'
+from qa_rc32_batch62 import verify as verify_batch62
+verify_batch62(R,h,shim)
 from qa_rc32_batch61 import verify as verify_batch61
 verify_batch61(R,h,shim)
 from qa_rc32_batch60 import verify as verify_batch60
