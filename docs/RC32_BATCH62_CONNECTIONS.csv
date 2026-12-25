@@ -1,0 +1,13 @@
+﻿id,source,target,kind,direction,tier_of_note,claim,source_ids,view,interaction,queue,final_academic
+c5_027,aorta5,corart5,SUPPLY62,FLOW,CORE,หลอดเลือดแดงโคโรนารีซ้ายและขวา (coronary arteries) แยกจากโคนเอออร์ตาเหนือบริเวณลิ้นเอออร์ตา แล้วแตกแขนงไปเลี้ยงหัวใจเอง,I H K,dis5,SVG_PASS_B62,CROSS_REFERENCE,PENDING
+c5_028,corart5,myoc5,SUPPLY62,FLOW,CORE,เลือดในหลอดเลือดแดงโคโรนารีไปยังหลอดเลือดฝอยในกล้ามเนื้อหัวใจ (myocardium) ออกซิเจนแพร่ไปยังเซลล์ ขณะที่เลือดยังอยู่ภายในหลอดเลือด,H K O,dis5,SVG_PASS_B62,CROSS_REFERENCE,PENDING
+c5_029,myoc5,corvein5,RETURN62,RETURN,CORE,หลังแลกเปลี่ยนสาร เลือดจากหลอดเลือดฝอยไหลเข้าหลอดเลือดดำเล็กแล้วรวมในหลอดเลือดดำหัวใจ (cardiac veins) ลูกศรแทนทางออกจากเครือข่ายในกล้ามเนื้อ,H K,dis5,SVG_PASS_B62,CROSS_REFERENCE,PENDING
+c5_030,corvein5,corsin5,RETURN62,RETURN,CORE,เลือดดำจากกล้ามเนื้อหัวใจส่วนใหญ่รวมที่โคโรนารีไซนัส (coronary sinus) บริเวณด้านหลังหัวใจ ยังมีทางระบายอื่นด้วย,H,dis5,SVG_PASS_B62,CROSS_REFERENCE,PENDING
+c5_031,corsin5,ra5,RETURN62,RETURN,CORE,โคโรนารีไซนัสเปิดเข้าสู่หัวใจห้องบนขวาโดยตรง หลอดเลือดดำปอดนำเลือดจากปอดเข้าห้องบนซ้าย จึงเป็นคนละเส้นทาง,H I,dis5,SVG_PASS_B62,CROSS_REFERENCE,PENDING
+c5_128,athero5,corart5,NARROW62,NARROWING,SUPPORT,คราบ (plaque) สะสมในชั้นในของผนังหลอดเลือดแดง (intima) อาจทำให้ช่องเลือด (lumen) แคบลง แม้เลือดพอขณะพัก ความสามารถในการเพิ่มการไหลเมื่อทำงานหนักอาจลดลง,P N K,dis5,SVG_PASS_B62,NEW_SCOPE,PENDING
+c5_129,athero5,mi5,RISK62,CONDITIONAL_RISK,SUPPORT,ถ้าการขาดเลือดรุนแรงและนานพอ เซลล์กล้ามเนื้อหัวใจอาจตาย เรียกว่า myocardial infarction (MI) เส้นประแสดงความเป็นไปได้ ความตีบอย่างเดียวบอกไม่ได้ว่าเกิด MI แล้ว,M N A B,dis5,SVG_PASS_B62,NEW_SCOPE,PENDING
+c5_098,platelet5,plug5,BUILD60,COMPONENT,CORE,เมื่อผิวคราบเสียหาย เกล็ดเลือดอาจยึดเกาะ ถูกกระตุ้นและรวมกลุ่ม จุกเกล็ดเลือดเป็นส่วนหนึ่งของลิ่มเลือดที่ตำแหน่งนั้น,F M,clot5,SVG_PASS_B62,CROSS_REFERENCE,PENDING
+c5_102,throm5,fibrinogen5,ACT60,ENZYME_ACTION,CORE,ทรอมบิน (thrombin) เป็นเอนไซม์ที่ตัดไฟบริโนเจน ลูกศรจากเอนไซม์แสดงการออกฤทธิ์ต่อสารตั้งต้น,F,clot5,SVG_PASS_B62,CROSS_REFERENCE,PENDING
+c5_103,fibrinogen5,fibrin5,CHANGE60,CONVERSION,CORE,ไฟบริโนเจนที่ละลายในพลาสมาถูกทรอมบินตัด ได้หน่วยไฟบรินที่ต่อเป็นเส้นใย แยกจากคราบในผนังที่เกิดมาก่อน,F,clot5,SVG_PASS_B62,CROSS_REFERENCE,PENDING
+c5_104,fibrin5,clotfinal5,BUILD60,COMPONENT,CORE,เส้นใยไฟบริน (fibrin) สานเป็นร่างแหช่วยให้ลิ่มมั่นคงขึ้น ถ้าลิ่มยื่นเข้าไปในช่องหลอดเลือดก็อาจขวางการไหล,F M,clot5,SVG_PASS_B62,CROSS_REFERENCE,PENDING
+c5_105,plug5,clotfinal5,BUILD60,COMPONENT,CORE,จุกเกล็ดเลือดร่วมกับร่างแหไฟบรินเป็นส่วนสำคัญของลิ่มเลือด การห้ามเลือดที่แผลช่วยลดการเสียเลือด แต่ลิ่มในหลอดเลือดแดงอาจลดเลือดที่ไปเลี้ยงเนื้อเยื่อ,F M N,clot5,SVG_PASS_B62,CROSS_REFERENCE,PENDING

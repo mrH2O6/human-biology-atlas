@@ -373,3 +373,12 @@ Tested commit e89855eb922ba3e53b387cb5350a183f650368ed passed [Actions 515825534
 Open Exam → ไต หัวใจ และความดัน. Six interactive diagram pairs, four models with 32 configurations, six prediction cases, three ordering exercises and ten independent practice questions. The updated raasview contains 16 topics and 18 interactive links. The 180-item exam, dataset, saved draft format and baseline simulation outputs are unchanged.
 
 Chromium on Linux passed 805 module checks, 2,062 regression cases, 53 learning checks and 11 migration and offline checks. Validated three viewports including two emulated touch sizes, direct offline opening and cache migration. Actual iPadOS Safari and Windows Chrome and Edge, full science and anatomical review remain pending.
+
+
+## Batch 62 • 25 December 2026 • Development only • HOLD
+
+Tested commit 31c68457c5c6673f8497926782d1af6a6aff8f88 passed [Actions 51711933569](https://github.com/mrH2O6/human-biology-atlas/actions/runs/51711933569). Checked artifact digest, ZIP integrity, 329 source files and all five web files. See docs/RC32_BATCH62_REPORT.md and docs/RC32_BATCH62_CI.json. Reporting follows in a separate commit.
+
+Open Exam → หลอดเลือดโคโรนารี → ทดลอง → ปิดแขนง. Compare a closed branch with a closed shared inlet. The lesson has six paired scenes, four models with 32 configurations, six predictions, three ordering tasks and ten practice questions separate from the 180-item bank.
+
+Chromium on Linux passed 858 module checks, 2,062 regression cases, 53 learning checks and 11 migration and offline checks. Direct offline file tested. Two emulated touch sizes and one desktop size. Physical iPadOS Safari and Windows Chrome/Edge, detailed anatomical review and final academic acceptance remain pending. No production deployment.

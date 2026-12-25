@@ -1,0 +1,15 @@
+﻿id,th,en,entry,checked_claim,claim_sources,level,scope,final_status
+aorta5,เอออร์ตา,Aorta,c5_027,เอออร์ตารับเลือดจากห้องล่างซ้าย บริเวณโคนเอออร์ตาเป็นต้นทางของหลอดเลือดแดงโคโรนารี,I H K,CORE + SUPPORT,Selected claim and terminology,PENDING
+corart5,หลอดเลือดแดงโคโรนารี,Coronary arteries,scene0,หลอดเลือดแดงโคโรนารีซ้ายและขวาแตกแขนงไปเลี้ยงหัวใจ การไหลไปเลี้ยงกล้ามเนื้อห้องล่างซ้ายเกิดเด่นช่วงคลายตัว,H K,CORE + SUPPORT,Selected claim and terminology,PENDING
+myoc5,กล้ามเนื้อหัวใจ,Myocardium,scene4,กล้ามเนื้อหัวใจสร้างแรงบีบตัว ออกซิเจนจากเลือดในหลอดเลือดฝอยแพร่สู่เนื้อเยื่อ การทำงานที่เพิ่มขึ้นเพิ่มความต้องการออกซิเจน เซลล์แตกแขนงและมี gap junction ที่ intercalated disc ช่วยส่งสัญญาณ,H K E1 O C,CORE + SUPPORT,Selected claim and terminology,PENDING
+corvein5,หลอดเลือดดำโคโรนารี,Cardiac veins,c5_030,เลือดหลังแลกเปลี่ยนแก๊สในกล้ามเนื้อไหลผ่านหลอดเลือดดำเล็กเข้าสู่หลอดเลือดดำหัวใจ,H E1,CORE + SUPPORT,Selected claim and terminology,PENDING
+corsin5,โคโรนารีไซนัส,Coronary sinus,scene1,โคโรนารีไซนัสรวบรวมเลือดดำส่วนใหญ่จากกล้ามเนื้อหัวใจและอยู่ด้านหลังหัวใจ เปิดสู่ห้องบนขวา ยังมีทางระบายอื่น,H K,SUPPORT,Selected claim and terminology,PENDING
+ra5,หัวใจห้องบนขวา,Right atrium (RA),c5_031,ห้องบนขวารับเลือดทั้งจากเวนาคาวาและโคโรนารีไซนัส เลือดไปต่อผ่านลิ้นไตรคัสปิดสู่ห้องล่างขวา,I H,CORE + SUPPORT,Selected claim and terminology,PENDING
+athero5,หลอดเลือดแดงแข็งจากคราบ,Atherosclerosis,scene2,การสะสมไขมันและการอักเสบที่ชั้นในของผนังหลอดเลือดแดงเกี่ยวข้องกับการเกิดคราบ คราบอาจทำให้ช่องเลือดแคบหรือเกิดลิ่มเลือดเมื่อผิวคราบเสียหาย,P N M,SUPPORT,Selected claim and terminology,PENDING
+mi5,กล้ามเนื้อหัวใจตาย,Myocardial infarction,scene5,กล้ามเนื้อหัวใจตายจากภาวะขาดเลือดต้องมีการตายของเซลล์ การขาดเลือดอาจฟื้นกลับได้ และภาวะหัวใจหยุดเต้นเป็นอีกแนวคิดหนึ่ง,A B M N,SUPPORT,Selected claim and terminology,PENDING
+platelet5,เพลตเลต,Platelet,scene3,เพลตเลตเป็นชิ้นส่วนของเซลล์เมกะแคริโอไซต์ มีส่วนสำคัญในการยึดเกาะและรวมตัวเพื่อห้ามเลือด,I F L,CORE + SUPPORT,Selected claim and terminology,PENDING
+plug5,จุกเพลตเลต,Platelet plug,c5_098,เพลตเลตที่ยึดเกาะและถูกกระตุ้นรวมกันเป็นจุก ADP ที่ปล่อยออกมาช่วยดึงเพลตเลตเข้าร่วมเพิ่ม เป็นการป้อนกลับเชิงบวกเฉพาะที่ การรวมตัวเกิดร่วมกับกระบวนการสร้างไฟบรินได้,F M X,CORE + SUPPORT,Selected claim and terminology,PENDING
+throm5,ทรอมบิน,Thrombin,c5_102,ทรอมบินเป็นเอนไซม์ที่เร่งการเปลี่ยนไฟบริโนเจนเป็นไฟบริน นอกจากนี้ยังกระตุ้นเพลตเลตและปัจจัยการแข็งตัวบางชนิด,F X,CORE + SUPPORT,Selected claim and terminology,PENDING
+fibrinogen5,ไฟบริโนเจน,Fibrinogen,c5_102,ไฟบริโนเจนเป็นโปรตีนในพลาสมาที่ละลายได้และเป็นสารตั้งต้นในการสร้างไฟบริน เมื่อเลือดแข็งตัวสมบูรณ์ตามปกติจะไม่พบไฟบริโนเจนในซีรัม,I F,CORE + SUPPORT,Selected claim and terminology,PENDING
+fibrin5,ไฟบริน,Fibrin,c5_103,ไฟบรินสร้างเส้นใยเป็นร่างแห ช่วยพยุงจุกเพลตเลต ปัจจัย XIII ที่ถูกกระตุ้นช่วยให้ร่างแหมั่นคงขึ้น,F X,CORE + SUPPORT,Selected claim and terminology,PENDING
+clotfinal5,ลิ่มเลือด,Stable clot,c5_104,ลิ่มเลือดที่มั่นคงประกอบด้วยร่างแหไฟบรินร่วมกับเพลตเลตและเซลล์ที่ถูกดักไว้ ลิ่มในหลอดเลือดอาจขวางการไหล พลาสมินช่วยสลายไฟบริน,F M N,CORE + SUPPORT,Selected claim and terminology,PENDING

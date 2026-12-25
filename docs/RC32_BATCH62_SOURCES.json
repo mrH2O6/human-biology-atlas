@@ -1,0 +1,87 @@
+{
+ "I": {
+  "title": "สสวท. · ม.5/10–12",
+  "url": "https://www.ipst.ac.th/wp-content/uploads/2022/05/SciCurriculum_2560.pdf#page=162",
+  "locator": "หน้าเล่ม 155 หน้าไฟล์ 162 หัวใจ หลอดเลือด ทิศการไหล และหน้าที่ของเพลตเลตกับพลาสมา"
+ },
+ "T": {
+  "title": "myTCAS · A-Level Biology",
+  "url": "https://www.mytcas.com/blueprint/a-level-66-bio/",
+  "locator": "ส่วนที่ 3 หัวข้อ 2 ระบบหมุนเวียนเลือด"
+ },
+ "H": {
+  "title": "OpenStax · Heart anatomy",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+  "locator": "§19.1 Coronary circulation, cardiac veins and coronary sinus. Right atrium and return flow."
+ },
+ "K": {
+  "title": "NCBI · Coronary circulation",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK482413/",
+  "locator": "Origin, phasic perfusion, myocardial oxygen demand and coronary flow reserve. Compare resting and increased work."
+ },
+ "P": {
+  "title": "NCBI · Atherosclerosis",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK507799/",
+  "locator": "Pathophysiology. Lipid retention in intima, inflammation, fibrous plaque and potential rupture."
+ },
+ "N": {
+  "title": "NHLBI · Heart attack causes",
+  "url": "https://www.nhlbi.nih.gov/health/heart-attack/causes",
+  "locator": "Plaque growth, possible rupture and thrombus formation. Other mechanisms of infarction exist."
+ },
+ "M": {
+  "title": "MSD Manual · Acute coronary syndromes",
+  "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/coronary-artery-disease/overview-of-acute-coronary-syndromes-acs",
+  "locator": "Etiology and pathophysiology. Plaque disruption, platelet activation, coagulation and spectrum of ischemic injury."
+ },
+ "A": {
+  "title": "American Heart Association · Heart attacks",
+  "url": "https://www.heart.org/en/health-topics/heart-attack/about-heart-attacks",
+  "locator": "Reduced supply, oxygen needs, extent and duration of injury, infarction and angina."
+ },
+ "B": {
+  "title": "American Heart Association · Cardiac arrest",
+  "url": "https://www.heart.org/en/health-topics/heart-attack/about-heart-attacks/heart-attack-or-sudden-cardiac-arrest-how-are-they-different",
+  "locator": "Distinguish ischemic muscle injury from sudden loss of effective pumping."
+ },
+ "F": {
+  "title": "OpenStax · Hemostasis",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-5-hemostasis",
+  "locator": "§18.5 Platelet plug formation, thrombin, conversion of fibrinogen to fibrin, stabilization of clot."
+ },
+ "G": {
+  "title": "OpenStax · Blood flow and resistance",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-2-blood-flow-blood-pressure-and-resistance",
+  "locator": "§20.2 Pressure, resistance and flow. A measured area alone does not specify the actual flow."
+ },
+ "O": {
+  "title": "OpenStax · Transport of gases",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+  "locator": "§22.5 Oxygen transport in blood and unloading to tissues."
+ },
+ "C": {
+  "title": "OpenStax · Cardiac muscle and electrical activity",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+  "locator": "§19.2 Figure 19.17. Branching, intercalated discs and gap junctions in cardiac muscle."
+ },
+ "X": {
+  "title": "NCBI · Platelet recruitment and blood coagulation",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK53451/",
+  "locator": "Chapter 5.1. Thrombin, activated platelets and amplification. Interactions among primary and secondary hemostasis."
+ },
+ "L": {
+  "title": "OpenStax · Leukocytes and platelets",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-4-leukocytes-and-platelets",
+  "locator": "§18.4 Platelets, Fig 18.12. Platelets are cytoplasmic fragments derived from megakaryocytes."
+ },
+ "E1": {
+  "title": "OpenStax · Gas exchange",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
+  "locator": "§22.4 Internal respiration, Fig 22.23. O₂ diffusion from systemic capillaries into tissues."
+ },
+ "BOOK": {
+  "title": "เอกสารประกอบโครงการ · บทที่ 11",
+  "url": "",
+  "locator": "หน้าเล่ม 123 ภาพที่ 3 และ 131 ภาพที่ 11 ตรงกับหน้าไฟล์ 137 และ 145 ใช้เทียบตำแหน่งหลอดเลือดบนหัวใจและภาพโครงสร้างผนังหลอดเลือด ไม่ใช้เป็นหลักฐานกลไก MI"
+ }
+}

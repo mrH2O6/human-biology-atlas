@@ -176,3 +176,13 @@ Tested commit e89855eb922ba3e53b387cb5350a183f650368ed passed [Actions 515825534
 2. G27 c5_122 and c5_124 add two distinct targeted evidence records. B46–61 now cover 91 of 366 rows. All 366 await final scientific acceptance.
 3. Next review G28 c5_128 and c5_129. Distinguish reduced coronary flow, acute obstruction and downstream myocardial injury. Link to hemostasis and circulation.
 4. Continue academic and anatomical review, then verify touch and desktop workflows on the target devices before release.
+
+
+## Batch 62 • 25 December 2026 • Development only • HOLD
+
+Tested commit 31c68457c5c6673f8497926782d1af6a6aff8f88 passed [Actions 51711933569](https://github.com/mrH2O6/human-biology-atlas/actions/runs/51711933569). Checked artifact digest, ZIP integrity, 329 source files and all five web files. See docs/RC32_BATCH62_REPORT.md and docs/RC32_BATCH62_CI.json. Reporting follows in a separate commit.
+
+1. Connect M5/10–12 to myocardial blood supply, venous drainage and hemostasis. Keep flow reserve, alternate venous routes and infarction details in supporting material. Practical observation remains partial.
+2. G28 c5_128 and c5_129 add two targeted records. B46–62 cover 93 of 366 original rows with scoped evidence. Do not recount c5_098 from B60. All 366 await final academic acceptance.
+3. Next review G29 r6_001–005 and r6_007–011. Compare gas exchange surfaces in animals. Reuse B55 r6_011 evidence, leaving nine previously uncovered rows in that group.
+4. Continue academic and anatomical review, including the other 273 rows without targeted checks, and test on real target devices before release.

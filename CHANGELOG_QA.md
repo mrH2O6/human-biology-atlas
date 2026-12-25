@@ -259,3 +259,14 @@ Tested commit e89855eb922ba3e53b387cb5350a183f650368ed passed [Actions 515825534
 - RC32-078 traced 18 directed paths with 3,298 samples. Added the parallel pressure response, negative feedback and ANP inhibition.
 - RC32-079 checked 192 rendered outcomes including all six orders of the three controls in each model. Preserved exam draft and Q028 and Q038.
 - RC32-080 fixed a false positive in local QA by checking distinct dash patterns for existing CAUSAL edge r4_051 and feedback r4_054. Checked inhibition marker on r4_056.
+
+
+## Batch 62 • 25 December 2026 • Development only • HOLD
+
+Tested commit 31c68457c5c6673f8497926782d1af6a6aff8f88 passed [Actions 51711933569](https://github.com/mrH2O6/human-biology-atlas/actions/runs/51711933569). Checked artifact digest, ZIP integrity, 329 source files and all five web files. See docs/RC32_BATCH62_REPORT.md and docs/RC32_BATCH62_CI.json. Reporting follows in a separate commit.
+
+- RC32-081 made G28 visible on dis5. Seven selectable links cover delivery, venous return, narrowing and conditional injury. Five more jumps open existing clot5 paths.
+- RC32-082 separated plaque in the vessel wall, clot and open lumen in three cross sections. Checked the risk dash on c5_129, arrow endpoints and clearances over 2,028 sampled points.
+- RC32-083 added four independent experiments. Replayed 192 input sequences. Area and oxygen examples use hypothetical units and have no diagnostic thresholds.
+- RC32-084 checked search, return from the platelet lesson, retained prediction, review links, independent practice score and a saved exam draft. The original dataset and question bank remain unchanged.
+- RC32-085 separated the clot model from the clot5 Atlas screenshot. Initial run 51709814063 retained 72 distinct names. The new run has 75 separate captures and a guard against overwrites. All five browser files match the first run byte for byte.
