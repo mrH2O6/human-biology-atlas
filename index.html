@@ -5864,10 +5864,10 @@ const lab63=(()=>{
   return field(worm?'capillary':'direct',t+txt(401,68,'O₂',mint,15));
  }
  function trachea(open,a,b1){
-  let t=txt(240,23,'ทางเข้าเดียว • สองแขนงสมมติ',ice,15)+rect(96,40,23,154,'#a77151',5);
+  let t=txt(240,23,'ทางเข้าเดียว • สองแขนงสมมติ',ice,15)+rect(96,40,23,134,'#a77151',5);
   t+=line('M31 114 H192',open?ice:dim,17)+txt(54,86,'อากาศ',ice,15)+txt(161,76,'ท่อลม',pale,15);
   t+=open?arrow(42,114,168,114,dark):cross(106,114);
-  t+=txt(108,209,'รูหายใจ',gold,14);
+  t+=txt(108,194,'รูหายใจ',gold,14);
   for(const [j,pass]of [a,b1].entries()){
    const y=j?161:66,on=open&&pass,c=on?mint:dim;
    t+=field((j?'lower':'upper')+Number(!!on),line('M192 114 L243 '+y+' H302',open?ice:dim,12)+
