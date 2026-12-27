@@ -1,0 +1,102 @@
+{
+ "I": {
+  "title": "สสวท. • ม.5/4–6",
+  "url": "https://www.ipst.ac.th/wp-content/uploads/2022/05/SciCurriculum_2560.pdf#page=161",
+  "locator": "หน้าเล่ม 154 เปรียบเทียบโครงสร้างแลกเปลี่ยนแก๊สของสัตว์ สังเกตปอด และอธิบายการแลกเปลี่ยนแก๊สของมนุษย์"
+ },
+ "T": {
+  "title": "myTCAS • A-Level Biology",
+  "url": "https://www.mytcas.com/blueprint/a-level-66-bio/",
+  "locator": "ส่วนที่ 3 หัวข้อ 5 ระบบหายใจ"
+ },
+ "A": {
+  "title": "OpenStax • Systems of gas exchange",
+  "url": "https://openstax.org/books/biology-2e/pages/39-1-systems-of-gas-exchange",
+  "locator": "§39.1 Direct diffusion, skin, gills, insects and mammalian lungs. Figures 39.3–39.6."
+ },
+ "S": {
+  "title": "OpenStax • Sponges",
+  "url": "https://openstax.org/books/biology-2e/pages/28-1-phylum-porifera",
+  "locator": "§28.1 Diffusion between cells and water through openings."
+ },
+ "F": {
+  "title": "University of Houston • Diffusion",
+  "url": "https://www.uh.edu/nsm/cssp/biology-recitation/files/gas-exchange.pdf#page=5",
+  "locator": "Gas Exchange. Fick’s law, surface area, gradient and membrane thickness."
+ },
+ "G": {
+  "title": "Evans และคณะ • Physiology of the fish gill",
+  "url": "https://people.clas.ufl.edu/devans/files/PRVGill.pdf#page=5",
+  "locator": "Physiological Reviews 85, p. 101. Water between lamellae and countercurrent blood flow within them."
+ },
+ "C": {
+  "title": "De Anza College • Countercurrent exchange",
+  "url": "https://www.deanza.edu/faculty/heyerbruce/b6a_pdf/B6A-6_GasExchange.pdf#page=5",
+  "locator": "Gas Exchange. Parallel and countercurrent flow and local gradients along gill lamellae."
+ },
+ "N": {
+  "title": "NC State • Insect respiration",
+  "url": "https://genent.cals.ncsu.edu/bug-bytes/respiratory-system/",
+  "locator": "Respiratory system. Spiracles, tracheae, tracheoles, water loss and ventilation."
+ },
+ "R": {
+  "title": "American Museum of Natural History • Frog skin",
+  "url": "https://www.amnh.org/exhibitions/frogs-a-chorus-of-colors/a-frog-s-life/thin-skin",
+  "locator": "Thin Skin. Gas exchange across the moist, permeable skin."
+ },
+ "L": {
+  "title": "USRA • Tadpoles",
+  "url": "https://epod.usra.edu/blog/2022/07/tadpoles-early-amphibian-life-cycle.html",
+  "locator": "Tadpoles. Gills and development of lungs during metamorphosis."
+ },
+ "B": {
+  "title": "University of Kentucky • Avian respiration",
+  "url": "https://publications.mgcafe.uky.edu/sites/publications.ca.uky.edu/files/ASC200.pdf",
+  "locator": "ASC-200, pp. 1–2. Air sacs, ventilation and lung structure compared with mammals."
+ },
+ "X": {
+  "title": "Maina • Avian gas exchange",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11864839/",
+  "locator": "Structure and function of the avian respiratory system. Crosscurrent gas exchange system, Fig. 5."
+ },
+ "M": {
+  "title": "OpenStax • Alveoli and gas pressures",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
+  "locator": "§22.4 Gas exchange. Partial pressures, external and internal respiration."
+ },
+ "P": {
+  "title": "Australian Museum • Spider structure",
+  "url": "https://australian.museum/learn/animals/spiders/spider-structure/",
+  "locator": "Abdomen. Book lungs, thin lamellae, air spaces and haemolymph."
+ },
+ "H": {
+  "title": "OpenStax • Cnidaria",
+  "url": "https://openstax.org/books/biology-2e/pages/28-2-phylum-cnidaria",
+  "locator": "§28.2 Diffusion between the epidermis or gastrodermis and surrounding water, including the gastrovascular cavity."
+ },
+ "V": {
+  "title": "OpenStax • Birds",
+  "url": "https://openstax.org/books/biology-2e/pages/29-5-birds",
+  "locator": "§29.5 Fig. 29.34. Two breathing cycles, posterior and anterior air sacs, air capillaries and cross-current exchange. Also corroborates X."
+ },
+ "U": {
+  "title": "OpenStax • Breathing in amphibians",
+  "url": "https://openstax.org/books/biology/pages/39-3-breathing",
+  "locator": "§39.3 Amphibians only. Tadpoles, moist skin and forced breathing. For avian flow use V and X."
+ },
+ "Q": {
+  "title": "Brainerd & Owerkowicz • Lung ventilation",
+  "url": "https://www.brown.edu/Departments/EEB/brainerd_lab/pdf/Brainerd_and_Owerkowicz_2006.pdf#page=2",
+  "locator": "Fig. 1 and discussion of positive pressure buccal pumping in amphibians. Supporting mechanism."
+ },
+ "Z": {
+  "title": "FE Reference Handbook • Transfer model",
+  "url": "https://www.cee.msstate.edu/wp-content/uploads/fe-handbook-10-0-1.pdf#page=220",
+  "locator": "Heat Transfer, Effectiveness–NTU relations. Mathematical analogy only. Equal capacity rates, parallel and counterflow. Not biological measurements."
+ },
+ "BOOK": {
+  "title": "เอกสารประกอบโครงการ • บทที่ 13",
+  "url": "",
+  "locator": "หน้าเล่ม 144–147 ตรงกับหน้าไฟล์ 158–161 ผิวสัมผัสในสัตว์ การแตกแขนงและการไหลที่เหงือกปลา ภาพที่ 4–5 และระบบท่อลมแมลง ภาพที่ 6–7 ใช้สำหรับเปรียบเทียบภาพ ไม่คัดลอกภาพหรือตัวเลขจากหนังสือ"
+ }
+}

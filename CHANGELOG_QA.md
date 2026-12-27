@@ -270,3 +270,13 @@ Tested commit 31c68457c5c6673f8497926782d1af6a6aff8f88 passed [Actions 517119335
 - RC32-083 added four independent experiments. Replayed 192 input sequences. Area and oxygen examples use hypothetical units and have no diagnostic thresholds.
 - RC32-084 checked search, return from the platelet lesson, retained prediction, review links, independent practice score and a saved exam draft. The original dataset and question bank remain unchanged.
 - RC32-085 separated the clot model from the clot5 Atlas screenshot. Initial run 51709814063 retained 72 distinct names. The new run has 75 separate captures and a guard against overwrites. All five browser files match the first run byte for byte.
+
+
+## Batch 63 • 27 December 2026 • Development only • HOLD
+
+Tested commit 37e183a8cf874e2c63a33b6c471e3ea183f97da8 passed [Actions 52095149525](https://github.com/mrH2O6/human-biology-atlas/actions/runs/52095149525). Verified the downloaded artifact digest, both ZIP hashes and CRC, 344 source files and all five web files. See docs/RC32_BATCH63_REPORT.md and docs/RC32_BATCH63_CI.json. Documentation follows in a separate commit.
+
+- RC32-086 exposed 13 selectable relationships in animal6. Eight classification lines, three association lines and two arrows for air passage and ventilation support. Checked endpoints and interaction across three viewports.
+- RC32-087 added paired illustrations and four models. Independently integrated the gill equations for eight settings. Compared 192 renderings under permuted input order and decoded 148 arrow instances across 45 SVG states.
+- RC32-088 added search aliases, independent practice, prediction and sequencing. Tested return navigation, preservation of original exam progress and cache semantic37.
+- RC32-089 corrected the lower text margin for the spiracle label. Initial run 52094387652 failed nine layout checks. Raised the baseline by 15 SVG units, shortened the wall and passed the unchanged browser suite. All 75 screenshot names are distinct.

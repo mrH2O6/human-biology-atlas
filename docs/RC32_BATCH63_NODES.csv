@@ -1,0 +1,15 @@
+﻿id,th,en,entry,checked_claim,claim_sources,level,scope,final_status
+animal6,การแลกเปลี่ยนแก๊สของสัตว์,Animal gas exchange,scene0,พื้นผิวชื้นและบางช่วยให้แก๊สแพร่ผ่าน อัตราแพร่ขึ้นกับพื้นที่ ระยะทางและความต่างความดันย่อย,I A F M BOOK,CORE + SUPPORT,Selected statements and terminology,PENDING
+diffskin6,การแพร่ผ่านผิว,Direct diffusion,scene0,ฟองน้ำมีน้ำผ่านช่อง ไฮดราแลกเปลี่ยนทั้งด้านนอกและด้านช่องแกสโทรวาสคิวลาร์ พลานาเรียลำตัวแบน เซลล์จึงอยู่ไม่ไกลจากน้ำ,I A S H,CORE,Selected statements and terminology,PENDING
+worm6,ผิวไส้เดือนดิน,Earthworm skin,r6_002,ผิวชื้นเป็นที่แพร่เข้าสู่หลอดเลือดฝอยใต้ผิว เลือดพา O₂ ไปเนื้อเยื่อ,I A BOOK,CORE,Selected statements and terminology,PENDING
+gill6,เหงือกปลา,Fish gill,scene1,น้ำผ่านช่องระหว่างแผ่นเหงือกที่อยู่ตามซี่เหงือก เลือดผ่านหลอดเลือดฝอยภายในแผ่นบางหลายแผ่น,A G BOOK,CORE,Selected statements and terminology,PENDING
+counterg6,การไหลสวนทางในเหงือก,Gill countercurrent exchange,r6_009,ในเหงือกปลาตัวอย่าง กระแสน้ำสวนเลือด ช่วยรักษาความต่าง PO₂ ของน้ำกับเลือดที่อยู่ตรงกันตลอดผิวแลกเปลี่ยน,G C M BOOK,CORE + SUPPORT,Selected statements and terminology,PENDING
+insect6,ระบบท่อลมแมลง,Insect tracheal system,scene2,แมลงทั่วไปใช้ระบบท่อลมที่แตกแขนงไปใกล้เซลล์ โดยฮีโมลิมฟ์ไม่ใช่ตัวพา O₂ หลัก,I A N BOOK,CORE,Selected statements and terminology,PENDING
+spiracle6,ช่องเปิดท่อลม,Spiracle,r6_010,ช่องเปิดที่ผิวลำตัวเชื่อมกับท่อลม การปิดช่องนี้จำกัดอากาศใหม่และลดการสูญเสียน้ำ,A N,CORE,Selected statements and terminology,PENDING
+tracheole6,ท่อลมฝอยแมลง,Tracheole,r6_011,ปลายท่อลมฝอยอยู่ใกล้เซลล์ที่รับ O₂ ผ่านการแพร่,A N BOOK,CORE,Selected statements and terminology,PENDING
+frog6,การหายใจของกบ,Amphibian respiration,scene3,กบโตเต็มวัยทั่วไปใช้ปอดและผิวชื้น การสูบอากาศจากช่องปากช่วยระบายอากาศเข้าปอด ลูกอ๊อดหลายชนิดใช้เหงือก,I R A L U Q,CORE + SUPPORT,Selected statements and terminology,PENDING
+bird6,การหายใจของนก,Avian respiration,scene4,การระบายอากาศในนกมีช่วงหายใจเข้าและออก ทิศลมผ่านพาราบรอนไคส่วนใหญ่คงเดิม การติดตามลมหนึ่งชุดใช้แบบจำลองประมาณสองรอบ,I B V X,CORE + SUPPORT,Selected statements and terminology,PENDING
+airsac6,ถุงลมของนก,Avian air sacs,r6_012,ถุงลมด้านหน้าและหลังช่วยเคลื่อนอากาศผ่านปอด จุดแลกเปลี่ยนหลักอยู่ในเนื้อปอด,B V,CORE,Selected statements and terminology,PENDING
+parab6,ท่อในปอดนก,Parabronchi,r6_013,แนวการไหลของเลือดโดยรวมตัดกับแนวลมตามพาราบรอนไค การแลกเปลี่ยนอยู่ที่ท่ออากาศฝอยกับเลือดฝอยรอบพาราบรอนไค,V X,SUPPORT,Selected statements and terminology,PENDING
+mamm6,ปอดสัตว์เลี้ยงลูกด้วยนม,Mammalian lungs,scene5,อากาศเข้าและออกผ่านทางเดิม ถุงลมปอด (alveoli) เป็นพื้นผิวแลกเปลี่ยนแก๊สกับหลอดเลือดฝอย,I B A M,CORE,Selected statements and terminology,PENDING
+book6,ปอดแผง,Book lung,r6_008,ปอดแผงของแมงมุมบางชนิดมีฮีโมลิมฟ์ในแผ่นบางที่เรียงซ้อน มีอากาศระหว่างแผ่น,P,SUPPORT,Selected statements and terminology,PENDING

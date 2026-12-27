@@ -382,3 +382,14 @@ Tested commit 31c68457c5c6673f8497926782d1af6a6aff8f88 passed [Actions 517119335
 Open Exam → หลอดเลือดโคโรนารี → ทดลอง → ปิดแขนง. Compare a closed branch with a closed shared inlet. The lesson has six paired scenes, four models with 32 configurations, six predictions, three ordering tasks and ten practice questions separate from the 180-item bank.
 
 Chromium on Linux passed 858 module checks, 2,062 regression cases, 53 learning checks and 11 migration and offline checks. Direct offline file tested. Two emulated touch sizes and one desktop size. Physical iPadOS Safari and Windows Chrome/Edge, detailed anatomical review and final academic acceptance remain pending. No production deployment.
+
+
+## Batch 63 • 27 December 2026 • Development only • HOLD
+
+Tested commit 37e183a8cf874e2c63a33b6c471e3ea183f97da8 passed [Actions 52095149525](https://github.com/mrH2O6/human-biology-atlas/actions/runs/52095149525). Verified the downloaded artifact digest, both ZIP hashes and CRC, 344 source files and all five web files. See docs/RC32_BATCH63_REPORT.md and docs/RC32_BATCH63_CI.json. Documentation follows in a separate commit.
+
+Open Exam → การแลกเปลี่ยนแก๊สของสัตว์ → ทดลอง → เหงือกปลา. Compare local partial pressures at four positions before switching the blood flow direction. Six diagram pairs, four models with 32 settings, six predictions, three ordering tasks and ten practice questions. The original 180-item bank and stored draft format are unchanged.
+
+Linux Chromium passed 924 lesson checks, 2,062 regression cases, 53 learning checks and 11 migration and offline checks. Retested all nine insect layout failures from run 52094387652 without altering the browser tests. Verified direct offline loading and reload. One desktop and two emulated touch sizes. Physical iPadOS Safari, Windows Chrome and Edge, complete anatomical and academic review remain pending.
+
+G29 adds nine unique targeted records. B46–63 have scoped evidence for 102/366 original rows. Final acceptance is pending for all 366. Next group G30 covers the respiratory tract and ciliary clearance. No deployment.

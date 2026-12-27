@@ -186,3 +186,13 @@ Tested commit 31c68457c5c6673f8497926782d1af6a6aff8f88 passed [Actions 517119335
 2. G28 c5_128 and c5_129 add two targeted records. B46–62 cover 93 of 366 original rows with scoped evidence. Do not recount c5_098 from B60. All 366 await final academic acceptance.
 3. Next review G29 r6_001–005 and r6_007–011. Compare gas exchange surfaces in animals. Reuse B55 r6_011 evidence, leaving nine previously uncovered rows in that group.
 4. Continue academic and anatomical review, including the other 273 rows without targeted checks, and test on real target devices before release.
+
+
+## Batch 63 • 27 December 2026 • Development only • HOLD
+
+Tested commit 37e183a8cf874e2c63a33b6c471e3ea183f97da8 passed [Actions 52095149525](https://github.com/mrH2O6/human-biology-atlas/actions/runs/52095149525). Verified the downloaded artifact digest, both ZIP hashes and CRC, 344 source files and all five web files. See docs/RC32_BATCH63_REPORT.md and docs/RC32_BATCH63_CI.json. Documentation follows in a separate commit.
+
+1. Compare eight animal examples under M5/4. Relate mammalian alveoli and gas pressure differences to M5/5 and M5/6. Separate enrichment on crosscurrent flow, quantitative modelling and book lungs. Observation of real mammalian lungs remains partial.
+2. G29 adds nine unique rows r6_001–005 and r6_007–010. Count r6_011 only once with Batch 55. Additional bird links r6_006, r6_012 and r6_013 support M5/4 outside this queue. B46–63 have scoped evidence for 102 of 366 original rows with 264 still untargeted. All 366 await final academic acceptance.
+3. Next group G30 includes r6_014–020 and r6_022. Trace inhaled air from nasal cavity to alveoli and distinguish the direction of mucus transport. Keep structure, air movement and clearance separate.
+4. Continue field-level academic and anatomical review. Test touch, pointer, labels, direct opening and storage on the target hardware before release.
