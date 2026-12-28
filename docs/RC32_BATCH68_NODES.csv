@@ -1,0 +1,10 @@
+﻿id,th,en,entry,checked_claim,claim_sources,level,scope,final_status
+alve6,ถุงลมปอด,Alveolus,scene0,ถุงลมปอดมีผนังบาง อยู่ติดกับเครือข่ายหลอดเลือดฝอย จึงมีระยะทางแพร่สั้น,I E A BOOK,CORE,Selected statements and terminology,PENDING
+lung5,ปอดและหลอดเลือดฝอยปอด,Lung capillaries,r6_051,ที่หลอดเลือดฝอยปอด เลือดที่เพิ่งมาถึงมี PO₂ ต่ำกว่าและ PCO₂ สูงกว่าอากาศในถุงลมตามตัวอย่างปกติ,E V,CORE,Selected statements and terminology,PENDING
+tissues5,หลอดเลือดฝอยร่างกาย,Systemic capillaries,scene1,ที่หลอดเลือดฝอยร่างกาย แก๊สผ่านผนังหลอดเลือดและของเหลวระหว่างเซลล์ ค่าตัวเลขฝั่งซ้ายย่อส่วนเนื้อเยื่อเป็นช่องเดียว,E V,CORE,Selected statements and terminology,PENDING
+o26,ออกซิเจน,Oxygen (O₂),scene2,ออกซิเจนจากเลือดเข้าสู่เนื้อเยื่อที่ PO₂ ต่ำกว่า O₂ เป็นตัวรับอิเล็กตรอนตัวสุดท้ายในการหายใจระดับเซลล์แบบใช้ออกซิเจน,E H C,CORE + SUPPORT,Selected statements and terminology,PENDING
+co26,คาร์บอนไดออกไซด์,Carbon dioxide (CO₂),r6_053,CO₂ เกิดในการหายใจระดับเซลล์ แพร่จากเนื้อเยื่อสู่เลือดเมื่อ PCO₂ เนื้อเยื่อสูงกว่า คาร์บอนส่วนใหญ่เดินทางในรูปไบคาร์บอเนต,C H E,CORE + SUPPORT,Selected statements and terminology,PENDING
+partial6,ความดันย่อย,Partial pressure,scene4,ความดันย่อยของแก๊สในแก๊สผสมแห้งคำนวณจากเศษส่วนของแก๊สคูณความดันรวม ส่วนในเลือดให้พิจารณาแก๊สที่ละลายอยู่,E H BOOK,CORE + SUPPORT,Selected statements and terminology,PENDING
+external6,การแลกเปลี่ยนแก๊สที่ปอด,External respiration,r6_054,ที่ปอดให้เทียบอากาศในถุงลมกับเลือด โดยเทียบแต่ละแก๊สแยกกัน เมื่อเท่ากันยังมีการเคลื่อนที่ของโมเลกุล,E D I,CORE,Selected statements and terminology,PENDING
+internal6,การแลกเปลี่ยนแก๊สที่เนื้อเยื่อ,Internal respiration,r6_055,การแลกเปลี่ยนที่เนื้อเยื่อคือการแลกเปลี่ยนแก๊สระหว่างเลือดกับเนื้อเยื่อ เซลล์ใช้ออกซิเจนและสร้างคาร์บอนไดออกไซด์ผ่านปฏิกิริยาในเซลล์,E C I,CORE,Selected statements and terminology,PENDING
+mem6,เยื่อแลกเปลี่ยนแก๊ส,Respiratory membrane,scene5,เยื่อแลกเปลี่ยนแก๊สประกอบด้วยชั้นบางที่ผนังถุงลมและผนังหลอดเลือดฝอย เมื่อระยะแพร่เพิ่มขึ้นและปัจจัยอื่นคงที่ อัตราการแพร่สุทธิที่เดิมไม่เป็นศูนย์จะลดลง,A F E,CORE + SUPPORT,Selected statements and terminology,PENDING

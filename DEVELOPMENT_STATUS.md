@@ -437,3 +437,14 @@ Open Exam → ปริมาตรและความจุปอด → ท�
 Linux Chromium passed 1,269 checks for the new lesson, 2,062 regressions, 53 learning checks and 11 migration and offline checks. The tested ZIP matches the submitted files. The 180-item bank remains unchanged. Physical devices, actual measurement and full academic acceptance are pending.
 
 G33 adds r6_038–048. B46–67 include targeted evidence for 136 of 366 initial entries. All require final acceptance. G34 follows with alveolar and tissue exchange. No deployment.
+
+
+## Batch 68 • 28 December 2026 • Development only • HOLD
+
+Tested commit 49c19b865dc848baee2604847a3f80c057d29049 passed [Actions 52321340570](https://github.com/mrH2O6/human-biology-atlas/actions/runs/52321340570). Verified the downloaded artifact digest, both ZIP hashes and CRC, 426 source files and all five web files. See docs/RC32_BATCH68_REPORT.md and docs/RC32_BATCH68_CI.json. Documentation follows in a separate commit.
+
+Open Exam → ทิศทางการแพร่แก๊ส → ทดลอง → ที่ปอด or ที่เนื้อเยื่อ → ทายก่อนดู. Blood stays on the right. Predict each gas separately and vary one partial pressure at a time. There are six scene pairs, four experiments with 90 states, six predictions, three ordering tasks and ten separate review questions. The offline companion includes three more exercises.
+
+Linux Chromium passed 1,479 lesson checks, 2,062 regression checks, 53 learning checks and 11 migration and offline checks. Package checks refer to the revision clarifying Q059 and Q129. All 180 IDs, answer indices and option texts are preserved. JavaScriptCoreGTK and Node agree on the tested script outputs in the simulated DOM. Physical devices and full academic validation remain pending.
+
+G34 revisits r6_050–055 from B58. No additional records counted. 136 of 366 entries have targeted evidence. All await final acceptance. G35 is next. No deployment.

@@ -1,0 +1,7 @@
+﻿id,source,target,kind,direction,tier_of_note,claim,source_ids,view,interaction,queue,final_academic
+r6_050,alve6,lung5,OGAS58,SOURCE_TO_TARGET,CORE,เทียบ PO₂ ในถุงลมกับเลือดฝอยที่เพิ่งมาถึงปอด ตัวอย่าง 100 กับ 40 mmHg จึงมีการแพร่สุทธิเข้าสู่เลือด,I E A,exchange6,SVG_PASS_B68,RECHECK_B58,PENDING
+r6_051,lung5,alve6,CGAS58,SOURCE_TO_TARGET,CORE,เทียบ PCO₂ ในเลือดขาเข้าปอด 45 กับในถุงลม 40 mmHg แก๊สจึงแพร่สุทธิเข้าถุงลม แม้ O₂ เคลื่อนสุทธิในทิศตรงข้าม,E H,exchange6,SVG_PASS_B68,RECHECK_B58,PENDING
+r6_052,tissues5,o26,OGAS58,SOURCE_TO_TARGET,CORE,เลือดที่มาถึงเนื้อเยื่อมี PO₂ สูงกว่าเนื้อเยื่อที่ใช้ O₂ จึงเกิดการแพร่สุทธิจากเลือดผ่านผนังหลอดเลือดฝอยและของเหลวระหว่างเซลล์เข้าสู่เซลล์,I E H C,exchange6,SVG_PASS_B68,RECHECK_B58,PENDING
+r6_053,co26,tissues5,CGAS58,SOURCE_TO_TARGET,CORE,การหายใจระดับเซลล์สร้าง CO₂ ถ้า PCO₂ ในเนื้อเยื่อสูงกว่าเลือดที่มาถึง CO₂ จะแพร่สุทธิผ่านของเหลวระหว่างเซลล์เข้าสู่เลือด,I E C,exchange6,SVG_PASS_B68,RECHECK_B58,PENDING
+r6_054,partial6,external6,GRAD58,SOURCE_TO_TARGET,CORE,ที่ปอดให้เปรียบเทียบแก๊สชนิดเดียวกันสองฝั่ง เมื่อ PO₂ เท่ากัน การแพร่สุทธิของ O₂ เป็นศูนย์ แม้ CO₂ ยังแพร่สุทธิได้,I E D,exchange6,SVG_PASS_B68,RECHECK_B58,PENDING
+r6_055,partial6,internal6,GRAD58,SOURCE_TO_TARGET,CORE,ที่เนื้อเยื่อให้เทียบผลต่างของแก๊สแต่ละชนิดแยกกัน เมื่อ PCO₂ เท่ากัน CO₂ ไม่มีการแพร่สุทธิ แม้ O₂ ยังแพร่สุทธิได้,I E D,exchange6,SVG_PASS_B68,RECHECK_B58,PENDING

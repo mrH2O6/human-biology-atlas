@@ -236,3 +236,13 @@ Tested commit c6f4c6a7870dba9b93c82f4dace2829a44554e0b passed [Actions 522650637
 2. Include r6_038–048 in the initial record without double counting. 136 of 366 entries have targeted evidence. Another 230 await it. No final academic acceptance.
 3. Next G34 covers r6_050–055. Check gas-specific partial pressure gradients across alveolar and systemic capillaries in both directions. Maintain the distinction between ventilation, diffusion and circulation.
 4. Continue reviewing full-system claims, diagnostic edge visibility, labels and anatomy. Physical checks pending on iPadOS Safari, Windows Chrome and Edge.
+
+
+## Batch 68 • 28 December 2026 • Development only • HOLD
+
+Tested commit 49c19b865dc848baee2604847a3f80c057d29049 passed [Actions 52321340570](https://github.com/mrH2O6/human-biology-atlas/actions/runs/52321340570). Verified the downloaded artifact digest, both ZIP hashes and CRC, 426 source files and all five web files. See docs/RC32_BATCH68_REPORT.md and docs/RC32_BATCH68_CI.json. Documentation follows in a separate commit.
+
+1. G34 develops ม.5/6 by separating external and internal respiration, partial pressure gradients, transport and cellular respiration. The quantitative Fick extension is marked SUPPORT.
+2. Count r6_050–055 as six B58 rechecks. The initial ledger retains 136 of 366 with targeted evidence and 230 outstanding. Every entry awaits final sign-off.
+3. Next G35 covers carotid and aortic bodies and pontine modulation of medullary respiratory activity, r6_074–076. Compare prior B49 evidence before revising the ledger.
+4. Continue the outstanding academic, anatomy, diagnostic SVG and device checks. Retain the development-only hold.

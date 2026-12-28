@@ -320,3 +320,13 @@ Tested commit c6f4c6a7870dba9b93c82f4dace2829a44554e0b passed [Actions 522650637
 - RC32-103 separated absolute volume graphs from relative spirometry. Verified 440 control sequences, 128 marked points, 288 curve segments and 176 component widths across the sampled illustrations.
 - RC32-104 added graph interpretation, discrete scoring and cache semantic41. Checked 1,024 binary practice patterns, 146 replay checks and cross-lesson draft retention. Of 93 B66 screenshots, 93 matched prior RGB pixels.
 - RC32-105 checked the project handout, documented the two example sets and reviewed 12 original keys. Clarified the scope of Q057 and the fixed-variable assumption in Q131.
+
+
+## Batch 68 • 28 December 2026 • Development only • HOLD
+
+Tested commit 49c19b865dc848baee2604847a3f80c057d29049 passed [Actions 52321340570](https://github.com/mrH2O6/human-biology-atlas/actions/runs/52321340570). Verified the downloaded artifact digest, both ZIP hashes and CRC, 426 source files and all five web files. See docs/RC32_BATCH68_REPORT.md and docs/RC32_BATCH68_CI.json. Documentation follows in a separate commit.
+
+- RC32-106 added partial-pressure sketches for both exchange sites. Rechecked all six B58 paths and endpoints in three Chromium viewports.
+- RC32-107 added separate predictions for each gas with reset and retry. Checked 648 pairs, 1,812 input sequences, 1,024 scoring patterns and cross-lesson draft isolation. Of 96 B67 screenshots, 96 matched previous RGB pixels.
+- RC32-108 clarified the nonzero difference across the membrane in Q059 and Q129. Only those prompts and explanations changed in the bank. No changes to keys, ordering or choices.
+- RC32-109 documented the percent versus pressure issue on project book page 152. Verified dry-gas arithmetic and the semantic43 offline cache against previous versions.
