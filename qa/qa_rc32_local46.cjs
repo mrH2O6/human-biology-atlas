@@ -1213,6 +1213,67 @@ for(const [i,k]of [1,0,2,1,2,0,1,2,0,1].entries()){
 }
 check('B66 quiz total',content().includes('10 / 10 · ถูก 10 ข้อ'));flow66('reset');flow66('exit');
 check('B66 independent',progress()===original&&writes()===0);
+mode('exam');
+const flow67=k=>push('learnContent','data-ph67',k);
+flow67('launch');check('B67 start',content().includes('id="rc67"')&&content().includes('data-scene67="0"'));
+for(let i=0;i<6;i++){
+ flow67('scene'+i);
+ for(let j=0;j<2;j++){
+  flow67('phase'+j);
+  check('B67 state '+[i,j],content().includes('data-scene67="'+i+'" data-phase67="'+j+'"')&&content().includes(test('B67.scenes['+i+'].'+(j?'effect':'main')))&&(content().match(/data-place67=/g)||[]).length===3);
+ }
+ flow67('try');check('B67 scene to experiment '+i,content().includes('data-model67="'+[0,0,1,0,2,3][i]+'"'));flow67('tab0');
+}
+flow67('tab5');
+const result67=(model,want)=>{
+ const values=content().match(/data-values67="([^"]+)"/)[1].split('|').map(Number);
+ check('B67 model '+model+' '+want.slice(0,2),content().includes('data-model67="'+model+'"')&&values.length===want.length&&want.every((v,i)=>Math.abs(v-values[i])<.000501));
+};
+const vectors67=[[[0,2300,2800,500],[1,2800,5800,3000],[2,1200,2300,1100],[3,0,1200,1200],[4,1200,5800,4600],[5,0,5800,5800],[6,2300,5800,3500],[7,0,2300,2300],[8,2400,2900,500],[9,2900,6000,3100],[10,1100,2400,1300],[11,0,1100,1100],[12,1100,6000,4900],[13,0,6000,6000],[14,2400,6000,3600],[15,0,2400,2400]],[[0,500,3000,1100,1200,4600,5800,3500,2300],[1,500,3000,1100,1400,4600,6000,3500,2500],[2,500,3000,900,1200,4400,5600,3500,2100],[3,500,3000,900,1400,4400,5800,3500,2300],[4,500,2400,1100,1200,4000,5200,2900,2300],[5,500,2400,1100,1400,4000,5400,2900,2500],[6,500,2400,900,1200,3800,5000,2900,2100],[7,500,2400,900,1400,3800,5200,2900,2300],[8,600,3000,1100,1200,4700,5900,3600,2300],[9,600,3000,1100,1400,4700,6100,3600,2500],[10,600,3000,900,1200,4500,5700,3600,2100],[11,600,3000,900,1400,4500,5900,3600,2300],[12,600,2400,1100,1200,4100,5300,3000,2300],[13,600,2400,1100,1400,4100,5500,3000,2500],[14,600,2400,900,1200,3900,5100,3000,2100],[15,600,2400,900,1400,3900,5300,3000,2300]],[[0,3500,-1100,4600,-1,-1,-1],[1,3500,-1100,4600,1200,2300,5800],[2,3500,-1100,4600,1400,2500,6000],[3,3600,-1300,4900,-1,-1,-1],[4,3600,-1300,4900,1200,2500,6100],[5,3600,-1300,4900,1400,2700,6300]],[[0,250,12,3.0],[1,250,24,6.0],[2,500,12,6.0],[3,500,24,12.0],[4,600,12,7.2],[5,600,24,14.4]]], actions67=[[["set0","band0"],["set0","band1"],["set0","band2"],["set0","band3"],["set0","band4"],["set0","band5"],["set0","band6"],["set0","band7"],["set1","band0"],["set1","band1"],["set1","band2"],["set1","band3"],["set1","band4"],["set1","band5"],["set1","band6"],["set1","band7"]],[["vt0","ir0","er0","rv0"],["vt0","ir0","er0","rv1"],["vt0","ir0","er1","rv0"],["vt0","ir0","er1","rv1"],["vt0","ir1","er0","rv0"],["vt0","ir1","er0","rv1"],["vt0","ir1","er1","rv0"],["vt0","ir1","er1","rv1"],["vt1","ir0","er0","rv0"],["vt1","ir0","er0","rv1"],["vt1","ir0","er1","rv0"],["vt1","ir0","er1","rv1"],["vt1","ir1","er0","rv0"],["vt1","ir1","er0","rv1"],["vt1","ir1","er1","rv0"],["vt1","ir1","er1","rv1"]],[["series0","known0"],["series0","known1"],["series0","known2"],["series1","known0"],["series1","known1"],["series1","known2"]],[["tv0","hz0"],["tv0","hz1"],["tv1","hz0"],["tv1","hz1"],["tv2","hz0"],["tv2","hz1"]]];
+ for(let m=0;m<4;m++){
+  flow67('model'+m);
+  for(const [n,k]of actions67[m].entries()){
+   k.forEach(flow67);result67(m,vectors67[m][n]);
+  }
+  flow67('base');result67(m,vectors67[m][[0,0,0,2][m]]);
+ }
+ flow67('model0');
+ for(let n=0;n<8;n++){result67(0,vectors67[0][n]);flow67('walk')}
+ flow67('swap');result67(0,vectors67[0][8]);
+ flow67('model2');flow67('revealrv');result67(2,vectors67[2][1]);flow67('mask');result67(2,vectors67[2][0]);
+ flow67('model3');flow67('quick');result67(3,vectors67[3][1]);flow67('deep');result67(3,vectors67[3][2]);
+ for(const [i,k]of [5,6,7,9].entries()){
+ flow67('model'+i);flow67('calcquiz');check('B67 exercise '+i,content().includes('data-ph67="q'+k+'" class="" aria-current="step"'));flow67('tab5');
+}
+flow67('tab1');
+for(const k of ["r6_038","r6_039","r6_040","r6_041","r6_042","r6_043","r6_044","r6_045","r6_046","r6_047","r6_048"]){
+ flow67('edge-'+k);flow67('go-'+k);
+ check('B67 atlas '+k,test("state.cap67&&state.view==='volumes6'")&&test('state.edge')===k&&get('edges').innerHTML.includes('data-edge="'+k+'"'));
+ const g=get('edges').innerHTML.split('data-edge="'+k+'"')[1].split('</g>')[0];
+ check('B67 arrow '+k,g.includes('marker-end')===true&&g.includes('stroke-dasharray')===['r6_047','r6_048'].includes(k));
+ push('detail','data-ab67',k);check('B67 return '+k,content().includes('data-topic67="'+k+'"'));
+}
+flow67('tab2');
+for(const [i,k] of [1,0,2,1,0,2].entries()){
+ flow67('case'+i);
+ for(let j=0;j<3;j++){
+  flow67('guess'+j);check('B67 case '+[i,j],content().includes('<strong>'+(j===k?'ถูกต้อง':'เฉลย')+' ·'));
+  assert(!flow67('guess'+j));if(j!==2)flow67('retrycase');
+ }
+}
+flow67('tab3');
+for(const [i,n]of [7,7,5].entries()){
+ flow67('path'+i);flow67('pick'+n);check('wrong path '+i,content().includes('ยังไม่ใช่จุดที่ 1')&&content().includes('data-count67="0"'));
+ for(let j=0;j<n;j++){flow67('pick'+j);check('path '+[i,j],content().includes('data-count67="'+(j+1)+'"'));assert(!flow67('pick'+j))}
+ assert(content().includes('เรียงถูกครบทุกจุด'));flow67('redo');
+}
+flow67('tab4');
+for(const [i,k]of [1,0,2,1,2,0,1,2,0,1].entries()){
+ flow67('q'+i);flow67('ans'+(k+1)%3);assert(content().includes('เฉลย '));assert(!flow67('ans'+k));flow67('retry');flow67('ans'+k);
+ check('B67 question '+i,content().includes('<strong>ถูกต้อง</strong>'));flow67('review');assert(content().includes('data-topic67="'));flow67('tab4');assert(content().includes('id="why67"'));
+}
+check('B67 quiz total',content().includes('10 / 10 · ถูก 10 ข้อ'));flow67('reset');flow67('exit');
+check('B67 independent',progress()===original&&writes()===0);
 for(const v of ['recall','connection','simulation','exam','dashboard','explore']){mode(v);check('mode '+v,c.Learning10.mode()===v)}
 const viewids=test('Object.keys(VIEWS)');get('search').value='__none__';
 for(const id of viewids){test('changeView("'+id+'")');assert(get('drawing').innerHTML.includes('data-hit='),id);report.views.push(id)}
