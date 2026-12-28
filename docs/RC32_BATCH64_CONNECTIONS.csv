@@ -1,0 +1,10 @@
+﻿id,source,target,kind,direction,tier_of_note,claim,source_ids,view,interaction,queue,final_academic
+r6_020,nose,nasal6,PART64,STRUCTURAL,CORE,โพรงจมูกเป็นทางผ่านของอากาศ มีบริเวณรับกลิ่นอยู่ส่วนบน เส้นนี้แสดงความเกี่ยวข้องของโครงสร้าง ส่วนการตามลมหายใจให้เริ่มจากช่องจมูก,I A O,respview6,SVG_PASS_B64,NEW_SCOPE,PENDING
+r6_014,nasal6,phary6,IN64,INHALED_AIR,CORE,เมื่อหายใจเข้าทางจมูก อากาศผ่านช่องจมูกและโพรงจมูกสู่คอหอยส่วนหลังจมูก เยื่อบุช่วยเพิ่มความชื้นและอุ่นอากาศ เมือกช่วยดักอนุภาค,I A L,respview6,SVG_PASS_B64,NEW_SCOPE,PENDING
+r6_015,phary6,lary6,IN64,INHALED_AIR,CORE,คอหอยส่วนหลังช่องปากและส่วนหลังกล่องเสียงเป็นทางผ่านร่วมของอาหารกับอากาศ ขณะหายใจ อากาศผ่านทางเข้ากล่องเสียงที่อยู่ด้านหน้าหลอดอาหาร,I A W,respview6,SVG_PASS_B64,NEW_SCOPE,PENDING
+r6_021,epi6,lary6,GUARD64,PROTECTION,CORE,ขณะกลืนช่วงคอหอย กล่องเสียงยกขึ้น ฝาปิดกล่องเสียงพับลงช่วยป้องกันทางเข้า สายเสียงปิดเข้าหากันและการหายใจหยุดชั่วครู่ อาหารผ่านไปยังหลอดอาหาร,A W,respview6,SVG_PASS_B64,SUPPLEMENTARY_GUARD,PENDING
+r6_016,lary6,trach6,IN64,INHALED_AIR,CORE,ขณะหายใจเข้า อากาศเคลื่อนผ่านช่องระหว่างสายเสียงของกล่องเสียง (larynx) ลงสู่ท่อลม (trachea) กล่องเสียงยังทำหน้าที่สร้างเสียง,A I,respview6,SVG_PASS_B64,NEW_SCOPE,PENDING
+r6_017,trach6,bronch6,IN64,INHALED_AIR,CORE,ท่อลมมีชิ้นกระดูกอ่อนรูป C ช่วยคงช่องเปิด ปลายล่างแยกเป็นหลอดลมหลักขวาและซ้าย เรียกรวมกันว่า bronchi,A L,respview6,SVG_PASS_B64,NEW_SCOPE,PENDING
+r6_018,bronch6,bronchio6,IN64,INHALED_AIR,CORE,หลอดลม (bronchus) มีกระดูกอ่อนรองรับ เมื่อแตกแขนงจนเป็นหลอดลมฝอย (bronchiole) ผนังไม่มีกระดูกอ่อน กล้ามเนื้อเรียบเปลี่ยนขนาดช่องได้,A B K,respview6,SVG_PASS_B64,NEW_SCOPE,PENDING
+r6_019,bronchio6,alve6,IN64,INHALED_AIR,CORE,อากาศผ่านหลอดลมฝอยไปยังบริเวณที่มีถุงลมปอด แก๊สแพร่ผ่านผนังบางระหว่างถุงลมกับเลือดฝอยตามความต่างความดันย่อยของแก๊สแต่ละชนิด,I A B M,respview6,SVG_PASS_B64,NEW_SCOPE,PENDING
+r6_022,trach6,cilia6,LINING64,CLEARANCE_SITE,CORE,เมือกบนผิวเยื่อบุท่อลมดักอนุภาค ซิเลียของเซลล์เยื่อบุพัดเมือกขึ้นไปทางคอหอยแม้ขณะหายใจเข้า เส้นประนี้บอกตำแหน่งของกลไก ส่วนทิศเมือกดูได้ในแบบทดลอง,A C D,respview6,SVG_PASS_B64,NEW_SCOPE,PENDING

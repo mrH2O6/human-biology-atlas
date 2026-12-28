@@ -1,0 +1,3 @@
+﻿id,node,question,answer,explanation,source_ids,scope
+Q055,alve6,ถ้า PO₂ ถุงลมสูงกว่าเลือดขาเข้า O₂ แพร่ทิศใด,ถุงลม → เลือด,แก๊สแพร่ตาม gradient ความดันย่อย,M A,Key and rationale reviewed. Final review pending.
+Q129,alve6,ถ้าพื้นที่แลกเปลี่ยนแก๊สลดครึ่งหนึ่งและความหนาเพิ่มสองเท่า โดย gradient เท่าเดิม อัตราแพร่ตาม Fick เหลือเท่าใด,หนึ่งในสี่,อัตราแปรตามพื้นที่และผกผันความหนา,F,Key and rationale reviewed. Final review pending.

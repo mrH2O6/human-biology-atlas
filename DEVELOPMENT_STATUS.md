@@ -393,3 +393,14 @@ Open Exam → การแลกเปลี่ยนแก๊สของสั
 Linux Chromium passed 924 lesson checks, 2,062 regression cases, 53 learning checks and 11 migration and offline checks. Retested all nine insect layout failures from run 52094387652 without altering the browser tests. Verified direct offline loading and reload. One desktop and two emulated touch sizes. Physical iPadOS Safari, Windows Chrome and Edge, complete anatomical and academic review remain pending.
 
 G29 adds nine unique targeted records. B46–63 have scoped evidence for 102/366 original rows. Final acceptance is pending for all 366. Next group G30 covers the respiratory tract and ciliary clearance. No deployment.
+
+
+## Batch 64 • 28 December 2026 • Development only • HOLD
+
+Tested commit e1896adebd840c779ac6a08d394b6af25dc6bffc passed [Actions 52214385791](https://github.com/mrH2O6/human-biology-atlas/actions/runs/52214385791). Verified the downloaded artifact digest, both ZIP hashes and CRC, 360 source files and all five web files. See docs/RC32_BATCH64_REPORT.md and docs/RC32_BATCH64_CI.json. Documentation follows in a separate commit.
+
+Open Exam → ทางเดินหายใจของมนุษย์ → ทดลอง → ลมกับเมือก. Compare the blue airflow arrow with the green mucus transport arrow and the position of the trapped particle. Six diagram pairs, four activities with 32 settings, six predictions, three sequencing tasks and ten practice questions. The original dataset and 180-item bank are unchanged.
+
+Linux Chromium passed 1,086 named lesson checks, 2,062 regression cases, 53 learning checks and 11 migration and offline checks. Opened the local file and reloaded it with networking disabled. One desktop and two emulated touch sizes. Actual iPadOS Safari, Windows Chrome and Edge, complete anatomical and academic review remain pending.
+
+G30 adds eight unique records. B46–64 have scoped evidence for 110/366 original rows. All 366 still await final acceptance. Next group G31 covers lung and alveolar structure. No deployment.

@@ -1,0 +1,67 @@
+{
+ "I": {
+  "title": "สสวท. • ม.5/5–6",
+  "url": "https://www.ipst.ac.th/wp-content/uploads/2022/05/SciCurriculum_2560.pdf#page=161",
+  "locator": "หน้าเล่ม 154 โครงสร้างปอด ทางเดินหายใจ และการแลกเปลี่ยนแก๊สของมนุษย์"
+ },
+ "T": {
+  "title": "myTCAS • A-Level Biology",
+  "url": "https://www.mytcas.com/blueprint/a-level-66-bio/",
+  "locator": "ส่วนที่ 3 หัวข้อ 5 ระบบหายใจ"
+ },
+ "F": {
+  "title": "University of Houston • Diffusion",
+  "url": "https://www.uh.edu/nsm/cssp/biology-recitation/files/gas-exchange.pdf#page=5",
+  "locator": "Gas Exchange. Fick’s law, surface area, gradient and membrane thickness."
+ },
+ "M": {
+  "title": "OpenStax • Alveoli and gas pressures",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
+  "locator": "§22.4 Gas exchange. Partial pressures, external and internal respiration."
+ },
+ "A": {
+  "title": "OpenStax • Respiratory structures",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
+  "locator": "§22.1 Figures 22.4 and 22.6–22.12. Pharynx, larynx, tracheal wall, branching, conducting and respiratory zones."
+ },
+ "L": {
+  "title": "NHLBI • The respiratory system",
+  "url": "https://www.nhlbi.nih.gov/health/lungs/respiratory-system",
+  "locator": "Airways and branching, nose and mouth, air conditioning and alveoli."
+ },
+ "C": {
+  "title": "Alberts et al. • The Airways and the Gut",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK26875/",
+  "locator": "Goblet Cells, Ciliated Cells, and Macrophages Collaborate to Keep the Airways Clean. Mucociliary escalator, particle capture and alveoli."
+ },
+ "W": {
+  "title": "StatPearls • Swallowing",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK554405/",
+  "locator": "Pharyngeal phase. Glottic closure, temporary respiratory pause and bolus transport."
+ },
+ "B": {
+  "title": "StatPearls • Bronchial anatomy",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK537353/",
+  "locator": "Structure and Function. Bronchioles, terminal and respiratory bronchioles, alveolar ducts and sacs."
+ },
+ "O": {
+  "title": "NIDCD • Olfaction",
+  "url": "https://www.nidcd.nih.gov/health/smell-disorders",
+  "locator": "How does your sense of smell work? Olfactory sensory neurons high in the nasal cavity."
+ },
+ "K": {
+  "title": "NCBI Bookshelf • Respiratory terminology",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK607438/",
+  "locator": "Chapter 4. Bronchial tree and bronchioles. Cartilage and muscular walls."
+ },
+ "D": {
+  "title": "Clinical Methods • Mucus transport",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK359/",
+  "locator": "Cough and Sputum Production. Transport of secretions toward the pharynx and swallowing."
+ },
+ "BOOK": {
+  "title": "เอกสารประกอบโครงการ • บทที่ 13",
+  "url": "",
+  "locator": "หน้าเล่ม 148–149 ตรงกับหน้าไฟล์ 162–163 ภาพที่ 8 และคำอธิบายทางเดินหายใจของมนุษย์ ใช้เทียบคำศัพท์และการแตกแขนง ไม่คัดลอกภาพ"
+ }
+}

@@ -1,0 +1,13 @@
+﻿id,th,en,entry,checked_claim,claim_sources,level,scope,final_status
+nose,จมูก,Nose / Olfaction,r6_020,จมูกเป็นทางเข้าออกของอากาศ มีเซลล์ประสาทรับกลิ่นบริเวณส่วนบนของโพรงจมูก,O A,CORE,Selected statements and terminology,PENDING
+nasal6,โพรงจมูก,Nasal cavity,scene0,เยื่อบุโพรงจมูกช่วยเพิ่มความชื้นและอุ่นอากาศ เมือกดักอนุภาค,I A L BOOK,CORE,Selected statements and terminology,PENDING
+phary6,คอหอย,Pharynx,r6_015,ลมจากทางจมูกและจากปากมาพบกันบริเวณคอหอยส่วนหลังช่องปาก ซึ่งเป็นทางร่วมกับอาหาร,A L BOOK,CORE + SUPPORT,Selected statements and terminology,PENDING
+lary6,กล่องเสียง,Larynx,scene1,กล่องเสียงมีสายเสียง อยู่ระหว่างคอหอยและท่อลม ทางเดินลมอยู่ด้านหน้าของหลอดอาหาร,I A BOOK,CORE,Selected statements and terminology,PENDING
+epi6,ฝาปิดกล่องเสียง,Epiglottis,r6_021,การพับของฝาปิดกล่องเสียงช่วยป้องกันทางเข้ากล่องเสียงช่วงกลืน ร่วมกับการยกกล่องเสียงและปิดสายเสียง,A W,CORE + SUPPORT,Selected statements and terminology,PENDING
+trach6,ท่อลม,Trachea,scene2,ท่อลมมีกระดูกอ่อนรูปตัว C พยุงช่อง ด้านเปิดหันไปทางหลอดอาหารด้านหลัง,A BOOK,CORE,Selected statements and terminology,PENDING
+bronch6,หลอดลม,Bronchus,r6_017,ท่อลมแยกเป็นหลอดลมหลักซ้ายและขวา หลอดลมภายในปอดยังมีกระดูกอ่อนเป็นแผ่น,I A B K BOOK,CORE + SUPPORT,Selected statements and terminology,PENDING
+bronchio6,หลอดลมฝอย,Bronchiole,scene3,หลอดลมฝอยไม่มีกระดูกอ่อนและมีกล้ามเนื้อเรียบที่เปลี่ยนขนาดช่องทางลมได้,A B K,CORE,Selected statements and terminology,PENDING
+cilia6,ซิเลียและเมือก,Mucociliary clearance,scene4,เมือกดักฝุ่น ซิเลียพัดชั้นเมือกไปทางคอหอยเพื่อกำจัด เช่น กลืนลงหลอดอาหาร กลไกนี้ไม่อยู่ในถุงลมปอด,A C D BOOK,CORE + SUPPORT,Selected statements and terminology,PENDING
+alve6,ถุงลมปอด,Alveolus,r6_019,ผนังบางและหลอดเลือดฝอยใกล้ชิดเอื้อต่อการแพร่แก๊สตามความต่างความดันย่อยระหว่างถุงลมกับเลือด,I A F M BOOK,CORE,Selected statements and terminology,PENDING
+zone6,บริเวณนำอากาศ,Conducting zone,scene5,บริเวณนำอากาศสิ้นสุดที่หลอดลมฝอยส่วนปลาย (terminal bronchiole) ซึ่งไม่มีถุงลมเปิดตามผนัง,A B,SUPPORT,Selected statements and terminology,PENDING
+rz6,บริเวณแลกเปลี่ยนแก๊ส,Respiratory zone,scene5,บริเวณแลกเปลี่ยนแก๊สเริ่มที่ respiratory bronchiole ซึ่งมีถุงลมเปิดตามผนัง และรวมท่อถุงลมและถุงลมปอด,A B M,SUPPORT,Selected statements and terminology,PENDING

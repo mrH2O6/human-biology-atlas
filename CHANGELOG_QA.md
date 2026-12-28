@@ -280,3 +280,13 @@ Tested commit 37e183a8cf874e2c63a33b6c471e3ea183f97da8 passed [Actions 520951495
 - RC32-087 added paired illustrations and four models. Independently integrated the gill equations for eight settings. Compared 192 renderings under permuted input order and decoded 148 arrow instances across 45 SVG states.
 - RC32-088 added search aliases, independent practice, prediction and sequencing. Tested return navigation, preservation of original exam progress and cache semantic37.
 - RC32-089 corrected the lower text margin for the spiracle label. Initial run 52094387652 failed nine layout checks. Raised the baseline by 15 SVG units, shortened the wall and passed the unchanged browser suite. All 75 screenshot names are distinct.
+
+
+## Batch 64 • 28 December 2026 • Development only • HOLD
+
+Tested commit e1896adebd840c779ac6a08d394b6af25dc6bffc passed [Actions 52214385791](https://github.com/mrH2O6/human-biology-atlas/actions/runs/52214385791). Verified the downloaded artifact digest, both ZIP hashes and CRC, 360 source files and all five web files. See docs/RC32_BATCH64_REPORT.md and docs/RC32_BATCH64_CI.json. Documentation follows in a separate commit.
+
+- RC32-090 added an optional airway map in respview6 and retained the original anatomy view. Six arrows track inhalation. Three dashed links mark structure, protection and clearance. Tested all nine links at three viewport sizes.
+- RC32-091 added six paired illustrations and four activities. Checked 144 control permutations, 64 site transitions, 76 arrow shapes and 765 centerline samples. Compared 75 prior lesson screenshots with Batch 63. Identical RGB pixels in 75 pairs.
+- RC32-092 corrected the airflow arrow direction in the mucus diagram before the branch update. Verified all eight settings, including the position of the trapped particle.
+- RC32-093 added search aliases, shortcuts, prediction, sequencing and isolated practice. Tested return navigation, the saved exam draft, direct opening and semantic38 cache migration.

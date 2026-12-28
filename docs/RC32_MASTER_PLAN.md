@@ -196,3 +196,13 @@ Tested commit 37e183a8cf874e2c63a33b6c471e3ea183f97da8 passed [Actions 520951495
 2. G29 adds nine unique rows r6_001–005 and r6_007–010. Count r6_011 only once with Batch 55. Additional bird links r6_006, r6_012 and r6_013 support M5/4 outside this queue. B46–63 have scoped evidence for 102 of 366 original rows with 264 still untargeted. All 366 await final academic acceptance.
 3. Next group G30 includes r6_014–020 and r6_022. Trace inhaled air from nasal cavity to alveoli and distinguish the direction of mucus transport. Keep structure, air movement and clearance separate.
 4. Continue field-level academic and anatomical review. Test touch, pointer, labels, direct opening and storage on the target hardware before release.
+
+
+## Batch 64 • 28 December 2026 • Development only • HOLD
+
+Tested commit e1896adebd840c779ac6a08d394b6af25dc6bffc passed [Actions 52214385791](https://github.com/mrH2O6/human-biology-atlas/actions/runs/52214385791). Verified the downloaded artifact digest, both ZIP hashes and CRC, 360 source files and all five web files. See docs/RC32_BATCH64_REPORT.md and docs/RC32_BATCH64_CI.json. Documentation follows in a separate commit.
+
+1. Follow the airway through the nose or mouth and back. Distinguish flow, airway protection, clearance and the conducting to respiratory transition. Contributes to M5/5–6 and only the airflow direction portion of M5/7. Physical lung observation, gas exchange at tissues and volume work remain incomplete.
+2. G30 adds eight rows r6_014–020 and r6_022. Airway protection r6_021 sits outside the original queue. B46–64 have scoped evidence for 110 of 366 rows with 256 still untargeted. All 366 await final academic acceptance.
+3. Next G31 covers r6_023–030. Link lungs, pleura, alveolar walls, capillaries, surfactant, type I and II cells and macrophages. Distinguish surface tension from diffusion.
+4. Continue field-level academic and anatomical review. Test pointer, touch, typography, file opening and data retention on the target devices before release.
