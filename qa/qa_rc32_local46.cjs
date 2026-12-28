@@ -1014,6 +1014,78 @@ for(const [i,k]of [1,0,2,1,2,0,1,2,0,1].entries()){
 }
 check('B63 quiz total',content().includes('10 / 10 · ถูก 10 ข้อ'));flow63('reset');flow63('exit');
 check('B63 independent',progress()===original&&writes()===0);
+// G30 human airway and mucus transport.
+mode('exam');
+const flow64=k=>push('learnContent','data-ph64',k);
+flow64('launch');check('B64 start',content().includes('id="rc64"')&&content().includes('data-scene64="0"'));
+for(let i=0;i<6;i++){
+ flow64('scene'+i);
+ for(let j=0;j<2;j++){
+  flow64('phase'+j);
+  check('B64 state '+[i,j],content().includes('data-scene64="'+i+'" data-phase64="'+j+'"')&&content().includes(test('B64.scenes['+i+'].'+(j?'effect':'main')))&&(content().match(/data-place64=/g)||[]).length===3);
+ }
+ flow64('try');check('B64 scene to experiment '+i,content().includes('data-model64="'+[0,0,2,3,1,3][i]+'"'));flow64('tab0');
+}
+flow64('tab5');
+const result64=(model,want)=>{
+ const values=content().match(/data-values64="([^"]+)"/)[1].split('|').map(Number);
+ check('B64 model '+model+' '+want.slice(0,2),content().includes('data-model64="'+model+'"')&&values.length===want.length&&want.every((v,i)=>Math.abs(v-values[i])<.000501));
+};
+for(let m=0;m<=3;m++){
+ flow64('model'+m);
+ const controls=[["reverse","oral","deep"],["exhale","beat","late"],["stem","right","left"],["site"]][m];
+ for(let n=0;n<8;n++){
+  const bits=n.toString(2).padStart(3,'0');
+  controls.forEach((k,i)=>flow64(k+(m===3?n:bits[i])));
+  result64(m,[[[0,0,1],[1,4,5],[2,0,1],[3,4,5],[4,3,2],[5,7,6],[6,3,2],[7,7,6]],[[0,1,0,362],[1,1,0,362],[2,1,-1,362],[3,1,-1,116],[4,-1,0,362],[5,-1,0,362],[6,-1,-1,362],[7,-1,-1,116]],[[0,0,0],[1,0,0],[2,0,0],[3,0,0],[4,0,0],[5,0,1],[6,1,0],[7,1,1]],[[0,0],[1,0],[2,0],[3,0],[4,0],[5,1],[6,1],[7,1]]][m][n]);
+  if(m===0){
+   for(const j of [3,1,2,0]){
+    flow64('point'+j);
+    const pos=n%2*4+j, next=pos+(n>3?-1:1);result64(0,[n,pos,next>=0&&next<=7?next:-1]);
+   }
+  }
+ }
+ flow64('base');result64(m,[[0,0,1],[2,1,-1,362],[7,1,1],[4,0]][m]);
+}
+flow64('model0');
+for(const v of [0,1]){
+ flow64('reverse'+v);flow64('first');
+ for(let j=0;j<8;j++){
+  const p=v?7-j:j;result64(0,[4*v+(p>3?1:0),p,j<7?p+(v?-1:1):-1]);flow64('walk');
+ }
+}
+for(const [i,k]of [0,5,3,7].entries()){
+ flow64('model'+i);flow64('calcquiz');check('B64 exercise '+i,content().includes('data-ph64="q'+k+'" class="" aria-current="step"'));flow64('tab5');
+}
+flow64('tab1');
+for(const k of ["r6_020","r6_014","r6_015","r6_021","r6_016","r6_017","r6_018","r6_019","r6_022"]){
+ flow64('edge-'+k);flow64('go-'+k);
+ check('B64 atlas '+k,test("state.air64&&state.view==='respview6'")&&test('state.edge')===k&&get('edges').innerHTML.includes('data-edge="'+k+'"'));
+ const g=get('edges').innerHTML.split('data-edge="'+k+'"')[1].split('</g>')[0];
+ check('B64 arrow '+k,g.includes('marker-end')===(Number(k.slice(-3))<20)&&g.includes('stroke-dasharray')===(Number(k.slice(-3))>=20));
+ push('detail','data-ab64',k);check('B64 return '+k,content().includes('data-topic64="'+k+'"'));
+}
+flow64('tab2');
+for(const [i,k] of [1,0,2,1,0,2].entries()){
+ flow64('case'+i);
+ for(let j=0;j<3;j++){
+  flow64('guess'+j);check('B64 case '+[i,j],content().includes('<strong>'+(j===k?'ถูกต้อง':'เฉลย')+' ·'));
+  assert(!flow64('guess'+j));if(j!==2)flow64('retrycase');
+ }
+}
+flow64('tab3');
+for(const [i,n]of [7,7,5].entries()){
+ flow64('path'+i);flow64('pick'+n);check('wrong path '+i,content().includes('ยังไม่ใช่จุดที่ 1')&&content().includes('data-count64="0"'));
+ for(let j=0;j<n;j++){flow64('pick'+j);check('path '+[i,j],content().includes('data-count64="'+(j+1)+'"'));assert(!flow64('pick'+j))}
+ assert(content().includes('เรียงถูกครบทุกจุด'));flow64('redo');
+}
+flow64('tab4');
+for(const [i,k]of [1,0,2,1,2,0,1,2,0,1].entries()){
+ flow64('q'+i);flow64('ans'+(k+1)%3);assert(content().includes('เฉลย '));assert(!flow64('ans'+k));flow64('retry');flow64('ans'+k);
+ check('B64 question '+i,content().includes('<strong>ถูกต้อง</strong>'));flow64('review');assert(content().includes('data-topic64="'));flow64('tab4');assert(content().includes('id="why64"'));
+}
+check('B64 quiz total',content().includes('10 / 10 · ถูก 10 ข้อ'));flow64('reset');flow64('exit');
+check('B64 independent',progress()===original&&writes()===0);
 for(const v of ['recall','connection','simulation','exam','dashboard','explore']){mode(v);check('mode '+v,c.Learning10.mode()===v)}
 const viewids=test('Object.keys(VIEWS)');get('search').value='__none__';
 for(const id of viewids){test('changeView("'+id+'")');assert(get('drawing').innerHTML.includes('data-hit='),id);report.views.push(id)}
