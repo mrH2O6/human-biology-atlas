@@ -1151,6 +1151,68 @@ for(const [i,k]of [1,0,2,1,2,0,1,2,0,1].entries()){
 }
 check('B65 quiz total',content().includes('10 / 10 · ถูก 10 ข้อ'));flow65('reset');flow65('exit');
 check('B65 independent',progress()===original&&writes()===0);
+mode('exam');
+const flow66=k=>push('learnContent','data-ph66',k);
+flow66('launch');check('B66 start',content().includes('id="rc66"')&&content().includes('data-scene66="0"'));
+for(let i=0;i<6;i++){
+ flow66('scene'+i);
+ for(let j=0;j<2;j++){
+  flow66('phase'+j);
+  check('B66 state '+[i,j],content().includes('data-scene66="'+i+'" data-phase66="'+j+'"')&&content().includes(test('B66.scenes['+i+'].'+(j?'effect':'main')))&&(content().match(/data-place66=/g)||[]).length===3);
+ }
+ flow66('try');check('B66 scene to experiment '+i,content().includes('data-model66="'+[0,0,1,2,0,3][i]+'"'));flow66('tab0');
+}
+flow66('tab5');
+const result66=(model,want)=>{
+ const values=content().match(/data-values66="([^"]+)"/)[1].split('|').map(Number);
+ check('B66 model '+model+' '+want.slice(0,2),content().includes('data-model66="'+model+'"')&&values.length===want.length&&want.every((v,i)=>Math.abs(v-values[i])<.000501));
+};
+const vectors66=[[[0,0,0,0],[1,50,-1,1],[2,100,0,0],[3,50,1,-1]],[[0,-1,1,1.0],[1,-1,2,0.5],[2,-1,3,0.3333333333333333],[3,0,1,0.0],[4,0,2,0.0],[5,0,3,0.0],[6,1,1,-1.0],[7,1,2,-0.5],[8,1,3,-0.3333333333333333]],[[0,-1,-5,4],[1,-1,-8,7],[2,0,-5,5],[3,0,-8,8],[4,1,-5,6],[5,1,-8,9]],[[0,250,12,100,3.0,1.8],[1,250,12,150,3.0,1.2],[2,250,24,100,6.0,3.6],[3,250,24,150,6.0,2.4],[4,500,12,100,6.0,4.8],[5,500,12,150,6.0,4.2],[6,500,24,100,12.0,9.6],[7,500,24,150,12.0,8.4]]], actions66=[[["step0"],["step1"],["step2"],["step3"]],[["pa0","res0"],["pa0","res1"],["pa0","res2"],["pa1","res0"],["pa1","res1"],["pa1","res2"],["pa2","res0"],["pa2","res1"],["pa2","res2"]],[["pb0","pl0"],["pb0","pl1"],["pb1","pl0"],["pb1","pl1"],["pb2","pl0"],["pb2","pl1"]],[["tv0","hz0","dead0"],["tv0","hz0","dead1"],["tv0","hz1","dead0"],["tv0","hz1","dead1"],["tv1","hz0","dead0"],["tv1","hz0","dead1"],["tv1","hz1","dead0"],["tv1","hz1","dead1"]]];
+ for(let m=0;m<4;m++){
+  flow66('model'+m);
+  for(const [n,k]of actions66[m].entries()){
+   k.forEach(flow66);result66(m,vectors66[m][n]);
+  }
+  flow66('base');result66(m,vectors66[m][[0,0,2,5][m]]);
+ }
+ flow66('model0');
+ for(const n of [0,1,2,3,0]){result66(0,vectors66[0][n]);flow66('walk')}
+ flow66('backstep');result66(0,vectors66[0][0]);
+ flow66('model1');flow66('reverse');result66(1,vectors66[1][6]);flow66('equal');result66(1,vectors66[1][3]);
+ flow66('model2');flow66('endin');result66(2,vectors66[2][3]);flow66('endout');result66(2,vectors66[2][2]);
+ flow66('model3');flow66('quick');result66(3,vectors66[3][3]);flow66('deep');result66(3,vectors66[3][5]);
+ for(const [i,k]of [5,6,7,9].entries()){
+ flow66('model'+i);flow66('calcquiz');check('B66 exercise '+i,content().includes('data-ph66="q'+k+'" class="" aria-current="step"'));flow66('tab5');
+}
+flow66('tab1');
+for(const k of ["r6_031","r6_032","r6_033","r6_034","r6_035","r6_036","r6_037","r6_079"]){
+ flow66('edge-'+k);flow66('go-'+k);
+ check('B66 atlas '+k,test("state.pump66&&state.view==='breath6'")&&test('state.edge')===k&&get('edges').innerHTML.includes('data-edge="'+k+'"'));
+ const g=get('edges').innerHTML.split('data-edge="'+k+'"')[1].split('</g>')[0];
+ check('B66 arrow '+k,g.includes('marker-end')===true&&g.includes('stroke-dasharray')===(k==='r6_079'));
+ push('detail','data-ab66',k);check('B66 return '+k,content().includes('data-topic66="'+k+'"'));
+}
+flow66('tab2');
+for(const [i,k] of [1,0,2,1,0,2].entries()){
+ flow66('case'+i);
+ for(let j=0;j<3;j++){
+  flow66('guess'+j);check('B66 case '+[i,j],content().includes('<strong>'+(j===k?'ถูกต้อง':'เฉลย')+' ·'));
+  assert(!flow66('guess'+j));if(j!==2)flow66('retrycase');
+ }
+}
+flow66('tab3');
+for(const [i,n]of [7,7,5].entries()){
+ flow66('path'+i);flow66('pick'+n);check('wrong path '+i,content().includes('ยังไม่ใช่จุดที่ 1')&&content().includes('data-count66="0"'));
+ for(let j=0;j<n;j++){flow66('pick'+j);check('path '+[i,j],content().includes('data-count66="'+(j+1)+'"'));assert(!flow66('pick'+j))}
+ assert(content().includes('เรียงถูกครบทุกจุด'));flow66('redo');
+}
+flow66('tab4');
+for(const [i,k]of [1,0,2,1,2,0,1,2,0,1].entries()){
+ flow66('q'+i);flow66('ans'+(k+1)%3);assert(content().includes('เฉลย '));assert(!flow66('ans'+k));flow66('retry');flow66('ans'+k);
+ check('B66 question '+i,content().includes('<strong>ถูกต้อง</strong>'));flow66('review');assert(content().includes('data-topic66="'));flow66('tab4');assert(content().includes('id="why66"'));
+}
+check('B66 quiz total',content().includes('10 / 10 · ถูก 10 ข้อ'));flow66('reset');flow66('exit');
+check('B66 independent',progress()===original&&writes()===0);
 for(const v of ['recall','connection','simulation','exam','dashboard','explore']){mode(v);check('mode '+v,c.Learning10.mode()===v)}
 const viewids=test('Object.keys(VIEWS)');get('search').value='__none__';
 for(const id of viewids){test('changeView("'+id+'")');assert(get('drawing').innerHTML.includes('data-hit='),id);report.views.push(id)}
