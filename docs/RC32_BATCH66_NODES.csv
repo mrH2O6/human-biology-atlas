@@ -1,0 +1,11 @@
+﻿id,th,en,entry,checked_claim,claim_sources,level,scope,final_status
+dia6,กะบังลม,Diaphragm,scene0,กะบังลมเป็นกล้ามเนื้อหลักในการหายใจเข้า หดตัวทำให้โดมต่ำลงและแบนลง เมื่อคลายจะกลับสูงขึ้น เส้นใยสั่งการผ่าน phrenic nerve จาก C3–C5 เป็นรายละเอียดเสริม,I O B N BOOK,CORE + SUPPORT,Selected statements and terminology,PENDING
+inhale6,หายใจเข้า,Inspiration,scene2,ขณะหายใจเข้าเอง ทรวงอกขยาย อากาศไหลเข้าเมื่อความดันถุงลมต่ำกว่าบรรยากาศ ที่ปลายช่วงลมหยุดเมื่อความดันเท่ากันและทางเปิด,I O B BOOK,CORE,Selected statements and terminology,PENDING
+extic6,กล้ามเนื้อระหว่างซี่โครงชั้นนอก,External intercostals,scene1,ชั้นนอกช่วยยกซี่โครงและขยายทรวงอก มีความต่างตามตำแหน่งเส้นใย,I M O BOOK,CORE,Selected statements and terminology,PENDING
+palv6,ความดันถุงลม,Alveolar pressure,r6_033,ใช้ความดันถุงลมเทียบกับความดันที่ปากทางเดินลมซึ่งเปิดสู่บรรยากาศในการระบุทิศการไหลของอากาศ,I B O,CORE,Selected statements and terminology,PENDING
+recoil6,แรงคืนตัวของปอด,Elastic recoil,r6_034,ความยืดหยุ่นของเนื้อปอดและแรงตึงผิวของของเหลวบุถุงลมทำให้ปอดมีแนวโน้มหดกลับ,O P,SUPPORT,Selected statements and terminology,PENDING
+exhale6,หายใจออกปกติ,Quiet expiration,r6_036,ช่วงหายใจออกปกติที่พักมักอาศัยการคลายกล้ามเนื้อหายใจเข้าและแรงคืนตัว เมื่อปริมาตรลด ความดันในถุงลมสูงกว่าบรรยากาศชั่วคราว,I O B BOOK,CORE,Selected statements and terminology,PENDING
+intic6,กล้ามเนื้อระหว่างซี่โครงชั้นใน,Internal intercostals,r6_035,ส่วน interosseous ช่วยดึงซี่โครงลงเมื่อหายใจออกแรง ไม่เหมารวมส่วน parasternal ที่ช่วยหายใจเข้า,M O BOOK,CORE + SUPPORT,Selected statements and terminology,PENDING
+forced6,หายใจออกแรง,Forced expiration,scene4,กล้ามเนื้อหน้าท้องหดเพิ่มความดันในช่องท้อง ช่วยดันกะบังลมที่คลายตัวขึ้น ทำงานร่วมกับกล้ามเนื้อระหว่างซี่โครงบางส่วน การออกแรงอาจเพิ่มอัตราการไหลออก ไม่แปลว่าจะแปรผันตรงกับแรงเสมอ,M O BOOK,CORE,Selected statements and terminology,PENDING
+ppl6,ความดันช่องเยื่อหุ้มปอด,Intrapleural pressure,scene3,เมื่อหายใจปกติเอง ความดันในช่องเยื่อหุ้มปอดมักต่ำกว่าบรรยากาศและติดลบมากขึ้นเมื่อทรวงอกขยาย ต่างจากความดันในถุงลม,O B P TID,SUPPORT,Selected statements and terminology,PENDING
+vent6,การระบายอากาศ,Pulmonary ventilation,scene5,การระบายอากาศเป็นการไหลของอากาศตามความต่างความดันเมื่อทางเปิด การหายใจแต่ละครั้งมีอากาศส่วนที่ไม่ร่วมแลกเปลี่ยนแก๊ส,I O B V TID,CORE + SUPPORT,Selected statements and terminology,PENDING

@@ -216,3 +216,13 @@ Tested commit 7ff4e2d439156611a7de8cc34f3e32d8d5db5a18 passed [Actions 522183359
 2. G31 adds eight rows r6_023–030. B46–65 have targeted evidence for 118 of 366 rows. Another 248 still need targeted evidence. All 366 await final academic acceptance.
 3. Next G32 covers r6_031–037 and r6_079. Trace changes in muscle action, chest volume, alveolar pressure and intrapleural pressure across the breathing cycle. Separate quiet and forced expiration. Recheck r6_079 without counting its Batch 49 coverage twice.
 4. Continue field-level academic and anatomical review. Test pointer, touch, typography, file opening and data retention on the target devices before release.
+
+
+## Batch 66 • 28 December 2026 • Development only • HOLD
+
+Tested commit 2d51dd2ddae14dee88c2c03fbbbce58263c9785f passed [Actions 52259428286](https://github.com/mrH2O6/human-biology-atlas/actions/runs/52259428286). Verified the downloaded artifact digest, both ZIP hashes and CRC, 392 source files and all five web files. See docs/RC32_BATCH66_REPORT.md and docs/RC32_BATCH66_CI.json. Documentation follows in a separate commit.
+
+1. Cover the explanation component of M5/7 with respiratory muscle motion, relative pressure and airflow. Separate this from the M5/6 gas diffusion objective. Actual measurement and comprehensive control review remain pending.
+2. G32 adds r6_031–037 and revisits r6_079. Targeted evidence for 125 of 366 rows, 241 still awaiting targeted evidence. No full academic acceptance yet.
+3. Next G33 covers r6_038–048. Link tidal volume, reserve volumes and residual volume to VC, TLC, IC, FRC, minute ventilation and interpretation of spirometry.
+4. Keep reviewing original claims and figures. Physical tests pending on iPadOS Safari and Windows Chrome and Edge.

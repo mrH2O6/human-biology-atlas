@@ -1,0 +1,9 @@
+﻿id,source,target,kind,direction,tier_of_note,claim,source_ids,view,interaction,queue,final_academic
+r6_031,dia6,inhale6,DRIVE66,SOURCE_TO_TARGET,CORE,กะบังลมเป็นกล้ามเนื้อหลักของการหายใจเข้า เมื่อหดตัว โดมลดระดับและแบนลง ทรวงอกจึงขยายในแนวตั้ง,I O B N,breath6,SVG_PASS_B66,NEW_SCOPE,PENDING
+r6_032,extic6,inhale6,DRIVE66,SOURCE_TO_TARGET,CORE,กล้ามเนื้อระหว่างซี่โครงชั้นนอกช่วยยกและกางซี่โครง ทำให้ทรวงอกขยาย ผลของเส้นใยแต่ละบริเวณต่างกันได้,I O M,breath6,SVG_PASS_B66,NEW_SCOPE,PENDING
+r6_033,inhale6,palv6,CHANGE66,SOURCE_TO_TARGET,CORE,ระหว่างหายใจเข้า ปอดขยาย ความดันถุงลมต่ำกว่าบรรยากาศชั่วคราว อากาศจึงไหลเข้า เมื่อสิ้นสุดการไหล ความดันทั้งสองกลับมาเท่ากัน,I O B,breath6,SVG_PASS_B66,NEW_SCOPE,PENDING
+r6_034,recoil6,exhale6,DRIVE66,SOURCE_TO_TARGET,CORE,เมื่อกล้ามเนื้อหายใจเข้าคลายตัว ระบบปอดและทรวงอกคืนตัว ปริมาตรปอดลดลง การหายใจออกขณะพักจึงมักเกิดได้โดยไม่ต้องเกร็งกล้ามเนื้อหายใจออก,O P,breath6,SVG_PASS_B66,NEW_SCOPE,PENDING
+r6_035,intic6,forced6,DRIVE66,SOURCE_TO_TARGET,CORE,เมื่อหายใจออกแรง กล้ามเนื้อระหว่างซี่โครงชั้นในส่วนระหว่างกระดูกช่วยดึงซี่โครงลง กล้ามเนื้อหน้าท้องหดตัวเพิ่มความดันในช่องท้อง ช่วยดันกะบังลมขึ้น,O M,breath6,SVG_PASS_B66,NEW_SCOPE,PENDING
+r6_036,exhale6,palv6,CHANGE66,SOURCE_TO_TARGET,CORE,เมื่อปริมาตรปอดลดลง ความดันถุงลมสูงกว่าบรรยากาศชั่วคราว อากาศจึงไหลออก จนความดันเท่ากันเมื่อสิ้นสุดการไหล,I O B,breath6,SVG_PASS_B66,NEW_SCOPE,PENDING
+r6_037,inhale6,ppl6,CHANGE66,SOURCE_TO_TARGET,SUPPORT,เมื่อทรวงอกขยาย ความดันในช่องเยื่อหุ้มปอดลดลง เมื่อสิ้นสุดหายใจเข้า ค่านี้ยังต่ำกว่าบรรยากาศ แม้ความดันถุงลมเท่าบรรยากาศแล้ว,O B P TID,breath6,SVG_PASS_B66,NEW_SCOPE,PENDING
+r6_079,dia6,vent6,CAUSAL,SOURCE_TO_TARGET,CORE,การหดตัวของกะบังลมช่วยเพิ่มปริมาตรทรวงอก ปอดขยายและลมเข้า ปริมาตรลมที่ระบายต่อนาทีขึ้นกับทั้งปริมาตรต่อครั้งและความถี่,I O B TID V,breath6,SVG_PASS_B66,RECHECK_B49,PENDING

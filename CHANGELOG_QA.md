@@ -300,3 +300,13 @@ Tested commit 7ff4e2d439156611a7de8cc34f3e32d8d5db5a18 passed [Actions 522183359
 - RC32-095 corrected the lobe label and fissure positions in the frontal lung schematic before uploading. Compared the 75 Batch 64 screenshots against their previous run. Identical RGB pixels in 75 pairs.
 - RC32-096 added partial pressure, Fick ratio, ideal interface and oxygen tracing activities. Checked 144 input permutations, 64 layer transitions, 26 arrow shapes and 706 connector samples.
 - RC32-097 added search, predictions, ordering and practice, preserving the existing bank. Verified navigation, local opening, saved exam draft and cache semantic39.
+
+
+## Batch 66 • 28 December 2026 • Development only • HOLD
+
+Tested commit 2d51dd2ddae14dee88c2c03fbbbce58263c9785f passed [Actions 52259428286](https://github.com/mrH2O6/human-biology-atlas/actions/runs/52259428286). Verified the downloaded artifact digest, both ZIP hashes and CRC, 392 source files and all five web files. See docs/RC32_BATCH66_REPORT.md and docs/RC32_BATCH66_CI.json. Documentation follows in a separate commit.
+
+- RC32-098 added the muscle and pressure map. Verified eight directional paths on three viewports and retained the causal classification of r6_079 in both chapters.
+- RC32-099 adjusted the airway arrow and split the graph grid around its axis label before upload. The prior lesson had 75/75 matching RGB screenshots.
+- RC32-100 added a four-phase cycle, ventilation calculations, separate practice and cache semantic40. Validated 94 settings sequences, 81 chart sample pairs, 24 arrow shapes, 1,026 route samples and 1,024 response patterns.
+- RC32-101 documented an incorrect nerve attribution in the reference handout. Retained C3–C5 and the existing nerve route. Verified separate practice scores and saved exam continuity.

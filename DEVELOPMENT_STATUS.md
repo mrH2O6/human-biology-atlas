@@ -415,3 +415,14 @@ Open Exam → ปอดและถุงลมปอด → ทดลอง →
 Linux Chromium passed 1,065 named lesson checks, 2,062 regression cases, 53 learning checks and 11 migration and offline checks. Opened the local file and reloaded it with networking disabled. One desktop and two emulated touch sizes. Actual iPadOS Safari, Windows Chrome and Edge, complete anatomical and academic review remain pending.
 
 G31 adds eight unique rows. B46–65 have targeted evidence for 118/366 original rows. All 366 await final review. Next G32 covers breathing mechanics and pressure. No deployment.
+
+
+## Batch 66 • 28 December 2026 • Development only • HOLD
+
+Tested commit 2d51dd2ddae14dee88c2c03fbbbce58263c9785f passed [Actions 52259428286](https://github.com/mrH2O6/human-biology-atlas/actions/runs/52259428286). Verified the downloaded artifact digest, both ZIP hashes and CRC, 392 source files and all five web files. See docs/RC32_BATCH66_REPORT.md and docs/RC32_BATCH66_CI.json. Documentation follows in a separate commit.
+
+Open Exam → กลไกการหายใจ → ทดลอง → หนึ่งรอบหายใจ. Follow diaphragm motion, lung volume, pressure and airflow in four phases. Compare end-inspiration with end-expiration, then quiet and forced expiration. Six diagram pairs, 27 states in four activities, six predictions, three ordering tasks and ten practice questions. Three independent, original transfer questions in the companion guide. The dataset and 180-item bank are unchanged.
+
+Linux Chromium passed 1,092 named checks for the new lesson, 2,062 regression cases, 53 learning checks and 11 migration and offline checks. Actual iPadOS Safari, Windows Chrome and Edge, complete anatomical and academic review remain pending.
+
+G32 adds seven unique rows and revisits r6_079 from B49. B46–66 have targeted evidence for 125/366 initial rows. All 366 await final acceptance. Next G33 covers lung volumes and capacities. No deployment.
