@@ -1,0 +1,12 @@
+﻿id,source,target,kind,direction,tier_of_note,claim,source_ids,view,interaction,queue,final_academic
+r6_038,tv6,vc6,PART67,SOURCE_TO_TARGET,CORE,TV คือช่วงของลมหายใจปกติหนึ่งครั้ง นับเฉพาะขาเข้าหรือขาออกครั้งเดียวใน VC = IRV + TV + ERV,S O,volumes6,SVG_PASS_B67,NEW_SCOPE,PENDING
+r6_039,irv6,vc6,PART67,SOURCE_TO_TARGET,CORE,ตั้งแต่สิ้นสุดลมเข้าปกติถึงหายใจเข้าเต็มที่คือ IRV ส่วนนี้อยู่เหนือช่วง TV และรวมอยู่ใน VC,S O,volumes6,SVG_PASS_B67,NEW_SCOPE,PENDING
+r6_040,erv6,vc6,PART67,SOURCE_TO_TARGET,CORE,ERV คือปริมาตรที่ยังหายใจออกได้อีกจากปลายลมออกปกติจนออกเต็มที่ นับใน VC แต่ลมที่เหลือหลังจากนั้นคือ RV,S F,volumes6,SVG_PASS_B67,NEW_SCOPE,PENDING
+r6_041,vc6,tlc6,PART67,SOURCE_TO_TARGET,CORE,VC คือผลต่างระหว่างปริมาตรปอดเมื่อหายใจเข้าเต็มที่กับออกเต็มที่ เมื่อนำ RV กลับมาบวกจึงได้ TLC,S O,volumes6,SVG_PASS_B67,NEW_SCOPE,PENDING
+r6_042,rv6,tlc6,PART67,SOURCE_TO_TARGET,CORE,สไปโรเมตรีอย่างเดียววัดการเปลี่ยนปริมาตรได้ ต้องรู้ RV จากข้อมูลเพิ่มเพื่อหา TLC จาก VC + RV,S R F,volumes6,SVG_PASS_B67,NEW_SCOPE,PENDING
+r6_043,tv6,ic6,PART67,SOURCE_TO_TARGET,CORE,IC เริ่มที่ปลายลมออกปกติ ระยะแรกที่หายใจเข้าถึงปลายลมเข้าปกติเท่ากับ TV ระยะต่อไปจนเต็มที่คือ IRV,S O,volumes6,SVG_PASS_B67,NEW_SCOPE,PENDING
+r6_044,irv6,ic6,PART67,SOURCE_TO_TARGET,CORE,IRV เริ่มที่ปลายลมเข้าปกติ ส่วน IC เริ่มที่ปลายลมออกปกติ ทั้งคู่สิ้นสุดที่หายใจเข้าเต็มที่ ดังนั้น IRV = IC − TV,S O,volumes6,SVG_PASS_B67,NEW_SCOPE,PENDING
+r6_045,erv6,frc6,PART67,SOURCE_TO_TARGET,CORE,หลังหายใจออกปกติยังมีลมที่ขับออกเพิ่มได้คือ ERV และลมคงเหลือ RV รวมเป็น FRC,S F,volumes6,SVG_PASS_B67,NEW_SCOPE,PENDING
+r6_046,rv6,frc6,PART67,SOURCE_TO_TARGET,CORE,หลังหายใจออกเต็มที่ยังมี RV เหลืออยู่ จึงหา ERV ได้จาก FRC − RV เมื่อรู้ค่าทั้งสอง,S F R,volumes6,SVG_PASS_B67,NEW_SCOPE,PENDING
+r6_047,tv6,minute6,FACTOR67,SOURCE_TO_TARGET,SUPPORT,เปลี่ยน TV จาก mL ต่อครั้งเป็น L ต่อครั้งแล้วคูณจำนวนครั้งต่อนาที จะได้ปริมาตรลมรวมต่อนาที (minute ventilation),TID,volumes6,SVG_PASS_B67,NEW_SCOPE,PENDING
+r6_048,rate6,minute6,FACTOR67,SOURCE_TO_TARGET,SUPPORT,ถ้า TV คงที่ เพิ่มอัตราหายใจเป็นสองเท่า ปริมาตรลมรวมต่อนาทีเพิ่มเป็นสองเท่า แต่ถ้า TV ลดลงต้องคำนวณใหม่,TID,volumes6,SVG_PASS_B67,NEW_SCOPE,PENDING

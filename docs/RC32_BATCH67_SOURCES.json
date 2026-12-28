@@ -1,0 +1,42 @@
+{
+ "I": {
+  "title": "สสวท. • ม.5/7",
+  "url": "https://www.ipst.ac.th/wp-content/uploads/2022/05/SciCurriculum_2560.pdf#page=161",
+  "locator": "หน้าเล่ม 154 ข้อ 7 การทำงานของปอด ความดัน กล้ามเนื้อ การทดลองวัดปริมาตรลมหายใจออก"
+ },
+ "T": {
+  "title": "myTCAS • A-Level Biology",
+  "url": "https://www.mytcas.com/blueprint/a-level-66-bio/",
+  "locator": "ส่วนที่ 3 หัวข้อ 5 ระบบหายใจ"
+ },
+ "TID": {
+  "title": "StatPearls • Tidal Volume",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK482502/?report=reader",
+  "locator": "Minute and alveolar ventilation, diaphragm and intrapleural pressure."
+ },
+ "S": {
+  "title": "ERS/ATS • Lung volumes",
+  "url": "https://publications.ersnet.org/content/erj/62/4/2201519",
+  "locator": "2023 update. Definitions and Figure 1, expiratory VC, FRC, IC, RV, TLC and subdivisions."
+ },
+ "O": {
+  "title": "OpenStax • Biology",
+  "url": "https://openstax.org/books/biology/pages/39-2-gas-exchange-across-respiratory-surfaces",
+  "locator": "§39.2 Figure 39.12 and Table 39.1, formulas for volumes and capacities. For ERV versus FRC see ERS/ATS definitions."
+ },
+ "F": {
+  "title": "StatPearls • Functional residual capacity",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK500007/?report=reader",
+  "locator": "Introduction, measurement limits after quiet expiration and FRC = ERV + RV."
+ },
+ "R": {
+  "title": "StatPearls • Residual volume",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK493170/",
+  "locator": "Residual volume and measurement of TV, IRV and ERV, limitations of spirometry."
+ },
+ "BOOK": {
+  "title": "เอกสารโครงการ บท 13 ภาพ 10",
+  "url": "",
+  "locator": "หน้าเล่ม 151 หน้าไฟล์ 165 เฉพาะตัวเลขกราฟ จุด A 2400 B 2900 C 6000 D 1100 mL ตรวจสูตรแยกด้วย S และ O ไม่มีสำเนาหนังสือในชุดนี้"
+ }
+}

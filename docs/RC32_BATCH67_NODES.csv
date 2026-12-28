@@ -1,0 +1,12 @@
+﻿id,th,en,entry,checked_claim,claim_sources,level,scope,final_status
+tv6,ปริมาตรหายใจปกติ,Tidal volume (TV),scene0,TV หรือ VT นับขาเดียวของลมหายใจปกติ B − A ทั้งสองชุดมีค่า 500 mL,O S TID BOOK,CORE,Selected statements and terminology,PENDING
+vc6,ความจุชีพ,Vital capacity (VC),scene2,VC = TLC − RV = IRV + TV + ERV วัดขนาดการเปลี่ยนปริมาตร ไม่รวม RV,S O BOOK,CORE,Selected statements and terminology,PENDING
+irv6,ปริมาตรสำรองหายใจเข้า,Inspiratory reserve volume (IRV),scene1,IRV เริ่มที่ปลายลมเข้าปกติ สิ้นสุดที่หายใจเข้าเต็มที่ C − B,S O,CORE,Selected statements and terminology,PENDING
+erv6,ปริมาตรสำรองหายใจออก,Expiratory reserve volume (ERV),r6_040,ERV คืออากาศที่ยังหายใจออกได้อีกหลังออกปกติ จนถึงระดับ RV วัดช่วง A − D,S F R,CORE,Selected statements and terminology,PENDING
+tlc6,ความจุปอดทั้งหมด,Total lung capacity (TLC),r6_041,TLC คือปริมาตรเมื่อหายใจเข้าเต็มที่ เท่ากับ VC + RV หรือ IC + FRC,S O BOOK,CORE,Selected statements and terminology,PENDING
+rv6,ปริมาตรคงเหลือ,Residual volume (RV),scene4,RV คือปริมาตรที่คงเหลือหลังหายใจออกเต็มที่ หาค่าไม่ได้จากสไปโรเมตรีเพียงอย่างเดียว,R F S BOOK,CORE,Selected statements and terminology,PENDING
+ic6,ความจุหายใจเข้า,Inspiratory capacity (IC),r6_043,IC คือช่วงจากปลายลมออกปกติจนสูดเข้าเต็มที่ C − A = TV + IRV,O S,CORE,Selected statements and terminology,PENDING
+frc6,ความจุคงเหลือหลังหายใจออกปกติ,Functional residual capacity (FRC),scene3,FRC คือปริมาตรที่เหลือหลังผ่อนลมออกปกติที่พัก ERV + RV,S F,CORE,Selected statements and terminology,PENDING
+minute6,การระบายอากาศต่อนาที,Minute ventilation,scene5,"VE = TV × f แปลงหน่วย mL เป็น L โดยหารด้วย 1,000",TID,SUPPORT,Selected statements and terminology,PENDING
+rate6,อัตราการหายใจ,Respiratory rate,r6_048,f คือจำนวนรอบหายใจต่อนาที เมื่อ TV ลดลง f ที่เพิ่มขึ้นไม่รับประกันว่าลมใหม่ถึงถุงลมเพิ่ม,TID,SUPPORT,Selected statements and terminology,PENDING
+spi6,การวัดปริมาตรปอด,Spirometry,scene4,การวัดการเปลี่ยนแปลงปริมาตรที่ปากไม่ให้ค่า RV โดยตรง จึงหาค่าที่รวม RV เช่น FRC และ TLC ไม่ได้จากวิธีนี้เพียงอย่างเดียว,S F R,CORE + SUPPORT,Selected statements and terminology,PENDING

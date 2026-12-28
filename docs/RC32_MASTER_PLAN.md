@@ -226,3 +226,13 @@ Tested commit 2d51dd2ddae14dee88c2c03fbbbce58263c9785f passed [Actions 522594282
 2. G32 adds r6_031–037 and revisits r6_079. Targeted evidence for 125 of 366 rows, 241 still awaiting targeted evidence. No full academic acceptance yet.
 3. Next G33 covers r6_038–048. Link tidal volume, reserve volumes and residual volume to VC, TLC, IC, FRC, minute ventilation and interpretation of spirometry.
 4. Keep reviewing original claims and figures. Physical tests pending on iPadOS Safari and Windows Chrome and Edge.
+
+
+## Batch 67 • 28 December 2026 • Development only • HOLD
+
+Tested commit c6f4c6a7870dba9b93c82f4dace2829a44554e0b passed [Actions 52265063718](https://github.com/mrH2O6/human-biology-atlas/actions/runs/52265063718). Verified the downloaded artifact digest, both ZIP hashes and CRC, 409 source files and all five web files. See docs/RC32_BATCH67_REPORT.md and docs/RC32_BATCH67_CI.json. Documentation follows in a separate commit.
+
+1. G33 extends the M5/7 lung function and exhaled-volume objective with a calibrated educational graph and relative spirometry. Its data are simulated. Physical measurement and comprehensive control review remain pending.
+2. Include r6_038–048 in the initial record without double counting. 136 of 366 entries have targeted evidence. Another 230 await it. No final academic acceptance.
+3. Next G34 covers r6_050–055. Check gas-specific partial pressure gradients across alveolar and systemic capillaries in both directions. Maintain the distinction between ventilation, diffusion and circulation.
+4. Continue reviewing full-system claims, diagnostic edge visibility, labels and anatomy. Physical checks pending on iPadOS Safari, Windows Chrome and Edge.

@@ -1,0 +1,12 @@
+﻿node,node_th,directly_attached_question_count,unchanged,scope
+tv6,ปริมาตรหายใจปกติ,0,YES,Exact node IDs only. Ten separate lesson questions.
+vc6,ความจุชีพ,12,YES,Exact node IDs only. Ten separate lesson questions.
+irv6,ปริมาตรสำรองหายใจเข้า,0,YES,Exact node IDs only. Ten separate lesson questions.
+erv6,ปริมาตรสำรองหายใจออก,0,YES,Exact node IDs only. Ten separate lesson questions.
+tlc6,ความจุปอดทั้งหมด,0,YES,Exact node IDs only. Ten separate lesson questions.
+rv6,ปริมาตรคงเหลือ,0,YES,Exact node IDs only. Ten separate lesson questions.
+ic6,ความจุหายใจเข้า,0,YES,Exact node IDs only. Ten separate lesson questions.
+frc6,ความจุคงเหลือหลังหายใจออกปกติ,0,YES,Exact node IDs only. Ten separate lesson questions.
+minute6,การระบายอากาศต่อนาที,0,YES,Exact node IDs only. Ten separate lesson questions.
+rate6,อัตราการหายใจ,0,YES,Exact node IDs only. Ten separate lesson questions.
+spi6,การวัดปริมาตรปอด,0,YES,Exact node IDs only. Ten separate lesson questions.

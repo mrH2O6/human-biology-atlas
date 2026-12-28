@@ -310,3 +310,13 @@ Tested commit 2d51dd2ddae14dee88c2c03fbbbce58263c9785f passed [Actions 522594282
 - RC32-099 adjusted the airway arrow and split the graph grid around its axis label before upload. The prior lesson had 75/75 matching RGB screenshots.
 - RC32-100 added a four-phase cycle, ventilation calculations, separate practice and cache semantic40. Validated 94 settings sequences, 81 chart sample pairs, 24 arrow shapes, 1,026 route samples and 1,024 response patterns.
 - RC32-101 documented an incorrect nerve attribution in the reference handout. Retained C3–C5 and the existing nerve route. Verified separate practice scores and saved exam continuity.
+
+
+## Batch 67 • 28 December 2026 • Development only • HOLD
+
+Tested commit c6f4c6a7870dba9b93c82f4dace2829a44554e0b passed [Actions 52265063718](https://github.com/mrH2O6/human-biology-atlas/actions/runs/52265063718). Verified the downloaded artifact digest, both ZIP hashes and CRC, 409 source files and all five web files. See docs/RC32_BATCH67_REPORT.md and docs/RC32_BATCH67_CI.json. Documentation follows in a separate commit.
+
+- RC32-102 added the formula map and clarified sums versus multiplication. Checked the endpoints and click or touch interaction on 11 paths across three viewports.
+- RC32-103 separated absolute volume graphs from relative spirometry. Verified 440 control sequences, 128 marked points, 288 curve segments and 176 component widths across the sampled illustrations.
+- RC32-104 added graph interpretation, discrete scoring and cache semantic41. Checked 1,024 binary practice patterns, 146 replay checks and cross-lesson draft retention. Of 93 B66 screenshots, 93 matched prior RGB pixels.
+- RC32-105 checked the project handout, documented the two example sets and reviewed 12 original keys. Clarified the scope of Q057 and the fixed-variable assumption in Q131.

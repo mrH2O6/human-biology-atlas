@@ -426,3 +426,14 @@ Open Exam → กลไกการหายใจ → ทดลอง → ห�
 Linux Chromium passed 1,092 named checks for the new lesson, 2,062 regression cases, 53 learning checks and 11 migration and offline checks. Actual iPadOS Safari, Windows Chrome and Edge, complete anatomical and academic review remain pending.
 
 G32 adds seven unique rows and revisits r6_079 from B49. B46–66 have targeted evidence for 125/366 initial rows. All 366 await final acceptance. Next G33 covers lung volumes and capacities. No deployment.
+
+
+## Batch 67 • 28 December 2026 • Development only • HOLD
+
+Tested commit c6f4c6a7870dba9b93c82f4dace2829a44554e0b passed [Actions 52265063718](https://github.com/mrH2O6/human-biology-atlas/actions/runs/52265063718). Verified the downloaded artifact digest, both ZIP hashes and CRC, 409 source files and all five web files. See docs/RC32_BATCH67_REPORT.md and docs/RC32_BATCH67_CI.json. Documentation follows in a separate commit.
+
+Open Exam → ปริมาตรและความจุปอด → ทดลอง → อ่านกราฟ. Switch between Atlas and หน้า 151, then select VC, TLC, RV or FRC. The spirometry tab can hide RV or supply it independently. Compare the same relative graph in each case. There are six diagram pairs, four experiments with 44 configurations, six predictions, three ordering activities and ten separate questions. Four questions use graphs. Three additional questions and a simulated exhaled-volume worksheet are in the offline guide.
+
+Linux Chromium passed 1,269 checks for the new lesson, 2,062 regressions, 53 learning checks and 11 migration and offline checks. The tested ZIP matches the submitted files. The 180-item bank remains unchanged. Physical devices, actual measurement and full academic acceptance are pending.
+
+G33 adds r6_038–048. B46–67 include targeted evidence for 136 of 366 initial entries. All require final acceptance. G34 follows with alveolar and tissue exchange. No deployment.
