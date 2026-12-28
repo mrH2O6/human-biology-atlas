@@ -1,0 +1,5 @@
+﻿id,node,question,answer,explanation,source_ids,scope
+Q054,surf6,หาก surfactant ลดลง ผลโดยตรงที่คาดคืออะไร,แรงตึงผิวถุงลมเพิ่ม,surfactant ลดแรงตึงผิว,A P,Key and rationale reviewed. Final review pending.
+Q055,alve6,ถ้า PO₂ ถุงลมสูงกว่าเลือดขาเข้า O₂ แพร่ทิศใด,ถุงลม → เลือด,แก๊สแพร่ตาม gradient ความดันย่อย,M V,Key and rationale reviewed. Final review pending.
+Q059,mem6,เมื่อผนังแลกเปลี่ยนแก๊สหนาขึ้น โดยผลต่างความดันย่อยของแก๊สระหว่างสองด้านของผนัง พื้นที่ผิว และสมบัติการแพร่ของแก๊สผ่านผนังคงที่ อัตราการแพร่ของแก๊สเปลี่ยนอย่างไร,ลดลง,ตามกฎของ Fick อัตราการแพร่แปรผกผันกับความหนาของผนัง เมื่อผลต่างความดันย่อย พื้นที่ และสัมประสิทธิ์การแพร่ผ่านผนังคงที่ ผนังหนาขึ้นจึงทำให้อัตราการแพร่ลดลง,F,Key and rationale reviewed. Final review pending.
+Q129,alve6,ถ้าพื้นที่แลกเปลี่ยนแก๊สลดครึ่งหนึ่งและความหนาเพิ่มสองเท่า โดย gradient เท่าเดิม อัตราแพร่ตาม Fick เหลือเท่าใด,หนึ่งในสี่,อัตราแปรตามพื้นที่และผกผันความหนา,F,Key and rationale reviewed. Final review pending.

@@ -1,0 +1,10 @@
+﻿id,th,en,entry,checked_claim,claim_sources,level,scope,final_status
+lung6,ปอด,Lungs,scene0,ปอดขวา 3 กลีบ ปอดซ้าย 2 กลีบและมีรอยเว้ารับหัวใจ ภาพมองจากด้านหน้าขวาของร่างกายอยู่ซ้ายมือผู้ดู,I L BOOK,CORE,Selected statements and terminology,PENDING
+pleura6,เยื่อหุ้มปอด,Pleura,r6_023,Visceral pleura คลุมผิวปอด ส่วน parietal pleura บุผนังทรวงอก ของเหลวในช่องระหว่างชั้นช่วยลดการเสียดสีและช่วยให้ปอดเคลื่อนตามทรวงอก,L,CORE + SUPPORT,Selected statements and terminology,PENDING
+alve6,ถุงลมปอด,Alveolus,scene1,ถุงลมจำนวนมากมีพื้นที่ผิวรวมมาก หลอดเลือดฝอยแนบผนังซึ่งบาง ช่วยให้แก๊สแพร่ได้ในระยะสั้น,I A V F BOOK,CORE,Selected statements and terminology,PENDING
+macro6,แมคโครฟาจถุงลม,Alveolar macrophage,r6_030,แมคโครฟาจถุงลมช่วยกลืนกินอนุภาคที่มาถึงถุงลมด้วยฟาโกไซโทซิส ตำแหน่งนี้ไม่มีระบบพัดเมือกด้วยซิเลีย,A C V BOOK,CORE,Selected statements and terminology,PENDING
+typeone6,เซลล์ถุงลมชนิดที่ 1,Type I pneumocyte,scene2,เซลล์ถุงลมชนิด I แบนบาง ปูผิวส่วนใหญ่ของถุงลม เป็นส่วนประกอบด้านอากาศของผนังแลกเปลี่ยนแก๊ส,A C V,CORE,Selected statements and terminology,PENDING
+typetwo6,เซลล์ถุงลมชนิดที่ 2,Type II pneumocyte,r6_026,เซลล์ถุงลมชนิด II แทรกในเยื่อบุถุงลมและหลั่งสารลดแรงตึงผิว มีส่วนช่วยซ่อมแซมเยื่อบุถุงลมหลังบาดเจ็บ (ส่วนเสริม),A P V C BOOK R,CORE + SUPPORT,Selected statements and terminology,PENDING
+surf6,สารลดแรงตึงผิว,Surfactant,scene3,Surfactant ทำหน้าที่ลดแรงตึงผิวที่รอยต่อระหว่างอากาศกับของเหลว ลดแนวโน้มที่ถุงลมจะแฟบ,A P V BOOK Y,CORE + SUPPORT,Selected statements and terminology,PENDING
+mem6,เยื่อแลกเปลี่ยนแก๊ส,Respiratory membrane,scene4,องค์ประกอบหลักของแนวแพร่ช่วงบางคือเยื่อบุถุงลม เยื่อฐานที่ชิดกัน และเยื่อบุหลอดเลือดฝอย ความหนาเพิ่มทำให้อัตราแพร่ลดเมื่อปัจจัยอื่นคงที่และมีผลต่างความดันย่อย,I A F H V,CORE + SUPPORT,Selected statements and terminology,PENDING
+lung5,ปอดและหลอดเลือดฝอยปอด,Lung capillaries,r6_029,ในกรณีปกติ O₂ แพร่สุทธิจากช่องถุงลมไปทางเลือด ส่วน CO₂ แพร่สุทธิจากเลือดขาเข้าไปทางช่องถุงลม แยกพิจารณาความดันย่อยของแต่ละชนิด,I M V H,CORE + SUPPORT,Selected statements and terminology,PENDING

@@ -1,0 +1,9 @@
+﻿id,source,target,kind,direction,tier_of_note,claim,source_ids,view,interaction,queue,final_academic
+r6_023,lung6,pleura6,COVER65,COVERING,CORE,เยื่อหุ้มปอดชั้นในคลุมผิวปอด ชั้นนอกบุด้านในทรวงอก ของเหลวบาง ๆ ในช่องระหว่างชั้นช่วยลดการเสียดสีและช่วยให้ปอดเคลื่อนตามทรวงอก,I L,alveoli6,SVG_PASS_B65,NEW_SCOPE,PENDING
+r6_024,lung6,alve6,UNIT65,PART_OF_LUNG,CORE,ถุงลมปอดจำนวนมากเพิ่มพื้นที่ผิวรวมที่สัมผัสใกล้ชิดกับหลอดเลือดฝอย แก๊สแพร่ข้ามผนังที่บาง ส่วนเลือดยังคงอยู่ในหลอดเลือด,I A L,alveoli6,SVG_PASS_B65,NEW_SCOPE,PENDING
+r6_025,typeone6,mem6,WALL65,STRUCTURAL,CORE,เซลล์ถุงลมชนิดที่ I แบนบางและปูพื้นที่ส่วนใหญ่ของถุงลม เป็นองค์ประกอบด้านอากาศของเยื่อแลกเปลี่ยนแก๊ส,A F,alveoli6,SVG_PASS_B65,NEW_SCOPE,PENDING
+r6_028,alve6,mem6,WALL65,STRUCTURAL,CORE,บริเวณบางของผนังถุงลมประกอบด้วยเยื่อบุถุงลม เยื่อฐานที่แนบกัน และเยื่อบุหลอดเลือดฝอย ทิศสุทธิขึ้นกับความดันย่อยของแก๊สแต่ละชนิด,I A M V,alveoli6,SVG_PASS_B65,NEW_SCOPE,PENDING
+r6_029,mem6,lung5,WALL65,STRUCTURAL,CORE,เยื่อบุหลอดเลือดฝอยเป็นด้านเลือดของเยื่อแลกเปลี่ยนแก๊ส โดยทั่วไป O₂ จากถุงลมแพร่เข้าสู่เลือด ส่วน CO₂ แพร่จากเลือดเข้าถุงลม,A H M,alveoli6,SVG_PASS_B65,NEW_SCOPE,PENDING
+r6_026,typetwo6,surf6,MAKE65,SYNTHESIS,CORE,เซลล์ถุงลมชนิดที่ II สร้างและหลั่ง surfactant ลงสู่ชั้นของเหลวที่ผิวด้านในของถุงลม,A P,alveoli6,SVG_PASS_B65,NEW_SCOPE,PENDING
+r6_027,surf6,alve6,LOWER65,EFFECT,CORE,Surfactant ช่วยลดแรงตึงผิวที่รอยต่อระหว่างอากาศกับของเหลวในถุงลม จึงลดแนวโน้มที่ถุงลมจะแฟบและช่วยให้ขยายได้ง่ายขึ้น,A P,alveoli6,SVG_PASS_B65,NEW_SCOPE,PENDING
+r6_030,macro6,alve6,CLEAN65,PROTECTION,CORE,แมคโครฟาจถุงลม (alveolar macrophage) ช่วยกลืนกินสิ่งแปลกปลอมที่มาถึงถุงลมด้วยฟาโกไซโทซิส กลไกพัดเมือกด้วยซิเลียอยู่ในทางเดินลมส่วนอื่น,A C,alveoli6,SVG_PASS_B65,NEW_SCOPE,PENDING

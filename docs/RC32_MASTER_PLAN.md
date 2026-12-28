@@ -206,3 +206,13 @@ Tested commit e1896adebd840c779ac6a08d394b6af25dc6bffc passed [Actions 522143857
 2. G30 adds eight rows r6_014–020 and r6_022. Airway protection r6_021 sits outside the original queue. B46–64 have scoped evidence for 110 of 366 rows with 256 still untargeted. All 366 await final academic acceptance.
 3. Next G31 covers r6_023–030. Link lungs, pleura, alveolar walls, capillaries, surfactant, type I and II cells and macrophages. Distinguish surface tension from diffusion.
 4. Continue field-level academic and anatomical review. Test pointer, touch, typography, file opening and data retention on the target devices before release.
+
+
+## Batch 65 • 28 December 2026 • Development only • HOLD
+
+Tested commit 7ff4e2d439156611a7de8cc34f3e32d8d5db5a18 passed [Actions 52218335966](https://github.com/mrH2O6/human-biology-atlas/actions/runs/52218335966). Verified the downloaded artifact digest, both ZIP hashes and CRC, 376 source files and all five web files. See docs/RC32_BATCH65_REPORT.md and docs/RC32_BATCH65_CI.json. Documentation follows in a separate commit.
+
+1. Connect lung anatomy and the alveolar air–blood barrier to M5/5–6. Trace gas direction, separate gas diffusion from the pressure due to a curved interface, and distinguish the cell roles. M5/7 background only. Real lung observation, tissue exchange and air volume measurement remain incomplete.
+2. G31 adds eight rows r6_023–030. B46–65 have targeted evidence for 118 of 366 rows. Another 248 still need targeted evidence. All 366 await final academic acceptance.
+3. Next G32 covers r6_031–037 and r6_079. Trace changes in muscle action, chest volume, alveolar pressure and intrapleural pressure across the breathing cycle. Separate quiet and forced expiration. Recheck r6_079 without counting its Batch 49 coverage twice.
+4. Continue field-level academic and anatomical review. Test pointer, touch, typography, file opening and data retention on the target devices before release.

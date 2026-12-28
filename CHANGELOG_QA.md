@@ -290,3 +290,13 @@ Tested commit e1896adebd840c779ac6a08d394b6af25dc6bffc passed [Actions 522143857
 - RC32-091 added six paired illustrations and four activities. Checked 144 control permutations, 64 site transitions, 76 arrow shapes and 765 centerline samples. Compared 75 prior lesson screenshots with Batch 63. Identical RGB pixels in 75 pairs.
 - RC32-092 corrected the airflow arrow direction in the mucus diagram before the branch update. Verified all eight settings, including the position of the trapped particle.
 - RC32-093 added search aliases, shortcuts, prediction, sequencing and isolated practice. Tested return navigation, the saved exam draft, direct opening and semantic38 cache migration.
+
+
+## Batch 65 • 28 December 2026 • Development only • HOLD
+
+Tested commit 7ff4e2d439156611a7de8cc34f3e32d8d5db5a18 passed [Actions 52218335966](https://github.com/mrH2O6/human-biology-atlas/actions/runs/52218335966). Verified the downloaded artifact digest, both ZIP hashes and CRC, 376 source files and all five web files. See docs/RC32_BATCH65_REPORT.md and docs/RC32_BATCH65_CI.json. Documentation follows in a separate commit.
+
+- RC32-094 added a switchable alveolar cell and function map without replacing the anatomy view. Two causal arrows and six dashed associations. Tested each edge on three viewports.
+- RC32-095 corrected the lobe label and fissure positions in the frontal lung schematic before uploading. Compared the 75 Batch 64 screenshots against their previous run. Identical RGB pixels in 75 pairs.
+- RC32-096 added partial pressure, Fick ratio, ideal interface and oxygen tracing activities. Checked 144 input permutations, 64 layer transitions, 26 arrow shapes and 706 connector samples.
+- RC32-097 added search, predictions, ordering and practice, preserving the existing bank. Verified navigation, local opening, saved exam draft and cache semantic39.

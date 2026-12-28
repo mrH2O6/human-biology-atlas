@@ -404,3 +404,14 @@ Open Exam → ทางเดินหายใจของมนุษย์ �
 Linux Chromium passed 1,086 named lesson checks, 2,062 regression cases, 53 learning checks and 11 migration and offline checks. Opened the local file and reloaded it with networking disabled. One desktop and two emulated touch sizes. Actual iPadOS Safari, Windows Chrome and Edge, complete anatomical and academic review remain pending.
 
 G30 adds eight unique records. B46–64 have scoped evidence for 110/366 original rows. All 366 still await final acceptance. Next group G31 covers lung and alveolar structure. No deployment.
+
+
+## Batch 65 • 28 December 2026 • Development only • HOLD
+
+Tested commit 7ff4e2d439156611a7de8cc34f3e32d8d5db5a18 passed [Actions 52218335966](https://github.com/mrH2O6/human-biology-atlas/actions/runs/52218335966). Verified the downloaded artifact digest, both ZIP hashes and CRC, 376 source files and all five web files. See docs/RC32_BATCH65_REPORT.md and docs/RC32_BATCH65_CI.json. Documentation follows in a separate commit.
+
+Open Exam → ปอดและถุงลมปอด → ทดลอง → ตาม O₂ ถึงเลือด. Follow an oxygen molecule through the thin barrier, plasma and red cell membrane to haemoglobin. Compare diffusion rates with surface pressure using separate controls. Six diagram pairs, four activities with 32 settings, six predictions, three ordering tasks and ten independent questions. The original dataset and 180-item bank remain unchanged.
+
+Linux Chromium passed 1,065 named lesson checks, 2,062 regression cases, 53 learning checks and 11 migration and offline checks. Opened the local file and reloaded it with networking disabled. One desktop and two emulated touch sizes. Actual iPadOS Safari, Windows Chrome and Edge, complete anatomical and academic review remain pending.
+
+G31 adds eight unique rows. B46–65 have targeted evidence for 118/366 original rows. All 366 await final review. Next G32 covers breathing mechanics and pressure. No deployment.
