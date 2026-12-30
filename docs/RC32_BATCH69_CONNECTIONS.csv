@@ -1,0 +1,11 @@
+﻿id,source,target,kind,direction,tier_of_note,claim,source_ids,view,interaction,queue,final_academic
+r6_074,carotid6,periph6,SITE69,GROUP_NO_ARROW,SUPPORT,คาโรติดบอดี (carotid body) อยู่ใกล้จุดแยกหลอดเลือด common carotid ตัวรับเคมีที่นี่ส่งข้อมูลเข้าก้านสมองผ่านเส้นประสาทสมองคู่ IX เส้นประใน Atlas ใช้จัดกลุ่มตัวรับ,A R,control6,SVG_PASS_B69,NEW_G35,PENDING
+r6_075,aorticbody6,periph6,SITE69,GROUP_NO_ARROW,SUPPORT,เอออร์ติกบอดี (aortic body) อยู่บริเวณส่วนโค้งเอออร์ตา ส่งข้อมูลเข้าก้านสมองผ่านเส้นประสาทเวกัส คู่ X เส้นประเชื่อมกับชื่อกลุ่มตัวรับส่วนปลาย,R,control6,SVG_PASS_B69,NEW_G35,PENDING
+r6_073,periph6,medulla,NEURAL,SOURCE_TO_TARGET,CORE,ตัวรับเคมีส่วนปลายส่งสัญญาณรับความรู้สึกไปยังวงจรในเมดัลลา เมื่อ PaO₂ ลดลงมาก คาโรติดบอดีมีบทบาทสำคัญในการเพิ่มแรงกระตุ้นให้หายใจ,R A C,control6,SVG_PASS_B69,ADJACENT,PENDING
+r6_071,co26,central6,CAUSAL,SOURCE_TO_TARGET,CORE,เมื่อ PaCO₂ สูงขึ้นเฉียบพลัน CO₂ แพร่ผ่านแนวกั้นเลือดกับสมองได้ดี เกิด H⁺ เพิ่มในของเหลวรอบเซลล์สมอง ทำให้ pH บริเวณนั้นลดลง,H R,control6,SVG_PASS_B69,ADJACENT,PENDING
+r6_072,central6,medulla,NEURAL,SOURCE_TO_TARGET,CORE,ตัวรับเคมีส่วนกลางในก้านสมองตอบสนองต่อการเปลี่ยน pH เฉพาะที่และมีผลต่อวงจรควบคุมการหายใจ ที่นี่แยกหน้าที่เป็นสองช่องเพื่อให้ตามสัญญาณได้ง่าย,C H R,control6,SVG_PASS_B69,ADJACENT,PENDING
+r6_076,pons,medulla,NEURAL,SOURCE_TO_TARGET,CORE,พอนส์ช่วยปรับช่วงและรูปแบบการหายใจร่วมกับเมดัลลา ลูกศรจากพอนส์แสดงบทบาทการปรับจังหวะด้านหนึ่งของเครือข่าย,I C B,control6,SVG_PASS_B69,RECHECK_B49,PENDING
+r6_077,medulla,phrenic6,NEURAL,SOURCE_TO_TARGET,CORE,วงจรหายใจในเมดัลลาส่งคำสั่งลงสู่เซลล์ประสาทสั่งการในไขสันหลังส่วนคอ ใยสั่งการจึงออกไปในเส้นประสาทเฟรนิก,I C N,control6,SVG_PASS_B69,ADJACENT,PENDING
+r6_078,phrenic6,dia6,NEURAL,SOURCE_TO_TARGET,SUPPORT,ใยสั่งการของเส้นประสาทเฟรนิก (phrenic nerve) กระตุ้นกะบังลมให้หดตัวในช่วงหายใจเข้า,C N,control6,SVG_PASS_B69,ADJACENT,PENDING
+r6_079,dia6,vent6,CAUSAL,SOURCE_TO_TARGET,CORE,กะบังลมหดตัวทำให้ปริมาตรทรวงอกเพิ่ม เมื่อทางเดินหายใจเปิดและความดันถุงลมต่ำกว่าบรรยากาศ อากาศไหลเข้า ปริมาตรที่ถึงถุงลมเพื่อแลกเปลี่ยนแก๊สต้องหักส่วนสูญเปล่าออก,I C V,control6,SVG_PASS_B69,ADJACENT,PENDING
+r6_080,vent6,co26,FEEDBACK,SOURCE_TO_TARGET,CORE,ถ้าการสร้าง CO₂ คงที่ การระบายอากาศถุงลมที่มากขึ้นจะลด PaCO₂ ลง เป็นส่วนที่ต้านการเพิ่มขึ้นของ PaCO₂ ในวงจรป้อนกลับลบ,H M V,control6,SVG_PASS_B69,ADJACENT,PENDING

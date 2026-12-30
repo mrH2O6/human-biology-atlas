@@ -330,3 +330,13 @@ Tested commit 49c19b865dc848baee2604847a3f80c057d29049 passed [Actions 523213405
 - RC32-107 added separate predictions for each gas with reset and retry. Checked 648 pairs, 1,812 input sequences, 1,024 scoring patterns and cross-lesson draft isolation. Of 96 B67 screenshots, 96 matched previous RGB pixels.
 - RC32-108 clarified the nonzero difference across the membrane in Q059 and Q129. Only those prompts and explanations changed in the bank. No changes to keys, ordering or choices.
 - RC32-109 documented the percent versus pressure issue on project book page 152. Verified dry-gas arithmetic and the semantic43 offline cache against previous versions.
+
+
+## Batch 69 • 30 December 2026 • Development only • HOLD
+
+Tested commit a87e57d2d92d4c16b1e36462b2523456bb14a1a5 passed [Actions 52726884326](https://github.com/mrH2O6/human-biology-atlas/actions/runs/52726884326). Verified the artifact digest, both ZIP hashes and CRC, all 443 source files and the five web files. The separate documentation commit contains RC32_BATCH69_REPORT.md and RC32_BATCH69_CI.json under docs.
+
+- RC32-110 added two selectable peripheral receptor locations to control6. The gold dashes indicate classification. Verified absence of arrowheads in all three viewport sizes.
+- RC32-111 clarified pontine modulation, brainstem rhythm and the motor pathway. Rechecked the earlier B49 arrow and the other links across all ten paths in the breathing control diagram.
+- RC32-112 compared total and alveolar ventilation, receptor stimuli and steady-state gas balance. Checked 312 input sequences and 96 bar widths.
+- RC32-113 isolated prediction answers and quiz progress, tested 567 response pairs and 1,024 correctness patterns and updated the offline cache to semantic44. Of the 99 B68 reference screenshots, 99 matched at the pixel level.

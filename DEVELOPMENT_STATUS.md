@@ -448,3 +448,14 @@ Open Exam → ทิศทางการแพร่แก๊ส → ทดล�
 Linux Chromium passed 1,479 lesson checks, 2,062 regression checks, 53 learning checks and 11 migration and offline checks. Package checks refer to the revision clarifying Q059 and Q129. All 180 IDs, answer indices and option texts are preserved. JavaScriptCoreGTK and Node agree on the tested script outputs in the simulated DOM. Physical devices and full academic validation remain pending.
 
 G34 revisits r6_050–055 from B58. No additional records counted. 136 of 366 entries have targeted evidence. All await final acceptance. G35 is next. No deployment.
+
+
+## Batch 69 • 30 December 2026 • Development only • HOLD
+
+Tested commit a87e57d2d92d4c16b1e36462b2523456bb14a1a5 passed [Actions 52726884326](https://github.com/mrH2O6/human-biology-atlas/actions/runs/52726884326). Verified the artifact digest, both ZIP hashes and CRC, all 443 source files and the five web files. The separate documentation commit contains RC32_BATCH69_REPORT.md and RC32_BATCH69_CI.json under docs.
+
+Open Exam → การควบคุมการหายใจ → ทดลอง → ลมรวมกับ VA. Predict both rates before checking. Use ลองถี่และตื้น to compare equal minute volumes. Study the two incoming nerves, the pontine and medullary network and the outgoing motor pathway.
+
+Linux Chromium passed 1,260 lesson checks, 2,062 regression checks, 53 learning checks and 11 migration and offline checks. Checked all 180 original questions for rendering and scoring. Their stored data are identical to B68. The B69 practice score stays separate. Verified 36 synthetic draft transfers, 63 settings and 567 paired predictions with the local adapter.
+
+G35 adds targeted evidence for r6_074 and r6_075. Rechecked r6_076 from B49. The initial queue now has partial evidence for 138 of 366 unique entries. The full academic and device reviews remain pending. G36 follows. No deployment.

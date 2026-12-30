@@ -246,3 +246,13 @@ Tested commit 49c19b865dc848baee2604847a3f80c057d29049 passed [Actions 523213405
 2. Count r6_050–055 as six B58 rechecks. The initial ledger retains 136 of 366 with targeted evidence and 230 outstanding. Every entry awaits final sign-off.
 3. Next G35 covers carotid and aortic bodies and pontine modulation of medullary respiratory activity, r6_074–076. Compare prior B49 evidence before revising the ledger.
 4. Continue the outstanding academic, anatomy, diagnostic SVG and device checks. Retain the development-only hold.
+
+
+## Batch 69 • 30 December 2026 • Development only • HOLD
+
+Tested commit a87e57d2d92d4c16b1e36462b2523456bb14a1a5 passed [Actions 52726884326](https://github.com/mrH2O6/human-biology-atlas/actions/runs/52726884326). Verified the artifact digest, both ZIP hashes and CRC, all 443 source files and the five web files. The separate documentation commit contains RC32_BATCH69_REPORT.md and RC32_BATCH69_CI.json under docs.
+
+1. G35 covers ม.5/7 with medullary rhythm, pontine modulation and a negative feedback circuit. Nerve identification and numerical exercises are marked SUPPORT.
+2. Count r6_074 and r6_075 once each. The prior B49 route r6_076 and seven related paths carry no new queue credit. The initial ledger now has 138 entries with targeted evidence and 228 outstanding. Keep all final academic decisions pending.
+3. Next G36 covers ventilation, acid-base responses and buffering, r6_081–083. Inspect the B49 evidence and actual selectable paths before changing the count.
+4. Continue system-wide claim, anatomy and SVG review and tests on target devices. Keep the development-only hold.

@@ -1,0 +1,64 @@
+﻿mode,model,inputs,result,sources,values,correct_pair,level,final_academic
+0,ทางรับเข้า,จุดแยกคาโรติด,Carotid body → IX,R A,0|9,ก ค,SUPPORT,PENDING
+0,ทางรับเข้า,ส่วนโค้งเอออร์ตา,Aortic body → X,R A,1|10,ข ข,SUPPORT,PENDING
+1,สิ่งกระตุ้น,อ้างอิง,ระดับอ้างอิง,R H C,0|0|0,ก ข,CORE,PENDING
+1,สิ่งกระตุ้น,PaO₂ ลดลงมาก,ส่วนปลายเด่น,R H C,1|1|0,ข ค,CORE,PENDING
+1,สิ่งกระตุ้น,pH เลือดลดลง,ส่วนปลายเด่น,R H C,2|1|0,ข ค,CORE,PENDING
+1,สิ่งกระตุ้น,PaCO₂ เพิ่มขึ้น,ทั้งสองส่วน,R H C,3|1|1,ค ค,CORE,PENDING
+2,ลมรวมกับ VA,VT 250 mL • f 8/min • VD 100 mL,VE 2 • VA 1.2 L/min,V C,0|250|8|100|2000|1200,ก ก,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 250 mL • f 8/min • VD 150 mL,VE 2 • VA 0.8 L/min,V C,1|250|8|150|2000|800,ก ก,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 250 mL • f 8/min • VD 200 mL,VE 2 • VA 0.4 L/min,V C,2|250|8|200|2000|400,ก ก,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 250 mL • f 12/min • VD 100 mL,VE 3 • VA 1.8 L/min,V C,3|250|12|100|3000|1800,ก ก,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 250 mL • f 12/min • VD 150 mL,VE 3 • VA 1.2 L/min,V C,4|250|12|150|3000|1200,ก ก,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 250 mL • f 12/min • VD 200 mL,VE 3 • VA 0.6 L/min,V C,5|250|12|200|3000|600,ก ก,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 250 mL • f 16/min • VD 100 mL,VE 4 • VA 2.4 L/min,V C,6|250|16|100|4000|2400,ก ก,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 250 mL • f 16/min • VD 150 mL,VE 4 • VA 1.6 L/min,V C,7|250|16|150|4000|1600,ก ก,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 250 mL • f 16/min • VD 200 mL,VE 4 • VA 0.8 L/min,V C,8|250|16|200|4000|800,ก ก,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 250 mL • f 24/min • VD 100 mL,VE 6 • VA 3.6 L/min,V C,9|250|24|100|6000|3600,ข ก,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 250 mL • f 24/min • VD 150 mL,VE 6 • VA 2.4 L/min,V C,10|250|24|150|6000|2400,ข ก,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 250 mL • f 24/min • VD 200 mL,VE 6 • VA 1.2 L/min,V C,11|250|24|200|6000|1200,ข ก,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 350 mL • f 8/min • VD 100 mL,VE 2.8 • VA 2 L/min,V C,12|350|8|100|2800|2000,ก ก,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 350 mL • f 8/min • VD 150 mL,VE 2.8 • VA 1.6 L/min,V C,13|350|8|150|2800|1600,ก ก,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 350 mL • f 8/min • VD 200 mL,VE 2.8 • VA 1.2 L/min,V C,14|350|8|200|2800|1200,ก ก,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 350 mL • f 12/min • VD 100 mL,VE 4.2 • VA 3 L/min,V C,15|350|12|100|4200|3000,ก ก,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 350 mL • f 12/min • VD 150 mL,VE 4.2 • VA 2.4 L/min,V C,16|350|12|150|4200|2400,ก ก,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 350 mL • f 12/min • VD 200 mL,VE 4.2 • VA 1.8 L/min,V C,17|350|12|200|4200|1800,ก ก,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 350 mL • f 16/min • VD 100 mL,VE 5.6 • VA 4 L/min,V C,18|350|16|100|5600|4000,ก ก,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 350 mL • f 16/min • VD 150 mL,VE 5.6 • VA 3.2 L/min,V C,19|350|16|150|5600|3200,ก ก,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 350 mL • f 16/min • VD 200 mL,VE 5.6 • VA 2.4 L/min,V C,20|350|16|200|5600|2400,ก ก,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 350 mL • f 24/min • VD 100 mL,VE 8.4 • VA 6 L/min,V C,21|350|24|100|8400|6000,ค ค,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 350 mL • f 24/min • VD 150 mL,VE 8.4 • VA 4.8 L/min,V C,22|350|24|150|8400|4800,ค ค,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 350 mL • f 24/min • VD 200 mL,VE 8.4 • VA 3.6 L/min,V C,23|350|24|200|8400|3600,ค ก,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 500 mL • f 8/min • VD 100 mL,VE 4 • VA 3.2 L/min,V C,24|500|8|100|4000|3200,ก ก,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 500 mL • f 8/min • VD 150 mL,VE 4 • VA 2.8 L/min,V C,25|500|8|150|4000|2800,ก ก,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 500 mL • f 8/min • VD 200 mL,VE 4 • VA 2.4 L/min,V C,26|500|8|200|4000|2400,ก ก,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 500 mL • f 12/min • VD 100 mL,VE 6 • VA 4.8 L/min,V C,27|500|12|100|6000|4800,ข ค,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 500 mL • f 12/min • VD 150 mL,VE 6 • VA 4.2 L/min,V C,28|500|12|150|6000|4200,ข ข,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 500 mL • f 12/min • VD 200 mL,VE 6 • VA 3.6 L/min,V C,29|500|12|200|6000|3600,ข ก,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 500 mL • f 16/min • VD 100 mL,VE 8 • VA 6.4 L/min,V C,30|500|16|100|8000|6400,ค ค,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 500 mL • f 16/min • VD 150 mL,VE 8 • VA 5.6 L/min,V C,31|500|16|150|8000|5600,ค ค,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 500 mL • f 16/min • VD 200 mL,VE 8 • VA 4.8 L/min,V C,32|500|16|200|8000|4800,ค ค,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 500 mL • f 24/min • VD 100 mL,VE 12 • VA 9.6 L/min,V C,33|500|24|100|12000|9600,ค ค,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 500 mL • f 24/min • VD 150 mL,VE 12 • VA 8.4 L/min,V C,34|500|24|150|12000|8400,ค ค,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 500 mL • f 24/min • VD 200 mL,VE 12 • VA 7.2 L/min,V C,35|500|24|200|12000|7200,ค ค,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 650 mL • f 8/min • VD 100 mL,VE 5.2 • VA 4.4 L/min,V C,36|650|8|100|5200|4400,ก ค,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 650 mL • f 8/min • VD 150 mL,VE 5.2 • VA 4 L/min,V C,37|650|8|150|5200|4000,ก ก,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 650 mL • f 8/min • VD 200 mL,VE 5.2 • VA 3.6 L/min,V C,38|650|8|200|5200|3600,ก ก,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 650 mL • f 12/min • VD 100 mL,VE 7.8 • VA 6.6 L/min,V C,39|650|12|100|7800|6600,ค ค,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 650 mL • f 12/min • VD 150 mL,VE 7.8 • VA 6 L/min,V C,40|650|12|150|7800|6000,ค ค,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 650 mL • f 12/min • VD 200 mL,VE 7.8 • VA 5.4 L/min,V C,41|650|12|200|7800|5400,ค ค,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 650 mL • f 16/min • VD 100 mL,VE 10.4 • VA 8.8 L/min,V C,42|650|16|100|10400|8800,ค ค,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 650 mL • f 16/min • VD 150 mL,VE 10.4 • VA 8 L/min,V C,43|650|16|150|10400|8000,ค ค,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 650 mL • f 16/min • VD 200 mL,VE 10.4 • VA 7.2 L/min,V C,44|650|16|200|10400|7200,ค ค,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 650 mL • f 24/min • VD 100 mL,VE 15.6 • VA 13.2 L/min,V C,45|650|24|100|15600|13200,ค ค,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 650 mL • f 24/min • VD 150 mL,VE 15.6 • VA 12 L/min,V C,46|650|24|150|15600|12000,ค ค,SUPPORT,PENDING
+2,ลมรวมกับ VA,VT 650 mL • f 24/min • VD 200 mL,VE 15.6 • VA 10.8 L/min,V C,47|650|24|200|15600|10800,ค ค,SUPPORT,PENDING
+3,เทียบ CO₂,สร้าง CO₂ 0.5 เท่า • VA 0.5 เท่า,PCO₂ ถุงลม 1 เท่า,M H U,0|0.5|0.5|1.0,ข ก,SUPPORT,PENDING
+3,เทียบ CO₂,สร้าง CO₂ 0.5 เท่า • VA 1 เท่า,PCO₂ ถุงลม 0.5 เท่า,M H U,1|0.5|1|0.5,ก ก,SUPPORT,PENDING
+3,เทียบ CO₂,สร้าง CO₂ 0.5 เท่า • VA 2 เท่า,PCO₂ ถุงลม 0.25 เท่า,M H U,2|0.5|2|0.25,ก ก,SUPPORT,PENDING
+3,เทียบ CO₂,สร้าง CO₂ 1 เท่า • VA 0.5 เท่า,PCO₂ ถุงลม 2 เท่า,M H U,3|1|0.5|2.0,ค ข,SUPPORT,PENDING
+3,เทียบ CO₂,สร้าง CO₂ 1 เท่า • VA 1 เท่า,PCO₂ ถุงลม 1 เท่า,M H U,4|1|1|1.0,ข ข,SUPPORT,PENDING
+3,เทียบ CO₂,สร้าง CO₂ 1 เท่า • VA 2 เท่า,PCO₂ ถุงลม 0.5 เท่า,M H U,5|1|2|0.5,ก ข,SUPPORT,PENDING
+3,เทียบ CO₂,สร้าง CO₂ 2 เท่า • VA 0.5 เท่า,PCO₂ ถุงลม 4 เท่า,M H U,6|2|0.5|4.0,ค ค,SUPPORT,PENDING
+3,เทียบ CO₂,สร้าง CO₂ 2 เท่า • VA 1 เท่า,PCO₂ ถุงลม 2 เท่า,M H U,7|2|1|2.0,ค ค,SUPPORT,PENDING
+3,เทียบ CO₂,สร้าง CO₂ 2 เท่า • VA 2 เท่า,PCO₂ ถุงลม 1 เท่า,M H U,8|2|2|1.0,ข ค,SUPPORT,PENDING
