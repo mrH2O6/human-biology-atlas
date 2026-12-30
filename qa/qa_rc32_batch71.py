@@ -4,7 +4,7 @@ import csv,json
 VIEWS=[(1440,960,False),(1024,770,True),(820,1180,True)]
 KEY=[1,0,2,1,2,0,1,2,0,1]
 ROUTES={'disresp6': ('asthma6', {'r6_085': 'asthma6 bronchio6', 'r6_086': 'emphy6 alve6', 'r6_087': 'co6gas hb5'})}
-EXPECTED=[[[0, 1, 1], [1, 2, 0], [2, 1, 1], [3, 0, 0]], [[0, 50, 50, 16.0, 3.125], [1, 50, 100, 16.0, 6.25], [2, 50, 150, 16.0, 9.375], [3, 75, 50, 3.160494, 15.820312], [4, 75, 100, 3.160494, 31.640625], [5, 75, 150, 3.160494, 47.460938], [6, 100, 50, 1.0, 50.0], [7, 100, 100, 1.0, 100.0], [8, 100, 150, 1.0, 150.0]], [[0, 50, 1.0, 50.0], [1, 50, 1.5, 33.333333], [2, 50, 2.0, 25.0], [3, 75, 1.0, 75.0], [4, 75, 1.5, 50.0], [5, 75, 2.0, 37.5], [6, 100, 1.0, 100.0], [7, 100, 1.5, 66.666667], [8, 100, 2.0, 50.0]], [[0, 4, 1], [1, 3, 0], [2, 2, 0]]]
+EXPECTED=[[[0, 1, 1], [1, 2, 0], [2, 1, 1], [3, 0, 0]], [[0, 50, 50, 16.0, 3.125], [1, 50, 100, 16.0, 6.25], [2, 50, 150, 16.0, 9.375], [3, 75, 50, 3.160494, 15.820313], [4, 75, 100, 3.160494, 31.640625], [5, 75, 150, 3.160494, 47.460938], [6, 100, 50, 1.0, 50.0], [7, 100, 100, 1.0, 100.0], [8, 100, 150, 1.0, 150.0]], [[0, 50, 1.0, 50.0], [1, 50, 1.5, 33.333333], [2, 50, 2.0, 25.0], [3, 75, 1.0, 75.0], [4, 75, 1.5, 50.0], [5, 75, 2.0, 37.5], [6, 100, 1.0, 100.0], [7, 100, 1.5, 66.666667], [8, 100, 2.0, 50.0]], [[0, 4, 1], [1, 3, 0], [2, 2, 0]]]
 ACTIONS=[[['image0'], ['image1'], ['image2'], ['image3']], [['radius0', 'drive0'], ['radius0', 'drive1'], ['radius0', 'drive2'], ['radius1', 'drive0'], ['radius1', 'drive1'], ['radius1', 'drive2'], ['radius2', 'drive0'], ['radius2', 'drive1'], ['radius2', 'drive2']], [['area0', 'depth0'], ['area0', 'depth1'], ['area0', 'depth2'], ['area1', 'depth0'], ['area1', 'depth1'], ['area1', 'depth2'], ['area2', 'depth0'], ['area2', 'depth1'], ['area2', 'depth2']], [['bound0'], ['bound1'], ['bound2']]]
 def verify(root,html,shim):
     out=root/'qa'
@@ -216,7 +216,7 @@ def verify(root,html,shim):
                         return t.x>=a.x&&t.x+t.width<=a.x+a.width&&t.y>=a.y&&t.y+t.height<=a.y+a.height;
                     })'''))
                     shot('atlas_'+view,'#atlas')
-                    ck('inside SVG '+view,pg.evaluate("""()=>[...document.querySelectorAll('#drawing text')].every(t=>{let a=t.getBBox();return a.x>=-1&&a.x+a.width<501&&a.y>=0&&a.y+a.height<=711})"""))
+                    ck('inside SVG '+view,pg.evaluate("""()=>[...document.querySelectorAll('#drawing text')].every(t=>{let a=t.getBBox();return a.x>=-1&&a.x+a.width<501&&a.y>=0&&a.y+a.height<=700})"""))
                     for i,ab in paths.items():
                         id=i
                         item=pg.evaluate("""([w,v,id,[a,b]])=>{
