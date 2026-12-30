@@ -7,40 +7,19 @@ Q=json.loads(re.search(r'<script id="questionBank10" type="application/json">([\
 now=int(time.time()*1000)
 fixture={'schema':1,'events':[],'bookmarks':[],'draft':{'id':'qa-180','ids':[x['id'] for x in Q],'answers':{},'started':now,'deadline':now+1800000,'index':0}}
 shim='<script>window.__store='+json.dumps({'human-biology-atlas-learning-v1':json.dumps(fixture)})+';Object.defineProperty(window,"localStorage",{configurable:true,value:{getItem:k=>window.__store[k]??null,setItem:(k,v)=>{window.__store[k]=String(v)},removeItem:k=>delete window.__store[k]}});</script>'
-from qa_rc32_batch70 import verify as verify_batch70
-verify_batch70(R,h,shim)
-from qa_rc32_batch69 import verify as verify_batch69
-verify_batch69(R,h,shim)
-from qa_rc32_batch68 import verify as verify_batch68
-verify_batch68(R,h,shim)
-from qa_rc32_batch67 import verify as verify_batch67
-verify_batch67(R,h,shim)
-from qa_rc32_batch66 import verify as verify_batch66
-verify_batch66(R,h,shim)
-from qa_rc32_batch65 import verify as verify_batch65
-verify_batch65(R,h,shim)
-from qa_rc32_batch64 import verify as verify_batch64
-verify_batch64(R,h,shim)
-from qa_rc32_batch63 import verify as verify_batch63
-verify_batch63(R,h,shim)
-from qa_rc32_batch62 import verify as verify_batch62
-verify_batch62(R,h,shim)
-from qa_rc32_batch61 import verify as verify_batch61
-verify_batch61(R,h,shim)
-from qa_rc32_batch60 import verify as verify_batch60
-verify_batch60(R,h,shim)
-from qa_rc32_batch59 import verify as verify_batch59
-verify_batch59(R,h,shim)
-from qa_rc32_batch58 import verify as verify_batch58
-verify_batch58(R,h,shim)
-from qa_rc32_batch57 import verify as verify_batch57
-verify_batch57(R,h,shim)
-from qa_rc32_batch56 import verify as verify_batch56
-verify_batch56(R,h,shim)
-from qa_rc32_batch55 import verify as verify_batch55
-verify_batch55(R,h,shim)
-from qa_rc32_batch54 import verify as verify_batch54
-verify_batch54(R,h,shim)
+from concurrent.futures import ThreadPoolExecutor
+from importlib import import_module
+
+def run_lesson(number):
+    suite=import_module(f'qa_rc32_batch{number}')
+    suite.verify(R,h,shim)
+    return number
+
+# Independent Playwright instances, read-only input and disjoint per-batch result paths.
+lesson_ids=list(range(71,53,-1))
+with ThreadPoolExecutor(max_workers=2) as workers:
+    completed=list(workers.map(run_lesson,lesson_ids))
+assert completed==lesson_ids
 rows=[];graphs={};checks={}
 with sync_playwright() as pw:
     b=pw.chromium.launch(args=['--no-sandbox'])

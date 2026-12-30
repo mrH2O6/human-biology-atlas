@@ -1460,6 +1460,68 @@ for(const [i,k]of [1,0,2,1,2,0,1,2,0,1].entries()){
 }
 check('B70 quiz total',content().includes('10 / 10 · ถูก 10 ข้อ'));flow70('reset');flow70('exit');
 check('B70 independent',progress()===original&&writes()===0);
+mode('exam');
+const flow71=k=>push('learnContent','data-ph71',k);
+flow71('launch');check('B71 start',content().includes('id="rc71"')&&content().includes('data-scene71="0"'));
+for(let i=0;i<6;i++){
+ flow71('scene'+i);
+ for(let j=0;j<2;j++){
+  flow71('phase'+j);
+  check('B71 state '+[i,j],content().includes('data-scene71="'+i+'" data-phase71="'+j+'"')&&content().includes(test('B71.scenes['+i+'].'+(j?'effect':'main')))&&(content().match(/data-place71=/g)||[]).length===3);
+ }
+ flow71('try');check('B71 scene to experiment '+i,content().includes('data-model71="'+[0,1,0,2,3,2][i]+'"'));flow71('tab0');
+}
+flow71('tab5');
+const result71=(model,want)=>{
+ const values=content().match(/data-values71="([^"]+)"/)[1].split('|').map(Number);
+ check('B71 model '+model+' '+want.slice(0,2),content().includes('data-model71="'+model+'"')&&values.length===want.length&&want.every((v,i)=>Math.abs(v-values[i])<.000501));
+};
+const vectors71=[[[0,1,1],[1,2,0],[2,1,1],[3,0,0]],[[0,50,50,16.0,3.125],[1,50,100,16.0,6.25],[2,50,150,16.0,9.375],[3,75,50,3.160494,15.820312],[4,75,100,3.160494,31.640625],[5,75,150,3.160494,47.460938],[6,100,50,1.0,50.0],[7,100,100,1.0,100.0],[8,100,150,1.0,150.0]],[[0,50,1.0,50.0],[1,50,1.5,33.333333],[2,50,2.0,25.0],[3,75,1.0,75.0],[4,75,1.5,50.0],[5,75,2.0,37.5],[6,100,1.0,100.0],[7,100,1.5,66.666667],[8,100,2.0,50.0]],[[0,4,1],[1,3,0],[2,2,0]]], actions71=[[["image0"],["image1"],["image2"],["image3"]],[["radius0","drive0"],["radius0","drive1"],["radius0","drive2"],["radius1","drive0"],["radius1","drive1"],["radius1","drive2"],["radius2","drive0"],["radius2","drive1"],["radius2","drive2"]],[["area0","depth0"],["area0","depth1"],["area0","depth2"],["area1","depth0"],["area1","depth1"],["area1","depth2"],["area2","depth0"],["area2","depth1"],["area2","depth2"]],[["bound0"],["bound1"],["bound2"]]];
+ for(let m=0;m<4;m++){
+  flow71('model'+m);
+  for(const [n,k]of actions71[m].entries()){
+   k.forEach(flow71);result71(m,vectors71[m][n]);
+  }
+  flow71('base');result71(m,vectors71[m][[1,1,2,1][m]]);
+ }
+ flow71('model0');
+ flow71('challenge');check('B71 no reveal',content().includes('ภาพขวาต่างจากภาพซ้ายอย่างไร ?')&&!flow71('grade'));
+ flow71('vote02');flow71('vote10');flow71('grade');check('B71 independent grades',content().includes('ถูก 2 / 2')&&content().includes('ช่องลมแคบ • ความต้านทานเพิ่ม'));
+ flow71('again');flow71('vote01');flow71('image3');assert(!flow71('grade'));flow71('display');result71(0,vectors71[0][3]);
+ flow71('model1');flow71('base');flow71('drive2');flow71('baseflow');result71(1,vectors71[1][1]);
+ flow71('model2');flow71('base');flow71('thin');result71(2,vectors71[2][0]);
+ for(const [i,k]of [0,3,7,9].entries()){
+ flow71('model'+i);flow71('calcquiz');check('B71 exercise '+i,content().includes('data-ph71="q'+k+'" class="" aria-current="step"'));flow71('tab5');
+}
+flow71('tab1');
+for(const k of ["r6_085","r6_086","r6_087"]){
+ flow71('edge-'+k);flow71('go-'+k);
+ check('B71 atlas '+k,test("state.air71&&state.view==='disresp6'")&&test('state.edge')===k&&get('edges').innerHTML.includes('data-edge="'+k+'"'));
+ const g=get('edges').innerHTML.split('data-edge="'+k+'"')[1].split('</g>')[0];
+ check('B71 arrow '+k,g.includes('marker-end')===true&&g.includes('stroke-dasharray')===['r6_085','r6_086'].includes(k));
+ push('detail','data-ab71',k);check('B71 return '+k,content().includes('data-topic71="'+k+'"'));
+}
+flow71('tab2');
+for(const [i,k] of [1,0,2,1,0,2].entries()){
+ flow71('case'+i);
+ for(let j=0;j<3;j++){
+  flow71('guess'+j);check('B71 case '+[i,j],content().includes('<strong>'+(j===k?'ถูกต้อง':'เฉลย')+' ·'));
+  assert(!flow71('guess'+j));if(j!==2)flow71('retrycase');
+ }
+}
+flow71('tab3');
+for(const [i,n]of [7,7,5].entries()){
+ flow71('path'+i);flow71('pick'+n);check('wrong path '+i,content().includes('ยังไม่ใช่จุดที่ 1')&&content().includes('data-count71="0"'));
+ for(let j=0;j<n;j++){flow71('pick'+j);check('path '+[i,j],content().includes('data-count71="'+(j+1)+'"'));assert(!flow71('pick'+j))}
+ assert(content().includes('เรียงถูกครบทุกจุด'));flow71('redo');
+}
+flow71('tab4');
+for(const [i,k]of [1,0,2,1,2,0,1,2,0,1].entries()){
+ flow71('q'+i);flow71('ans'+(k+1)%3);assert(content().includes('เฉลย '));assert(!flow71('ans'+k));flow71('retry');flow71('ans'+k);
+ check('B71 question '+i,content().includes('<strong>ถูกต้อง</strong>'));flow71('review');assert(content().includes('data-topic71="'));flow71('tab4');assert(content().includes('id="why71"'));
+}
+check('B71 quiz total',content().includes('10 / 10 · ถูก 10 ข้อ'));flow71('reset');flow71('exit');
+check('B71 independent',progress()===original&&writes()===0);
 for(const v of ['recall','connection','simulation','exam','dashboard','explore']){mode(v);check('mode '+v,c.Learning10.mode()===v)}
 const viewids=test('Object.keys(VIEWS)');get('search').value='__none__';
 for(const id of viewids){test('changeView("'+id+'")');assert(get('drawing').innerHTML.includes('data-hit='),id);report.views.push(id)}
