@@ -266,3 +266,13 @@ Tested commit f3e4840db2bb5b8271ae0c1db9238777e8b4e1b5 passed [Actions 527769887
 2. Preserve the B49 credit for r6_081, r6_082 and r6_083. Record the new SVG evidence without duplicate credit. Five related links support the diagram. Of 366 initial entries, 138 have targeted evidence and 228 remain outstanding. All final academic decisions are still pending.
 3. Next G37 covers r6_085–087. Check bronchiole and alveolar changes and carbon monoxide binding to hemoglobin against prior evidence, diagrams and the curriculum before changing the coverage count.
 4. Continue claim, anatomy and SVG review across systems and check actual target devices. Keep the development-only hold.
+
+
+## Batch 71 • 30 December 2026 • Development only • HOLD
+
+Tested commit 47238f2fe099dcd32dddaf4daafac94bf3c688bc passed [Actions 52785840402](https://github.com/mrH2O6/human-biology-atlas/actions/runs/52785840402). The downloaded artifact matched its digest. Both inner ZIPs passed CRC and SHA-256 checks. All 477 source files and five web files matched the tested revision. See RC32_BATCH71_REPORT.md and RC32_BATCH71_CI.json under docs for details.
+
+1. G37 connects ม.5/6 and ม.5/7 with the transport role in ม.5/12. Keep detailed resistance and Fick calculations in SUPPORT. Use CO as an application of gas transport.
+2. Add r6_085–087 once each. Partial evidence now covers 141 distinct entries in the 366-entry initial queue. Another 225 await a first targeted pass. The 114 historical records have a separate baseline.
+3. Next G38 covers r6_088–091. Check altitude, hypoxemia, renal EPO response and exercise effects on ventilation and cardiac output. Reuse B53 evidence for r6_089 without double counting.
+4. Continue the field, anatomy, arrow and curriculum review. Real target device checks and final academic acceptance remain open. Keep development separate from main and Pages.

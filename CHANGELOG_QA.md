@@ -350,3 +350,13 @@ Tested commit f3e4840db2bb5b8271ae0c1db9238777e8b4e1b5 passed [Actions 527769887
 - RC32-115 separated the initial disturbance, net buffer reaction and pH response. Tested four disturbances and four compensation patterns.
 - RC32-116 isolated paired predictions and quiz progress. Checked 234 paired answers, 520 preset changes and 1,024 binary practice outcomes.
 - RC32-117 moved the bicarbonate label and shortened the renal caption after reviewing the first run. Added a Chromium geometry check and compared the final rendering to the first run. Cache version semantic46. The B69 screenshot comparison found 99 of 99 pixel-identical images.
+
+
+## Batch 71 • 30 December 2026 • Development only • HOLD
+
+Tested commit 47238f2fe099dcd32dddaf4daafac94bf3c688bc passed [Actions 52785840402](https://github.com/mrH2O6/human-biology-atlas/actions/runs/52785840402). The downloaded artifact matched its digest. Both inner ZIPs passed CRC and SHA-256 checks. All 477 source files and five web files matched the tested revision. See RC32_BATCH71_REPORT.md and RC32_BATCH71_CI.json under docs for details.
+
+- RC32-118 added a selectable G37 diagram for three mechanisms. Tested six topic shortcuts and three directed links. Marked CO binding separately from causal effects.
+- RC32-119 added six scene pairs, four models and hidden predictions. Separate total diffusion from rate per unit area and available sites from actual occupancy.
+- RC32-120 kept practice edits and temporary grades independent of saved exams. Verified 225 paired votes, 375 changes of preset and every final response vector in the ten-item practice.
+- RC32-121 corrected the Python reference rounding for 15.8203125% and tightened the SVG lower boundary to 700. Both Chromium runs recorded identical values in 75 cases. Parallelized 18 isolated Playwright lesson suites in pairs. The workflow, deployment settings and previous suites are unchanged. Cache semantic47.

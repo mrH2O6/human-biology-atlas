@@ -470,3 +470,14 @@ Open Exam → ดุลกรด–เบสของเลือด → ทด�
 Linux Chromium passed 900 lesson checks, 2,062 regression checks, 53 learning checks and 11 migration and offline checks. All 180 prior questions retained their content and scoring. Tested 36 synthetic draft transfers, 26 settings, 234 paired predictions and 520 preset changes with the local adapter.
 
 G36 extends the previous B49 detail evidence for r6_081–083 to a selectable SVG. Coverage stays at 138 of 366 distinct initial records. Academic acceptance for the full atlas and real device testing remain pending. Next group G37. No deployment.
+
+
+## Batch 71 • 30 December 2026 • Development only • HOLD
+
+Tested commit 47238f2fe099dcd32dddaf4daafac94bf3c688bc passed [Actions 52785840402](https://github.com/mrH2O6/human-biology-atlas/actions/runs/52785840402). The downloaded artifact matched its digest. Both inner ZIPs passed CRC and SHA-256 checks. All 477 source files and five web files matched the tested revision. See RC32_BATCH71_REPORT.md and RC32_BATCH71_CI.json under docs for details.
+
+Open Exam → หืด ถุงลมโป่งพอง และ CO → ทดลอง. Compare airway narrowing and lost alveolar walls, then predict flow, diffusion and available binding sites. Return to the underlying atlas through กลไก → ดูเส้นใน Atlas.
+
+Chromium on Linux passed 894 checks for G37, 2,062 regression checks, 53 learning checks and 11 migration and offline checks. The initial run had one rounding discrepancy repeated at three widths. Only the test changed for the rerun. The 180 existing questions, their keys and the baseline graph stayed intact. The Node adapter covered all 59,049 final ten-answer vectors. No physical target device certification.
+
+The three G37 links are new to the initial queue coverage total. Targeted evidence now exists for 141 of 366 distinct records. The final academic review remains pending. Keep the release on hold.

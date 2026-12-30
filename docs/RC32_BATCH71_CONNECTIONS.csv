@@ -1,0 +1,4 @@
+﻿id,source,target,kind,direction,tier_of_note,claim,source_ids,view,interaction,queue,final_academic
+r6_085,asthma6,bronchio6,CAUSAL,SOURCE_TO_TARGET,CORE,โรคหืด (asthma) ทำให้ทางเดินอากาศตีบแปรผันได้ กล้ามเนื้อเรียบที่หดตัว ผนังบวม และเมือกที่เพิ่มขึ้นล้วนทำให้ช่องลมแคบลง ความต้านทานจึงเพิ่มขึ้น,A L V,disresp6,SVG_PASS_B71,G37_SVG_DETAIL,PENDING
+r6_086,emphy6,alve6,CAUSAL,SOURCE_TO_TARGET,CORE,เมื่อผนังกั้นถุงลมเสียหาย ช่องอากาศข้างเคียงอาจรวมกันจนดูใหญ่ขึ้น แต่พื้นที่ผิวรวมที่ใช้แลกเปลี่ยนแก๊สลดลง แรงคืนตัวของปอดก็ลดลง ทำให้ลมออกได้ยากขึ้น,E N L D,disresp6,SVG_PASS_B71,G37_SVG_DETAIL,PENDING
+r6_087,co6gas,hb5,COMPETE71,SOURCE_TO_TARGET,CORE,คาร์บอนมอนอกไซด์ (CO) จับฮีมของ Hb ได้แน่นกว่า O₂ มาก เกิดคาร์บอกซีฮีโมโกลบิน (COHb) ตำแหน่งที่เหลือสำหรับ O₂ จึงน้อยลง และ O₂ ที่จับอยู่ปล่อยสู่เนื้อเยื่อได้ยากขึ้น,H C M,disresp6,SVG_PASS_B71,G37_SVG_DETAIL,PENDING

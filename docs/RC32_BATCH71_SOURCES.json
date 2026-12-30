@@ -1,0 +1,77 @@
+{
+ "I": {
+  "title": "สสวท. · สาระชีววิทยา 4",
+  "url": "https://www.ipst.ac.th/wp-content/uploads/2022/05/SciCurriculum_2560.pdf#page=161",
+  "locator": "ม.5/6–7 หน้าเล่ม 154 การแลกเปลี่ยนแก๊สและการทำงานของปอด เชื่อม ม.5/12 หน้า 155 หน้าที่ของเซลล์เม็ดเลือด"
+ },
+ "T": {
+  "title": "myTCAS · A-Level 66 Biology",
+  "url": "https://www.mytcas.com/blueprint/a-level-66-bio/",
+  "locator": "ส่วนที่ 3 ระบบหมุนเวียนเลือดและระบบหายใจ หัวข้อ 2 และ 5"
+ },
+ "A": {
+  "title": "NHLBI · Asthma",
+  "url": "https://www.nhlbi.nih.gov/health/asthma/causes",
+  "locator": "Causes and Triggers การอักเสบ ผนังบวม กล้ามเนื้อหดตัว เมือก"
+ },
+ "L": {
+  "title": "OpenStax · ทางเดินอากาศและถุงลม",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
+  "locator": "22.1 Bronchioles, respiratory zone, alveoli and respiratory membrane"
+ },
+ "V": {
+  "title": "OpenStax · การระบายอากาศ",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+  "locator": "22.3 Physical factors affecting ventilation ความดัน ความต้านทาน และแรงคืนตัว"
+ },
+ "P": {
+  "title": "Physiology, Airway Resistance",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK542183/",
+  "locator": "Function และสมการ Hagen–Poiseuille สำหรับการไหลแบบราบเรียบในท่อ"
+ },
+ "D": {
+  "title": "Diffusing Capacity of the Lungs for Carbon Monoxide",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK556149/",
+  "locator": "หลักการแพร่ก่อนส่วนการตรวจ สมการ Fick พื้นที่ผิว ความหนา และผลต่างความดันย่อย"
+ },
+ "E": {
+  "title": "Emphysema · การสูญเสียผนังถุงลม",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK537243/",
+  "locator": "Bullous Emphysema เฉพาะกลไกร่วมในบทนำและพยาธิสรีรวิทยา การสูญเสียผนังและแรงคืนตัว"
+ },
+ "N": {
+  "title": "NHLBI · COPD",
+  "url": "https://www.nhlbi.nih.gov/health/copd/causes",
+  "locator": "What causes COPD? การเสียความยืดหยุ่นและผนังระหว่างถุงลม"
+ },
+ "H": {
+  "title": "OpenStax · Hb และการขนส่งแก๊ส",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+  "locator": "22.5 Oxygen transport, hemoglobin structure, saturation and carbon dioxide transport"
+ },
+ "C": {
+  "title": "Carbon Monoxide Poisoning",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK557888/",
+  "locator": "Pathophysiology การเกิด COHb ความจุขน O₂ และการปล่อย O₂"
+ },
+ "M": {
+  "title": "Merck Manual · ผลของ CO ต่อ Hb",
+  "url": "https://www.merckmanuals.com/professional/injuries-poisoning/poisoning/carbon-monoxide-poisoning",
+  "locator": "Pathophysiology การเลื่อนซ้ายของเส้นโค้งการแตกตัวของออกซีฮีโมโกลบิน"
+ },
+ "BOOK": {
+  "title": "เอกสารชีววิทยาของโครงการ บทการหายใจ",
+  "url": "",
+  "locator": "หน้าเล่ม 149, 153 และ 154 ตรงกับหน้าไฟล์ 163, 167 และ 168 หลอดลมฝอย ถุงลม การจับ O₂ ของ Hb และการแยก CO ออกจาก CO₂"
+ },
+ "X": {
+  "title": "OpenStax · Gas Exchange",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
+  "locator": "22.4 External Respiration รูป 22.22 ทิศทาง O₂ และ CO₂ ระหว่างถุงลมกับเลือดตามความดันย่อย"
+ },
+ "F": {
+  "title": "Regulation of Tissue Oxygenation · Oxygen Transport",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK54103/",
+  "locator": "หัวข้อ Hemoglobin สถานะ Fe²⁺ ตำแหน่งจับ O₂ และความจุของ Hb"
+ }
+}
