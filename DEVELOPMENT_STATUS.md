@@ -459,3 +459,14 @@ Open Exam → การควบคุมการหายใจ → ทดล�
 Linux Chromium passed 1,260 lesson checks, 2,062 regression checks, 53 learning checks and 11 migration and offline checks. Checked all 180 original questions for rendering and scoring. Their stored data are identical to B68. The B69 practice score stays separate. Verified 36 synthetic draft transfers, 63 settings and 567 paired predictions with the local adapter.
 
 G35 adds targeted evidence for r6_074 and r6_075. Rechecked r6_076 from B49. The initial queue now has partial evidence for 138 of 366 unique entries. The full academic and device reviews remain pending. G36 follows. No deployment.
+
+
+## Batch 70 • 30 December 2026 • Development only • HOLD
+
+Tested commit f3e4840db2bb5b8271ae0c1db9238777e8b4e1b5 passed [Actions 52776988772](https://github.com/mrH2O6/human-biology-atlas/actions/runs/52776988772). Verified the artifact digest, both ZIP hashes and CRC, all 460 source files and the five web files. The separate documentation commit contains RC32_BATCH70_REPORT.md and RC32_BATCH70_CI.json under docs.
+
+Open Exam → ดุลกรด–เบสของเลือด → ทดลอง → การระบาย. Predict the direction of PaCO₂ and pH. Compare adding acid with removing CO₂, then choose the first disturbance and identify how the other organ responds.
+
+Linux Chromium passed 900 lesson checks, 2,062 regression checks, 53 learning checks and 11 migration and offline checks. All 180 prior questions retained their content and scoring. Tested 36 synthetic draft transfers, 26 settings, 234 paired predictions and 520 preset changes with the local adapter.
+
+G36 extends the previous B49 detail evidence for r6_081–083 to a selectable SVG. Coverage stays at 138 of 366 distinct initial records. Academic acceptance for the full atlas and real device testing remain pending. Next group G37. No deployment.

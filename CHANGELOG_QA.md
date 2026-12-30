@@ -340,3 +340,13 @@ Tested commit a87e57d2d92d4c16b1e36462b2523456bb14a1a5 passed [Actions 527268843
 - RC32-111 clarified pontine modulation, brainstem rhythm and the motor pathway. Rechecked the earlier B49 arrow and the other links across all ten paths in the breathing control diagram.
 - RC32-112 compared total and alveolar ventilation, receptor stimuli and steady-state gas balance. Checked 312 input sequences and 96 bar widths.
 - RC32-113 isolated prediction answers and quiz progress, tested 567 response pairs and 1,024 correctness patterns and updated the offline cache to semantic44. Of the 99 B68 reference screenshots, 99 matched at the pixel level.
+
+
+## Batch 70 • 30 December 2026 • Development only • HOLD
+
+Tested commit f3e4840db2bb5b8271ae0c1db9238777e8b4e1b5 passed [Actions 52776988772](https://github.com/mrH2O6/human-biology-atlas/actions/runs/52776988772). Verified the artifact digest, both ZIP hashes and CRC, all 460 source files and the five web files. The separate documentation commit contains RC32_BATCH70_REPORT.md and RC32_BATCH70_CI.json under docs.
+
+- RC32-114 added a CO₂ and pH submap with eight selectable arrows and a return control in control6. Verified both endpoints and pointer activation in all three viewports.
+- RC32-115 separated the initial disturbance, net buffer reaction and pH response. Tested four disturbances and four compensation patterns.
+- RC32-116 isolated paired predictions and quiz progress. Checked 234 paired answers, 520 preset changes and 1,024 binary practice outcomes.
+- RC32-117 moved the bicarbonate label and shortened the renal caption after reviewing the first run. Added a Chromium geometry check and compared the final rendering to the first run. Cache version semantic46. The B69 screenshot comparison found 99 of 99 pixel-identical images.

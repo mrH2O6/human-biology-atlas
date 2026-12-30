@@ -256,3 +256,13 @@ Tested commit a87e57d2d92d4c16b1e36462b2523456bb14a1a5 passed [Actions 527268843
 2. Count r6_074 and r6_075 once each. The prior B49 route r6_076 and seven related paths carry no new queue credit. The initial ledger now has 138 entries with targeted evidence and 228 outstanding. Keep all final academic decisions pending.
 3. Next G36 covers ventilation, acid-base responses and buffering, r6_081–083. Inspect the B49 evidence and actual selectable paths before changing the count.
 4. Continue system-wide claim, anatomy and SVG review and tests on target devices. Keep the development-only hold.
+
+
+## Batch 70 • 30 December 2026 • Development only • HOLD
+
+Tested commit f3e4840db2bb5b8271ae0c1db9238777e8b4e1b5 passed [Actions 52776988772](https://github.com/mrH2O6/human-biology-atlas/actions/runs/52776988772). Verified the artifact digest, both ZIP hashes and CRC, all 460 source files and the five web files. The separate documentation commit contains RC32_BATCH70_REPORT.md and RC32_BATCH70_CI.json under docs.
+
+1. G36 links ม.4/3 to gas exchange, chemical buffering and renal regulation. Separate detailed compensation and numerical pH exercises as SUPPORT.
+2. Preserve the B49 credit for r6_081, r6_082 and r6_083. Record the new SVG evidence without duplicate credit. Five related links support the diagram. Of 366 initial entries, 138 have targeted evidence and 228 remain outstanding. All final academic decisions are still pending.
+3. Next G37 covers r6_085–087. Check bronchiole and alveolar changes and carbon monoxide binding to hemoglobin against prior evidence, diagrams and the curriculum before changing the coverage count.
+4. Continue claim, anatomy and SVG review across systems and check actual target devices. Keep the development-only hold.

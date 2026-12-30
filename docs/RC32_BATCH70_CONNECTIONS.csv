@@ -1,0 +1,9 @@
+﻿id,source,target,kind,direction,tier_of_note,claim,source_ids,view,interaction,queue,final_academic
+r6_081,hypervent6,alkalosis,CAUSAL,SOURCE_TO_TARGET,CORE,ถ้าระบายอากาศถุงลมมากเกินเมื่อเทียบกับการสร้าง CO₂ ระดับ PaCO₂ จะลดลง ถ้าเป็นเหตุหลัก pH มีแนวโน้มสูงขึ้น เรียกว่า respiratory alkalosis,F M U,control6,SVG_PASS_B70,G36_SVG_B49,PENDING
+r6_082,hypovent6,acidosis,CAUSAL,SOURCE_TO_TARGET,CORE,เมื่อการระบายอากาศถุงลมไม่พอเทียบกับการสร้าง CO₂ จะเกิด CO₂ คั่ง PaCO₂ สูงขึ้น ถ้าเป็นเหตุหลัก pH มีแนวโน้มต่ำลง เรียกว่า respiratory acidosis,M U V,control6,SVG_PASS_B70,G36_SVG_B49,PENDING
+r6_083,co26,buffer,BUFFER,SOURCE_TO_TARGET,CORE,CO₂ เชื่อมกับ H⁺ และ HCO₃⁻ ผ่านกรดคาร์บอนิก ปฏิกิริยาเกิดได้ทั้งสองทาง ลูกศรในผังเชื่อมหัวข้อ ส่วนสัญลักษณ์ ⇌ แสดงปฏิกิริยาผันกลับ,G B,control6,SVG_PASS_B70,G36_SVG_B49,PENDING
+r4_057,buffer,acidbase,BUFFER,SOURCE_TO_TARGET,CORE,เมื่อเติมกรด HCO₃⁻ รับ H⁺ บางส่วน เมื่อเติมเบส H₂CO₃ ให้ H⁺ ได้ บัฟเฟอร์จึงช่วยลดขนาดการเปลี่ยน pH แต่มีความจุจำกัด,B IP,control6,SVG_PASS_B70,ADJACENT,PENDING
+r4_058,lungph,buffer,REGULATE,SOURCE_TO_TARGET,CORE,ปอดขับ CO₂ ออกทางลมหายใจ เมื่อการสร้าง CO₂ คงเดิม การเพิ่มการระบายอากาศถุงลมช่วยลด PaCO₂ และต้านการลดลงของ pH ในกรณีที่ HCO₃⁻ ลดลงเป็นเหตุหลัก,IP B M,control6,SVG_PASS_B70,ADJACENT,PENDING
+r4_059,renalph,buffer,REGULATE,SOURCE_TO_TARGET,CORE,ไตดูดกลับไบคาร์บอเนตที่กรองและสร้างไบคาร์บอเนตใหม่ควบคู่กับการขับกรดสุทธิ เช่น ขับแอมโมเนียม (NH₄⁺) ในปัสสาวะ,IP B K,control6,SVG_PASS_B70,ADJACENT,PENDING
+r4_061,acidosis,renalph,COMPENSATE,SOURCE_TO_TARGET,SUPPORT,ถ้า PaCO₂ สูงเป็นเหตุหลักและคงอยู่นาน ไตที่ทำงานปกติจะช่วยเพิ่ม HCO₃⁻ ในเลือด การปรับตัวนี้ช้ากว่าการทำงานของบัฟเฟอร์เคมี,M B K,control6,SVG_PASS_B70,ADJACENT,PENDING
+r4_063,alkalosis,renalph,COMPENSATE,SOURCE_TO_TARGET,SUPPORT,ถ้า PaCO₂ ต่ำเป็นเหตุหลักและคงอยู่นาน ไตจะลดการเก็บ HCO₃⁻ ทำให้ HCO₃⁻ ในเลือดลดลงและช่วยต้านการเพิ่มของ pH,M B,control6,SVG_PASS_B70,ADJACENT,PENDING

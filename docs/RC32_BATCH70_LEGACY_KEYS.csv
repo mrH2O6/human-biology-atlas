@@ -1,0 +1,3 @@
+﻿id,node,question,answer,explanation,check,source_ids,scope
+Q040,renalph,เมื่อเกิด metabolic acidosis ไตที่ทำงานปกติช่วยชดเชยอย่างไร,ขับกรดสุทธิเพิ่มและรักษา bicarbonate,ไตเพิ่มการขับกรดและสร้างหรือดูดกลับ HCO₃⁻,สมมติไตทำงานปกติ คำตอบกล่าวถึงการปรับตัวทางไตที่ช่วยขับกรดสุทธิและรักษา HCO₃⁻ ส่วนการชดเชยหลักผ่านอีกตัวแปรใน metabolic acidosis คือปอดเพิ่ม VA เพื่อลด PaCO₂,B K M,Selected key and assumptions checked. Full review pending.
+Q104,buffer,หายใจระบาย CO₂ มากเกินการสร้าง CO₂ โดยไม่มีการชดเชยทันที pH เลือดเปลี่ยนอย่างไร,สูงขึ้น,CO₂ ลดทำให้สมดุล bicarbonate ลด H⁺,เมื่อระบาย CO₂ เกินการสร้างและไม่มีการเปลี่ยนอื่น PaCO₂ ลด ผ่านสมดุลบัฟเฟอร์ทำให้ H⁺ ลดลงและ pH สูงขึ้น,F U B G,Selected key and assumptions checked. Full review pending.
