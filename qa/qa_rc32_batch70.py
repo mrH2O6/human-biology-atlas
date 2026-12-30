@@ -13,7 +13,7 @@ def verify(root,html,shim):
     ids={i:v.split()for _,paths in ROUTES.values()for i,v in paths.items()}
     assert len(ids)==8
     with (root/'docs/RC32_BATCH69_INITIAL_QUEUE.csv').open(encoding='utf-8-sig')as f:
-        assert {r['id']for r in csv.DictReader(f)if r['group_ref']=='G36'}=={'r6_082', 'r6_081', 'r6_083'}
+        assert {r['id']for r in csv.DictReader(f)if r['group_ref']=='G36'}=={'r6_083', 'r6_082', 'r6_081'}
     with sync_playwright() as p:
         b=p.chromium.launch(args=['--no-sandbox'])
         try:
@@ -214,6 +214,12 @@ def verify(root,html,shim):
                 for view,(source,paths) in ROUTES.items():
                     pg.evaluate("([a,v])=>{select('medulla',v);if(!arrows)$('toggleEdges').click()}",[source,view]);click('#switchPH70')
                     pg.locator('#atlas').scroll_into_view_if_needed()
+                    ck('renal caption clearance',pg.evaluate('''()=>{
+                        const labels=[...document.querySelectorAll('#drawing text')];
+                        const bbox=text=>labels.find(n=>n.textContent===text).getBBox();
+                        const top=bbox('ไตชดเชยเมื่อเหตุยังคงอยู่'),bottom=bbox('ปรับ HCO₃⁻');
+                        return top.x>134 && top.x+top.width<366 && top.y>236 && top.y+top.height<270 && bottom.x>260;
+                    }'''))
                     shot('atlas_'+view,'#atlas')
 
                     ck('inside SVG '+view,pg.evaluate("""()=>[...document.querySelectorAll('#drawing text')].every(t=>{let a=t.getBBox();return a.x>=-1&&a.x+a.width<501&&a.y>=0&&a.y+a.height<=701})"""))

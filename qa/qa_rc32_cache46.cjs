@@ -3,7 +3,7 @@ const fs=require('node:fs'), vm=require('node:vm'), assert=require('node:assert/
 const root=process.argv[2]||path.join(__dirname,'..');
 const html=fs.readFileSync(path.join(root,'index.html'),'utf8'),sw=fs.readFileSync(path.join(root,'sw.js'),'utf8');
 const script=Array.from(html.matchAll(/<script>([\s\S]*?)<\/script>/g),m=>m[1]).find(x=>x.includes("getElementById('offlineStatus')"));
-const old='human-biology-atlas-v1.0-rc3.1',prev='human-biology-atlas-v1.0-rc3.2-semantic44',current='human-biology-atlas-v1.0-rc3.2-semantic45';
+const old='human-biology-atlas-v1.0-rc3.1',prev='human-biology-atlas-v1.0-rc3.2-semantic44',current='human-biology-atlas-v1.0-rc3.2-semantic46';
 const runs=[];
 function ok(k,x){assert(x,k);runs.push(k)}
 async function probe(keys,protocol='https:',worker=true){

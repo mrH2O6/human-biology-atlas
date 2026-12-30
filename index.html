@@ -2308,7 +2308,7 @@ function phMap70(){
  Object.keys(B70.links).forEach((id,i)=>flowRoutes[id]={d:paths[i],hideLabel:true});
  const cap=(x,y,t,c='#d6e4ee')=>'<text x="'+x+'" y="'+y+'" font-size="15" text-anchor="middle" fill="'+c+'">'+esc(t)+'</text>';
  return s+cap(66,155,'PaCO₂ ↓','#ffa9b9')+cap(430,155,'PaCO₂ ↑','#ffa9b9')+
-  cap(250,257,'ไตชดเชยเมื่อสาเหตุจากการหายใจคงอยู่')+
+  cap(250,257,'ไตชดเชยเมื่อเหตุยังคงอยู่')+
   cap(321,401,'ปรับ HCO₃⁻','#9ee8ce')+cap(76,412,'ปรับ CO₂','#9ee8ce')+
   cap(250,638,'CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻','#ffda94')+note('แตะเส้นเพื่ออ่านกลไก • ⇌ คือปฏิกิริยาผันกลับ',679);
 }
@@ -2744,7 +2744,7 @@ var label=document.getElementById('offlineStatus');
 function status(t){label.textContent='V1.0-RC3.2 · '+t;}
 if(location.protocol==='file:'){status('LOCAL');return;}
 if(!window.isSecureContext || !('serviceWorker' in navigator)){status('ONLINE ONLY');return;}
-function ready(){if(navigator.serviceWorker.controller){caches.keys().then(function(keys){status(keys.includes('human-biology-atlas-v1.0-rc3.2-semantic45')?'OFFLINE READY':'UPDATE / REOPEN');}).catch(function(){status('CACHE ERROR');});}}
+function ready(){if(navigator.serviceWorker.controller){caches.keys().then(function(keys){status(keys.includes('human-biology-atlas-v1.0-rc3.2-semantic46')?'OFFLINE READY':'UPDATE / REOPEN');}).catch(function(){status('CACHE ERROR');});}}
 navigator.serviceWorker.addEventListener('controllerchange',ready);
 navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).then(function(){return navigator.serviceWorker.ready;}).then(ready).catch(function(){status('CACHE ERROR');});
 })();
