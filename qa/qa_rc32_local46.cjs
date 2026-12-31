@@ -1522,6 +1522,68 @@ for(const [i,k]of [1,0,2,1,2,0,1,2,0,1].entries()){
 }
 check('B71 quiz total',content().includes('10 / 10 · ถูก 10 ข้อ'));flow71('reset');flow71('exit');
 check('B71 independent',progress()===original&&writes()===0);
+mode('exam');
+const flow72=k=>push('learnContent','data-ph72',k);
+flow72('launch');check('B72 start',content().includes('id="rc72"')&&content().includes('data-scene72="0"'));
+for(let i=0;i<6;i++){
+ flow72('scene'+i);
+ for(let j=0;j<2;j++){
+  flow72('phase'+j);
+  check('B72 state '+[i,j],content().includes('data-scene72="'+i+'" data-phase72="'+j+'"')&&content().includes(test('B72.scenes['+i+'].'+(j?'effect':'main')))&&(content().match(/data-place72=/g)||[]).length===3);
+ }
+ flow72('try');check('B72 scene to experiment '+i,content().includes('data-model72="'+[0,3,3,1,2,1][i]+'"'));flow72('tab0');
+}
+flow72('tab5');
+const result72=(model,want)=>{
+ const values=content().match(/data-values72="([^"]+)"/)[1].split('|').map(Number);
+ check('B72 model '+model+' '+want.slice(0,2),content().includes('data-model72="'+model+'"')&&values.length===want.length&&want.every((v,i)=>v===values[i]));
+};
+const vectors72=[[[0,760,21,159.6],[1,600,21,126.0],[2,500,21,105.0],[3,400,21,84.0]],[[0,12,250,3.0,1.2],[1,12,500,6.0,4.2],[2,12,750,9.0,7.2],[3,20,250,5.0,2.0],[4,20,500,10.0,7.0],[5,20,750,15.0,12.0],[6,24,250,6.0,2.4],[7,24,500,12.0,8.4],[8,24,750,18.0,14.4]],[[0,60,50,3.0],[1,60,70,4.2],[2,60,90,5.4],[3,100,50,5.0],[4,100,70,7.0],[5,100,90,9.0],[6,140,50,7.0],[7,140,70,9.8],[8,140,90,12.6]],[[0,1,1],[1,2,2],[2,0,0]]], actions72=[[["pressure0"],["pressure1"],["pressure2"],["pressure3"]],[["rate0","tidal0"],["rate0","tidal1"],["rate0","tidal2"],["rate1","tidal0"],["rate1","tidal1"],["rate1","tidal2"],["rate2","tidal0"],["rate2","tidal1"],["rate2","tidal2"]],[["pulse0","stroke0"],["pulse0","stroke1"],["pulse0","stroke2"],["pulse1","stroke0"],["pulse1","stroke1"],["pulse1","stroke2"],["pulse2","stroke0"],["pulse2","stroke1"],["pulse2","stroke2"]],[["epo0"],["epo1"],["epo2"]]];
+ for(let m=0;m<4;m++){
+  flow72('model'+m);
+  for(const [n,k]of actions72[m].entries()){
+   k.forEach(flow72);result72(m,vectors72[m][n]);
+  }
+  flow72('base');result72(m,vectors72[m][[1,1,5,1][m]]);
+ }
+ flow72('model0');
+ flow72('challenge');check('B72 no reveal',content().includes('PO₂ ของอากาศแห้งเท่าไร ?')&&!flow72('grade'));
+ flow72('vote01');flow72('vote10');flow72('grade');check('B72 independent grades',content().includes('ถูก 2 / 2')&&content().includes('126 mmHg'));
+ flow72('again');flow72('vote01');flow72('pressure3');assert(!flow72('grade'));flow72('display');result72(0,vectors72[0][3]);
+ flow72('model1');flow72('base');flow72('shallow');result72(1,vectors72[1][6]);
+ flow72('model2');flow72('base');flow72('resting');result72(2,vectors72[2][1]);
+ for(const [i,k]of [0,3,7,9].entries()){
+ flow72('model'+i);flow72('calcquiz');check('B72 exercise '+i,content().includes('data-ph72="q'+k+'" class="" aria-current="step"'));flow72('tab5');
+}
+flow72('tab1');
+for(const k of ["r6_088","r6_089","r6_090","r6_091"]){
+ flow72('edge-'+k);flow72('go-'+k);
+ check('B72 atlas '+k,test("state.air72&&state.view==='disresp6'")&&test('state.edge')===k&&get('edges').innerHTML.includes('data-edge="'+k+'"'));
+ const g=get('edges').innerHTML.split('data-edge="'+k+'"')[1].split('</g>')[0];
+ check('B72 arrow '+k,g.includes('marker-end')===true&&g.includes('stroke-dasharray')===['r6_088','r6_090','r6_091'].includes(k));
+ push('detail','data-ab72',k);check('B72 return '+k,content().includes('data-topic72="'+k+'"'));
+}
+flow72('tab2');
+for(const [i,k] of [1,0,2,1,0,2].entries()){
+ flow72('case'+i);
+ for(let j=0;j<3;j++){
+  flow72('guess'+j);check('B72 case '+[i,j],content().includes('<strong>'+(j===k?'ถูกต้อง':'เฉลย')+' ·'));
+  assert(!flow72('guess'+j));if(j!==2)flow72('retrycase');
+ }
+}
+flow72('tab3');
+for(const [i,n]of [7,7,5].entries()){
+ flow72('path'+i);flow72('pick'+n);check('wrong path '+i,content().includes('ยังไม่ใช่จุดที่ 1')&&content().includes('data-count72="0"'));
+ for(let j=0;j<n;j++){flow72('pick'+j);check('path '+[i,j],content().includes('data-count72="'+(j+1)+'"'));assert(!flow72('pick'+j))}
+ assert(content().includes('เรียงถูกครบทุกจุด'));flow72('redo');
+}
+flow72('tab4');
+for(const [i,k]of [1,0,2,1,2,0,1,2,0,1].entries()){
+ flow72('q'+i);flow72('ans'+(k+1)%3);assert(content().includes('เฉลย '));assert(!flow72('ans'+k));flow72('retry');flow72('ans'+k);
+ check('B72 question '+i,content().includes('<strong>ถูกต้อง</strong>'));flow72('review');assert(content().includes('data-topic72="'));flow72('tab4');assert(content().includes('id="why72"'));
+}
+check('B72 quiz total',content().includes('10 / 10 · ถูก 10 ข้อ'));flow72('reset');flow72('exit');
+check('B72 independent',progress()===original&&writes()===0);
 for(const v of ['recall','connection','simulation','exam','dashboard','explore']){mode(v);check('mode '+v,c.Learning10.mode()===v)}
 const viewids=test('Object.keys(VIEWS)');get('search').value='__none__';
 for(const id of viewids){test('changeView("'+id+'")');assert(get('drawing').innerHTML.includes('data-hit='),id);report.views.push(id)}
