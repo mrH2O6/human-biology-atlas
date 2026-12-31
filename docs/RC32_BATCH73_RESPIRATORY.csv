@@ -1,0 +1,94 @@
+﻿id,group,source,source_th,target,target_th,label,panel,lesson_details,marker,lesson_views,widths,activations,full_academic
+r6_001,G29,animal6,การแลกเปลี่ยนแก๊สของสัตว์,diffskin6,การแพร่ผ่านผิว,ผ่านผิว,PASS,B63,NO_ARROW_BY_DESIGN,B63 animal6,820 1024 1440,3,PENDING
+r6_002,G29,animal6,การแลกเปลี่ยนแก๊สของสัตว์,worm6,ผิวไส้เดือนดิน,ผิวชื้น,PASS,B63,NO_ARROW_BY_DESIGN,B63 animal6,820 1024 1440,3,PENDING
+r6_003,G29,animal6,การแลกเปลี่ยนแก๊สของสัตว์,gill6,เหงือกปลา,เหงือก,PASS,B63,NO_ARROW_BY_DESIGN,B63 animal6,820 1024 1440,3,PENDING
+r6_004,G29,animal6,การแลกเปลี่ยนแก๊สของสัตว์,insect6,ระบบท่อลมแมลง,ท่อลม,PASS,B63,NO_ARROW_BY_DESIGN,B63 animal6,820 1024 1440,3,PENDING
+r6_005,G29,animal6,การแลกเปลี่ยนแก๊สของสัตว์,frog6,การหายใจของกบ,ผิวและปอด,PASS,B63,NO_ARROW_BY_DESIGN,B63 animal6,820 1024 1440,3,PENDING
+r6_006,OUTSIDE_INITIAL_QUEUE,animal6,การแลกเปลี่ยนแก๊สของสัตว์,bird6,การหายใจของนก,ปอดนก,PASS,B63,NO_ARROW_BY_DESIGN,B63 animal6,820 1024 1440,3,PENDING
+r6_007,G29,animal6,การแลกเปลี่ยนแก๊สของสัตว์,mamm6,ปอดสัตว์เลี้ยงลูกด้วยนม,ปอดถุงลม,PASS,B63,NO_ARROW_BY_DESIGN,B63 animal6,820 1024 1440,3,PENDING
+r6_008,G29,animal6,การแลกเปลี่ยนแก๊สของสัตว์,book6,ปอดแผง,ปอดแผง,PASS,B63,NO_ARROW_BY_DESIGN,B63 animal6,820 1024 1440,3,PENDING
+r6_009,G29,gill6,เหงือกปลา,counterg6,การไหลสวนทางในเหงือก,น้ำสวนเลือด,PASS,B63,NO_ARROW_BY_DESIGN,B63 animal6,820 1024 1440,3,PENDING
+r6_010,G29,insect6,ระบบท่อลมแมลง,spiracle6,ช่องเปิดท่อลม,ช่องเปิด,PASS,B63,NO_ARROW_BY_DESIGN,B63 animal6,820 1024 1440,3,PENDING
+r6_011,G29,spiracle6,ช่องเปิดท่อลม,tracheole6,ท่อลมฝอยแมลง,ผ่านท่อลม,PASS,B55 | B63,ARROW,B63 animal6,820 1024 1440,3,PENDING
+r6_012,OUTSIDE_INITIAL_QUEUE,bird6,การหายใจของนก,airsac6,ถุงลมของนก,ระบายอากาศ,PASS,B63,NO_ARROW_BY_DESIGN,B63 animal6,820 1024 1440,3,PENDING
+r6_013,OUTSIDE_INITIAL_QUEUE,airsac6,ถุงลมของนก,parab6,ท่อในปอดนก,ช่วยระบายอากาศผ่านปอด,PASS,B63,ARROW,B63 animal6,820 1024 1440,3,PENDING
+r6_014,G30,nasal6,โพรงจมูก,phary6,คอหอย,อากาศเข้า,PASS,B64,ARROW,B64 respview6,820 1024 1440,3,PENDING
+r6_015,G30,phary6,คอหอย,lary6,กล่องเสียง,อากาศเข้า,PASS,B64,ARROW,B64 respview6,820 1024 1440,3,PENDING
+r6_016,G30,lary6,กล่องเสียง,trach6,ท่อลม,อากาศเข้า,PASS,B64,ARROW,B64 respview6,820 1024 1440,3,PENDING
+r6_017,G30,trach6,ท่อลม,bronch6,หลอดลม,แตกแขนง,PASS,B64,ARROW,B64 respview6,820 1024 1440,3,PENDING
+r6_018,G30,bronch6,หลอดลม,bronchio6,หลอดลมฝอย,แตกแขนง,PASS,B64,ARROW,B64 respview6,820 1024 1440,3,PENDING
+r6_019,G30,bronchio6,หลอดลมฝอย,alve6,ถุงลมปอด,อากาศถึงถุงลม,PASS,B64,ARROW,B64 respview6,820 1024 1440,3,PENDING
+r6_020,G30,nose,จมูก,nasal6,โพรงจมูก,โครงสร้างร่วม,PASS,B64,NO_ARROW_BY_DESIGN,B64 respview6,820 1024 1440,3,PENDING
+r6_021,OUTSIDE_INITIAL_QUEUE,epi6,ฝาปิดกล่องเสียง,lary6,กล่องเสียง,ป้องกันอาหาร,PASS,B64,NO_ARROW_BY_DESIGN,B64 respview6,820 1024 1440,3,PENDING
+r6_022,G30,trach6,ท่อลม,cilia6,ซิเลียและเมือก,กำจัดอนุภาค,PASS,B64,NO_ARROW_BY_DESIGN,B64 respview6,820 1024 1440,3,PENDING
+r6_023,G31,lung6,ปอด,pleura6,เยื่อหุ้มปอด,หุ้มปอด,PASS,B65,NO_ARROW_BY_DESIGN,B65 alveoli6,820 1024 1440,3,PENDING
+r6_024,G31,lung6,ปอด,alve6,ถุงลมปอด,พื้นผิวภายใน,PASS,B65,NO_ARROW_BY_DESIGN,B65 alveoli6,820 1024 1440,3,PENDING
+r6_025,G31,typeone6,เซลล์ถุงลมชนิดที่ 1,mem6,เยื่อแลกเปลี่ยนแก๊ส,ส่วนของเยื่อ,PASS,B65,NO_ARROW_BY_DESIGN,B65 alveoli6,820 1024 1440,3,PENDING
+r6_026,G31,typetwo6,เซลล์ถุงลมชนิดที่ 2,surf6,สารลดแรงตึงผิว,สร้าง,PASS,B65,ARROW,B65 alveoli6,820 1024 1440,3,PENDING
+r6_027,G31,surf6,สารลดแรงตึงผิว,alve6,ถุงลมปอด,ลดแรงตึงผิว,PASS,B65,ARROW,B65 alveoli6,820 1024 1440,3,PENDING
+r6_028,G31,alve6,ถุงลมปอด,mem6,เยื่อแลกเปลี่ยนแก๊ส,แพร่ผ่าน,PASS,B65,NO_ARROW_BY_DESIGN,B65 alveoli6,820 1024 1440,3,PENDING
+r6_029,G31,mem6,เยื่อแลกเปลี่ยนแก๊ส,lung5,ปอดและหลอดเลือดฝอยปอด,ติดกับหลอดเลือด,PASS,B65,NO_ARROW_BY_DESIGN,B65 alveoli6,820 1024 1440,3,PENDING
+r6_030,G31,macro6,แมคโครฟาจถุงลม,alve6,ถุงลมปอด,ป้องกัน,PASS,B65,NO_ARROW_BY_DESIGN,B65 alveoli6,820 1024 1440,3,PENDING
+r6_031,G32,dia6,กะบังลม,inhale6,หายใจเข้า,หดตัว,PASS,B66,ARROW,B66 breath6,820 1024 1440,3,PENDING
+r6_032,G32,extic6,กล้ามเนื้อระหว่างซี่โครงชั้นนอก,inhale6,หายใจเข้า,ยกซี่โครง,PASS,B66,ARROW,B66 breath6,820 1024 1440,3,PENDING
+r6_033,G32,inhale6,หายใจเข้า,palv6,ความดันถุงลม,ความดันลดชั่วคราว,PASS,B66,ARROW,B66 breath6,820 1024 1440,3,PENDING
+r6_034,G32,recoil6,แรงคืนตัวของปอด,exhale6,หายใจออกปกติ,คืนตัว,PASS,B66,ARROW,B66 breath6,820 1024 1440,3,PENDING
+r6_035,G32,intic6,กล้ามเนื้อระหว่างซี่โครงชั้นใน,forced6,หายใจออกแรง,หดตัว,PASS,B66,ARROW,B66 breath6,820 1024 1440,3,PENDING
+r6_036,G32,exhale6,หายใจออกปกติ,palv6,ความดันถุงลม,ความดันเพิ่มชั่วคราว,PASS,B66,ARROW,B66 breath6,820 1024 1440,3,PENDING
+r6_037,G32,inhale6,หายใจเข้า,ppl6,ความดันช่องเยื่อหุ้มปอด,ลบมากขึ้น,PASS,B66,ARROW,B66 breath6,820 1024 1440,3,PENDING
+r6_038,G33,tv6,ปริมาตรหายใจปกติ,vc6,ความจุชีพ,องค์ประกอบ,PASS,B67,ARROW,B67 volumes6,820 1024 1440,3,PENDING
+r6_039,G33,irv6,ปริมาตรสำรองหายใจเข้า,vc6,ความจุชีพ,องค์ประกอบ,PASS,B67,ARROW,B67 volumes6,820 1024 1440,3,PENDING
+r6_040,G33,erv6,ปริมาตรสำรองหายใจออก,vc6,ความจุชีพ,องค์ประกอบ,PASS,B67,ARROW,B67 volumes6,820 1024 1440,3,PENDING
+r6_041,G33,vc6,ความจุชีพ,tlc6,ความจุปอดทั้งหมด,องค์ประกอบ,PASS,B67,ARROW,B67 volumes6,820 1024 1440,3,PENDING
+r6_042,G33,rv6,ปริมาตรคงเหลือ,tlc6,ความจุปอดทั้งหมด,องค์ประกอบ,PASS,B67,ARROW,B67 volumes6,820 1024 1440,3,PENDING
+r6_043,G33,tv6,ปริมาตรหายใจปกติ,ic6,ความจุหายใจเข้า,องค์ประกอบ,PASS,B67,ARROW,B67 volumes6,820 1024 1440,3,PENDING
+r6_044,G33,irv6,ปริมาตรสำรองหายใจเข้า,ic6,ความจุหายใจเข้า,องค์ประกอบ,PASS,B67,ARROW,B67 volumes6,820 1024 1440,3,PENDING
+r6_045,G33,erv6,ปริมาตรสำรองหายใจออก,frc6,ความจุคงเหลือหลังหายใจออกปกติ,องค์ประกอบ,PASS,B67,ARROW,B67 volumes6,820 1024 1440,3,PENDING
+r6_046,G33,rv6,ปริมาตรคงเหลือ,frc6,ความจุคงเหลือหลังหายใจออกปกติ,องค์ประกอบ,PASS,B67,ARROW,B67 volumes6,820 1024 1440,3,PENDING
+r6_047,G33,tv6,ปริมาตรหายใจปกติ,minute6,การระบายอากาศต่อนาที,คำนวณ,PASS,B67,ARROW,B67 volumes6,820 1024 1440,3,PENDING
+r6_048,G33,rate6,อัตราการหายใจ,minute6,การระบายอากาศต่อนาที,คำนวณ,PASS,B67,ARROW,B67 volumes6,820 1024 1440,3,PENDING
+r6_049,OUTSIDE_INITIAL_QUEUE,dead6,ช่องอากาศเสียเปล่า,va6,การระบายอากาศถุงลม,หัก physiologic dead space,PASS,NO_LESSON_DETAIL_RECORD,NO_LESSON_SVG_RECORD,PENDING,,0,PENDING
+r6_050,G34,alve6,ถุงลมปอด,lung5,ปอดและหลอดเลือดฝอยปอด,O₂ เข้าเลือด,PASS,B58 | B68,ARROW,B58 exchange6 | B68 exchange6,820 1024 1440,6,PENDING
+r6_051,G34,lung5,ปอดและหลอดเลือดฝอยปอด,alve6,ถุงลมปอด,CO₂ ออกสู่ถุงลม,PASS,B58 | B68,ARROW,B58 exchange6 | B68 exchange6,820 1024 1440,6,PENDING
+r6_052,G34,tissues5,หลอดเลือดฝอยร่างกาย,o26,ออกซิเจน,ส่ง O₂,PASS,B58 | B68,ARROW,B58 exchange6 | B68 exchange6,820 1024 1440,6,PENDING
+r6_053,G34,co26,คาร์บอนไดออกไซด์,tissues5,หลอดเลือดฝอยร่างกาย,CO₂ เข้าเลือด,PASS,B58 | B68,ARROW,B58 exchange6 | B68 exchange6,820 1024 1440,6,PENDING
+r6_054,G34,partial6,ความดันย่อย,external6,การแลกเปลี่ยนแก๊สที่ปอด,กำหนดทิศทาง,PASS,B58 | B68,ARROW,B58 exchange6 | B68 exchange6,820 1024 1440,6,PENDING
+r6_055,G34,partial6,ความดันย่อย,internal6,การแลกเปลี่ยนแก๊สที่เนื้อเยื่อ,กำหนดทิศทาง,PASS,B58 | B68,ARROW,B58 exchange6 | B68 exchange6,820 1024 1440,6,PENDING
+r6_056,OUTSIDE_INITIAL_QUEUE,hb5,ฮีโมโกลบิน,oxyhb6,ออกซีฮีโมโกลบิน,จับ O₂,PASS,B58,NO_LESSON_SVG_RECORD,PENDING,,0,PENDING
+r6_057,OUTSIDE_INITIAL_QUEUE,oxyhb6,ออกซีฮีโมโกลบิน,deoxy6,ดีออกซีฮีโมโกลบิน,ปล่อย O₂,PASS,B58,NO_LESSON_SVG_RECORD,PENDING,,0,PENDING
+r6_058,OUTSIDE_INITIAL_QUEUE,heme6,หมู่ฮีม,oxyhb6,ออกซีฮีโมโกลบิน,ตำแหน่งจับ,PASS,B58,NO_LESSON_SVG_RECORD,PENDING,,0,PENDING
+r6_059,OUTSIDE_INITIAL_QUEUE,curve6,กราฟการจับออกซิเจน,sat6,ความอิ่มตัวออกซิเจน,อ่านกราฟ,PASS,B58,NO_LESSON_SVG_RECORD,PENDING,,0,PENDING
+r6_060,OUTSIDE_INITIAL_QUEUE,bohr6,ปรากฏการณ์โบร์,right6,กราฟเลื่อนขวา,affinity ลด,PASS,B58,NO_LESSON_SVG_RECORD,PENDING,,0,PENDING
+r6_061,OUTSIDE_INITIAL_QUEUE,right6,กราฟเลื่อนขวา,deoxy6,ดีออกซีฮีโมโกลบิน,O₂ saturation ลดที่ PO₂ เดียวกัน,PASS,B58,NO_LESSON_SVG_RECORD,PENDING,,0,PENDING
+r6_062,OUTSIDE_INITIAL_QUEUE,left6,กราฟเลื่อนซ้าย,oxyhb6,ออกซีฮีโมโกลบิน,จับแน่นขึ้น,PASS,B58,NO_LESSON_SVG_RECORD,PENDING,,0,PENDING
+r6_063,OUTSIDE_INITIAL_QUEUE,hbf6,ฮีโมโกลบินทารกในครรภ์,left6,กราฟเลื่อนซ้าย,affinity สูง,PASS,B58,NO_LESSON_SVG_RECORD,PENDING,,0,PENDING
+r6_064,OUTSIDE_INITIAL_QUEUE,co26,คาร์บอนไดออกไซด์,bicar6,ไบคาร์บอเนต,เปลี่ยนรูป,PASS,B49,ARROW,B49 carbon6,820 1024 1440,3,PENDING
+r6_065,OUTSIDE_INITIAL_QUEUE,ca6,คาร์บอนิกแอนไฮเดรส,bicar6,ไบคาร์บอเนต,เร่งปฏิกิริยา,PASS,B49,ARROW,B49 carbon6,820 1024 1440,3,PENDING
+r6_066,OUTSIDE_INITIAL_QUEUE,bicar6,ไบคาร์บอเนต,plasma5,พลาสมา,ลำเลียง,PASS,B49,ARROW,B49 carbon6,820 1024 1440,3,PENDING
+r6_067,OUTSIDE_INITIAL_QUEUE,bicar6,ไบคาร์บอเนต,chlor6,การแลกเปลี่ยนคลอไรด์,แลกประจุ,PASS,B49,ARROW,B49 carbon6,820 1024 1440,3,PENDING
+r6_068,OUTSIDE_INITIAL_QUEUE,co26,คาร์บอนไดออกไซด์,carbam6,คาร์บามิโนฮีโมโกลบิน,จับ globin,PASS,NO_LESSON_DETAIL_RECORD,NO_LESSON_SVG_RECORD,PENDING,,0,PENDING
+r6_069,OUTSIDE_INITIAL_QUEUE,co26,คาร์บอนไดออกไซด์,dissco6,คาร์บอนไดออกไซด์ละลาย,ละลาย,PASS,NO_LESSON_DETAIL_RECORD,NO_LESSON_SVG_RECORD,PENDING,,0,PENDING
+r6_070,OUTSIDE_INITIAL_QUEUE,bicar6,ไบคาร์บอเนต,co26,คาร์บอนไดออกไซด์,ย้อนกลับที่ปอด,PASS,B49,ARROW,B49 carbon6,820 1024 1440,3,PENDING
+r6_071,OUTSIDE_INITIAL_QUEUE,co26,คาร์บอนไดออกไซด์,central6,ตัวรับเคมีส่วนกลาง,ผ่านเข้าสู่สมอง,PASS,B49 | B69,ARROW,B49 control6 | B69 control6,820 1024 1440,6,PENDING
+r6_072,OUTSIDE_INITIAL_QUEUE,central6,ตัวรับเคมีส่วนกลาง,medulla,เมดัลลาออบลองกาตา,ส่งสัญญาณ,PASS,B49 | B69,ARROW,B49 control6 | B69 control6,820 1024 1440,6,PENDING
+r6_073,OUTSIDE_INITIAL_QUEUE,periph6,ตัวรับเคมีส่วนปลาย,medulla,เมดัลลาออบลองกาตา,ส่งสัญญาณ,PASS,B49 | B69,ARROW,B49 control6 | B69 control6,820 1024 1440,6,PENDING
+r6_074,G35,carotid6,คาโรติดบอดี,periph6,ตัวรับเคมีส่วนปลาย,ตำแหน่ง,PASS,B69,NO_ARROW_BY_DESIGN,B69 control6,820 1024 1440,3,PENDING
+r6_075,G35,aorticbody6,เอออร์ติกบอดี,periph6,ตัวรับเคมีส่วนปลาย,ตำแหน่ง,PASS,B69,NO_ARROW_BY_DESIGN,B69 control6,820 1024 1440,3,PENDING
+r6_076,G35,pons,พอนส์,medulla,เมดัลลาออบลองกาตา,ปรับจังหวะ,PASS,B49 | B69,ARROW,B49 control6 | B69 control6,820 1024 1440,6,PENDING
+r6_077,OUTSIDE_INITIAL_QUEUE,medulla,เมดัลลาออบลองกาตา,phrenic6,เส้นประสาทเฟรนิก,คำสั่งผ่านไขสันหลัง,PASS,B49 | B69,ARROW,B49 control6 | B69 control6,820 1024 1440,6,PENDING
+r6_078,OUTSIDE_INITIAL_QUEUE,phrenic6,เส้นประสาทเฟรนิก,dia6,กะบังลม,motor fibers กระตุ้นกะบังลม,PASS,B49 | B69,ARROW,B49 control6 | B69 control6,820 1024 1440,6,PENDING
+r6_079,G32,dia6,กะบังลม,vent6,การระบายอากาศ,เปลี่ยนปริมาตร,PASS,B49 | B66 | B69,ARROW,B49 control6 | B66 breath6 | B69 control6,820 1024 1440,9,PENDING
+r6_080,OUTSIDE_INITIAL_QUEUE,vent6,การระบายอากาศ,co26,คาร์บอนไดออกไซด์,ลด CO₂ เมื่อเพิ่ม,PASS,B49 | B69,ARROW,B49 control6 | B69 control6,820 1024 1440,6,PENDING
+r6_081,G36,hypervent6,การระบายอากาศมากเกิน,alkalosis,ภาวะเป็นด่าง,CO₂ ลด,PASS,B49 | B70,ARROW,B70 control6,820 1024 1440,3,PENDING
+r6_082,G36,hypovent6,การระบายอากาศไม่เพียงพอ,acidosis,ภาวะเป็นกรด,CO₂ เพิ่ม,PASS,B49 | B70,ARROW,B70 control6,820 1024 1440,3,PENDING
+r6_083,G36,co26,คาร์บอนไดออกไซด์,buffer,บัฟเฟอร์ไบคาร์บอเนต,สมดุลกรดเบส,PASS,B49 | B70,ARROW,B70 control6,820 1024 1440,3,PENDING
+r6_084,OUTSIDE_INITIAL_QUEUE,kidney,ไต,bicar6,ไบคาร์บอเนต,ควบคุม HCO₃⁻,PASS,B49,NO_LESSON_SVG_RECORD,PENDING,,0,PENDING
+r6_085,G37,asthma6,โรคหืด,bronchio6,หลอดลมฝอย,ตีบแคบ,PASS,B71,ARROW,B71 disresp6,820 1024 1440,3,PENDING
+r6_086,G37,emphy6,ถุงลมโป่งพอง,alve6,ถุงลมปอด,ผนังเสียหาย,PASS,B71,ARROW,B71 disresp6,820 1024 1440,3,PENDING
+r6_087,G37,co6gas,คาร์บอนมอนอกไซด์,hb5,ฮีโมโกลบิน,แย่งตำแหน่งจับ,PASS,B71,ARROW,B71 disresp6,820 1024 1440,3,PENDING
+r6_088,G38,alt6,ที่สูง,hypox6,ภาวะออกซิเจนในเนื้อเยื่อไม่เพียงพอ,PO₂ ลด,PASS,B72,ARROW,B72 disresp6,820 1024 1440,3,PENDING
+r6_089,G38,hypox6,ภาวะออกซิเจนในเนื้อเยื่อไม่เพียงพอ,epo,อีริโทรพอยอีทิน,กระตุ้นเมื่อไตพร่อง O₂,PASS,B53 | B72,ARROW,B72 disresp6,820 1024 1440,3,PENDING
+r6_090,G38,exercise6,การออกกำลังกาย,vent6,การระบายอากาศ,เพิ่มการระบายอากาศ,PASS,B72,ARROW,B72 disresp6,820 1024 1440,3,PENDING
+r6_091,G38,exercise6,การออกกำลังกาย,co5,ปริมาตรเลือดต่อนาที,เพิ่มการไหลเวียน,PASS,B72,ARROW,B72 disresp6,820 1024 1440,3,PENDING
+r6_092,G39,pneumo6,ลมในช่องเยื่อหุ้มปอด,ppl6,ความดันช่องเยื่อหุ้มปอด,สูญเสียแรงดันขยาย,PASS,B73,ARROW,B73 disresp6,820 1024 1440,3,PENDING
+r6_093,G39,epi,เอพิเนฟริน,bronchio6,หลอดลมฝอย,ขยายหลอดลม,PASS,B73,ARROW,B73 disresp6,820 1024 1440,3,PENDING

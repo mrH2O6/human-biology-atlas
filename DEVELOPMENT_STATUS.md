@@ -492,3 +492,14 @@ Open Exam → ที่สูง EPO และการออกกำลัง�
 Linux Chromium passed 894 lesson checks, 2,062 regression checks, 53 learning checks and 11 migration and offline checks. Rechecked all four G38 arrows at three widths. Both the B53 and B72 lessons remain reachable on r6_089. Original graph, simulation baselines and 180 exam items preserved. The Node runner covered all 59,049 final practice vectors. Physical target devices and full academic approval remain pending.
 
 Targeted evidence covers 144 of 366 distinct initial queue entries. Three are new in G38. One already had evidence from B53. Keep the release on hold.
+
+
+## Batch 73 • 1 January 2027 • Development only • HOLD
+
+Tested commit 3446971284d92dd19dc0131f39e358450173971c passed [Actions 53017520719](https://github.com/mrH2O6/human-biology-atlas/actions/runs/53017520719). The downloaded artifact matched its digest. Both inner ZIPs passed CRC and SHA-256 checks. All 511 source files and five web files matched the tested revision. See RC32_BATCH73_REPORT.md and RC32_BATCH73_CI.json under docs for details.
+
+Open Exam → ลมในช่องเยื่อหุ้มปอดและหลอดลมฝอย → ทดลอง → ทิศทางลม. Tap ลองลมหยุดแต่ปอดยังกาง. Keep Ppl at −7 and vary PA. Follow กลไก → หลอดลมฝอย → ดูเส้นใน Atlas for epinephrine and airway resistance.
+
+Linux Chromium passed 900 G39 checks, 2,062 regression checks, 53 learning checks and 11 migration and offline checks. The original graph, 180 bank entries and simulation baselines are unchanged. Rechecked 36 stored draft combinations using Q053 and Q132 in memory.
+
+Targeted records now cover 146 of 366 initial entries, including all 66 r6 entries in that queue. The separate r6 trace covers all 93 panel records, with recorded SVG activations for 81 distinct relationships. Twelve outside the queue need dedicated lesson SVG evidence. Physical device checks and full academic acceptance are pending.

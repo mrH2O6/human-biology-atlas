@@ -1,0 +1,26 @@
+﻿mode,model,inputs,result,sources,values,correct_pair,level,final_academic
+0,แรงกางปอด,PA = 0 และ Ppl = -5 cmH₂O,PA − Ppl = 5 cmH₂O,B P V,0|-5|0|5,ข ข,SUPPORT,PENDING
+0,แรงกางปอด,PA = 0 และ Ppl = -2 cmH₂O,PA − Ppl = 2 cmH₂O,B P V,1|-2|0|2,ค ก,SUPPORT,PENDING
+0,แรงกางปอด,PA = 0 และ Ppl = 0 cmH₂O,PA − Ppl = 0 cmH₂O,B P V,2|0|0|0,ค ก,SUPPORT,PENDING
+0,แรงกางปอด,PA = 0 และ Ppl = -7 cmH₂O,PA − Ppl = 7 cmH₂O,B P V,3|-7|0|7,ก ค,SUPPORT,PENDING
+1,ทิศทางลม,PA = -1 และ Ppl = -7 cmH₂O เมื่อทางเดินหายใจเปิด,ลมเข้า • PA − Ppl = 6 cmH₂O,V P B,0|-1|-7|6|1,ก ค,CORE,PENDING
+1,ทิศทางลม,PA = -1 และ Ppl = -5 cmH₂O เมื่อทางเดินหายใจเปิด,ลมเข้า • PA − Ppl = 4 cmH₂O,V P B,1|-1|-5|4|1,ก ก,CORE,PENDING
+1,ทิศทางลม,PA = -1 และ Ppl = -2 cmH₂O เมื่อทางเดินหายใจเปิด,ลมเข้า • PA − Ppl = 1 cmH₂O,V P B,2|-1|-2|1|1,ก ก,CORE,PENDING
+1,ทิศทางลม,PA = 0 และ Ppl = -7 cmH₂O เมื่อทางเดินหายใจเปิด,ไม่มีลมสุทธิ • PA − Ppl = 7 cmH₂O,V P B,3|0|-7|7|0,ข ค,CORE,PENDING
+1,ทิศทางลม,PA = 0 และ Ppl = -5 cmH₂O เมื่อทางเดินหายใจเปิด,ไม่มีลมสุทธิ • PA − Ppl = 5 cmH₂O,V P B,4|0|-5|5|0,ข ข,CORE,PENDING
+1,ทิศทางลม,PA = 0 และ Ppl = -2 cmH₂O เมื่อทางเดินหายใจเปิด,ไม่มีลมสุทธิ • PA − Ppl = 2 cmH₂O,V P B,5|0|-2|2|0,ข ก,CORE,PENDING
+1,ทิศทางลม,PA = 1 และ Ppl = -7 cmH₂O เมื่อทางเดินหายใจเปิด,ลมออก • PA − Ppl = 8 cmH₂O,V P B,6|1|-7|8|-1,ค ค,CORE,PENDING
+1,ทิศทางลม,PA = 1 และ Ppl = -5 cmH₂O เมื่อทางเดินหายใจเปิด,ลมออก • PA − Ppl = 6 cmH₂O,V P B,7|1|-5|6|-1,ค ค,CORE,PENDING
+1,ทิศทางลม,PA = 1 และ Ppl = -2 cmH₂O เมื่อทางเดินหายใจเปิด,ลมออก • PA − Ppl = 3 cmH₂O,V P B,8|1|-2|3|-1,ค ก,CORE,PENDING
+2,แรงต้าน,ΔP = 0 และ R = 1 หน่วยสมมติ,Q = 0 หน่วยสมมติ,F R D,0|0|1|0.0,ก ก,SUPPORT,PENDING
+2,แรงต้าน,ΔP = 0 และ R = 2 หน่วยสมมติ,Q = 0 หน่วยสมมติ,F R D,1|0|2|0.0,ข ก,SUPPORT,PENDING
+2,แรงต้าน,ΔP = 0 และ R = 4 หน่วยสมมติ,Q = 0 หน่วยสมมติ,F R D,2|0|4|0.0,ค ก,SUPPORT,PENDING
+2,แรงต้าน,ΔP = 2 และ R = 1 หน่วยสมมติ,Q = 2 หน่วยสมมติ,F R D,3|2|1|2.0,ก ค,SUPPORT,PENDING
+2,แรงต้าน,ΔP = 2 และ R = 2 หน่วยสมมติ,Q = 1 หน่วยสมมติ,F R D,4|2|2|1.0,ข ข,SUPPORT,PENDING
+2,แรงต้าน,ΔP = 2 และ R = 4 หน่วยสมมติ,Q = 0.5 หน่วยสมมติ,F R D,5|2|4|0.5,ค ก,SUPPORT,PENDING
+2,แรงต้าน,ΔP = 4 และ R = 1 หน่วยสมมติ,Q = 4 หน่วยสมมติ,F R D,6|4|1|4.0,ก ค,SUPPORT,PENDING
+2,แรงต้าน,ΔP = 4 และ R = 2 หน่วยสมมติ,Q = 2 หน่วยสมมติ,F R D,7|4|2|2.0,ข ค,SUPPORT,PENDING
+2,แรงต้าน,ΔP = 4 และ R = 4 หน่วยสมมติ,Q = 1 หน่วยสมมติ,F R D,8|4|4|1.0,ค ข,SUPPORT,PENDING
+3,เอพิเนฟริน,สภาวะอ้างอิง,ช่องลมระดับอ้างอิง,H E R D,0|1|1,ข ข,SUPPORT,PENDING
+3,เอพิเนฟริน,กระตุ้น β₂ เพิ่ม,ช่องลมกว้างขึ้น,H E R D,1|2|0,ค ก,SUPPORT,PENDING
+3,เอพิเนฟริน,กลับสู่ฐาน เทียบกับช่วงกระตุ้น,ช่องลมกลับสู่ระดับอ้างอิง,H E R D,2|0|2,ก ค,SUPPORT,PENDING

@@ -1,0 +1,62 @@
+{
+ "I": {
+  "title": "สสวท. · สาระชีววิทยา 4",
+  "url": "https://www.ipst.ac.th/wp-content/uploads/2022/05/SciCurriculum_2560.pdf#page=161",
+  "locator": "หน้าเล่ม 154 และ 163 ม.5/6–7 การหายใจ และ ม.6/16 ฮอร์โมนจากต่อมหมวกไตส่วนใน"
+ },
+ "T": {
+  "title": "myTCAS · A-Level 66 Biology",
+  "url": "https://www.mytcas.com/blueprint/a-level-66-bio/",
+  "locator": "ส่วนที่ 3 หัวข้อ 5 ระบบหายใจ และ 8 ระบบต่อมไร้ท่อ"
+ },
+ "B": {
+  "title": "StatPearls · Physiology, Boyle’s Law",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK538183/?report=reader",
+  "locator": "การหายใจปกติ การเปลี่ยนความดันช่องเยื่อหุ้มปอดและ pneumothorax"
+ },
+ "V": {
+  "title": "OpenStax · The Process of Breathing",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+  "locator": "22.3 Intra-alveolar and intrapleural pressures และกลไกการหายใจ"
+ },
+ "P": {
+  "title": "Transpulmonary Pressure Measurements",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4807397/",
+  "locator": "ส่วนที่อธิบายความดันข้ามเนื้อปอด Ptm,L = Palv − Ppl และข้อจำกัดเมื่อยังมีการไหล"
+ },
+ "H": {
+  "title": "OpenStax · The Adrenal Glands",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands",
+  "locator": "17.6 Adrenal medulla เซลล์โครมัฟฟินและการหลั่งฮอร์โมนเข้ากระแสเลือด"
+ },
+ "E": {
+  "title": "StatPearls · Physiology, Catecholamines",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK507716/?report=reader",
+  "locator": "การทำงานของ epinephrine ในระบบหายใจและระบบอื่น"
+ },
+ "R": {
+  "title": "StatPearls · Physiology, Airway Resistance",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK542183/?report=reader",
+  "locator": "การกระตุ้นตัวรับ β₂ บนกล้ามเนื้อเรียบทางเดินอากาศกับความต้านทาน"
+ },
+ "D": {
+  "title": "Duke University · Respiratory System",
+  "url": "https://histology.oit.duke.edu/DPT/LectureVideos/Histology07/Histology07-Respiratory_M1_2011_Notes.pdf#page=6",
+  "locator": "โครงสร้างผนังหลอดลมฝอย กล้ามเนื้อเรียบและการไม่มีกระดูกอ่อน"
+ },
+ "F": {
+  "title": "Johns Hopkins · Airway Resistance",
+  "url": "https://oac.med.jhmi.edu/res_phys/encyclopedia/airwayresistance/airwayresistance.html",
+  "locator": "ความสัมพันธ์ระหว่างความต่างความดัน อัตราการไหล และความต้านทาน ข้อจำกัดเมื่อการไหลปั่นป่วน"
+ },
+ "L": {
+  "title": "OpenStax · The Lungs",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
+  "locator": "22.2 Pleurae และภาพ 22.14 ชั้นที่แนบผิวปอดและชั้นที่บุผนังทรวงอก"
+ },
+ "BOOK": {
+  "title": "เอกสารชีววิทยาของโครงการ บทระบบหายใจ",
+  "url": "",
+  "locator": "หน้าเล่ม 149–150 ตรงกับหน้าไฟล์ 163–164 หลอดลมฝอย กลไกการหายใจเข้าออกของมนุษย์ และการเปลี่ยนแปลงของกะบังลม"
+ }
+}

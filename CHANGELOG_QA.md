@@ -370,3 +370,13 @@ Tested commit 9595065d5eb264725884a98bcdd982be56f7a51a passed [Actions 528805575
 - RC32-123 added six paired scenes and four experiments. Separate ambient oxygen fraction from partial pressure, total ventilation from alveolar ventilation, and cardiac output from blood pressure. Show the delay in erythropoiesis in the explanatory text.
 - RC32-124 tested the prediction reset across 400 preset changes, 225 vote pairs, 43 control orders and every final practice vector. Verified 36 synthetic exam drafts carried over from B71.
 - RC32-125 recalculated 11 existing keys and tested the new four-edge SVG. Added three guide questions and four text shortcuts. Reduced two overlapping hit strokes in the standalone guide from 34 to 24 SVG units. Verified all six pairs of activation areas in the guide and the Atlas. Cache semantic48. No deployment changes.
+
+
+## Batch 73 • 1 January 2027 • Development only • HOLD
+
+Tested commit 3446971284d92dd19dc0131f39e358450173971c passed [Actions 53017520719](https://github.com/mrH2O6/human-biology-atlas/actions/runs/53017520719). The downloaded artifact matched its digest. Both inner ZIPs passed CRC and SHA-256 checks. All 511 source files and five web files matched the tested revision. See RC32_BATCH73_REPORT.md and RC32_BATCH73_CI.json under docs for details.
+
+- RC32-126 added a four-topic G39 map. A dashed line shows the effect on pleural pressure. A solid hormone-target arrow runs from epinephrine to the bronchiole.
+- RC32-127 separated the pressure driving airflow from the pressure across lung tissue. Models use gauge pressures and distinguish no net airflow from loss of lung distension. The airway model includes zero driving pressure.
+- RC32-128 verified 350 preset changes, 225 vote pairs, 43 setting orders, all 59,049 final practice vectors, and a shared bronchiole shortcut across B71 and B73. Added the respiratory trace and linked two relevant diaphragm questions in the guide. The bank is unchanged.
+- RC32-129 documented the remaining 12 r6 relationships without per-lesson SVG evidence. Distinguish structural links without arrowheads from missing records. Checked the offline guide and its three new application exercises. Cache semantic49. No deployment changes.

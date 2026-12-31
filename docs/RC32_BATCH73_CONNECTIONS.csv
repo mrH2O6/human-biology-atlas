@@ -1,0 +1,3 @@
+﻿id,source,target,kind,direction,tier_of_note,claim,source_ids,view,interaction,queue,final_academic
+r6_092,pneumo6,ppl6,CAUSAL,SOURCE_TO_TARGET,SUPPORT,เมื่ออากาศเข้าไปอยู่ระหว่างเยื่อหุ้มปอดสองชั้น ความดันในช่องนี้ (Ppl) มักสูงขึ้นหรือติดลบน้อยลง ถ้าความดันถุงลม (PA) คงเดิม ผลต่าง PA − Ppl ที่ช่วยให้ปอดกางจะลดลง ปอดข้างนั้นจึงอาจแฟบบางส่วนหรือทั้งหมด,B V P,disresp6,SVG_PASS_B73,G39_SVG_DETAIL,PENDING
+r6_093,epi,bronchio6,HORMONE_TARGET,SOURCE_TO_TARGET,SUPPORT,เอพิเนฟริน (epinephrine หรือ adrenaline) จากต่อมหมวกไตส่วนในเดินทางมากับเลือด เมื่อกระตุ้นตัวรับ β₂ บนกล้ามเนื้อเรียบของหลอดลมฝอย กล้ามเนื้อจะคลายตัว ช่องลมกว้างขึ้น ความต้านทานของท่อนั้นลดลง,H E R D,disresp6,SVG_PASS_B73,G39_SVG_DETAIL,PENDING

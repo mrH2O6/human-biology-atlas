@@ -286,3 +286,14 @@ Tested commit 9595065d5eb264725884a98bcdd982be56f7a51a passed [Actions 528805575
 2. Credit r6_088, r6_090 and r6_091 once. Recheck r6_089 while preserving its B53 credit. The initial queue has 144 of 366 entries with targeted evidence and 222 awaiting a first targeted review. The historical group of 114 remains separate.
 3. Next G39 covers r6_092 (pneumothorax and intrapleural pressure) and r6_093 (epinephrine and bronchioles). Check endpoints, pressure conventions and effects on airway caliber against accessible academic sources before adding material.
 4. Continue the language, anatomy, direction and curriculum review across the Atlas. Physical iPadOS Safari, Windows Chrome and Edge checks and final academic acceptance remain open. Keep main and Pages unchanged.
+
+
+## Batch 73 • 1 January 2027 • Development only • HOLD
+
+Tested commit 3446971284d92dd19dc0131f39e358450173971c passed [Actions 53017520719](https://github.com/mrH2O6/human-biology-atlas/actions/runs/53017520719). The downloaded artifact matched its digest. Both inner ZIPs passed CRC and SHA-256 checks. All 511 source files and five web files matched the tested revision. See RC32_BATCH73_REPORT.md and RC32_BATCH73_CI.json under docs for details.
+
+1. G39 connects ม.5/6–7 and ม.6/16. Use the breathing cycle and adrenal medulla as anchors. Label detailed pleural pressure calculations, pneumothorax, receptor subtype and flow resistance as extension material.
+2. Credit r6_092 and r6_093 once each. Targeted evidence now covers 146 of 366 distinct initial entries. Another 220 await a first targeted pass. Keep the historical group of 114 separate.
+3. Retain the r6 follow-up list in RC32_BATCH73_RESPIRATORY.csv. Twelve records outside the initial queue need dedicated SVG checks. The 66 queued records have lesson interactions at all three widths. Continue academic review separately.
+4. Next G40 covers dg7_001–006. Check intracellular and extracellular digestion, crop and gizzard, and the paths between ruminant stomach compartments. Treat classification and bidirectional movement separately.
+5. Continue anatomy, language, sources and curriculum review. Physical iPadOS Safari, Windows Chrome and Edge remain pending. Keep main and Pages unchanged.
