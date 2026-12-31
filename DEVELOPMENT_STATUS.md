@@ -481,3 +481,14 @@ Open Exam → หืด ถุงลมโป่งพอง และ CO → �
 Chromium on Linux passed 894 checks for G37, 2,062 regression checks, 53 learning checks and 11 migration and offline checks. The initial run had one rounding discrepancy repeated at three widths. Only the test changed for the rerun. The 180 existing questions, their keys and the baseline graph stayed intact. The Node adapter covered all 59,049 final ten-answer vectors. No physical target device certification.
 
 The three G37 links are new to the initial queue coverage total. Targeted evidence now exists for 141 of 366 distinct records. The final academic review remains pending. Keep the release on hold.
+
+
+## Batch 72 • 31 December 2026 • Development only • HOLD
+
+Tested commit 9595065d5eb264725884a98bcdd982be56f7a51a passed [Actions 52880557565](https://github.com/mrH2O6/human-biology-atlas/actions/runs/52880557565). The downloaded artifact matched its digest. Both inner ZIPs passed CRC and SHA-256 checks. All 494 source files and five web files matched the tested revision. See RC32_BATCH72_REPORT.md and RC32_BATCH72_CI.json under docs for details.
+
+Open Exam → ที่สูง EPO และการออกกำลังกาย → ทดลอง → ลมหายใจ. Compare 12 breaths of 500 mL with 24 of 250 mL using ลองแบบเร็วและตื้น. Try ทายก่อนดู, then follow the renal feedback path via กลไก → ไตกับ EPO → ดูเส้นใน Atlas.
+
+Linux Chromium passed 894 lesson checks, 2,062 regression checks, 53 learning checks and 11 migration and offline checks. Rechecked all four G38 arrows at three widths. Both the B53 and B72 lessons remain reachable on r6_089. Original graph, simulation baselines and 180 exam items preserved. The Node runner covered all 59,049 final practice vectors. Physical target devices and full academic approval remain pending.
+
+Targeted evidence covers 144 of 366 distinct initial queue entries. Three are new in G38. One already had evidence from B53. Keep the release on hold.

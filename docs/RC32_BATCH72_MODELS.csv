@@ -1,0 +1,26 @@
+﻿mode,model,inputs,result,sources,values,correct_pair,level,final_academic
+0,ความดัน O₂,ความดันรวม 760 mmHg ที่ O₂ 21%,PO₂ 159.6 mmHg,A X,0|760|21|159.6,ข ข,CORE,PENDING
+0,ความดัน O₂,ความดันรวม 600 mmHg ที่ O₂ 21%,PO₂ 126 mmHg,A X,1|600|21|126.0,ข ก,CORE,PENDING
+0,ความดัน O₂,ความดันรวม 500 mmHg ที่ O₂ 21%,PO₂ 105 mmHg,A X,2|500|21|105.0,ข ก,CORE,PENDING
+0,ความดัน O₂,ความดันรวม 400 mmHg ที่ O₂ 21%,PO₂ 84 mmHg,A X,3|400|21|84.0,ข ก,CORE,PENDING
+1,ลมหายใจ,หายใจ 12 ครั้ง/นาที ครั้งละ 250 mL,VE 3 และ VA 1.2 L/min,V D A,0|12|250|3.0|1.2,ก ก,SUPPORT,PENDING
+1,ลมหายใจ,หายใจ 12 ครั้ง/นาที ครั้งละ 500 mL,VE 6 และ VA 4.2 L/min,V D A,1|12|500|6.0|4.2,ข ข,SUPPORT,PENDING
+1,ลมหายใจ,หายใจ 12 ครั้ง/นาที ครั้งละ 750 mL,VE 9 และ VA 7.2 L/min,V D A,2|12|750|9.0|7.2,ค ค,SUPPORT,PENDING
+1,ลมหายใจ,หายใจ 20 ครั้ง/นาที ครั้งละ 250 mL,VE 5 และ VA 2 L/min,V D A,3|20|250|5.0|2.0,ก ก,SUPPORT,PENDING
+1,ลมหายใจ,หายใจ 20 ครั้ง/นาที ครั้งละ 500 mL,VE 10 และ VA 7 L/min,V D A,4|20|500|10.0|7.0,ค ค,SUPPORT,PENDING
+1,ลมหายใจ,หายใจ 20 ครั้ง/นาที ครั้งละ 750 mL,VE 15 และ VA 12 L/min,V D A,5|20|750|15.0|12.0,ค ค,SUPPORT,PENDING
+1,ลมหายใจ,หายใจ 24 ครั้ง/นาที ครั้งละ 250 mL,VE 6 และ VA 2.4 L/min,V D A,6|24|250|6.0|2.4,ข ก,SUPPORT,PENDING
+1,ลมหายใจ,หายใจ 24 ครั้ง/นาที ครั้งละ 500 mL,VE 12 และ VA 8.4 L/min,V D A,7|24|500|12.0|8.4,ค ค,SUPPORT,PENDING
+1,ลมหายใจ,หายใจ 24 ครั้ง/นาที ครั้งละ 750 mL,VE 18 และ VA 14.4 L/min,V D A,8|24|750|18.0|14.4,ค ค,SUPPORT,PENDING
+2,หัวใจ,HR 60 ครั้ง/นาที SV 50 mL/ครั้ง,CO 3 L/min,C P,0|60|50|3.0,ก ก,SUPPORT,PENDING
+2,หัวใจ,HR 60 ครั้ง/นาที SV 70 mL/ครั้ง,CO 4.2 L/min,C P,1|60|70|4.2,ข ข,SUPPORT,PENDING
+2,หัวใจ,HR 60 ครั้ง/นาที SV 90 mL/ครั้ง,CO 5.4 L/min,C P,2|60|90|5.4,ค ค,SUPPORT,PENDING
+2,หัวใจ,HR 100 ครั้ง/นาที SV 50 mL/ครั้ง,CO 5 L/min,C P,3|100|50|5.0,ก ค,SUPPORT,PENDING
+2,หัวใจ,HR 100 ครั้ง/นาที SV 70 mL/ครั้ง,CO 7 L/min,C P,4|100|70|7.0,ข ค,SUPPORT,PENDING
+2,หัวใจ,HR 100 ครั้ง/นาที SV 90 mL/ครั้ง,CO 9 L/min,C P,5|100|90|9.0,ค ค,SUPPORT,PENDING
+2,หัวใจ,HR 140 ครั้ง/นาที SV 50 mL/ครั้ง,CO 7 L/min,C P,6|140|50|7.0,ก ค,SUPPORT,PENDING
+2,หัวใจ,HR 140 ครั้ง/นาที SV 70 mL/ครั้ง,CO 9.8 L/min,C P,7|140|70|9.8,ข ค,SUPPORT,PENDING
+2,หัวใจ,HR 140 ครั้ง/นาที SV 90 mL/ครั้ง,CO 12.6 L/min,C P,8|140|90|12.6,ค ค,SUPPORT,PENDING
+3,ไตและ EPO,O₂ พอ,EPO ระดับพื้นฐาน,H E,0|1|1,ข ข,CORE,PENDING
+3,ไตและ EPO,ไตพร่อง O₂,EPO เพิ่มขึ้น,H E,1|2|2,ค ค,CORE,PENDING
+3,ไตและ EPO,O₂ กลับมาเพียงพอ,EPO ลดลงจากช่วงพร่อง O₂,H E,2|0|0,ก ก,CORE,PENDING

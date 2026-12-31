@@ -276,3 +276,13 @@ Tested commit 47238f2fe099dcd32dddaf4daafac94bf3c688bc passed [Actions 527858404
 2. Add r6_085–087 once each. Partial evidence now covers 141 distinct entries in the 366-entry initial queue. Another 225 await a first targeted pass. The 114 historical records have a separate baseline.
 3. Next G38 covers r6_088–091. Check altitude, hypoxemia, renal EPO response and exercise effects on ventilation and cardiac output. Reuse B53 evidence for r6_089 without double counting.
 4. Continue the field, anatomy, arrow and curriculum review. Real target device checks and final academic acceptance remain open. Keep development separate from main and Pages.
+
+
+## Batch 72 • 31 December 2026 • Development only • HOLD
+
+Tested commit 9595065d5eb264725884a98bcdd982be56f7a51a passed [Actions 52880557565](https://github.com/mrH2O6/human-biology-atlas/actions/runs/52880557565). The downloaded artifact matched its digest. Both inner ZIPs passed CRC and SHA-256 checks. All 494 source files and five web files matched the tested revision. See RC32_BATCH72_REPORT.md and RC32_BATCH72_CI.json under docs for details.
+
+1. G38 connects respiratory physiology in ม.5/6–7 with cardiac function in ม.5/10 and erythrocytes in ม.5/12. Keep detailed ventilation and cardiac calculations under SUPPORT. Apply negative feedback to renal EPO release.
+2. Credit r6_088, r6_090 and r6_091 once. Recheck r6_089 while preserving its B53 credit. The initial queue has 144 of 366 entries with targeted evidence and 222 awaiting a first targeted review. The historical group of 114 remains separate.
+3. Next G39 covers r6_092 (pneumothorax and intrapleural pressure) and r6_093 (epinephrine and bronchioles). Check endpoints, pressure conventions and effects on airway caliber against accessible academic sources before adding material.
+4. Continue the language, anatomy, direction and curriculum review across the Atlas. Physical iPadOS Safari, Windows Chrome and Edge checks and final academic acceptance remain open. Keep main and Pages unchanged.

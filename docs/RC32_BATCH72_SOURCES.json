@@ -1,0 +1,67 @@
+{
+ "I": {
+  "title": "สสวท. · สาระชีววิทยา 4",
+  "url": "https://www.ipst.ac.th/wp-content/uploads/2022/05/SciCurriculum_2560.pdf#page=161",
+  "locator": "หน้าเล่ม 154–155 ม.5/6–7 การหายใจ ม.5/10 หัวใจและหลอดเลือด ม.5/12 เซลล์เม็ดเลือด"
+ },
+ "T": {
+  "title": "myTCAS · A-Level 66 Biology",
+  "url": "https://www.mytcas.com/blueprint/a-level-66-bio/",
+  "locator": "ส่วนที่ 3 ข้อ 2 ระบบหมุนเวียนเลือด ข้อ 5 ระบบหายใจ และข้อ 8 ระบบต่อมไร้ท่อ"
+ },
+ "A": {
+  "title": "OpenStax · ที่สูงและการออกกำลังกาย",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-6-modifications-in-respiratory-functions",
+  "locator": "22.6 Hyperpnea, high altitude และการปรับตัวต่อระดับความสูง"
+ },
+ "V": {
+  "title": "OpenStax · การหายใจ",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+  "locator": "22.3 กลไกการหายใจ ความดันและปริมาตรอากาศ"
+ },
+ "D": {
+  "title": "Physiology, Tidal Volume",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK482502/?report=reader",
+  "locator": "Function ส่วน minute ventilation, alveolar ventilation และ dead space"
+ },
+ "C": {
+  "title": "OpenStax · การทำงานของหัวใจ",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+  "locator": "19.4 Cardiac Output ปริมาตรต่อครั้งและอัตราการเต้นของหัวใจ"
+ },
+ "E": {
+  "title": "OpenStax · เม็ดเลือดแดง",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+  "locator": "18.3 Erythropoiesis ไต EPO และการสร้างเม็ดเลือดแดง"
+ },
+ "H": {
+  "title": "Cleveland Clinic · Erythropoietin",
+  "url": "https://my.clevelandclinic.org/health/articles/14573-erythropoietin",
+  "locator": "การตอบสนองของไตต่อออกซิเจน ไขกระดูก และการลดสิ่งกระตุ้น"
+ },
+ "X": {
+  "title": "Hypoxia and Hypoxemia",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK482316/",
+  "locator": "แยกภาวะออกซิเจนในเลือดแดงต่ำจากภาวะพร่องออกซิเจนของเนื้อเยื่อ"
+ },
+ "P": {
+  "title": "Exercise Physiology",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK482280/?report=reader",
+  "locator": "การตอบสนองของระบบหายใจและไหลเวียนต่อภาระงาน"
+ },
+ "BOOK": {
+  "title": "เอกสารชีววิทยาของโครงการ บทระบบหายใจ",
+  "url": "",
+  "locator": "หน้าเล่ม 152 และ 156 ตรงกับหน้าไฟล์ 166 และ 170 การคำนวณความดันย่อยของ O₂ ในอากาศ และตัวอย่างการควบคุมการหายใจแบบป้อนกลับลบ"
+ },
+ "L": {
+  "title": "Columbia University · Mechanical Properties of the Heart",
+  "url": "https://www.columbia.edu/itc/hs/medical/heartsim/sbpmd/CardiacMechanics2004.pdf#page=2",
+  "locator": "The Circulatory Loop หน้า 2 การไหลผ่านวงจรปอดและร่างกายที่ต่ออนุกรมกัน แบบจำลองการสูบเลือดสมดุลในภาวะคงตัว"
+ },
+ "F": {
+  "title": "Frontiers in Physiology · Psychophysical Differences in Ventilatory Awareness and Breathlessness between Athletes and Sedentary Individuals",
+  "url": "https://www.frontiersin.org/articles/10.3389/fphys.2016.00231/pdf#page=2",
+  "locator": "Introduction หน้า 2 เฉพาะการควบคุมการระบายอากาศกับการสร้าง CO₂ ขณะออกกำลังกาย"
+ }
+}

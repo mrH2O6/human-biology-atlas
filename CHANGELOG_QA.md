@@ -360,3 +360,13 @@ Tested commit 47238f2fe099dcd32dddaf4daafac94bf3c688bc passed [Actions 527858404
 - RC32-119 added six scene pairs, four models and hidden predictions. Separate total diffusion from rate per unit area and available sites from actual occupancy.
 - RC32-120 kept practice edits and temporary grades independent of saved exams. Verified 225 paired votes, 375 changes of preset and every final response vector in the ten-item practice.
 - RC32-121 corrected the Python reference rounding for 15.8203125% and tightened the SVG lower boundary to 700. Both Chromium runs recorded identical values in 75 cases. Parallelized 18 isolated Playwright lesson suites in pairs. The workflow, deployment settings and previous suites are unchanged. Cache semantic47.
+
+
+## Batch 72 • 31 December 2026 • Development only • HOLD
+
+Tested commit 9595065d5eb264725884a98bcdd982be56f7a51a passed [Actions 52880557565](https://github.com/mrH2O6/human-biology-atlas/actions/runs/52880557565). The downloaded artifact matched its digest. Both inner ZIPs passed CRC and SHA-256 checks. All 494 source files and five web files matched the tested revision. See RC32_BATCH72_REPORT.md and RC32_BATCH72_CI.json under docs for details.
+
+- RC32-122 added G38, a selectable map of six topics and four directed edges. Preserved the existing B53 hypoxia and EPO shortcut.
+- RC32-123 added six paired scenes and four experiments. Separate ambient oxygen fraction from partial pressure, total ventilation from alveolar ventilation, and cardiac output from blood pressure. Show the delay in erythropoiesis in the explanatory text.
+- RC32-124 tested the prediction reset across 400 preset changes, 225 vote pairs, 43 control orders and every final practice vector. Verified 36 synthetic exam drafts carried over from B71.
+- RC32-125 recalculated 11 existing keys and tested the new four-edge SVG. Added three guide questions and four text shortcuts. Reduced two overlapping hit strokes in the standalone guide from 34 to 24 SVG units. Verified all six pairs of activation areas in the guide and the Atlas. Cache semantic48. No deployment changes.
