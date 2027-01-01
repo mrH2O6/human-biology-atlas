@@ -1,0 +1,7 @@
+﻿species,stage,visible,prompt,interpretation,sources,scope
+Hydra,1,หนวดล้อมรอบบริเวณปาก,ส่วนใดยื่นออกไปถึงเหยื่อ,หนวดช่วยจับเหยื่อ,D I H S,"Original schematic, not a live observation"
+Hydra,2,หนวดโค้งนำเหยื่อมาที่ปาก,อาหารเข้าสู่ตัวทางใด,ปากอยู่ทางปลายที่มีหนวด,D I H S,"Original schematic, not a live observation"
+Hydra,3,ชิ้นอาหารอยู่ในโพรงกลางตัว,อยู่ในตัวแล้วหมายถึงอยู่ในเซลล์หรือยัง,ในโพรงยังเป็นการย่อยนอกเซลล์ อนุภาคส่วนหนึ่งถูกเซลล์รับไปย่อยต่อ,D I H S,"Original schematic, not a live observation"
+Planaria,1,ปากอยู่ด้านท้องใกล้กลางลำตัว,ปากอยู่ตรงปลายหัวหรือไม่,ปากของพลานาเรียตัวอย่างอยู่ด้านท้องใกล้กลางตัว,P I BOOK,"Original schematic, not a live observation"
+Planaria,2,คอหอยยื่นออกผ่านปาก,ส่วนใดสัมผัสอาหาร,คอหอยเป็นท่อกล้ามเนื้อที่ยื่นออกไปรับอาหาร,P I BOOK,"Original schematic, not a live observation"
+Planaria,3,อาหารเข้าสู่โพรงที่มีแขนง,ต้องมีทางออกอีกด้านหรือไม่,ทางเดินแบบไม่สมบูรณ์มีช่องเปิดเดียวสำหรับอาหารและกาก,P I BOOK,"Original schematic, not a live observation"

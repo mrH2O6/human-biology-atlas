@@ -297,3 +297,13 @@ Tested commit 3446971284d92dd19dc0131f39e358450173971c passed [Actions 530175207
 3. Retain the r6 follow-up list in RC32_BATCH73_RESPIRATORY.csv. Twelve records outside the initial queue need dedicated SVG checks. The 66 queued records have lesson interactions at all three widths. Continue academic review separately.
 4. Next G40 covers dg7_001–006. Check intracellular and extracellular digestion, crop and gizzard, and the paths between ruminant stomach compartments. Treat classification and bidirectional movement separately.
 5. Continue anatomy, language, sources and curriculum review. Physical iPadOS Safari, Windows Chrome and Edge remain pending. Keep main and Pages unchanged.
+
+## Batch 74 • 1 January 2027 • Development only • HOLD
+
+Tested [code 665fc6a6](https://github.com/mrH2O6/human-biology-atlas/tree/665fc6a6eaa326a03de5f277e2f0353c8bf677bf) passed [Actions 53114431676](https://github.com/mrH2O6/human-biology-atlas/actions/runs/53114431676). Verified the downloaded artifact digest, CRC, both inner hashes and byte identity of 529 source files and five web files. See RC32_BATCH74_REPORT.md and RC32_BATCH74_CI.json in docs.
+
+1. G40 addresses ม.5/1 and supports ม.5/2 with original schematic observation prompts. Retain live observation as pending. Distinguish the location of digestion from gut type. Label detailed ruminant pathways as extension material.
+2. Credit dg7_001–006 once. Targeted evidence covers 152 of the original 366 entries. Another 214 await a first targeted pass. Track the historical 114 independently.
+3. Read RC32_BATCH74_DIGESTION.csv for 127 panel checks, 16 dedicated lesson detail records and 8 recorded lesson SVG activations by distinct ID. Keep the 12 r6 diagram follow-ups from Batch 73.
+4. Next G41 covers dg7_007–020 from mouth to rectum. Confirm swallowing, lower esophageal sphincter, pylorus, small intestine and large intestine paths and clarify passage versus digestion and absorption.
+5. Continue academic, anatomical and language review. Physical iPadOS Safari and Windows Chrome and Edge remain pending. Keep main and Pages unchanged.

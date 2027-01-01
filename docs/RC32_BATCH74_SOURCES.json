@@ -1,0 +1,87 @@
+{
+ "I": {
+  "title": "สสวท. · สาระชีววิทยา 4",
+  "url": "https://www.ipst.ac.th/wp-content/uploads/2022/05/SciCurriculum_2560.pdf#page=160",
+  "locator": "หน้าเล่ม 153 ม.5/1–2 การย่อยอาหารของสัตว์และการสังเกตการกินอาหาร"
+ },
+ "T": {
+  "title": "myTCAS · A-Level 66 Biology",
+  "url": "https://www.mytcas.com/blueprint/a-level-66-bio/",
+  "locator": "ส่วนที่ 3 หัวข้อ 1 ระบบย่อยอาหาร"
+ },
+ "S": {
+  "title": "OpenStax · Sponges and Cnidarians",
+  "url": "https://openstax.org/books/concepts-biology/pages/15-2-sponges-and-cnidarians",
+  "locator": "§15.2 การจับอนุภาคด้วยโคแอโนไซต์และโพรงอาหารของไนดาเรีย"
+ },
+ "H": {
+  "title": "Steinmetz · Animal digestive systems",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6733828/",
+  "locator": "ส่วน Cnidarians การย่อยนอกและในเซลล์"
+ },
+ "W": {
+  "title": "New Mexico State University · Earthworms",
+  "url": "https://pubs.nmsu.edu/_h/H164/",
+  "locator": "ส่วนกายวิภาคไส้เดือนดิน กระเพาะพักและกึ๋น"
+ },
+ "B": {
+  "title": "University of Kentucky · Avian Digestive System",
+  "url": "https://publications.mgcafe.uky.edu/files/ASC203.pdf",
+  "locator": "Crop, Proventriculus และ Gizzard / Ventriculus"
+ },
+ "C": {
+  "title": "University of Alaska Fairbanks · Ruminant Gastrointestinal Anatomy",
+  "url": "https://www.uaf.edu/ces/publications/database/agriculture-livestock/ruminant-gastrointestinal-anatomy.php",
+  "locator": "โครงสร้างห้องกระเพาะ การคัดอนุภาค การเคี้ยวเอื้อง และการหมัก"
+ },
+ "F": {
+  "title": "Holstein Foundation · World of Dairy Cattle Nutrition",
+  "url": "https://www.ag.k-state.edu/ag-experiences/ffa/guidelines/dairy-cattle-evaluation-cde-dairy-cattle-nutrition.pdf#page=5",
+  "locator": "The Digestive System การเคลื่อนไปกลับ ผิวห้องกระเพาะ และการย่อยโปรตีน"
+ },
+ "A": {
+  "title": "University of Alaska Fairbanks · แผนภาพกระเพาะโค",
+  "url": "https://www.uaf.edu/ces/publications/database/agriculture-livestock/files/pdfs/Gastrointestinal%20Anatomy%20Physiology%20of%20Ruminants-ADA.pdf#page=2",
+  "locator": "หน้า 2–3 ช่องเปิดระหว่างห้องกระเพาะและการดูดซึม"
+ },
+ "BOOK": {
+  "title": "เอกสารชีววิทยาประกอบโครงการ · บท 10",
+  "url": "",
+  "locator": "หน้าเล่ม 106–110 ใน PDF หน้า 120–124 เฉพาะการย่อยในสัตว์ ไม่บรรจุสำเนาหนังสือในชุดเผยแพร่"
+ },
+ "O": {
+  "title": "OpenStax · Digestive Systems",
+  "url": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+  "locator": "§34.1 รูป 34.5–34.8 ใช้เทียบชนิดทางเดินและลำดับไส้เดือนกับไก่ ใช้ C F A ยืนยันทางผ่านของอาหารในโค"
+ },
+ "D": {
+  "title": "R. Fox · Hydra",
+  "url": "https://lanwebs.lander.edu/faculty/rsfox/invertebrates/hydra.html",
+  "locator": "โพลิป หนวด ปาก โพรงอาหาร และการจับเหยื่อ"
+ },
+ "P": {
+  "title": "R. Fox · Girardia tigrina",
+  "url": "https://lanwebs.lander.edu/faculty/rsfox/invertebrates/dugesia.html",
+  "locator": "แผนผังแบบสามแขนง ปากด้านท้อง และคอหอยที่ยื่นผ่านปาก"
+ },
+ "M": {
+  "title": "NC State University · Insect Digestive System",
+  "url": "https://genent.cals.ncsu.edu/bug-bytes/digestive-system/",
+  "locator": "Foregut, Midgut, Hindgut และหน้าที่ท่อมัลพิเกียน"
+ },
+ "V": {
+  "title": "Iowa State · Bovine upper gastrointestinal tract",
+  "url": "https://behost.lib.iastate.edu/DR/Marquart_ISU-1995-M38.pdf#page=17",
+  "locator": "ทางผ่านจากเรติคูลัมสู่โอมาซัมและการดูดน้ำกับกรดไขมันระเหยง่ายบางส่วน"
+ },
+ "E": {
+  "title": "University of Georgia · Horse digestion",
+  "url": "https://site.extension.uga.edu/forageteam/2018/09/understanding-a-horses-digestive-system/",
+  "locator": "ม้าและการหมักท้ายทางเดินอาหาร"
+ },
+ "R": {
+  "title": "MSD Veterinary Manual · Nutrition of Rabbits",
+  "url": "https://www.msdvetmanual.com/exotic-and-laboratory-animals/rabbits/nutrition-of-rabbits",
+  "locator": "การหมักโดยจุลินทรีย์ในไส้ตันกระต่าย"
+ }
+}

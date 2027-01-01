@@ -380,3 +380,12 @@ Tested commit 3446971284d92dd19dc0131f39e358450173971c passed [Actions 530175207
 - RC32-127 separated the pressure driving airflow from the pressure across lung tissue. Models use gauge pressures and distinguish no net airflow from loss of lung distension. The airway model includes zero driving pressure.
 - RC32-128 verified 350 preset changes, 225 vote pairs, 43 setting orders, all 59,049 final practice vectors, and a shared bronchiole shortcut across B71 and B73. Added the respiratory trace and linked two relevant diaphragm questions in the guide. The bank is unchanged.
 - RC32-129 documented the remaining 12 r6 relationships without per-lesson SVG evidence. Distinguish structural links without arrowheads from missing records. Checked the offline guide and its three new application exercises. Cache semantic49. No deployment changes.
+
+## Batch 74 • 1 January 2027 • Development only • HOLD
+
+Tested [code 665fc6a6](https://github.com/mrH2O6/human-biology-atlas/tree/665fc6a6eaa326a03de5f277e2f0353c8bf677bf) passed [Actions 53114431676](https://github.com/mrH2O6/human-biology-atlas/actions/runs/53114431676). Verified the downloaded artifact digest, CRC, both inner hashes and byte identity of 529 source files and five web files. See RC32_BATCH74_REPORT.md and RC32_BATCH74_CI.json in docs.
+
+- RC32-130 added a comparative digestion lesson with six paired scenes, four experiments, six predictions, three sequences and ten practice items. Kept the distinction between a comparison without an arrowhead and five paths showing possible movement.
+- RC32-131 separated chicken and earthworm pathways, ruminant mixing, regurgitation and forward passage. The paired directions have independent hit strokes.
+- RC32-132 fixed the abomasum image in the isolated surface exercise after inspecting the first candidate. Verified all four choices before and after revealing the answer. Use code 665fc6a6 for the web package.
+- RC32-133 verified 648 preset switches, 202 answer pairs, 24 setting orders and 59,049 final practice vectors. Added a 127-record digestion trace, three supplemental questions and staged feeding prompts. Cache semantic50. No publication changes.

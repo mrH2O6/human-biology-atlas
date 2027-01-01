@@ -503,3 +503,13 @@ Open Exam → ลมในช่องเยื่อหุ้มปอดแล
 Linux Chromium passed 900 G39 checks, 2,062 regression checks, 53 learning checks and 11 migration and offline checks. The original graph, 180 bank entries and simulation baselines are unchanged. Rechecked 36 stored draft combinations using Q053 and Q132 in memory.
 
 Targeted records now cover 146 of 366 initial entries, including all 66 r6 entries in that queue. The separate r6 trace covers all 93 panel records, with recorded SVG activations for 81 distinct relationships. Twelve outside the queue need dedicated lesson SVG evidence. Physical device checks and full academic acceptance are pending.
+
+## Batch 74 • 1 January 2027 • Development only • HOLD
+
+Tested [code 665fc6a6](https://github.com/mrH2O6/human-biology-atlas/tree/665fc6a6eaa326a03de5f277e2f0353c8bf677bf) passed [Actions 53114431676](https://github.com/mrH2O6/human-biology-atlas/actions/runs/53114431676). Verified the downloaded artifact digest, CRC, both inner hashes and byte identity of 529 source files and five web files. See RC32_BATCH74_REPORT.md and RC32_BATCH74_CI.json in docs.
+
+Open Exam → การย่อยอาหารเปรียบเทียบ → ทดลอง → เทียบทางผ่าน → ถัดจากพัก. Switch between earthworm and chicken. Open กลไก → ดูเส้นใน Atlas for the alternative animal7 diagram. The dedicated map separates a comparison from five directional links.
+
+Chromium on Linux passed 906 G40 checks, 2,062 regression checks, 53 learning and 11 migration and offline checks. Verified the four compartment illustrations including the corrected standalone abomasum. Retained the 180-question bank and 12 simulation baselines. In-memory carryover checks covered 36 draft combinations for Q062 and Q069.
+
+Targeted work now covers 152 of 366 initial records. See RC32_BATCH74_DIGESTION.csv for all 127 digestive records. Live feeding observations, full academic approval and physical target devices remain pending. Next G41 covers dg7_007–020.

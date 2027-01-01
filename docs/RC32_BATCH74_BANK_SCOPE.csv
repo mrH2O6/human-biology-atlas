@@ -1,0 +1,15 @@
+﻿node,role,items,unchanged,scope
+intra7,LESSON,-,YES,Match by node ID only
+extra7,LESSON,-,YES,Match by node ID only
+crop7,LESSON,-,YES,Match by node ID only
+gizzard7,LESSON,Q069,YES,Match by node ID only
+rumen7,LESSON,-,YES,Match by node ID only
+reticulum7,LESSON,-,YES,Match by node ID only
+omasum7,LESSON,-,YES,Match by node ID only
+abomasum7,LESSON,Q062,YES,Match by node ID only
+animaldig7,RELATED,-,YES,Match by node ID only
+incomplete7,RELATED,Q070,YES,Match by node ID only
+complete7,RELATED,-,YES,Match by node ID only
+insectdig7,RELATED,-,YES,Match by node ID only
+ruminant7,RELATED,-,YES,Match by node ID only
+hindgut7,RELATED,-,YES,Match by node ID only

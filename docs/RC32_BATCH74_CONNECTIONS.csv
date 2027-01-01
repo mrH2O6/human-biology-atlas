@@ -1,0 +1,7 @@
+﻿id,source,target,kind,direction,tier,claim,source_ids,view,interaction,full_academic
+dg7_001,intra7,extra7,COMPARE55,NON_DIRECTIONAL,CORE,เส้นประใช้เปรียบเทียบตำแหน่งย่อย ให้ดูขอบเซลล์เป็นหลัก ในไฮดรามีการย่อยในโพรงนอกเซลล์ก่อน แล้วรับอนุภาคไปย่อยต่อภายในเซลล์,I H S,animal7,SVG_PASS_B74,PENDING
+dg7_002,crop7,gizzard7,FLOW,SOURCE_TO_TARGET,CORE,ลูกศรสรุปลำดับพักแล้วบด ในไส้เดือนดินส่วนพักอยู่ก่อนกึ๋น ส่วนไก่มีส่วนหลั่งน้ำย่อยคั่นระหว่างกระเพาะพักกับกึ๋น,I W B,animal7,SVG_PASS_B74,PENDING
+dg7_003,rumen7,reticulum7,FLOW,SOURCE_TO_TARGET,SUPPORT,อาหารเคลื่อนจากรูเมนไปเรติคูลัมได้ระหว่างการคลุกและคัดแยก อีกเส้นแสดงทิศกลับ อาหารจึงอาจผ่านคู่นี้หลายครั้ง,C F A,animal7,SVG_PASS_B74,PENDING
+dg7_004,reticulum7,rumen7,FLOW,SOURCE_TO_TARGET,SUPPORT,เส้นจากเรติคูลัมกลับรูเมนแสดงการคลุกภายในกระเพาะ ส่วนการสำรอกกลับไปเคี้ยวที่ปากต้องผ่านหลอดอาหาร,C A F,animal7,SVG_PASS_B74,PENDING
+dg7_005,reticulum7,omasum7,FLOW,SOURCE_TO_TARGET,SUPPORT,เรติคูลัมคัดและส่งของเหลวกับอนุภาคที่เหมาะสมไปโอมาซัม ส่วนชิ้นหยาบอาจคงอยู่ในคู่ห้องหมักนานกว่า,C A F,animal7,SVG_PASS_B74,PENDING
+dg7_006,omasum7,abomasum7,FLOW,SOURCE_TO_TARGET,SUPPORT,จากโอมาซัมที่ช่วยดูดน้ำ อาหารไปยังอะโบมาซัมซึ่งมีต่อมหลั่งกรดและน้ำย่อย จากนั้นจึงผ่านสู่ลำไส้เล็ก,C F A,animal7,SVG_PASS_B74,PENDING
