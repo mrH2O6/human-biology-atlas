@@ -103,6 +103,14 @@ def verify(root,html,shim):
                         else:do('slot'+str(i))
                         model(m,exp,ANSWERS[m][i])
                         ck('art '+str([m,i]),layer('art'+str(exp[1])))
+                        if m==3:
+                            names=['รูเมน','เรติคูลัม','โอมาซัม','อะโบมาซัม']
+                            organs=pg.locator('[data-model74] svg [data-organ74]').evaluate_all('els=>els.map(g=>g.dataset.organ74)')
+                            labels=pg.locator('[data-model74] svg text').all_text_contents()
+                            ck('single compartment '+str(i),organs==[str(i)] and names[i] in labels and not any(n in labels for n in names if n!=names[i]))
+                            do('challenge')
+                            ck('covered name '+str(i),not set(names).intersection(pg.locator('[data-model74] svg text').all_text_contents()) and pg.locator('[data-model74] svg [data-organ74]').get_attribute('data-organ74')==str(i))
+                            do('display')
                         if i in [[0,1,2,3],[1,3,4],[0,1,2],[2,3,0]][m]:shot(['site','pass','move','surface'][m]+str(i))
                 do('model0');do('base');do('challenge')
                 def locked():return pg.locator('button[data-ph74=grade]').is_disabled()

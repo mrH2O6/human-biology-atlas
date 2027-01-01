@@ -1671,6 +1671,11 @@ for(const [m,rows]of vectors74.entries()){
   if(m===1)flow74('step0');
  }
 }
+for(const [i,n]of ['รูเมน','เรติคูลัม','โอมาซัม','อะโบมาซัม'].entries()){
+ flow74('model3');flow74('slot'+i);
+ const diagram=content().split('<svg')[1].split('</svg>')[0];
+ check('B74 single compartment '+i,diagram.includes('data-organ74="'+i+'"')&&diagram.includes('>'+n+'</text>')&&(diagram.match(/data-organ74=/g)||[]).length===1);
+}
  for(const [i,k]of [0,3,7,9].entries()){
  flow74('model'+i);flow74('calcquiz');check('B74 exercise '+i,content().includes('data-ph74="q'+k+'" class="" aria-current="step"'));flow74('tab5');
 }
