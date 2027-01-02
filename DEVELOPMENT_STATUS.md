@@ -513,3 +513,13 @@ Open Exam → การย่อยอาหารเปรียบเทีย
 Chromium on Linux passed 906 G40 checks, 2,062 regression checks, 53 learning and 11 migration and offline checks. Verified the four compartment illustrations including the corrected standalone abomasum. Retained the 180-question bank and 12 simulation baselines. In-memory carryover checks covered 36 draft combinations for Q062 and Q069.
 
 Targeted work now covers 152 of 366 initial records. See RC32_BATCH74_DIGESTION.csv for all 127 digestive records. Live feeding observations, full academic approval and physical target devices remain pending. Next G41 covers dg7_007–020.
+
+## Batch 75 • 2 January 2027 • Development only • HOLD
+
+Tested [code 0507b921](https://github.com/mrH2O6/human-biology-atlas/tree/0507b92115414fb96224b63e7334a0b96f510473) passed [Actions 53282285745](https://github.com/mrH2O6/human-biology-atlas/actions/runs/53282285745). Rechecked the artifact digest, both package hashes, CRC and the bytes of all 548 source files and 5 web files. See RC32_BATCH75_REPORT.md and RC32_BATCH75_CI.json in docs.
+
+Open Exam → ตามรอยอาหารในร่างกายมนุษย์ → ตามอาหาร 15 จุด. Start at the mouth and follow material still in the lumen. In ทดลอง compare three gates. Use กลไก to open the mouth7 flow diagram. Compare transport by villus blood capillaries and lacteals.
+
+Linux Chromium passed 1,056 G41 checks, 2,062 regression checks, 53 learning checks and 11 offline and migration checks. Tested 14 arrows at three widths, 15 landmarks, 18 experiment states, six paired diagrams, three ordered paths, six predictions and ten practice questions. Original graph, exam bank and 12 simulation baselines are preserved.
+
+Targeted checks cover 166 of 366 initial entries. 200 await a first targeted check. Academic acceptance and physical iPadOS Safari and Windows Chrome and Edge remain pending. G42 follows with oral preparation, swallowing and peristalsis.

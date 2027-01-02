@@ -1,0 +1,43 @@
+﻿node,role,items,unchanged,scope
+oral7,ROUTE,Q068,YES,Matched by node ID
+phary6,ROUTE,-,YES,Matched by node ID
+esophagus7,ROUTE,-,YES,Matched by node ID
+les7,ROUTE,-,YES,Matched by node ID
+stomach7n,ROUTE,Q065,YES,Matched by node ID
+pylorus7,ROUTE,-,YES,Matched by node ID
+duod7,ROUTE,-,YES,Matched by node ID
+jej7,ROUTE,-,YES,Matched by node ID
+ileum7,ROUTE,-,YES,Matched by node ID
+cecum7,ROUTE,-,YES,Matched by node ID
+asc7,ROUTE,-,YES,Matched by node ID
+trans7,ROUTE,-,YES,Matched by node ID
+desc7,ROUTE,-,YES,Matched by node ID
+sig7,ROUTE,-,YES,Matched by node ID
+rectum7,ROUTE,-,YES,Matched by node ID
+teeth7,RELATED,-,YES,Matched by node ID
+tongue,RELATED,-,YES,Matched by node ID
+bolus7,RELATED,-,YES,Matched by node ID
+salivary7,RELATED,Q064,YES,Matched by node ID
+saliva7,RELATED,-,YES,Matched by node ID
+epi6,RELATED,-,YES,Matched by node ID
+swallow7,RELATED,-,YES,Matched by node ID
+peristalsis7,RELATED,Q067,YES,Matched by node ID
+mechanical7,RELATED,Q136,YES,Matched by node ID
+chief7,RELATED,-,YES,Matched by node ID
+parietal7,RELATED,-,YES,Matched by node ID
+hcl7,RELATED,-,YES,Matched by node ID
+pepsin7,RELATED,Q061 Q135,YES,Matched by node ID
+chyme7,RELATED,-,YES,Matched by node ID
+segmentation7,RELATED,-,YES,Matched by node ID
+bile7,RELATED,-,YES,Matched by node ID
+lipase7,RELATED,-,YES,Matched by node ID
+lactase7,RELATED,Q063 Q133,YES,Matched by node ID
+villus7,RELATED,-,YES,Matched by node ID
+micelle7,RELATED,-,YES,Matched by node ID
+enterocyte7,RELATED,-,YES,Matched by node ID
+chylomicron7,RELATED,-,YES,Matched by node ID
+lacteal7,RELATED,-,YES,Matched by node ID
+portal5,RELATED,-,YES,Matched by node ID
+scell7,RELATED,-,YES,Matched by node ID
+secretin,RELATED,Q066 Q134,YES,Matched by node ID
+anus7,RELATED,-,YES,Matched by node ID

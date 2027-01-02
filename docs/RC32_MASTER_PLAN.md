@@ -307,3 +307,13 @@ Tested [code 665fc6a6](https://github.com/mrH2O6/human-biology-atlas/tree/665fc6
 3. Read RC32_BATCH74_DIGESTION.csv for 127 panel checks, 16 dedicated lesson detail records and 8 recorded lesson SVG activations by distinct ID. Keep the 12 r6 diagram follow-ups from Batch 73.
 4. Next G41 covers dg7_007–020 from mouth to rectum. Confirm swallowing, lower esophageal sphincter, pylorus, small intestine and large intestine paths and clarify passage versus digestion and absorption.
 5. Continue academic, anatomical and language review. Physical iPadOS Safari and Windows Chrome and Edge remain pending. Keep main and Pages unchanged.
+
+## Batch 75 • 2 January 2027 • Development only • HOLD
+
+Tested [code 0507b921](https://github.com/mrH2O6/human-biology-atlas/tree/0507b92115414fb96224b63e7334a0b96f510473) passed [Actions 53282285745](https://github.com/mrH2O6/human-biology-atlas/actions/runs/53282285745). Rechecked the artifact digest, both package hashes, CRC and the bytes of all 548 source files and 5 web files. See RC32_BATCH75_REPORT.md and RC32_BATCH75_CI.json in docs.
+
+1. G41 covers part of ม.5/3. Retain full curriculum review and B74 live observations as pending. Continue distinguishing the sequence of organs from sites of chemical digestion and absorption.
+2. Credit dg7_007–020 only once. Targeted evidence now covers 166 of the original 366 entries. Another 200 await a first pass. Track the historical 114 separately.
+3. Read RC32_BATCH75_DIGESTION.csv for 127 panel records, 30 distinct dedicated lesson detail records and 22 with lesson SVG evidence, including one non-directional comparison. Preserve the 12 remaining r6 diagram follow-ups from B73.
+4. Next G42 covers dg7_022–025 and dg7_028–029. Check the contribution of teeth, saliva and tongue to bolus formation. Distinguish swallowing and peristalsis. Follow up on dg7_021, dg7_026 and dg7_027 outside the initial count.
+5. Continue anatomy, language, academic source review and physical iPadOS Safari and Windows Chrome and Edge tests before accepting the release. Keep main and Pages unchanged.

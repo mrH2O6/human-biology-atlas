@@ -389,3 +389,12 @@ Tested [code 665fc6a6](https://github.com/mrH2O6/human-biology-atlas/tree/665fc6
 - RC32-131 separated chicken and earthworm pathways, ruminant mixing, regurgitation and forward passage. The paired directions have independent hit strokes.
 - RC32-132 fixed the abomasum image in the isolated surface exercise after inspecting the first candidate. Verified all four choices before and after revealing the answer. Use code 665fc6a6 for the web package.
 - RC32-133 verified 648 preset switches, 202 answer pairs, 24 setting orders and 59,049 final practice vectors. Added a 127-record digestion trace, three supplemental questions and staged feeding prompts. Cache semantic50. No publication changes.
+
+## Batch 75 • 2 January 2027 • Development only • HOLD
+
+Tested [code 0507b921](https://github.com/mrH2O6/human-biology-atlas/tree/0507b92115414fb96224b63e7334a0b96f510473) passed [Actions 53282285745](https://github.com/mrH2O6/human-biology-atlas/actions/runs/53282285745). Rechecked the artifact digest, both package hashes, CRC and the bytes of all 548 source files and 5 web files. See RC32_BATCH75_REPORT.md and RC32_BATCH75_CI.json in docs.
+
+- RC32-134 introduced the 15-site trace, with a separate duodenal landmark above the transverse colon and left and right from the body's perspective. Retained the distinction between stomach outflow and sphincter function.
+- RC32-135 added the alternative mouth7 flow diagram. All 14 G41 directions use separate targets and reachable details. Captured 42 activations at three widths. The standard Atlas view remains available.
+- RC32-136 added four experiments, a comparison of three gates in two states, paired visual explanations, picture practice and route ordering. Distinguish mixing from propagation and blood transport from lymphatic transport.
+- RC32-137 verified 936 switches, 230 response pairs, 24 setting orders and 59,049 complete response vectors. Compared 99 earlier G40 captures, with 99 pixel matches. Supplied the updated digestion trace, 11 bank-key checks and five application prompts in the companion. Cache semantic51. No deployment changes.

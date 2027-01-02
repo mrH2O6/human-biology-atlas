@@ -1,0 +1,128 @@
+﻿id,group,source,source_th,target,target_th,label,panel,lesson_details,svg_batches,view,marker,activations,full_academic
+dg7_001,G40,intra7,การย่อยในเซลล์,extra7,การย่อยนอกเซลล์,เปรียบเทียบ,PASS,74,74,animal7,NON_DIRECTIONAL,3,PENDING
+dg7_002,G40,crop7,กระเพาะพัก,gizzard7,กึ๋น,พักแล้วบด,PASS,74,74,animal7,ARROW,3,PENDING
+dg7_003,G40,rumen7,รูเมน,reticulum7,เรติคูลัม,แลกเปลี่ยนอาหาร,PASS,74,74,animal7,ARROW,3,PENDING
+dg7_004,G40,reticulum7,เรติคูลัม,rumen7,รูเมน,แลกเปลี่ยนอาหาร,PASS,74,74,animal7,ARROW,3,PENDING
+dg7_005,G40,reticulum7,เรติคูลัม,omasum7,โอมาซัม,อาหารผ่านต่อ,PASS,74,74,animal7,ARROW,3,PENDING
+dg7_006,G40,omasum7,โอมาซัม,abomasum7,อะโบมาซัม,อาหารผ่านต่อ,PASS,74,74,animal7,ARROW,3,PENDING
+dg7_007,G41,oral7,ช่องปาก,phary6,คอหอย,กลืน,PASS,75,75,mouth7,ARROW,3,PENDING
+dg7_008,G41,phary6,คอหอย,esophagus7,หลอดอาหาร,กลืนต่อ,PASS,75,75,mouth7,ARROW,3,PENDING
+dg7_009,G41,esophagus7,หลอดอาหาร,les7,หูรูดหลอดอาหารส่วนล่าง,peristalsis,PASS,75,75,mouth7,ARROW,3,PENDING
+dg7_010,G41,les7,หูรูดหลอดอาหารส่วนล่าง,stomach7n,กระเพาะอาหาร,อาหารเข้าสู่กระเพาะ,PASS,75,75,mouth7,ARROW,3,PENDING
+dg7_011,G41,stomach7n,กระเพาะอาหาร,pylorus7,หูรูดไพโลริก,ส่งไคม์,PASS,75,75,mouth7,ARROW,3,PENDING
+dg7_012,G41,pylorus7,หูรูดไพโลริก,duod7,ดูโอดีนัม,ไคม์เข้าสู่ลำไส้,PASS,75,75,mouth7,ARROW,3,PENDING
+dg7_013,G41,duod7,ดูโอดีนัม,jej7,เจจูนัม,ไคม์ผ่านต่อ,PASS,75,75,mouth7,ARROW,3,PENDING
+dg7_014,G41,jej7,เจจูนัม,ileum7,ไอเลียม,ไคม์ผ่านต่อ,PASS,75,75,mouth7,ARROW,3,PENDING
+dg7_015,G41,ileum7,ไอเลียม,cecum7,ซีคัม,ผ่าน ileocecal valve,PASS,75,75,mouth7,ARROW,3,PENDING
+dg7_016,G41,cecum7,ซีคัม,asc7,โคลอนขาขึ้น,เคลื่อนกาก,PASS,75,75,mouth7,ARROW,3,PENDING
+dg7_017,G41,asc7,โคลอนขาขึ้น,trans7,โคลอนขวาง,เคลื่อนกาก,PASS,75,75,mouth7,ARROW,3,PENDING
+dg7_018,G41,trans7,โคลอนขวาง,desc7,โคลอนขาลง,เคลื่อนกาก,PASS,75,75,mouth7,ARROW,3,PENDING
+dg7_019,G41,desc7,โคลอนขาลง,sig7,ซิกมอยด์,เคลื่อนกาก,PASS,75,75,mouth7,ARROW,3,PENDING
+dg7_020,G41,sig7,ซิกมอยด์,rectum7,ไส้ตรง,เก็บกาก,PASS,75,75,mouth7,ARROW,3,PENDING
+dg7_021,OUTSIDE_INITIAL_QUEUE,rectum7,ไส้ตรง,anus7,ทวารหนัก,ขับกาก,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_022,G42,teeth7,ฟัน,bolus7,ก้อนอาหาร,บดอาหาร,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_023,G42,salivary7,ต่อมน้ำลาย,saliva7,น้ำลาย,หลั่ง,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_024,G42,saliva7,น้ำลาย,bolus7,ก้อนอาหาร,หล่อลื่น,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_025,G42,tongue,ลิ้น,bolus7,ก้อนอาหาร,จัดก้อนอาหาร,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_026,OUTSIDE_INITIAL_QUEUE,medulla,เมดัลลาออบลองกาตา,swallow7,การกลืน,ควบคุมรีเฟล็กซ์,PASS,44,PENDING,-,PENDING,0,PENDING
+dg7_027,OUTSIDE_INITIAL_QUEUE,swallow7,การกลืน,epi6,ฝาปิดกล่องเสียง,ป้องกันทางเดินหายใจ,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_028,G42,swallow7,การกลืน,esophagus7,หลอดอาหาร,ส่ง bolus,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_029,G42,peristalsis7,เพอริสตัลซิส,esophagus7,หลอดอาหาร,ลำเลียงอาหาร,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_030,G43,chief7,ชีฟเซลล์,pepsinogen7,เพปซิโนเจน,หลั่ง,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_031,G43,parietal7,พาไรเอตัลเซลล์,hcl7,กรดไฮโดรคลอริก,หลั่งกรด,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_032,OUTSIDE_INITIAL_QUEUE,parietal7,พาไรเอตัลเซลล์,if7,อินทรินซิกแฟกเตอร์,หลั่งโปรตีน,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_033,OUTSIDE_INITIAL_QUEUE,gcell7,จีเซลล์,gastrin,แกสตริน,หลั่งสู่เลือด,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_034,OUTSIDE_INITIAL_QUEUE,gastrin,แกสตริน,parietal7,พาไรเอตัลเซลล์,กระตุ้นกรด,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_035,OUTSIDE_INITIAL_QUEUE,mucous7,เซลล์สร้างเมือก,stomach7n,กระเพาะอาหาร,ปกป้องเยื่อบุกระเพาะ,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_036,G43,hcl7,กรดไฮโดรคลอริก,pepsinogen7,เพปซิโนเจน,กระตุ้นไซโมเจน,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_037,G43,pepsinogen7,เพปซิโนเจน,pepsin7,เพปซิน,activation,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_038,OUTSIDE_INITIAL_QUEUE,pepsin7,เพปซิน,pepsinogen7,เพปซิโนเจน,เปลี่ยน pepsinogen เพิ่ม,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_039,G43,stomach7n,กระเพาะอาหาร,chyme7,ไคม์,คลุกและย่อย,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_040,OUTSIDE_INITIAL_QUEUE,if7,อินทรินซิกแฟกเตอร์,b12abs7,การดูดซึมวิตามินบีสิบสอง,ช่วยดูดซึม B12 ที่ ileum ส่วนปลาย,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_041,OUTSIDE_INITIAL_QUEUE,liver,ตับ,bile7,น้ำดี,สร้างน้ำดี,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_042,OUTSIDE_INITIAL_QUEUE,hepatocyte7,เซลล์ตับ,bile7,น้ำดี,หลั่ง,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_043,OUTSIDE_INITIAL_QUEUE,bile7,น้ำดี,gall7,ถุงน้ำดี,เก็บสะสม,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_044,G44,gall7,ถุงน้ำดี,cystic7,ท่อถุงน้ำดี,ปล่อยน้ำดี,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_045,G44,cystic7,ท่อถุงน้ำดี,bileduct7,ท่อน้ำดีร่วม,น้ำดีไหลต่อ,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_046,G44,bileduct7,ท่อน้ำดีร่วม,duod7,ดูโอดีนัม,ปล่อยน้ำดี,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_047,OUTSIDE_INITIAL_QUEUE,pancreas,ตับอ่อน,acinar7,อะซินาร์เซลล์,ประกอบด้วยเซลล์ exocrine,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_048,G44,acinar7,อะซินาร์เซลล์,panjuice7,น้ำย่อยตับอ่อน,หลั่งเอนไซม์,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_049,G44,ductcell7,เซลล์ท่อตับอ่อน,panjuice7,น้ำย่อยตับอ่อน,หลั่ง bicarbonate,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_050,G44,panjuice7,น้ำย่อยตับอ่อน,panduct7,ท่อตับอ่อน,ลำเลียง,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_051,G44,panduct7,ท่อตับอ่อน,duod7,ดูโอดีนัม,ปล่อยน้ำย่อย,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_052,G44,panjuice7,น้ำย่อยตับอ่อน,neutral7,การลดกรดของไคม์,ลดกรด,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_053,OUTSIDE_INITIAL_QUEUE,bile7,น้ำดี,emuls7,การกระจายไขมัน,กระจายไขมัน,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_054,G45,salivary7,ต่อมน้ำลาย,samy7,อะไมเลสในน้ำลาย,สร้างเอนไซม์,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_055,G45,acinar7,อะซินาร์เซลล์,pamy7,อะไมเลสจากตับอ่อน,สร้างเอนไซม์,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_056,G45,acinar7,อะซินาร์เซลล์,trypsinogen7,ทริปซิโนเจน,สร้างไซโมเจน,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_057,OUTSIDE_INITIAL_QUEUE,acinar7,อะซินาร์เซลล์,lipase7,ไลเปสตับอ่อน,สร้างเอนไซม์,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_058,G45,acinar7,อะซินาร์เซลล์,nuclease7,นิวคลีเอส,สร้างเอนไซม์,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_059,G45,starch7,แป้ง,maltose7,มอลโทส,amylase,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_060,G45,samy7,อะไมเลสในน้ำลาย,starch7,แป้ง,สารตั้งต้น,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_061,G45,pamy7,อะไมเลสจากตับอ่อน,starch7,แป้ง,สารตั้งต้น,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_062,G45,maltose7,มอลโทส,mono7,น้ำตาลโมเลกุลเดี่ยว,maltase,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_063,G45,maltase7,มอลเทส,maltose7,มอลโทส,สารตั้งต้น,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_064,G45,sucrase7,ซูเครส,mono7,น้ำตาลโมเลกุลเดี่ยว,glucose + fructose,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_065,G45,lactase7,แลกเทส,mono7,น้ำตาลโมเลกุลเดี่ยว,glucose + galactose,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_066,OUTSIDE_INITIAL_QUEUE,protein7,โปรตีน,peptide7,เพปไทด์,pepsin / proteases,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_067,G43,pepsin7,เพปซิน,protein7,โปรตีน,สารตั้งต้น,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_068,OUTSIDE_INITIAL_QUEUE,enteropep7,เอนเทอโรเพปทิเดส,trypsinogen7,ทริปซิโนเจน,activation,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_069,OUTSIDE_INITIAL_QUEUE,trypsinogen7,ทริปซิโนเจน,trypsin7,ทริปซิน,เปลี่ยนเป็นรูปออกฤทธิ์,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_070,OUTSIDE_INITIAL_QUEUE,trypsin7,ทริปซิน,peptide7,เพปไทด์,ย่อยโปรตีน,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_071,OUTSIDE_INITIAL_QUEUE,trypsin7,ทริปซิน,chymo7,ไคโมทริปซิน,กระตุ้นไซโมเจน,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_072,OUTSIDE_INITIAL_QUEUE,trypsin7,ทริปซิน,carboxy7,คาร์บอกซิเพปทิเดส,กระตุ้นไซโมเจน,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_073,OUTSIDE_INITIAL_QUEUE,peptide7,เพปไทด์,aa7,กรดอะมิโน,peptidases ย่อยต่อ,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_074,OUTSIDE_INITIAL_QUEUE,tg7,ไตรกลีเซอไรด์,emuls7,การกระจายไขมัน,เกลือน้ำดีช่วยกระจาย,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_075,OUTSIDE_INITIAL_QUEUE,emuls7,การกระจายไขมัน,fatprod7,ผลิตภัณฑ์ไขมัน,เอื้อ lipase ย่อยไขมัน,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_076,OUTSIDE_INITIAL_QUEUE,lipase7,ไลเปสตับอ่อน,tg7,ไตรกลีเซอไรด์,สารตั้งต้น,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_077,G46,na7,กรดนิวคลีอิก,nt7,นิวคลีโอไทด์,nucleases,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_078,G46,nuclease7,นิวคลีเอส,na7,กรดนิวคลีอิก,สารตั้งต้น,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_079,G46,nt7,นิวคลีโอไทด์,nucleotidase7,นิวคลีโอไทเดสและนิวคลีโอซิเดส,ย่อยต่อ,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_080,OUTSIDE_INITIAL_QUEUE,fatprod7,ผลิตภัณฑ์ไขมัน,micelle7,ไมเซลล์,รวมกับเกลือน้ำดี,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_081,OUTSIDE_INITIAL_QUEUE,micelle7,ไมเซลล์,enterocyte7,เซลล์ดูดซึม,ผลิตภัณฑ์ไขมันเข้าสู่เซลล์,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_082,OUTSIDE_INITIAL_QUEUE,enterocyte7,เซลล์ดูดซึม,chylomicron7,ไคโลไมครอน,บรรจุไขมันสายยาว,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_083,OUTSIDE_INITIAL_QUEUE,chylomicron7,ไคโลไมครอน,lacteal7,หลอดน้ำเหลืองฝอยในวิลลัส,เข้าสู่น้ำเหลือง,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_084,G47,mono7,น้ำตาลโมเลกุลเดี่ยว,enterocyte7,เซลล์ดูดซึม,ดูดซึม,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_085,G47,aa7,กรดอะมิโน,enterocyte7,เซลล์ดูดซึม,ดูดซึม,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_086,G47,enterocyte7,เซลล์ดูดซึม,gutcap5,หลอดเลือดฝอยทางเดินอาหาร,น้ำตาลและกรดอะมิโน,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_087,OUTSIDE_INITIAL_QUEUE,fatshort7,กรดไขมันสายสั้นและสายกลาง,gutcap5,หลอดเลือดฝอยทางเดินอาหาร,เข้าสู่ portal blood,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_088,G48,ileum7,ไอเลียม,bilecycle7,การหมุนเวียนเกลือน้ำดี,ดูดกลับเกลือน้ำดี,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_089,OUTSIDE_INITIAL_QUEUE,bilecycle7,การหมุนเวียนเกลือน้ำดี,portal5,หลอดเลือดดำพอร์ทัลตับ,ลำเลียงกลับตับ,PASS,44,PENDING,-,PENDING,0,PENDING
+dg7_090,G48,ileum7,ไอเลียม,b12abs7,การดูดซึมวิตามินบีสิบสอง,ดูด B12,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_091,OUTSIDE_INITIAL_QUEUE,calcitriol,แคลซิไตรออล,smallint7,ลำไส้เล็ก,เพิ่มดูด Ca²⁺,PASS,44,PENDING,-,PENDING,0,PENDING
+dg7_092,OUTSIDE_INITIAL_QUEUE,largeint7,ลำไส้ใหญ่,waterabs7,การดูดซึมน้ำ,ดูดน้ำส่วนที่เหลือ,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_093,G48,smallint7,ลำไส้เล็ก,waterabs7,การดูดซึมน้ำ,ดูดน้ำส่วนใหญ่,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_094,OUTSIDE_INITIAL_QUEUE,microbiota7,จุลชีพในลำไส้,largeint7,ลำไส้ใหญ่,หมักใยอาหาร,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_095,OUTSIDE_INITIAL_QUEUE,rectum7,ไส้ตรง,defec7,การขับถ่ายอุจจาระ,การยืดกระตุ้นรีเฟล็กซ์,PASS,44,PENDING,-,PENDING,0,PENDING
+dg7_096,OUTSIDE_INITIAL_QUEUE,defec7,การขับถ่ายอุจจาระ,anus7,ทวารหนัก,ขับอุจจาระ,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_097,OUTSIDE_INITIAL_QUEUE,para,พาราซิมพาเทติก,defec7,การขับถ่ายอุจจาระ,ช่วยรีเฟล็กซ์,PASS,44,PENDING,-,PENDING,0,PENDING
+dg7_098,OUTSIDE_INITIAL_QUEUE,para,พาราซิมพาเทติก,vagus7,เส้นประสาทเวกัส,เส้นทาง parasympathetic,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_099,OUTSIDE_INITIAL_QUEUE,vagus7,เส้นประสาทเวกัส,ens7,ระบบประสาทเอนเทอริก,ปรับ enteric circuits,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_100,OUTSIDE_INITIAL_QUEUE,sym,ซิมพาเทติก,ens7,ระบบประสาทเอนเทอริก,ปรับการทำงาน,PASS,44,PENDING,-,PENDING,0,PENDING
+dg7_101,OUTSIDE_INITIAL_QUEUE,ens7,ระบบประสาทเอนเทอริก,peristalsis7,เพอริสตัลซิส,ควบคุมการเคลื่อนไหว,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_102,OUTSIDE_INITIAL_QUEUE,ens7,ระบบประสาทเอนเทอริก,segmentation7,การบีบคลุก,ปรับการบีบคลุก,PASS,44,PENDING,-,PENDING,0,PENDING
+dg7_103,OUTSIDE_INITIAL_QUEUE,acidstim7,ไคม์เป็นกรด,scell7,เอสเซลล์,กรดกระตุ้น,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_104,OUTSIDE_INITIAL_QUEUE,scell7,เอสเซลล์,secretin,ซีครีทิน,หลั่งสู่เลือด,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_105,OUTSIDE_INITIAL_QUEUE,secretin,ซีครีทิน,ductcell7,เซลล์ท่อตับอ่อน,กระตุ้น bicarbonate,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_106,OUTSIDE_INITIAL_QUEUE,ductcell7,เซลล์ท่อตับอ่อน,neutral7,การลดกรดของไคม์,ลดกรด,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_107,OUTSIDE_INITIAL_QUEUE,neutral7,การลดกรดของไคม์,acidstim7,ไคม์เป็นกรด,สิ่งเร้าลดลง,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_108,OUTSIDE_INITIAL_QUEUE,fatstim7,ไขมันและเพปไทด์ในลำไส้,icell7,ไอเซลล์,ผลิตภัณฑ์ย่อยกระตุ้น,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_109,OUTSIDE_INITIAL_QUEUE,icell7,ไอเซลล์,cck,โคลีซิสโตไคนิน,หลั่งสู่เลือด,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_110,OUTSIDE_INITIAL_QUEUE,cck,โคลีซิสโตไคนิน,gall7,ถุงน้ำดี,กระตุ้นหดตัว,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_111,OUTSIDE_INITIAL_QUEUE,cck,โคลีซิสโตไคนิน,acinar7,อะซินาร์เซลล์,กระตุ้นเอนไซม์,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_112,OUTSIDE_INITIAL_QUEUE,cck,โคลีซิสโตไคนิน,stomach7n,กระเพาะอาหาร,ชะลอการระบาย,PASS,44,PENDING,-,PENDING,0,PENDING
+dg7_113,G49,lacteal7,หลอดน้ำเหลืองฝอยในวิลลัส,thoracic7,ท่อน้ำเหลืองทรวงอก,ไหลผ่านระบบน้ำเหลือง,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_114,G49,thoracic7,ท่อน้ำเหลืองทรวงอก,venangle7,มุมหลอดเลือดดำซ้าย,เข้าสู่หลอดเลือดดำ,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_115,OUTSIDE_INITIAL_QUEUE,venangle7,มุมหลอดเลือดดำซ้าย,blood5,เลือด,เข้าสู่ระบบเลือด,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_116,OUTSIDE_INITIAL_QUEUE,insulin,อินซูลิน,glystore7,การสะสมไกลโคเจน,ส่งเสริมสะสม,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_117,OUTSIDE_INITIAL_QUEUE,glucagon,กลูคากอน,glybreak7,การสลายไกลโคเจน,กระตุ้นสลายที่ตับ,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_118,G50,mono7,น้ำตาลโมเลกุลเดี่ยว,cellresp7,การหายใจระดับเซลล์,เป็นแหล่งพลังงาน,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_119,G50,internal6,การแลกเปลี่ยนแก๊สที่เนื้อเยื่อ,cellresp7,การหายใจระดับเซลล์,ส่ง O₂ ให้เนื้อเยื่อ,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_120,G50,aa7,กรดอะมิโน,aaN7,ไนโตรเจนจากกรดอะมิโน,เมแทบอลิซึมไนโตรเจน,PASS,51,51,waste,ARROW,3,PENDING
+dg7_121,G50,aaN7,ไนโตรเจนจากกรดอะมิโน,ureacycle,วัฏจักรยูเรีย,เปลี่ยนเป็นยูเรีย,PASS,51,51,waste,ARROW,3,PENDING
+dg7_122,G51,lactase7,แลกเทส,lactint7,ภาวะย่อยแลกโทสไม่ดี,กิจกรรมต่ำ,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_123,G51,les7,หูรูดหลอดอาหารส่วนล่าง,gerd7,โรคกรดไหลย้อน,การป้องกันย้อนบกพร่อง,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_124,G51,stomach7n,กระเพาะอาหาร,ulcer7,แผลเปปติก,เยื่อบุเสียหาย,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_125,G51,stone7,นิ่วถุงน้ำดี,bileduct7,ท่อน้ำดีร่วม,อาจอุดกั้น,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_126,G51,diarrhea7,ท้องเสีย,water,ดุลยภาพน้ำ,เสียน้ำ,PASS,PENDING,PENDING,-,PENDING,0,PENDING
+dg7_127,G51,constip7,ท้องผูก,defec7,การขับถ่ายอุจจาระ,ถ่ายลำบาก,PASS,PENDING,PENDING,-,PENDING,0,PENDING

@@ -1,0 +1,87 @@
+{
+ "I": {
+  "title": "สสวท. · สาระชีววิทยา 4",
+  "url": "https://www.ipst.ac.th/wp-content/uploads/2022/05/SciCurriculum_2560.pdf#page=160",
+  "locator": "หน้าเล่ม 153–154 ม.5/3 การย่อยและดูดซึมสารอาหารในมนุษย์"
+ },
+ "T": {
+  "title": "myTCAS · A-Level 66 Biology",
+  "url": "https://www.mytcas.com/blueprint/a-level-66-bio/",
+  "locator": "ส่วนที่ 3 หัวข้อ 1 ระบบย่อยอาหาร"
+ },
+ "N": {
+  "title": "NIDDK · Your Digestive System & How It Works",
+  "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
+  "locator": "การเคลื่อนที่ การย่อย และการดูดซึม"
+ },
+ "B": {
+  "title": "MSD Manual · Overview of Biliary Function",
+  "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/overview-of-biliary-function",
+  "locator": "การดูดกลับเกลือน้ำดีที่ปลายไอเลียม"
+ },
+ "S": {
+  "title": "NCBI Bookshelf · Swallowing",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK554405/",
+  "locator": "ระยะการกลืนและการป้องกันทางเดินหายใจ"
+ },
+ "L": {
+  "title": "NCBI Bookshelf · Lower Esophageal Sphincter",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK557452/?report=reader",
+  "locator": "การคลายตัวขณะกลืนและแรงตึงขณะพัก"
+ },
+ "E": {
+  "title": "NCBI Bookshelf · Anatomy of the Esophagus",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK482513/?report=printable",
+  "locator": "ตำแหน่งหลอดอาหารกับท่อลม"
+ },
+ "J": {
+  "title": "NCBI Bookshelf · Physiology of the Small Bowel",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK532263/?report=reader",
+  "locator": "การดูดซึมในแต่ละส่วนของลำไส้เล็ก"
+ },
+ "M": {
+  "title": "OpenStax A&P 2e §23.3 · การเคี้ยว น้ำลาย การกลืน และเพอริสตัลซิส",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+  "locator": "การเคี้ยว น้ำลาย การกลืน และเพอริสตัลซิส"
+ },
+ "G": {
+  "title": "OpenStax A&P 2e §23.4 · การคลุก การหลั่งกรด เพปซิน และการระบายไคม์",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach",
+  "locator": "การคลุก การหลั่งกรด เพปซิน และการระบายไคม์"
+ },
+ "C": {
+  "title": "OpenStax A&P 2e §23.5 · ลำดับทางเดิน ลิ้นกั้น การคลุก และการเคลื่อนกาก",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+  "locator": "ลำดับทางเดิน ลิ้นกั้น การคลุก และการเคลื่อนกาก"
+ },
+ "P": {
+  "title": "OpenStax A&P 2e §23.6 · น้ำดี น้ำย่อยตับอ่อน และไบคาร์บอเนต",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+  "locator": "น้ำดี น้ำย่อยตับอ่อน และไบคาร์บอเนต"
+ },
+ "A": {
+  "title": "OpenStax A&P 2e §23.7 · การย่อยสารอาหารและทางดูดซึมเข้าสู่เลือดกับน้ำเหลือง",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+  "locator": "การย่อยสารอาหารและทางดูดซึมเข้าสู่เลือดกับน้ำเหลือง"
+ },
+ "BOOK": {
+  "title": "เอกสารชีววิทยาประกอบโครงการ บท 10",
+  "url": "",
+  "locator": "ภาพและข้อความที่ตรวจเป็นหลักที่หน้าเล่ม 112, 114, 116, 118 (หน้าไฟล์ 126, 128, 130, 132) ภาพเล่มนี้ใช้ประกอบการตรวจ ไม่แจกสำเนา"
+ },
+ "PE": {
+  "title": "NCBI Bookshelf · Physiology, Pepsin",
+  "url": "https://ncbi.nlm.nih.gov/books/NBK537005/",
+  "locator": "เพปซิโนเจน เพปซิน และผลของ pH"
+ },
+ "SE": {
+  "title": "NCBI Bookshelf · Physiology, Secretin",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK537116/",
+  "locator": "เซลล์ S ตอบสนองต่อกรดและกระตุ้นการหลั่งไบคาร์บอเนต"
+ },
+ "IL": {
+  "title": "MSD Manual · Short Bowel Syndrome",
+  "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/malabsorption-syndromes/short-bowel-syndrome",
+  "locator": "ใช้เฉพาะข้อมูลตำแหน่งการดูดซึมบี 12 กับกรดน้ำดีในไอเลียม"
+ }
+}

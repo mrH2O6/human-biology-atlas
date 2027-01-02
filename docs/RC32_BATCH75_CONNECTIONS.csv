@@ -1,0 +1,15 @@
+﻿id,source,target,kind,direction,tier,claim,source_ids,view,interaction,full_academic
+dg7_007,oral7,phary6,FLOW,SOURCE_TO_TARGET,CORE,ลิ้นดันก้อนอาหารจากช่องปากไปยังคอหอย เริ่มจากระยะที่ควบคุมได้,I N M S,mouth7,SVG_PASS_B75,PENDING
+dg7_008,phary6,esophagus7,FLOW,SOURCE_TO_TARGET,CORE,ระยะคอหอยมีการปิดทางเดินหายใจชั่วคราวและเปิดทางเข้าหลอดอาหาร,M S E N,mouth7,SVG_PASS_B75,PENDING
+dg7_009,esophagus7,les7,FLOW,SOURCE_TO_TARGET,CORE,กล้ามเนื้อวงด้านหลังก้อนอาหารหดตัว ด้านหน้าคลายตัว การบีบเป็นคลื่นดันอาหารไปทาง LES,E M N L S,mouth7,SVG_PASS_B75,PENDING
+dg7_010,les7,stomach7n,FLOW,SOURCE_TO_TARGET,SUPPORT,เมื่อกลืน LES คลายตัวให้ก้อนอาหารเข้าสู่กระเพาะ แล้วกลับมีแรงตึงช่วยต้านการไหลย้อน,L N S I G A,mouth7,SVG_PASS_B75,PENDING
+dg7_011,stomach7n,pylorus7,FLOW,SOURCE_TO_TARGET,CORE,กระเพาะคลุกอาหารกับน้ำย่อยเป็นไคม์ คลื่นบีบพาไคม์ไปยังส่วนปลาย,I G A C,mouth7,SVG_PASS_B75,PENDING
+dg7_012,pylorus7,duod7,FLOW,SOURCE_TO_TARGET,CORE,หูรูดไพโลริกยอมให้ไคม์บางส่วนผ่านเข้าสู่ดูโอดีนัม จึงมีการทยอยส่งต่อ,G C P A,mouth7,SVG_PASS_B75,PENDING
+dg7_013,duod7,jej7,FLOW,SOURCE_TO_TARGET,CORE,ไคม์ผสมสารจากตับและตับอ่อนในดูโอดีนัม แล้วเคลื่อนต่อไปเจจูนัม มีทั้งการย่อยและการดูดซึม,C P A J I,mouth7,SVG_PASS_B75,PENDING
+dg7_014,jej7,ileum7,FLOW,SOURCE_TO_TARGET,CORE,เนื้อหาในลำไส้เคลื่อนต่อจากเจจูนัมไปไอเลียม การดูดซึมเกิดได้ต่อเนื่องหลายส่วน,C J A I B,mouth7,SVG_PASS_B75,PENDING
+dg7_015,ileum7,cecum7,FLOW,SOURCE_TO_TARGET,CORE,สิ่งที่ยังอยู่ในช่องลำไส้ผ่านลิ้นไอเลโอซีคัลเข้าซีคัม ส่วนสารที่ดูดซึมแล้วแยกเข้าสู่เลือดหรือน้ำเหลือง,C J A B N,mouth7,SVG_PASS_B75,PENDING
+dg7_016,cecum7,asc7,FLOW,SOURCE_TO_TARGET,SUPPORT,จากถุงซีคัม กากขึ้นตามโคลอนขาขึ้นด้านขวาของร่างกาย,C N A,mouth7,SVG_PASS_B75,PENDING
+dg7_017,asc7,trans7,FLOW,SOURCE_TO_TARGET,SUPPORT,กากเคลื่อนจากโคลอนขาขึ้นเข้าสู่โคลอนขวาง แล้วไปทางซ้ายของร่างกาย,C A,mouth7,SVG_PASS_B75,PENDING
+dg7_018,trans7,desc7,FLOW,SOURCE_TO_TARGET,SUPPORT,เมื่อผ่านช่วงขวาง กากเคลื่อนลงด้านซ้ายตามโคลอนขาลง,C A N,mouth7,SVG_PASS_B75,PENDING
+dg7_019,desc7,sig7,FLOW,SOURCE_TO_TARGET,SUPPORT,จากโคลอนขาลง กากเข้าสู่ส่วนโค้งรูปตัวเอสที่เรียกว่าซิกมอยด์,C N,mouth7,SVG_PASS_B75,PENDING
+dg7_020,sig7,rectum7,FLOW,SOURCE_TO_TARGET,CORE,ซิกมอยด์ส่งอุจจาระมาพักในไส้ตรงก่อนขับออก,C N,mouth7,SVG_PASS_B75,PENDING
