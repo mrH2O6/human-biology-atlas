@@ -16,7 +16,7 @@ def run_lesson(number):
     return number
 
 # Independent Playwright instances, read-only input and disjoint per-batch result paths.
-lesson_ids=list(range(75,53,-1))
+lesson_ids=list(range(76,53,-1))
 with ThreadPoolExecutor(max_workers=2) as workers:
     completed=list(workers.map(run_lesson,lesson_ids))
 assert completed==lesson_ids

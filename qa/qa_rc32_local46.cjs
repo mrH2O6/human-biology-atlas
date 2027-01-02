@@ -1781,6 +1781,87 @@ for(const [i,k]of [1,0,2,1,2,0,1,2,0,1].entries()){
 }
 check('B75 quiz total',content().includes('10 / 10 · ถูก 10 ข้อ'));flow75('reset');flow75('exit');
 check('B75 independent',progress()===original&&writes()===0);
+mode('exam');
+const flow76=k=>push('learnContent','data-ph76',k);
+flow76('launch');check('B76 start',content().includes('id="rc76"')&&content().includes('data-scene76="0"'));
+for(let i=0;i<6;i++){
+ flow76('scene'+i);
+ for(let j=0;j<2;j++){
+  flow76('phase'+j);
+  check('B76 state '+[i,j],content().includes('data-scene76="'+i+'" data-phase76="'+j+'"')&&content().includes(test('B76.scenes['+i+'].'+(j?'effect':'main')))&&(content().match(/data-place76=/g)||[]).length===3);
+ }
+ flow76('try');check('B76 scene to experiment '+i,content().includes('data-model76="'+[0,1,0,2,2,3][i]+'"'));flow76('tab0');
+}
+flow76('tab5');
+const vectors76=[[[0,0,0,0],[1,1,1,1],[2,2,2,2],[3,5,3,3]],[[0,12,0,0],[1,13,0,1],[2,14,1,1],[3,15,1,1],[4,16,2,1],[5,17,2,1]],[[0,6,0,0],[1,7,1,1],[2,8,2,2],[3,9,3,3]],[[0,10,0,0],[1,11,1,1],[2,18,2,2],[3,19,3,3]]];
+for(const [m,rows]of vectors76.entries()){
+ flow76('model'+m);flow76('base');
+ for(const [j,art,u,v] of rows){
+  flow76(m===1?'slot'+(j-j%2):'slot'+j);
+  if(m===1)flow76('step'+(j%2));
+  const flag='data-values76="'+[j,art,u,v].join('|')+'"';
+  check('B76 state '+m+'.'+j,content().includes(flag)&&content().includes('data-layer76="art'+art+'"'));
+  flow76('challenge');assert(!flow76('grade'));flow76('vote0'+u);assert(!flow76('grade'));flow76('vote1'+v);flow76('grade');
+  check('B76 result '+m+'.'+j,content().includes('ถูก 2 / 2'));flow76('display');
+  if(m===1)flow76('step0');
+ }
+}
+flow76('tab6');
+const places76=["teeth7","salivary7","saliva7","tongue","bolus7","medulla","swallow7","epi6","esophagus7","peristalsis7"];
+for(const [j,k]of places76.entries()){
+ check('B76 step '+j,content().includes('data-stop76="'+k+'"')&&content().includes(test('N["'+k+'"].th')));
+ flow76('nextstop');
+}
+check('B76 loop',content().includes('data-stop76="teeth7"'));
+for(let i=9;i>=0;i--){
+ assert(flow76('stop'+i));
+ check('B76 select '+i,content().includes('data-stop76="'+places76[i]+'"'));
+ if(i)assert(flow76('prevstop'));else assert(!flow76('prevstop'));
+}
+flow76('tab7');
+for(let j=0;j<5;j++){
+ check('B76 wave '+j,content().includes('data-pulse76="'+j+'"')&&content().includes('M19 51 H'+(35+49*j)+' '));
+ assert(flow76('afterwave'))
+}
+check('B76 wave wrap',!flow76('beforewave'));
+flow76('wave3');flow76('beforewave');check('B76 wave reverse',content().includes('data-pulse76="2"'));
+flow76('wavequiz');check('B76 wave cue',content().includes('data-ph76="q9" class="" aria-current="step"'));
+flow76('tab5');
+ for(const [i,k]of [0,3,7,9].entries()){
+ flow76('model'+i);flow76('calcquiz');check('B76 exercise '+i,content().includes('data-ph76="q'+k+'" class="" aria-current="step"'));flow76('tab5');
+}
+flow76('tab1');
+for(const [j,k]of ["dg7_022","dg7_023","dg7_024","dg7_025","dg7_026","dg7_027","dg7_028","dg7_029"].entries()){
+ flow76('group'+[0,1,1,2,3,4,4,5][j]);assert(flow76('edge-'+k));
+ check('B76 connection '+k,content().includes('data-topic76="'+k+'"'));
+ flow76('follow');check('B76 go to source '+k,content().includes('data-stop76="'+["teeth7","salivary7","saliva7","tongue","medulla","swallow7","swallow7","peristalsis7"][j]+'"'));
+ flow76('tab1');assert(flow76('go-'+k));
+ check('B76 atlas '+k,test("state.oral76&&state.view==='mouth7'")&&test('state.edge')===k&&get('edges').innerHTML.includes('data-edge="'+k+'"'));
+ const g=get('edges').innerHTML.split('data-edge="'+k+'"')[1].split('</g>')[0];
+ check('B76 arrow '+k,g.includes('marker-end')&&!g.includes('stroke-dasharray')&&g.includes('data-semantic="'+["HELP76","RELEASE","HELP76","HELP76","NEURAL","COORD76","FLOW","DRIVE66"][j]+'"'));
+ push('detail','data-ab76',k);check('B76 return '+k,content().includes('data-topic76="'+k+'"'));
+}
+flow76('tab2');
+for(const [i,k] of [1,0,2,1,0,2].entries()){
+ flow76('case'+i);
+ for(let j=0;j<3;j++){
+  flow76('guess'+j);check('B76 case '+[i,j],content().includes('<strong>'+(j===k?'ถูกต้อง':'เฉลย')+' ·'));
+  assert(!flow76('guess'+j));if(j!==2)flow76('retrycase');
+ }
+}
+flow76('tab3');
+for(const [i,n]of [7,7,5].entries()){
+ flow76('path'+i);flow76('pick'+n);check('wrong path '+i,content().includes('ยังไม่ใช่จุดที่ 1')&&content().includes('data-count76="0"'));
+ for(let j=0;j<n;j++){flow76('pick'+j);check('path '+[i,j],content().includes('data-count76="'+(j+1)+'"'));assert(!flow76('pick'+j))}
+ assert(content().includes('เรียงถูกครบทุกจุด'));flow76('redo');
+}
+flow76('tab4');
+for(const [i,k]of [1,0,2,1,2,0,1,2,0,1].entries()){
+ flow76('q'+i);flow76('ans'+(k+1)%3);assert(content().includes('เฉลย '));assert(!flow76('ans'+k));flow76('retry');flow76('ans'+k);
+ check('B76 question '+i,content().includes('<strong>ถูกต้อง</strong>'));flow76('review');assert(content().includes('data-topic76="'));flow76('tab4');assert(content().includes('id="why76"'));
+}
+check('B76 quiz total',content().includes('10 / 10 · ถูก 10 ข้อ'));flow76('reset');flow76('exit');
+check('B76 independent',progress()===original&&writes()===0);
 
 for(const v of ['recall','connection','simulation','exam','dashboard','explore']){mode(v);check('mode '+v,c.Learning10.mode()===v)}
 const viewids=test('Object.keys(VIEWS)');get('search').value='__none__';
